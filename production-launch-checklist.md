@@ -1,6 +1,6 @@
 # Production launch and domain migration checklist
 
-Stage 6 prepares the local app; it does not authorize push, deployment or indexing.
+Current Stage 10 review deployment: the owner authorized the approved asset/performance commit and push to the existing main branch, whose GitHub integration deploys to Vercel. This does not authorize indexing, business-content publication, QR/PDF activation or real email. Historical Stage 6 checklist details below remain subject to those separate approvals.
 
 ## Blocking approvals and inputs
 
@@ -12,7 +12,7 @@ Stage 6 prepares the local app; it does not authorize push, deployment or indexi
 
 ## VS Code → GitHub → Vercel, after separate authorization
 
-- [ ] Review files and secrets before initializing/pushing a repository; this workspace has no Git repository. Keep the lockfile and existing ignores. Review which large verification artifacts belong in the source repository or a separate private archive.
+- [ ] Review files and secrets before committing/pushing the existing repository. Keep the lockfile and ignores. Local comparisons, business-approval worksheets, reference screenshots and verification artifacts remain excluded; do not delete local evidence.
 - [ ] Connect the approved GitHub repository to Vercel using the existing Next.js preset/project root and compatible Node version. Do not create a second app or use a static export for the Node contact endpoint.
 - [ ] Keep both indexing flags false initially. Set environment scope deliberately; preview/development always stay noindex even if approvals were copied. Configure deployment protection if drafts must be private.
 - [ ] Deploy only when separately authorized. Review logs without exposing enquiry bodies/secrets. Verify all routes, social images, font preloads/fallbacks, form readiness, API timeout limits, headers, 404s and trailing-slash redirects over HTTPS.
@@ -29,4 +29,4 @@ Stage 6 prepares the local app; it does not authorize push, deployment or indexi
 5. Add/verify the new Google/Bing properties, submit the new sitemap, inspect both locales and follow the current search-console change-of-address procedure if applicable to that move. Retain old-domain redirects and ownership long enough for users and engines to migrate.
 6. Monitor crawl/index coverage, selected canonicals, hreflang, traffic and delivery. Do not canonicalize Korean pages to English or retain mixed old/new schema IDs.
 
-Outstanding measured findings and test limits are in the Stage 6 report. No deployment, GitHub push, indexing change or Stage 7 work has been performed.
+Outstanding measured findings and test limits are in the Stage 6 report. Stage 10 separately authorizes the review commit/push and automatic Vercel deployment. Indexing, real email and pending business publication remain unauthorized.

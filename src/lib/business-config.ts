@@ -1,3 +1,5 @@
+import { approvedAssets } from "@/content/approved-assets";
+
 export type Localized<T = string> = Readonly<{ en: T; ko: T }>;
 export type OptionalText = Localized<string | undefined>;
 export interface BusinessConfig {
@@ -63,8 +65,8 @@ export function buildBusinessConfig(env: Environment): BusinessConfig {
     representative: pair("BUSINESS_REPRESENTATIVE"), biography: pair("BUSINESS_BIOGRAPHY"), languages: pair("BUSINESS_LANGUAGES"), credentials: pair("BUSINESS_CREDENTIALS"),
     commitments: { scheduled: pair("RESPONSE_SCHEDULED"), nextDay: pair("RESPONSE_NEXT_DAY"), emergency: pair("RESPONSE_EMERGENCY"), contract: pair("RESPONSE_CONTRACT"), reporting: pair("RESPONSE_REPORTING"), quoteReply: pair("RESPONSE_QUOTE_REPLY"), start: pair("RESPONSE_START") },
     statistics: { engineers: pair("STAT_ENGINEERS"), response: pair("STAT_RESPONSE"), contract: pair("STAT_CONTRACT"), quote: pair("STAT_QUOTE") },
-    logoPath: publicAsset(env.BRAND_LOGO_PATH), faviconPath: publicAsset(env.BRAND_FAVICON_PATH), qrPath: publicAsset(env.CONTACT_QR_PATH), brochurePath: publicAsset(env.BROCHURE_PDF_PATH),
+    logoPath: publicAsset(env.BRAND_LOGO_PATH) || approvedAssets.logo, faviconPath: publicAsset(env.BRAND_FAVICON_PATH) || approvedAssets.favicon, qrPath: publicAsset(env.CONTACT_QR_PATH), brochurePath: publicAsset(env.BROCHURE_PDF_PATH),
     capabilityPath: { en: publicAsset(env.CAPABILITY_PDF_EN_PATH), ko: publicAsset(env.CAPABILITY_PDF_KO_PATH) },
-    photos: { cabling: publicAsset(env.HOME_CABLING_PHOTO_PATH), switch: publicAsset(env.HOME_SWITCH_PHOTO_PATH), equipment: publicAsset(env.HOME_EQUIPMENT_PHOTO_PATH), servers: publicAsset(env.PHOTO_RACK_SERVERS_PATH), rack: publicAsset(env.PHOTO_SERVER_RACK_PATH), staging: publicAsset(env.PHOTO_STAGED_PARTS_PATH), units: publicAsset(env.PHOTO_SWITCH_UNITS_PATH), ups: publicAsset(env.PHOTO_UPS_NETWORK_PATH), rear: publicAsset(env.PHOTO_STACK_REAR_PATH), founder: publicAsset(env.FOUNDER_PORTRAIT_PATH) },
+    photos: { cabling: publicAsset(env.HOME_CABLING_PHOTO_PATH) || approvedAssets.photos.cabling, switch: publicAsset(env.HOME_SWITCH_PHOTO_PATH) || approvedAssets.photos.switch, equipment: publicAsset(env.HOME_EQUIPMENT_PHOTO_PATH) || approvedAssets.photos.equipment, servers: publicAsset(env.PHOTO_RACK_SERVERS_PATH) || approvedAssets.photos.servers, rack: publicAsset(env.PHOTO_SERVER_RACK_PATH) || approvedAssets.photos.rack, staging: publicAsset(env.PHOTO_STAGED_PARTS_PATH) || approvedAssets.photos.staging, units: publicAsset(env.PHOTO_SWITCH_UNITS_PATH) || approvedAssets.photos.units, ups: publicAsset(env.PHOTO_UPS_NETWORK_PATH) || approvedAssets.photos.ups, rear: publicAsset(env.PHOTO_STACK_REAR_PATH) || approvedAssets.photos.rear, founder: publicAsset(env.FOUNDER_PORTRAIT_PATH) || approvedAssets.photos.founder },
   };
 }

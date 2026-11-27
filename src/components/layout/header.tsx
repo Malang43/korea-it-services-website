@@ -19,7 +19,7 @@ export function Header({ locale, currentSlug }: { locale: Locale; currentSlug: s
       desktopNavigation={<DesktopNavigation locale={locale} currentSlug={currentSlug} />}
       actions={<>
         <Link prefetch={false} href={localizedPath(otherLocale, currentSlug)} hrefLang={otherLocale} lang={otherLocale} aria-label={`${t.switchLabel} — ${t.switchDescription}`} className="language-link text-mute hover:text-ink">{t.switchLabel}</Link>
-        <Link href={localizedPath(locale, "contact")} className="btn-dark blueprint header-quote"><BlueprintCorners />{t.quote}</Link>
+        <Link prefetch={false} href={localizedPath(locale, "contact")} className="btn-dark blueprint header-quote"><BlueprintCorners />{t.quote}</Link>
       </>}
     />
   </header>;

@@ -6,11 +6,12 @@ import { SiteShell } from "@/components/layout/site-shell";
 import { Container } from "@/components/ui/container";
 import { BlueprintCorners } from "@/components/ui/blueprint-corners";
 import { WorldMap } from "@/components/sections/world-map";
+import { OutlineWord } from "@/components/ui/outline-word";
 import { services, benefits, steps, photos } from "@/content/home";
 import { companyText, siteConfig } from "@/lib/site-config";
 
 function Action({ children, href, className = "btn-primary" }: { children: ReactNode; href: string; className?: string }) {
-  return <Link href={href} className={`${className} blueprint`}><BlueprintCorners />{children}</Link>;
+  return <Link prefetch={false} href={href} className={`${className} blueprint`}><BlueprintCorners />{children}</Link>;
 }
 function SectionHeading({ eyebrow, children, id }: { eyebrow?: string; children: ReactNode; id: string }) {
   return <div className="home-section-heading">{eyebrow && <p className="eyebrow">{eyebrow}</p>}<h2 id={id} className={eyebrow ? "mt-2" : ""}>{children}</h2></div>;
@@ -68,7 +69,7 @@ export function EnglishHomepage() {
         <SectionHeading id="process-title">How it works</SectionHeading>
         <ol className="home-process">{steps.map((step, i) => <li className="blueprint" key={step.title}><BlueprintCorners /><span className="home-step-number" aria-hidden="true">0{i + 1}</span><h3>{step.title}</h3><p>{step.text}</p></li>)}</ol>
       </Container></section>
-      <section className="home-cta" aria-labelledby="quote-title"><Container className="home-cta-inner">
+      <section className="home-cta" aria-labelledby="quote-title"><OutlineWord onRed /><Container className="home-cta-inner">
         <div><h2 id="quote-title">Need hands in Korea this week?</h2><p>Tell us the task and the location. Let’s agree the next steps.</p></div>
         <div className="home-cta-actions"><Action href="/contact/" className="btn home-btn-white">Get a quote</Action>{siteConfig.whatsappUrl ? <a className="btn-outline-light blueprint" href={siteConfig.whatsappUrl} target="_blank" rel="noopener noreferrer"><BlueprintCorners />WhatsApp<span className="sr-only"> (new tab)</span></a> : <span className="btn-outline-light blueprint home-pending-action" aria-disabled="true" title="Approved WhatsApp destination pending"><BlueprintCorners />WhatsApp<span className="sr-only"> — contact destination pending</span></span>}</div>
       </Container></section>

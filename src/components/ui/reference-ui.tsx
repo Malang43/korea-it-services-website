@@ -4,10 +4,11 @@ import Image from "next/image";
 import { ImageOff } from "lucide-react";
 import { Container } from "@/components/ui/container";
 import { BlueprintCorners } from "@/components/ui/blueprint-corners";
+import { OutlineWord } from "@/components/ui/outline-word";
 import { siteConfig } from "@/lib/site-config";
 
 export function BlueprintLink({ href, children, variant = "primary" }: { href: string; children: ReactNode; variant?: "primary" | "outline" | "white" }) {
-  return <Link href={href} className={`blueprint ${variant === "white" ? "btn ref-btn-white" : `btn-${variant}`}`}><BlueprintCorners />{children}</Link>;
+  return <Link prefetch={false} href={href} className={`blueprint ${variant === "white" ? "btn ref-btn-white" : `btn-${variant}`}`}><BlueprintCorners />{children}</Link>;
 }
 export function PageHero({ eyebrow, title, lead }: { eyebrow: string; title: string; lead?: string }) {
   return <section className="ref-hero" aria-labelledby="page-title"><span className="ref-ghost" aria-hidden="true">KURO</span><Container><p className="eyebrow">{eyebrow}</p><h1 id="page-title">{title}</h1>{lead && <p className="ref-lead">{lead}</p>}</Container></section>;
@@ -45,7 +46,7 @@ export function RelatedLinks({ links }: { links: readonly (readonly [string, str
   return <nav className="ref-related" aria-label="Related pages"><Container><p className="eyebrow">Related</p>{links.map(([label, href]) => <Link key={href} href={href}>{label} <span aria-hidden="true">→</span></Link>)}</Container></nav>;
 }
 export function ContactCTA({ title = "Need an engineer in Korea?", text = siteConfig.commitments.quoteReply.en || "Tell us the task and location. Timing and availability will be confirmed." }: { title?: string; text?: string }) {
-  return <section className="ref-cta"><Container><div><h2>{title}</h2><p>{text}</p></div><div className="ref-actions"><BlueprintLink href="/contact/" variant="white">Get a quote</BlueprintLink>{siteConfig.whatsappUrl ? <a className="btn-outline-light blueprint" href={siteConfig.whatsappUrl} target="_blank" rel="noopener noreferrer"><BlueprintCorners />WhatsApp<span className="sr-only"> (new tab)</span></a> : <span className="btn-outline-light blueprint ref-disabled" aria-disabled="true" title="Approved contact destination pending"><BlueprintCorners />WhatsApp<span className="sr-only"> — destination pending</span></span>}</div></Container></section>;
+  return <section className="ref-cta"><OutlineWord onRed /><Container><div><h2>{title}</h2><p>{text}</p></div><div className="ref-actions"><BlueprintLink href="/contact/" variant="white">Get a quote</BlueprintLink>{siteConfig.whatsappUrl ? <a className="btn-outline-light blueprint" href={siteConfig.whatsappUrl} target="_blank" rel="noopener noreferrer"><BlueprintCorners />WhatsApp<span className="sr-only"> (new tab)</span></a> : <span className="btn-outline-light blueprint ref-disabled" aria-disabled="true" title="Approved contact destination pending"><BlueprintCorners />WhatsApp<span className="sr-only"> — destination pending</span></span>}</div></Container></section>;
 }
 export function DocumentLinks({ includePage = false }: { includePage?: boolean }) {
   return <div className="ref-actions ref-document-links">{includePage && <BlueprintLink href="/capability-statement/" variant="outline">Capability Statement →</BlueprintLink>}{[["Company brochure (PDF)", siteConfig.brochurePath],["Capability statement (PDF)",siteConfig.capabilityPath.en]].map(([label, href]) => href ? <a key={label} className="btn-outline blueprint" href={href}><BlueprintCorners />{label}</a> : <span key={label} className="btn-outline blueprint ref-disabled" aria-disabled="true" title="Approved PDF pending"><BlueprintCorners />{label}<span className="sr-only"> — asset pending</span></span>)}</div>;

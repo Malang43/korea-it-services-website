@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Brand } from "@/components/layout/brand";
+import { OutlineWord } from "@/components/ui/outline-word";
 import { Container } from "@/components/ui/container";
 import { getDictionary } from "@/lib/dictionaries";
 import { footerNavigation, localizedPath } from "@/lib/routes";
@@ -9,6 +10,7 @@ import type { Locale } from "@/types/site";
 export function Footer({ locale, homepage = false }: { locale: Locale; homepage?: boolean }) {
   const t = getDictionary(locale);
   return <footer className={`site-footer bg-ink text-white${homepage ? " home-footer" : ""}`}>
+    <OutlineWord />
     <Container className="grid gap-10 py-14 md:grid-cols-[1.4fr_1fr_1fr]">
       <div>
         <Brand locale={locale} />

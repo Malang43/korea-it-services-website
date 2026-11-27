@@ -56,7 +56,7 @@ Read [environment setup](environment-setup.md), [production/domain migration che
 
 ## Assets and evidence
 
-[ASSET_LICENSES.md](ASSET_LICENSES.md) records licensed OFL fonts and renamed derivatives, public-domain Natural Earth geography and project-generated typographic social cards. No reference-company photos, logo, portrait, QR or PDFs ship with the app. The default display name is the approved presentation, not a verified legal identity. Supply approved company imagery and factual bilingual copy before publication.
+[ASSET_LICENSES.md](ASSET_LICENSES.md) records licensed OFL fonts and renamed derivatives, public-domain Natural Earth geography and project-generated typographic social cards. The owner authorized original asset reuse in Stage 9: nine project photographs, one portrait and the logo/browser icons now ship locally. QR/PDF files remain private review evidence until their business details are approved. The default display name is the approved presentation, not a verified legal identity. Supply approved company imagery and factual bilingual copy before publication.
 
 Committed font/map assets require no Python tools during npm builds. scripts/subset-font.py and subset-korean-font.py require temporary fonttools/Brotli to regenerate; Korean has a complete unicode-range fallback. The map generator requires a separately downloaded public-domain raw input; see provenance. Preserve notices and regenerate social art if branding changes.
 

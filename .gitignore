@@ -15,6 +15,14 @@
 /functionality-test-results.md
 /keyword-map.csv
 /page-seo-inventory.csv
+# Local comparison evidence and business-approval worksheets; preserve on disk.
+/live-website-comparison.md
+/missing-assets-inventory.md
+/page-by-page-differences.csv
+/final-correction-plan.md
+/final-asset-approval-checklist.md
+/final-business-approval-checklist.md
+/remaining-launch-blockers.md
 .env*
 *.env
 *.env.*

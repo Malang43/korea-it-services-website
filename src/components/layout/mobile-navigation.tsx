@@ -32,7 +32,7 @@ export function MobileNavigation({ locale, currentSlug, brand, desktopNavigation
     <div className="header-row mx-auto max-w-6xl px-4 sm:px-6">
       {brand}
       {desktopNavigation}
-      <div className="header-actions flex items-center gap-2 sm:gap-4">
+      <div className="header-actions flex items-center gap-1.5 sm:gap-3">
         {actions}
         <button type="button" ref={trigger} className="mobile-menu-trigger lg:hidden" aria-expanded={open} aria-controls="mobile-navigation" aria-label={open ? t.closeMenu : t.menu} onClick={() => setOpen((value) => !value)}>
           <Menu size={22} strokeWidth={1.5} strokeLinecap="square" aria-hidden="true" />

@@ -12,7 +12,7 @@ const dictionaries = {
     addressPending: "Approved business address pending.", hoursPending: "Confirmed operating hours pending.",
     emailPending: "Email pending", phonePending: "Phone pending", whatsappPending: "WhatsApp pending", linkedinPending: "LinkedIn pending",
     brochure: "Company brochure (PDF)", documentPending: "Company brochure — asset pending", privacy: "Privacy notice",
-    copyright: "All rights reserved.", footerNote: "Website foundation · Stage 1", call: "Call", whatsapp: "WhatsApp", unavailable: "Not configured",
+    copyright: "All rights reserved.", footerNote: "Local support. Clear handovers.", call: "Call", whatsapp: "WhatsApp", unavailable: "Not configured",
   },
   ko: {
     skip: "본문으로 건너뛰기", primaryNav: "주 메뉴", mobileNav: "모바일 메뉴", menu: "메뉴", closeMenu: "메뉴 닫기",

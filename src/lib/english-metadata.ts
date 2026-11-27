@@ -1,4 +1,5 @@
 import { pageGraph } from "@/lib/structured-data";
+import { brandIcons } from "@/lib/brand-icons";
 import { indexingRobots } from "@/lib/indexing";
 import { englishSeo } from "@/content/seo";
 import type { Metadata } from "next";
@@ -17,7 +18,7 @@ export function englishMetadata(slug: EnglishSlug): Metadata {
   const description = englishDescription(slug);
   const path = `/${slug}/`;
   const image = { url:`/page-share-image/${slug.replaceAll("/","--")}/`,width:1200,height:630,alt:title };
-  return { metadataBase:new URL(siteConfig.origin),title,description,icons:{icon:siteConfig.faviconPath || "data:,"},robots:indexingRobots,
+  return { metadataBase:new URL(siteConfig.origin),title,description,icons:brandIcons(),robots:indexingRobots,
     alternates:{canonical:path,languages:{en:path,ko:`/ko${path}`,"x-default":path}},
     openGraph:{title,description,url:path,type:"website",siteName:siteConfig.name,locale:"en_US",alternateLocale:"ko_KR",images:[image]},
     twitter:{card:"summary_large_image",title,description,images:[image]},

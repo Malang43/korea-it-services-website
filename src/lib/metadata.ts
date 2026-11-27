@@ -1,4 +1,5 @@
 import { indexingRobots } from "@/lib/indexing";
+import { brandIcons } from "@/lib/brand-icons";
 import type { Metadata } from "next";
 import type { Locale, PageDefinition } from "@/types/site";
 import { localizedPath } from "@/lib/routes";
@@ -10,8 +11,7 @@ export function pageMetadata(page: PageDefinition, locale: Locale): Metadata {
   const path = localizedPath(locale, page.slug);
   return {
     metadataBase: new URL(siteConfig.origin), title, description,
-    // No authorized brand favicon yet; prevent an automatic /favicon.ico 404.
-    icons: { icon: siteConfig.faviconPath || "data:," },
+    icons: brandIcons(),
     alternates: { canonical: path, languages: { en: localizedPath("en", page.slug), ko: localizedPath("ko", page.slug), "x-default": localizedPath("en", page.slug) } },
     openGraph: { title, description, url: path, type: "website", siteName: siteConfig.name, locale: locale === "ko" ? "ko_KR" : "en_US", alternateLocale: locale === "ko" ? "en_US" : "ko_KR" },
     twitter: { card: "summary", title, description },

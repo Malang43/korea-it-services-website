@@ -3,7 +3,7 @@ import type { Photo } from "@/components/ui/reference-ui";
 export function koPhoto(key:keyof typeof projectMedia,caption:string,ratio:Photo["ratio"]="landscape"):Photo { return {...projectMedia[key],label:caption,caption,ratio}; }
 export const koreanPhotos={
  cabling:koPhoto("cabling","양단 라벨링 후 다시 정리한 패치 패널"),
- switch:koPhoto("switch","스택·전원·업링크 연결 완료: 현장 라벨 비식별 처리 필요"),
+ switch:koPhoto("switch","스택·전원·업링크 연결 완료: 현장 라벨 비식별 처리"),
  equipment:koPhoto("equipment","철거 후 시리얼 확인을 위해 쌓아 둔 네트워크 장비"),
  servers:koPhoto("servers","랙에서 분리해 재고 조사를 기다리는 서버","portrait"),
  rack:koPhoto("rack","철거 전 고객 랙에 있던 서버","portrait"),

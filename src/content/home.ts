@@ -21,7 +21,7 @@ export const steps = [
 ] as const;
 
 export const photos = [
-  { key: "cabling", label: "Patch-panel close-out", caption: "Patch-panel photograph — approved project asset pending.", alt: "Patch panels and labeled network cabling after installation", env: siteConfig.photos.cabling },
-  { key: "switch", label: "Switch installation", caption: "Switch-installation photograph — approved project asset pending.", alt: "Installed network switches and connected cables", env: siteConfig.photos.switch },
-  { key: "equipment", label: "Equipment inventory", caption: "Equipment-inventory photograph — approved project asset pending.", alt: "Retired network equipment prepared for an inventory check", env: siteConfig.photos.equipment },
+  { key: "cabling", label: "Patch-panel close-out", caption: "Labelled patch panels after cable re-dressing.", alt: "Patch panels and labeled network cabling after installation", env: siteConfig.photos.cabling },
+  { key: "switch", label: "Switch installation", caption: "Switch stack photographed after installation.", alt: "Installed network switches and connected cables", env: siteConfig.photos.switch },
+  { key: "equipment", label: "Equipment inventory", caption: "Retired network devices stacked for inventory.", alt: "Retired network equipment prepared for an inventory check", env: siteConfig.photos.equipment },
 ] as const;

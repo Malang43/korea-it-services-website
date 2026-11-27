@@ -1,0 +1,124 @@
+{
+  "authorization": "Owner explicitly confirmed required rights and authorized asset reuse during Stage 9; no public third-party licence is inferred.",
+  "limitations": "No business facts, contact destinations, project outcomes or service guarantees are approved by asset authorization. QR and PDF originals are excluded.",
+  "assets": [
+    {
+      "asset": "cabling",
+      "localPath": "/images/projects/patch-panel-closeout.webp",
+      "sourceURL": "https://kurotech.io/_astro/patch-panels-labelled-cables.D5Kgltz0_ZfKWcb.jpg",
+      "sha256": "ebef2a4b19c95124c6a1ac316117a1db59b19e4932a5e2d38d13f486623eee09",
+      "bytes": 345150,
+      "width": 1125,
+      "height": 1420
+    },
+    {
+      "asset": "switch",
+      "localPath": "/images/projects/switch-stack-closeout.webp",
+      "sourceURL": "https://kurotech.io/_astro/cisco-9300-rear-cabling.DHZzd40j_Z1yCqJm.jpg",
+      "sha256": "68f3528db8abc5dc78c740a1e4dd2f121c91b390a44f21b4959553e83f8d65df",
+      "bytes": 205800,
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "asset": "equipment",
+      "localPath": "/images/projects/network-equipment-inventory.webp",
+      "sourceURL": "https://kurotech.io/_astro/busan-network-devices-stacked.DOeldqlx_WvTHa.jpg",
+      "sha256": "fadf1aaccd57a4af52c088cef84b09948997b46dad50ad5544eb016a945baca0",
+      "bytes": 513060,
+      "width": 1197,
+      "height": 1500
+    },
+    {
+      "asset": "servers",
+      "localPath": "/images/projects/retired-rack-servers.webp",
+      "sourceURL": "https://kurotech.io/_astro/busan-servers-stacked.Rg5jiOwp_1Ll4VP.jpg",
+      "sha256": "9e97a550ee4f999e262efd735fe445141901e9217af2c708f33f6234d86c456b",
+      "bytes": 361486,
+      "width": 1003,
+      "height": 1254
+    },
+    {
+      "asset": "rack",
+      "localPath": "/images/projects/server-before-removal.webp",
+      "sourceURL": "https://kurotech.io/_astro/rack-dell-emc-server.C38VotCU_1gw4hW.jpg",
+      "sha256": "ffea6bee07195aee81bf32d7c4777a996dabf378a46f7042ce6c365166d9379d",
+      "bytes": 269168,
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "asset": "staging",
+      "localPath": "/images/projects/staged-power-stack-parts.webp",
+      "sourceURL": "https://kurotech.io/_astro/cisco-psu-stack-cables.GrjGw-8U_Z1ASvRo.jpg",
+      "sha256": "26018295a557e80c24f1787a9b2a4266a70307eb38761174f8384d38a9fff5c8",
+      "bytes": 192050,
+      "width": 1125,
+      "height": 2000
+    },
+    {
+      "asset": "units",
+      "localPath": "/images/projects/catalyst-9300-units.webp",
+      "sourceURL": "https://kurotech.io/_astro/cisco-9300-units.CM6S48F-_Z2sS64O.jpg",
+      "sha256": "b3fafd09ac4e1da61348828e8d62e3fc9933292c959e61dee8164b80ce525900",
+      "bytes": 262296,
+      "width": 1125,
+      "height": 2000
+    },
+    {
+      "asset": "ups",
+      "localPath": "/images/projects/ups-network-card.webp",
+      "sourceURL": "https://kurotech.io/_astro/ups-network-card-link.BbXFQk65_26zY70.jpg",
+      "sha256": "53e8f1f5986b95dcf5362c5158a459229a8b5fd7395e6485dfc117a5e1f65358",
+      "bytes": 130792,
+      "width": 1125,
+      "height": 844
+    },
+    {
+      "asset": "rear",
+      "localPath": "/images/projects/catalyst-3650-rear.webp",
+      "sourceURL": "https://kurotech.io/_astro/cisco-3650-stack-rear.CmfViOZl_ZlBvET.jpg",
+      "sha256": "4b88f2ebca08d7d24bcd9d15a91c8ad0be0c68a2251ab19a3b624108e073d8cd",
+      "bytes": 153522,
+      "width": 1125,
+      "height": 844
+    },
+    {
+      "asset": "founder",
+      "localPath": "/images/team/approved-founder.webp",
+      "sourceURL": "https://kurotech.io/images/usman-asim.jpg",
+      "sha256": "ad0911cc7b4bc7d095c43d67ef01d939e09cada51b804985f5577c071bb25656",
+      "bytes": 7056,
+      "width": 256,
+      "height": 320
+    },
+    {
+      "asset": "logo",
+      "localPath": "/images/brand/approved-logo.png",
+      "sourceURL": "https://kurotech.io/brand/logo.png",
+      "sha256": "92aeaec8362eb97cd0308001890eea5143aca36bad5b3c9cc7f1a6affb65cdbf",
+      "bytes": 3361
+    },
+    {
+      "asset": "favicon-ico",
+      "localPath": "/icons/favicon.ico",
+      "sourceURL": "https://kurotech.io/favicon.ico",
+      "sha256": "961ed9886a2ef1903a79c931865b5debd415cae4a2fb0b93ef5dd0fe5ff371ee",
+      "bytes": 3390
+    },
+    {
+      "asset": "favicon-svg",
+      "localPath": "/icons/favicon.svg",
+      "sourceURL": "https://kurotech.io/favicon.svg",
+      "sha256": "cdbf806395b6fea7c632af802a526a5090a50466dce3f29ecb55e24af39ebd52",
+      "bytes": 473
+    },
+    {
+      "asset": "apple",
+      "localPath": "/icons/apple-touch-icon.png",
+      "sourceURL": "https://kurotech.io/apple-touch-icon.png",
+      "sha256": "bb656bcb89086fd79a5c1a0704d1ca94f257713a6c523afe17c42f165c75ee4a",
+      "bytes": 1333
+    }
+  ]
+}
