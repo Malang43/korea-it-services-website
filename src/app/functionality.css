@@ -1,0 +1,27 @@
+.quote-honeypot { position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden; }
+.ref-form button:disabled { opacity:.6;cursor:not-allowed; }
+.quote-field-error { color:var(--color-brand-text);font-size:14px;line-height:20px; }
+.ref-form-status ul { margin-top:12px;list-style:disc;padding-left:20px; }
+.ref-form-status a { text-decoration:underline;text-underline-offset:3px; }
+.document-draft { margin:0 0 20px;padding:8px 12px;border:1px solid var(--color-line);font-size:13px;line-height:20px;color:var(--color-mute); }
+@page { size:A4; margin:16mm; }
+@media print {
+  html,body { font-size:10pt!important;line-height:1.45!important;background:white!important; }
+  main { padding:0!important; }
+  .ref-document-wrap { padding:0!important; }
+  .ref-document { max-width:none!important; }
+  .ref-document h1 { font-size:25pt; }
+  .ref-document h2 { font-size:14pt;break-after:avoid; }
+  .ref-document-header { break-inside:avoid; }
+  .ref-document-section { margin-top:6mm; }
+  .ref-document-grid { display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:7mm;margin-top:8mm;break-inside:avoid; }
+  .ref-document dl { font-size:9pt;line-height:1.45; }
+  .ref-document-logo { width:18mm;height:18mm; }
+  .ref-document li { break-inside:avoid; }
+  .document-draft { font-size:9pt;margin-bottom:5mm;break-inside:avoid; }
+  .ref-document::after { content:"DRAFT - verification copy; publication approval pending";position:fixed;bottom:0;left:0;right:0;background:white;border-top:1px solid #e5e5e0;padding-top:2mm;font-size:8pt;color:#6b6b70; }
+  html:lang(ko) .ref-document::after { content:"초안 - 검토용 문서 · 공개 승인 대기"; }
+  a { color:inherit!important; }
+}
+/* WCAG small-text contrast on the approved dark hero/worldwide backgrounds. */
+.ref-hero .eyebrow, .home-hero .eyebrow, .home-worldwide .eyebrow { color: #ef382e; }

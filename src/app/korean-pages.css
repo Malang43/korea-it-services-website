@@ -1,0 +1,14 @@
+/* Korean-only adjustments; keep the approved English cascade intact. */
+html:lang(ko) .site-footer .text-sm { font-size:15px;line-height:24px; }
+html:lang(ko) .site-footer .footer-label { letter-spacing:.18em; }
+html:lang(ko) .site-footer > div:last-child > div { gap:8px; }
+.korean-home,.korean-interior { word-break:keep-all;overflow-wrap:anywhere; }
+.korean-home .home-hero h1 { text-wrap:balance; }
+.korean-home .ref-gallery .ref-photo figcaption { font-size:14px;line-height:20px; }
+.korean-home .ref-cta .corner { color:rgb(255 255 255 / .7); }
+.korean-interior .ref-table-hint { display:none; }
+.ko-table-hint { margin-top:8px;font-size:12px;line-height:16px;color:var(--color-mute); }
+.korean-interior .ref-about-facts .ref-table-scroll table { min-width:304px;table-layout:fixed;word-break:keep-all; }
+.korean-interior .ref-about-facts .ref-table-scroll th:first-child { width:135px;min-width:135px;word-break:keep-all; }
+.korean-interior .ref-table-scroll { word-break:keep-all; }
+@media(min-width:768px){.ko-table-hint{display:none;}}

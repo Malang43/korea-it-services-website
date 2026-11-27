@@ -1,0 +1,8 @@
+Made with Natural Earth: https://www.naturalearthdata.com/
+Land data: ne_110m_land.geojson, Natural Earth vector repository.
+Source: https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_land.geojson
+Downloaded 27 November 2026. Terms: https://www.naturalearthdata.com/about/terms-of-use/
+Natural Earth states that its raster and vector map data are in the public domain.
+Derived dots use a Pacific-centered equirectangular projection, clipped south of 60 S.
+The schematic routes show illustrative connections to Seoul, not offices, service guarantees or company work.
+Generation: scripts/generate-map.py. No external map SDK, tile service or runtime request.
