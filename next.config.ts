@@ -8,6 +8,15 @@ const nextConfig: NextConfig = {
   devIndicators: false,
   experimental: { globalNotFound: true },
   turbopack: { root: process.cwd() },
+  async redirects() {
+    const routes: Record<string,string> = {
+      "field-services":"services/onsite-it-field-engineering", "vendors":"industries/international-it-vendors",
+      "korea-it-desk":"services/desktop-euc-support", "decommissioning":"services/it-asset-lifecycle",
+      "gpu-data-center-deployment":"services/server-data-center", "ai-engineering":"technology-expertise",
+      "work":"projects", "work/catalyst-9300-stack-seoul":"projects", "work/server-decommission-gyeonggi":"projects", "work/cable-connectivity-seoul-office":"projects"
+    };
+    return Object.entries(routes).flatMap(([from,to])=>["","/ko"].map(prefix=>({source:`${prefix}/${from}/`,destination:`${prefix}/${to}/`,permanent:true})));
+  },
   async headers() {
     return [{ source: "/:path*", headers: [
       { key: "X-Content-Type-Options", value: "nosniff" },

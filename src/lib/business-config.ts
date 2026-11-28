@@ -5,6 +5,7 @@ export type OptionalText = Localized<string | undefined>;
 export interface BusinessConfig {
   readonly name: string; readonly nameKo: string; readonly origin: string;
   readonly legalName?: string; readonly registration?: string; readonly email?: string; readonly phone?: string;
+  readonly generalInquiryEmail?: string; readonly salesEmail?: string; readonly technicalSupportEmail?: string; readonly partnershipEmail?: string;
   readonly whatsappNumber?: string; readonly whatsappUrl?: string; readonly linkedinUrl?: string;
   readonly address: OptionalText; readonly hours: OptionalText; readonly descriptions: Localized;
   readonly coverage: OptionalText; readonly paymentTerms: OptionalText; readonly businessType: OptionalText;
@@ -51,9 +52,11 @@ export function buildBusinessConfig(env: Environment): BusinessConfig {
   const whatsappNumber = phoneNumber(env.CONTACT_WHATSAPP_NUMBER);
   const whatsappUrl = approvedLink(env.CONTACT_WHATSAPP_URL, ["wa.me", "api.whatsapp.com"]);
   return {
-    name: clean(env.COMPANY_NAME) || "Kuro Tech", nameKo: clean(env.COMPANY_NAME_KO) || "쿠로테크", origin: url.origin,
+    name: "Koreatech Services", nameKo: "코리아테크 서비스", origin: url.origin,
     legalName: clean(env.BUSINESS_LEGAL_NAME), registration: clean(env.BUSINESS_REGISTRATION),
     email: configuredEmail(env.CONTACT_EMAIL), phone: phoneNumber(env.CONTACT_PHONE), whatsappNumber,
+    generalInquiryEmail: configuredEmail(env.CONTACT_GENERAL_EMAIL), salesEmail: configuredEmail(env.CONTACT_SALES_EMAIL),
+    technicalSupportEmail: configuredEmail(env.CONTACT_SUPPORT_EMAIL), partnershipEmail: configuredEmail(env.CONTACT_PARTNERSHIP_EMAIL),
     whatsappUrl: whatsappNumber ? `https://wa.me/${whatsappNumber.slice(1)}` : whatsappUrl,
     linkedinUrl: approvedLink(env.CONTACT_LINKEDIN_URL, ["linkedin.com", "www.linkedin.com"]),
     address: pair("BUSINESS_ADDRESS"), hours: pair("BUSINESS_HOURS"),

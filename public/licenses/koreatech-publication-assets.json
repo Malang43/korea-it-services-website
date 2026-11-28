@@ -1,0 +1,37 @@
+{
+  "brand": "Koreatech Services",
+  "source": "Owner-supplied prior engineering photographs. No customer relationship is implied.",
+  "privacy": "Opaque pixel redactions and metadata removal. Originals are local and excluded from Git.",
+  "assets": [
+    {
+      "path": "/images/projects/cisco-catalyst-console-support.webp",
+      "bytes": 82370,
+      "sha256": "252dfce9102eed2641389c949e752b626537147890a35f6931e19c46b5f2cf89"
+    },
+    {
+      "path": "/images/projects/cisco-network-deployment.webp",
+      "bytes": 114454,
+      "sha256": "d4e601a1f93dc5806e7ee603e083c325e5ae44e1f674f532eb8dba299fe4b0df"
+    },
+    {
+      "path": "/images/projects/enterprise-network-connectivity.webp",
+      "bytes": 146240,
+      "sha256": "74233af7e4fef8de8af69ccfe5daff9ba85e0c5b70f792461512befd814b6038"
+    },
+    {
+      "path": "/images/projects/enterprise-router-firewall-rack.webp",
+      "bytes": 125562,
+      "sha256": "84dfd56e20e63b208b1bb0474d67e420654b9c590683ef50687630f922a84450"
+    },
+    {
+      "path": "/images/projects/meraki-router-connectivity.webp",
+      "bytes": 138578,
+      "sha256": "5c1fc7fd8a6913b0b745e9cfb6ae14b056402a59ce94e60ad9419c554195b13e"
+    },
+    {
+      "path": "/images/projects/router-console-connection.webp",
+      "bytes": 224070,
+      "sha256": "24422b407f00cb259a9ddcd1d6477cbeb0a9dd47d2c6275ec61b6b6066bff6fd"
+    }
+  ]
+}

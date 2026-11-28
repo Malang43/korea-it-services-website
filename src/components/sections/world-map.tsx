@@ -22,20 +22,20 @@ export function WorldMap({locale="en"}:{locale?:"en"|"ko"}={}) {
   return <svg className="home-world-map" viewBox="0 0 1000 433.8" role="img" aria-labelledby="world-map-title world-map-description">
     <title id="world-map-title">{locale==="ko"?"전 세계에서 한국으로":"Worldwide to Korea"}</title>
     <desc id="world-map-description">{locale==="ko"?"해외 프로젝트 팀과 서울을 연결하는 개략도입니다. 표시된 경로는 실제 지사나 수행 실적을 의미하지 않습니다.":"Schematic world map connecting international project teams with Seoul. Decorative routes do not represent confirmed offices or completed projects."}</desc>
-    <image href="/images/world-land.svg" x="0" y="0" width="1000" height="433.8" opacity=".28" aria-hidden="true" />
+    <image href="/images/world-land.webp" x="0" y="0" width="1000" height="433.8" opacity=".28" aria-hidden="true" />
     {origins.map((origin, i) => {
       const x = origin.x;
       const bendY = Math.min(origin.y, targetY) - Math.abs(targetX - x) * .28 + 10;
       const d = `M ${x} ${origin.y} Q ${(x + targetX) / 2} ${bendY} ${targetX} ${targetY}`;
       return <g key={origin.name}>
-        <path d={d} fill="none" stroke="#ef382e" strokeOpacity=".3" strokeWidth="1" />
-        <path className="map-route" d={d} pathLength="100" fill="none" stroke="#ef382e" strokeWidth="1.5" strokeDasharray="8 92" style={{ animationDelay: `${i * -.4}s` }} />
+        <path d={d} fill="none" stroke="#06b6d4" strokeOpacity=".3" strokeWidth="1" />
+        <path className="map-route" d={d} pathLength="100" fill="none" stroke="#06b6d4" strokeWidth="1.5" strokeDasharray="8 92" style={{ animationDelay: `${i * -.4}s` }} />
         <circle cx={x} cy={origin.y} r="3.2" fill="white" />
         <text className="map-city-label" x={x + origin.dx} y={origin.y + origin.dy} textAnchor={origin.anchor} fill="white" opacity=".82" fontSize="11.5" fontWeight="500">{locale==="ko"?koreanCities[origin.name]:origin.name}</text>
       </g>;
     })}
-    <circle className="map-pulse" cx={targetX} cy={targetY} r="7" fill="none" stroke="#ef382e" />
-    <circle cx={targetX} cy={targetY} r="5" fill="#ef382e" />
+    <circle className="map-pulse" cx={targetX} cy={targetY} r="7" fill="none" stroke="#06b6d4" />
+    <circle cx={targetX} cy={targetY} r="5" fill="#06b6d4" />
     <text className="map-seoul-label" x={targetX + 11} y={targetY-9} fill="white" fontSize="14" fontWeight="800">{locale==="ko"?"서울":"Seoul"}</text>
   </svg>;
 }

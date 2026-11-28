@@ -1,6 +1,5 @@
-import { KoreanHomepage } from "@/components/sections/korean-home";
-import { koreanMetadata,koreanStructuredData } from "@/lib/korean-metadata";
-
-export const metadata = koreanMetadata("");
-
-export default function KoreanHome() { return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(koreanStructuredData("")).replace(/</g,"\\u003c")}}/><KoreanHomepage/></>; }
+import { KoreatechPage } from "@/components/koreatech/website";
+import { pageMetadata } from "@/lib/metadata";
+import { pages } from "@/lib/routes";
+export const metadata=pageMetadata(pages[0],"ko");
+export default function Home(){return <KoreatechPage locale="ko" slug=""/>;}

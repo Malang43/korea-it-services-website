@@ -9,7 +9,7 @@ export function websiteData() {
 export function pageGraph(slug: string, locale: Locale, name: string, description: string) {
   const root = `${siteConfig.origin}/`, home = locale === "ko" ? `${root}ko/` : root;
   const url = `${home}${slug ? `${slug}/` : ""}`;
-  const service = ["field-services", "korea-it-desk", "decommissioning", "gpu-data-center-deployment", "ai-engineering"].includes(slug);
+  const service = slug.startsWith("services/");
   return { "@context": "https://schema.org", "@graph": [organizationData(), websiteData(),
     { "@type": slug === "about" ? "AboutPage" : slug === "contact" ? "ContactPage" : "WebPage", "@id": `${url}#webpage`, url, name, description, inLanguage: locale,
       isPartOf: { "@id": `${root}#website` }, about: { "@id": `${root}#organization` }, breadcrumb: { "@id": `${url}#breadcrumbs` },

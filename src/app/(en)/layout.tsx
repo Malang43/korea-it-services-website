@@ -8,3 +8,5 @@ import "@/app/functionality.css";
 export default function EnglishLayout({ children }: { children: ReactNode }) {
   return <SiteDocument locale="en" fontClass={englishFont.variable}>{children}</SiteDocument>;
 }
+
+import "@/app/koreatech.css";

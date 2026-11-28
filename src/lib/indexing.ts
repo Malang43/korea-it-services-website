@@ -7,5 +7,6 @@ export function indexingAllowed(env: Record<string, string | undefined>) {
     return url.protocol === "https:" && !url.username && !url.password && url.pathname === "/" && !url.search && !url.hash && !/^(localhost|127\.|\[::1\])/.test(url.hostname);
   } catch { return false; }
 }
-export const publicIndexing = indexingAllowed(process.env);
+// Review deployment: indexing stays off regardless of inherited launch flags.
+export const publicIndexing = false;
 export const indexingRobots = { index: publicIndexing, follow: true };

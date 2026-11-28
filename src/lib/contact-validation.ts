@@ -1,4 +1,4 @@
-export const services = ["field-services", "korea-it-desk", "decommissioning", "gpu-deployment", "other"] as const;
+export const services = ["onsite-it-field-engineering", "network-infrastructure", "server-data-center", "remote-smart-hands", "desktop-euc-support", "microsoft-endpoint-support", "it-asset-lifecycle", "structured-cabling-migration", "av-workplace-technology", "other"] as const;
 export const urgencies = ["emergency", "next-business-day", "scheduled", "pricing-only"] as const;
 export const fieldLimits = { name: 200, company: 200, email: 254, phone: 60, when: 200, where: 300, reference: 200, message: 5000 } as const;
 export type ContactField = keyof typeof fieldLimits | "service" | "urgency";

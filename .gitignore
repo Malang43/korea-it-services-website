@@ -67,3 +67,14 @@ browser-profile*/
 chrome-profile*/
 /.vscode/
 /.idea/
+
+# Private source photographs and local redesign reports.
+/images/
+/koreatech-*-report.md
+/koreatech-brand-guide.md
+/industry-design-research.md
+/photograph-privacy-audit.md
+/publication-asset-inventory.md
+/koreatech-service-inventory.md
+/koreatech-seo-inventory.csv
+/final-verification-report.md

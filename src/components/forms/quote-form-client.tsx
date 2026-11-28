@@ -8,8 +8,8 @@ const copy = {
   en: {
     form: "Quote request", required: "Fields marked * are required.",
     labels: { name: "Your name", company: "Company", email: "Work email", phone: "Phone or WhatsApp (optional)", service: "What do you need?", urgency: "Urgency", when: "When (date or window)", where: "Site address or data centre", reference: "Ticket / PO reference (optional)", message: "Details" },
-    servicePrompt: "Select a service…", services: ["Field deployment & smart hands", "Korea IT Desk (monthly retainer)", "Decommissioning & ITAD", "GPU / AI data-centre deployment", "Something else"],
-    urgencies: ["Emergency (availability pending)", "Next business day", "Scheduled date or window", "Pricing only"],
+    servicePrompt: "Select a service…", services: ["Onsite IT Field Engineering", "Network Infrastructure", "Server & Data Center", "Remote & Smart Hands", "Desktop & EUC", "Microsoft & Endpoint Support", "IT Asset Lifecycle", "Cabling & Migration", "AV & Workplace Technology", "Other"],
+    urgencies: ["Emergency (availability pending)", "Next business day (subject to availability)", "Scheduled date or window", "Pricing only"],
     note: "Do not include passwords or sensitive credentials.", privacy: "Privacy notice", submit: "Send request", loading: "Sending…",
     disabled: "Enquiries cannot be submitted while delivery is unavailable. Your entries stay in this page; no enquiry has been sent.",
     ready: "Your details will be sent to the approved enquiry recipient. Read the privacy notice before sending.",
@@ -20,7 +20,7 @@ const copy = {
   ko: {
     form: "견적 요청", required: "* 표시는 필수 항목입니다.",
     labels: { name: "성함", company: "회사명", email: "업무용 이메일", phone: "전화 또는 카카오톡 (선택)", service: "필요한 서비스", urgency: "긴급도", when: "희망 일정 (날짜 또는 기간)", where: "현장 위치 (도시 / 건물명)", reference: "티켓 / 발주 번호 (선택)", message: "상세 내용" },
-    servicePrompt: "서비스를 선택해 주십시오", services: ["현장 기술지원 & 스마트핸즈", "코리아 IT 데스크 (월정액)", "장비 철거 및 ITAD", "GPU·AI 데이터센터 구축", "기타"],
+    servicePrompt: "서비스를 선택해 주십시오", services: ["현장 IT 엔지니어링", "네트워크 인프라", "서버 및 데이터센터", "리모트 및 스마트 핸즈", "데스크톱 및 EUC", "Microsoft 및 엔드포인트", "IT 자산 수명주기", "배선 및 마이그레이션", "AV 및 업무 공간 기술", "기타"],
     urgencies: ["긴급 (출동 가능 여부 확인 필요)", "익영업일", "예약 일정", "요금 문의만"],
     note: "비밀번호나 민감한 인증 정보를 입력하지 마십시오.", privacy: "개인정보처리방침", submit: "요청 보내기", loading: "전송 중…",
     disabled: "전송 서비스를 사용할 수 없어 문의를 제출할 수 없습니다. 입력 내용은 이 화면에 남아 있으며 요청은 전송되지 않았습니다.",

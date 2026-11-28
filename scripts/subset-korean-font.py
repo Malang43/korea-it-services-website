@@ -8,8 +8,11 @@ root=Path(__file__).resolve().parent.parent
 options=subset.Options(); options.flavor='woff2'; options.layout_features=['*']
 font=subset.load_font(str(root/'public/fonts/pretendard/PretendardVariable.woff2'),options)
 available=set(font.getBestCmap())
-text=''.join(p.read_text(encoding='utf-8') for p in (root/'src').rglob('*') if p.suffix in ['.ts','.tsx'])
-common=(set(map(ord,text)) | set(range(32,0x250))) & available
+# Include the active bilingual presentation and form, not archived reference copy.
+active=[root/'src/content/koreatech.ts',root/'src/lib/routes.ts',root/'src/components/forms/quote-form-client.tsx',root/'src/components/sections/world-map.tsx',root/'src/app/global-not-found.tsx']
+active+=list((root/'src/components/koreatech').glob('*.tsx'))
+text=''.join(p.read_text(encoding='utf-8') for p in active)
+common=(set(map(ord,text)) | set(range(32,256))) & available
 rare=available-common
 for record in font['name'].names:
  if (record.nameID in (1,2,3,4,6,16,17,18,20,21,22,25) or record.nameID >= 256) and 'Pretendard' in record.toUnicode():

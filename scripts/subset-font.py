@@ -16,6 +16,6 @@ for record in font['name'].names:
   replacement = text.replace('Pretendard', 'LocalLatinSubset')
   record.string = replacement.encode(record.getEncoding())
 subsetter = subset.Subsetter(options)
-subsetter.populate(unicodes=list(range(0x250)) + list(range(0x2000,0x2070)) + list(range(0x20a0,0x20d0)) + list(range(0x2190,0x2200)) + list(map(ord,'한국어')))
+subsetter.populate(unicodes=list(range(32,256)) + [0xD55C,0xAD6D,0xC5B4,0x2013,0x2014,0x2018,0x2019,0x201C,0x201D,0x2022,0x2026,0x2212,0x20AC,0x20A9,0x2122,0x2713])
 subsetter.subset(font)
 subset.save_font(font, str(root / 'public/fonts/pretendard/LocalLatinSubset.woff2'), options)

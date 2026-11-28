@@ -1,55 +1,147 @@
 import type { Locale, NavigationItem, PageDefinition } from "@/types/site";
-
-// One allowlist drives static routes, language counterparts and page metadata.
-// Page bodies remain explicit Stage 1 placeholders until their stage is approved.
-export const pages = [
-  { slug: "", title: { en: "Home", ko: "홈" }, description: { en: "Kuro Tech website foundation and English navigation.", ko: "쿠로테크 웹사이트 기반 및 한국어 탐색." }, stage: 2 },
-  { slug: "field-services", title: { en: "Field Services", ko: "현장 기술지원" }, description: { en: "Field deployment and smart-hands service page, scheduled for implementation.", ko: "현장 기술지원 및 스마트핸즈 서비스 페이지를 준비하고 있습니다." }, stage: 3 },
-  { slug: "vendors", title: { en: "For IT vendors", ko: "IT 벤더 협력" }, description: { en: "IT vendor and MSP partnership page, scheduled for implementation.", ko: "IT 벤더 및 MSP 협력 안내 페이지를 준비하고 있습니다." }, stage: 3 },
-  { slug: "korea-it-desk", title: { en: "Korea IT Desk", ko: "코리아 IT 데스크" }, description: { en: "Recurring office IT support page, scheduled for implementation.", ko: "사무실 정기 IT 지원 안내 페이지를 준비하고 있습니다." }, stage: 3 },
-  { slug: "decommissioning", title: { en: "Decommissioning", ko: "장비 철거" }, description: { en: "Equipment decommissioning and ITAD page, scheduled for implementation.", ko: "장비 철거 및 IT 자산 처분 안내 페이지를 준비하고 있습니다." }, stage: 3 },
-  { slug: "gpu-data-center-deployment", title: { en: "GPU deployment", ko: "GPU 구축" }, description: { en: "GPU and data-centre deployment page, scheduled for implementation.", ko: "GPU 및 데이터센터 구축 안내 페이지를 준비하고 있습니다." }, stage: 3 },
-  { slug: "work", title: { en: "Work", ko: "수행 사례" }, description: { en: "Project case-study index, scheduled for implementation with approved content.", ko: "승인된 콘텐츠를 바탕으로 수행 사례 목록을 준비하고 있습니다." }, stage: 3 },
-  { slug: "work/catalyst-9300-stack-seoul", title: { en: "Switch-stack installation case", ko: "스위치 스택 설치 사례" }, description: { en: "Reserved switch-stack case route; approved project content is pending.", ko: "스위치 스택 설치 사례 경로입니다. 승인된 프로젝트 내용을 기다리고 있습니다." }, stage: 3 },
-  { slug: "work/server-decommission-gyeonggi", title: { en: "Server decommissioning case", ko: "서버 철거 사례" }, description: { en: "Reserved server-retirement case route; approved project content is pending.", ko: "서버 철거 사례 경로입니다. 승인된 프로젝트 내용을 기다리고 있습니다." }, stage: 3 },
-  { slug: "work/cable-connectivity-seoul-office", title: { en: "Cable connectivity case", ko: "케이블 연결 지원 사례" }, description: { en: "Reserved cable-support case route; approved project content is pending.", ko: "케이블 연결 지원 사례 경로입니다. 승인된 프로젝트 내용을 기다리고 있습니다." }, stage: 3 },
-  { slug: "about", title: { en: "About", ko: "회사 소개" }, description: { en: "Company introduction page; verified business information is pending.", ko: "회사 소개 페이지입니다. 확인된 사업자 정보를 기다리고 있습니다." }, stage: 3 },
-  { slug: "contact", title: { en: "Get a quote", ko: "견적 요청" }, description: { en: "Quote-request page; form delivery will be configured in a later stage.", ko: "견적 요청 페이지입니다. 문의 전송 기능은 추후 단계에서 설정됩니다." }, stage: 3 },
-  { slug: "capability-statement", title: { en: "Capability Statement", ko: "회사 역량 소개서" }, description: { en: "Supplier capability document page; approved document assets are pending.", ko: "회사 역량 소개서 페이지입니다. 승인된 문서 자료를 기다리고 있습니다." }, stage: 3 },
-  { slug: "ai-engineering", title: { en: "AI Engineering", ko: "AI 엔지니어링" }, description: { en: "AI engineering service page, scheduled for implementation.", ko: "AI 엔지니어링 서비스 안내 페이지를 준비하고 있습니다." }, stage: 3 },
-  { slug: "privacy", title: { en: "Privacy notice", ko: "개인정보처리방침" }, description: { en: "Privacy notice page; approved policy text is pending.", ko: "개인정보처리방침 페이지입니다. 승인된 정책 내용을 기다리고 있습니다." }, stage: 3 },
-] as const satisfies readonly PageDefinition[];
-
-export type PageSlug = (typeof pages)[number]["slug"];
-
-export const primaryNavigation = [
-  { slug: "field-services", label: { en: "Field Services", ko: "현장 기술지원" } },
-  { slug: "vendors", label: { en: "For IT vendors", ko: "IT 벤더 협력" } },
-  { slug: "korea-it-desk", label: { en: "Korea IT Desk", ko: "코리아 IT 데스크" } },
-  { slug: "decommissioning", label: { en: "Decommissioning", ko: "장비 철거" } },
-  { slug: "work", label: { en: "Work", ko: "수행 사례" } },
-  { slug: "about", label: { en: "About", ko: "회사 소개" } },
-] as const satisfies readonly NavigationItem[];
-
-export const footerNavigation = [
-  ...primaryNavigation.filter((item) => ["field-services", "korea-it-desk", "decommissioning"].includes(item.slug)),
-  { slug: "gpu-data-center-deployment", label: { en: "GPU deployment", ko: "GPU 구축" } },
-  primaryNavigation[1],
-  { slug: "capability-statement", label: { en: "Capability Statement", ko: "회사 역량 소개서" } },
-] satisfies NavigationItem[];
-
+import { bi, services, projects, industries } from "@/content/koreatech";
+const fixed = [
+  {
+    slug: "",
+    title: bi(
+      "IT Infrastructure & Onsite Engineering in South Korea",
+      "한국 현장 IT 지원 및 인프라 엔지니어링",
+    ),
+    description: bi(
+      "Koreatech Services connects international teams with onsite IT engineering, network infrastructure, remote hands and enterprise endpoint support in South Korea.",
+      "코리아테크 서비스는 해외 및 국내 기업을 위한 한국 현장 IT 엔지니어링, 네트워크 인프라, 스마트 핸즈, 기업 엔드포인트 지원을 제공합니다.",
+    ),
+  },
+  {
+    slug: "services",
+    title: bi("IT Infrastructure Services", "IT 인프라 서비스"),
+    description: bi(
+      "Explore nine technical services for enterprise infrastructure, onsite engineering and workplace IT in South Korea.",
+      "한국 기업 현장을 위한 인프라, 현장 엔지니어링, 업무용 IT 분야의 9개 기술 서비스를 살펴보세요.",
+    ),
+  },
+  {
+    slug: "industries",
+    title: bi("Industries & Delivery Teams", "산업별 지원 및 협업"),
+    description: bi(
+      "Local engineering support for international IT vendors, MSPs, enterprises, data center operators and system integrators.",
+      "해외 IT 기업, MSP, 기업 IT 부서, 데이터센터 운영사, 시스템 통합업체를 위한 현지 기술 지원입니다.",
+    ),
+  },
+  {
+    slug: "projects",
+    title: bi("Professional Engineering Experience", "전문 엔지니어링 경험"),
+    description: bi(
+      "Explore documented prior engineering assignments in network deployment, migration, endpoint investigation and workplace support.",
+      "네트워크 구축, 마이그레이션, 엔드포인트 조사, 업무 현장 지원에 관한 이전 전문 엔지니어링 경험을 소개합니다.",
+    ),
+  },
+  {
+    slug: "technology-expertise",
+    title: bi("Technology Expertise", "기술 역량"),
+    description: bi(
+      "Practical experience with Cisco, Meraki, Juniper, Fortinet, Windows, Microsoft Intune, Active Directory and enterprise hardware.",
+      "Cisco, Meraki, Juniper, Fortinet, Windows, Microsoft Intune, Active Directory 및 기업 하드웨어 실무 경험을 소개합니다.",
+    ),
+  },
+  {
+    slug: "about",
+    title: bi("About Koreatech Services", "코리아테크 서비스 소개"),
+    description: bi(
+      "An independent South Korea-focused IT infrastructure service brand built around practical engineering, remote coordination and clear documentation.",
+      "실무 엔지니어링, 원격 협업, 명확한 문서화를 바탕으로 한국 현장에 집중하는 독립 IT 인프라 서비스 브랜드입니다.",
+    ),
+  },
+  {
+    slug: "insights",
+    title: bi("Insights & Resources", "인사이트 및 자료"),
+    description: bi(
+      "Practical preparation guides for onsite IT work, network change windows and responsible equipment handovers in Korea.",
+      "한국 현장 IT 작업, 네트워크 변경 시간, 책임 있는 장비 인수인계를 위한 실무 준비 자료입니다.",
+    ),
+  },
+  {
+    slug: "insights/onsite-project-checklist",
+    title: bi("Preparing an Onsite IT Work Order", "현장 IT 작업 지시서 준비"),
+    description: bi(
+      "A practical checklist for equipment details, access requirements, change control and technical handover before an onsite IT visit.",
+      "현장 IT 방문 전 장비 정보, 출입 요건, 변경 관리, 기술 인수인계를 준비하기 위한 실무 체크리스트입니다.",
+    ),
+  },
+  {
+    slug: "insights/network-change-readiness",
+    title: bi(
+      "Network Change & Rollback Readiness",
+      "네트워크 변경 및 롤백 준비",
+    ),
+    description: bi(
+      "Prepare port maps, remote access, test criteria and rollback decisions before a network migration window.",
+      "네트워크 변경 전 포트 구성, 원격 접근, 시험 기준, 롤백 판단 절차를 준비하세요.",
+    ),
+  },
+  {
+    slug: "contact",
+    title: bi("Request IT Engineering Support", "IT 엔지니어링 지원 문의"),
+    description: bi(
+      "Prepare your South Korean onsite IT project requirements. Contact delivery remains disabled during the Koreatech Services review deployment.",
+      "한국 현장 IT 프로젝트의 요구사항을 준비하세요. 코리아테크 서비스 검토 사이트의 문의 전송은 현재 비활성화되어 있습니다.",
+    ),
+  },
+  {
+    slug: "privacy",
+    title: bi("Privacy & Review Notice", "개인정보 및 검토 사이트 안내"),
+    description: bi(
+      "Understand how the Koreatech Services review website handles local form entries, hosting requests and future business contact configuration.",
+      "코리아테크 서비스 검토 사이트의 양식 입력, 호스팅 요청, 향후 사업 연락 수단 설정에 대해 안내합니다.",
+    ),
+  },
+  {
+    slug: "capability-statement",
+    title: bi("Engineering Capabilities", "엔지니어링 역량 안내"),
+    description: bi(
+      "Review Koreatech Services technical scope, delivery process and engagement boundaries for onsite IT projects in South Korea.",
+      "한국 현장 IT 프로젝트를 위한 코리아테크 서비스의 기술 범위, 수행 절차, 협의 사항을 확인하세요.",
+    ),
+  },
+];
+export const pages: readonly PageDefinition[] = [
+  ...fixed,
+  ...services.map((s) => ({
+    slug: `services/${s.slug}`,
+    title: s.title,
+    description: s.description,
+  })),
+  ...projects.map((p) => ({
+    slug: `projects/${p.slug}`,
+    title: p.title,
+    description: p.context,
+  })),
+  ...industries.map((i) => ({
+    slug: `industries/${i.slug}`,
+    title: i.title,
+    description: i.text,
+  })),
+].map((p) => ({ ...p, stage: 4 as const }));
+export type PageSlug = string;
+export const primaryNavigation: NavigationItem[] = [
+  { slug: "services", label: bi("Services", "서비스") },
+  { slug: "industries", label: bi("Industries", "산업별 지원") },
+  { slug: "projects", label: bi("Projects", "프로젝트 경험") },
+  { slug: "technology-expertise", label: bi("Expertise", "기술 역량") },
+  { slug: "about", label: bi("About", "회사 소개") },
+];
+export const footerNavigation = primaryNavigation;
 export function localizedPath(locale: Locale, slug = ""): string {
   return `${locale === "ko" ? "/ko" : ""}/${slug ? `${slug}/` : ""}`;
 }
-
 export function getPage(slug: string) {
   return pages.find((page) => page.slug === slug);
 }
-
 export function isActivePage(currentSlug: string, targetSlug: string) {
   return currentSlug === targetSlug || currentSlug.startsWith(`${targetSlug}/`);
 }
-
 export function staticPageParams() {
-  return pages.filter((page) => page.slug !== "").map((page) => ({ slug: page.slug.split("/") }));
+  return pages
+    .filter((p) => p.slug !== "")
+    .map((p) => ({ slug: p.slug.split("/") }));
 }
