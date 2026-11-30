@@ -9,7 +9,7 @@ options=subset.Options(); options.flavor='woff2'; options.layout_features=['*']
 font=subset.load_font(str(root/'public/fonts/pretendard/PretendardVariable.woff2'),options)
 available=set(font.getBestCmap())
 # Include the active bilingual presentation and form, not archived reference copy.
-active=[root/'src/content/koreatech.ts',root/'src/lib/routes.ts',root/'src/components/forms/quote-form-client.tsx',root/'src/components/sections/world-map.tsx',root/'src/app/global-not-found.tsx']
+active=[root/'src/content/koreatech.ts',root/'src/lib/routes.ts',root/'src/lib/coverage.ts',root/'src/components/forms/quote-form-client.tsx',root/'src/components/sections/world-map.tsx',root/'src/app/global-not-found.tsx']
 active+=list((root/'src/components/koreatech').glob('*.tsx'))
 text=''.join(p.read_text(encoding='utf-8') for p in active)
 common=(set(map(ord,text)) | set(range(32,256))) & available

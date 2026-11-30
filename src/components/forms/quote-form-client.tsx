@@ -3,6 +3,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { fieldLimits, services, urgencies, validateEnquiry, type ContactErrors, type ContactField } from "@/lib/contact-validation";
 import type { Locale } from "@/types/site";
+import { enquiryDeliveryLocked } from "@/lib/review-mode";
 
 const copy = {
   en: {
@@ -32,10 +33,12 @@ const copy = {
 } as const;
 type State = "idle" | "loading" | "success" | "failure";
 export function QuoteFormClient({ locale }: { locale: Locale }) {
-  const t = copy[locale], [availability, setAvailability] = useState<"checking" | "ready" | "disabled">("checking");
+  const t = copy[locale], [availability, setAvailability] = useState<"checking" | "ready" | "disabled">(enquiryDeliveryLocked ? "disabled" : "checking");
   const [token, setToken] = useState(""), [state, setState] = useState<State>("idle"), [errors, setErrors] = useState<ContactErrors>({}), [notice, setNotice] = useState("");
   const status = useRef<HTMLDivElement>(null), formRef = useRef<HTMLFormElement>(null), requestId = useRef<string>("");
   useEffect(() => {
+    // Avoid a function invocation on every contact view while delivery is locked.
+    if (enquiryDeliveryLocked) return;
     const controller = new AbortController();
     fetch("/api/contact/", { cache: "no-store", signal: AbortSignal.any([controller.signal, AbortSignal.timeout(8000)]) }).then(async response => {
       const data = await response.json();

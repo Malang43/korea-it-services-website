@@ -6,3 +6,6 @@ Natural Earth states that its raster and vector map data are in the public domai
 Derived dots use a Pacific-centered equirectangular projection, clipped south of 60 S.
 The schematic routes show illustrative connections to Seoul, not offices, service guarantees or company work.
 Generation: scripts/generate-map.py. No external map SDK, tile service or runtime request.
+
+Refinement (1 December 2026): korea-coast.svg uses Natural Earth 1:10m admin_0 countries, WGS84 / UTM zone 52N (EPSG:32652), simplified at 180 m with topology preserved. The viewport emphasizes mainland and Jeju at a single scale; some outlying offshore territory is outside the viewport. City coordinates use Natural Earth 1:10m populated places; Sejong uses CC0 Wikidata Q20929. Sources: https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_admin_0_countries.zip and https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_populated_places.zip and https://www.wikidata.org/wiki/Q20929.
+world-equal-earth.svg uses the existing Natural Earth 110m land source, Equal Earth projection centered at 150 E. The same offline projection generates city markers and land dots. Original previous map assets are retained but no longer used by the active map component. Generation: scripts/refine-geography.py; source archives stay in ignored verification evidence. No external map requests occur at runtime.

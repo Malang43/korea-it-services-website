@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { PricingPage } from "./pricing";
 import { KoreaCoverage } from "./korea-coverage";
+import { ServiceIllustration } from "./service-illustration";
 import {
   Network,
   Server,
@@ -840,6 +841,7 @@ function ServiceDetail({
             </ul>
           </div>
           <div className="kt-capabilities">
+            <ServiceIllustration kind={s.icon} locale={locale} />
             <h3>{ko ? "지원 작업" : "What we can assist with"}</h3>
             <ul>
               {s.capabilities[locale].split("|").map((c) => (
@@ -1324,8 +1326,8 @@ function Privacy({ locale }: { locale: Locale }) {
           {
             title: bi("Hosting and technical requests", "호스팅 및 기술 요청"),
             text: bi(
-              "The site is hosted on Vercel. Loading pages and checking form availability creates ordinary hosting requests. Hosting logs may include technical request information; we have not asserted an unverified retention period. No third-party analytics or marketing tracker is added by this redesign.",
-              "이 사이트는 Vercel에서 호스팅됩니다. 페이지 로딩 및 양식 가용성 확인 시 일반적인 호스팅 요청이 발생합니다. 호스팅 로그에는 기술 요청 정보가 포함될 수 있으며 미확인 보관 기간은 제시하지 않습니다. 이번 개편에는 외부 분석 또는 마케팅 추적기를 추가하지 않았습니다.",
+              "The site is hosted on Netlify. Loading pages and checking form availability creates ordinary hosting requests. Hosting logs may include technical request information; we have not asserted an unverified retention period. No third-party analytics or marketing tracker is added by this redesign.",
+              "이 사이트는 Netlify에서 호스팅됩니다. 페이지 로딩 및 양식 가용성 확인 시 일반적인 호스팅 요청이 발생합니다. 호스팅 로그에는 기술 요청 정보가 포함될 수 있으며 미확인 보관 기간은 제시하지 않습니다. 이번 개편에는 외부 분석 또는 마케팅 추적기를 추가하지 않았습니다.",
             ),
           },
           {

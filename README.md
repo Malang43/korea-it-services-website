@@ -10,10 +10,10 @@ There are 35 pages per language, defined in src/lib/routes.ts. English uses `/`;
 
 ## Review deployment
 
-Canonical origin: https://korea-it-services-website-4dav.vercel.app/
+Canonical origin: https://korea-it-services-website.netlify.app/
 Repository: https://github.com/Malang43/korea-it-services-website.git — main.
 
-Hosted builds require explicit HTTPS NEXT_PUBLIC_SITE_URL. The existing Vercel GitHub integration publishes authorized main pushes. Netlify dashboard settings and the environment checklist are in netlify-migration-report.md; no Netlify deployment has been performed. Keep the Vercel project until Netlify verification is complete.
+Hosted builds require explicit HTTPS NEXT_PUBLIC_SITE_URL. Netlify is the primary host; Vercel is disconnected. Netlify dashboard settings and the environment checklist are in netlify-migration-report.md; see netlify-live-verification-report.md for the final live verification. Do not reconnect Vercel.
 
 This review enforces noindex and empty sitemap regardless of inherited launch flags. Contact API forces delivery disabled regardless of inherited email configuration. Do not remove those controls as part of routine deployment. Business contact channels and verified legal information remain unconfigured. Never use personal or prior-company details. Departmental email fields are prepared in business-config.ts and .env.example.
 

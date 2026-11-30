@@ -1,0 +1,16 @@
+# Remaining business launch requirements
+
+1 December 2026. These are future configuration requirements, not services activated by this refinement.
+
+- Approve an owned production domain, connect DNS/TLS in Netlify and update the explicit HTTPS `NEXT_PUBLIC_SITE_URL` before the domain's release. The current public origin remains `https://korea-it-services-website.netlify.app`.
+- Approve legal business identity, registration details, privacy/data-controller contact, actual address, operating hours and any supported qualifications. Do not replace missing information with personal or former-employer details.
+- Supply approved business email, telephone, WhatsApp and LinkedIn company-page values. Configure Zoho Mail only when separately authorized; no mailbox, DNS mail records or paid plan has been created.
+- Supply approved hourly, half-day, full-day, remote and additional-hour rates, daily working duration, taxes, travel policy, weekend/holiday terms, inclusions/exclusions, cancellation and payment terms. The current USD values remain quotation-required. A USD 20 reduction needs an approved starting daily rate for each applicable service; it cannot be inferred.
+- Confirm regional staffing, schedules and travel before accepting work. Map locations indicate request areas, not offices, stationed engineers or response-time guarantees.
+- Before enabling actual enquiries: approve the recipient/provider, privacy notice, retention/deletion handling, international-transfer requirements, distributed rate control and trusted client-IP behavior on Netlify. Keep credentials server-only. Remove review locks only after explicit authorization and end-to-end delivery verification with approved test details.
+- Keep `SEARCH_INDEXING_APPROVED=false`, `CONTENT_PUBLICATION_APPROVED=false`, `CONTACT_DELIVERY_ENABLED=false` and `CONTACT_PRIVACY_APPROVED=false`. The source noindex lock and contact route override remain in place. Enabling indexing/email requires a separate reviewed source change, not merely environment flags.
+- Before approved indexing: verify canonical/hreflang/social/JSON-LD on the final domain, re-enable a complete sitemap through the publication gate, review the final business content and submit to appropriate search services. No ranking, search-volume or AI-visibility result is promised.
+- Monitor Netlify Usage & billing. This task does not establish actual remaining credits, traffic forecasts or paid-service requirements. Keep Vercel disconnected and avoid unnecessary production deployments.
+- Retain owner authorization for the six sanitized publication photographs and review any future image for labels, identifiers, privacy and copyright before adding it to `public/`.
+
+The final report and live evidence are presented for approval after the authorized technical release. No additional business service should be activated as a consequence of that approval unless explicitly requested.

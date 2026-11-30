@@ -10,3 +10,5 @@ export default function KoreanLayout({ children }: { children: ReactNode }) {
 }
 
 import "@/app/koreatech.css";
+
+import "@/app/refinement.css";

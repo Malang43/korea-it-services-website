@@ -16,3 +16,5 @@ Public WebP sizes and hashes are recorded in public/licenses/koreatech-publicati
 Former reference-company photographs, portrait, logo, icons and social images have been removed from the production tree and preserved in local historical evidence and Git history. No QR code or old PDF is published. Previous provenance documentation remains in the local historical-documents archive.
 
 The nationwide coverage schematic is original project SVG artwork and is not a cartographic boundary reference. The added `public/images/social/ko/pricing.png` is original typography rendered with the licensed local Pretendard font.
+
+December 2026 refinement: `korea-coast.svg` and `world-equal-earth.svg` derive from public-domain Natural Earth geography. Sejong coordinates derive from CC0 Wikidata Q20929. Source details are in public/licenses/natural-earth.txt. Nine service-workflow illustrations are original compositions using existing ISC-licensed Lucide icons. No approved publication photograph was replaced or modified.

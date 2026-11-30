@@ -1532,7 +1532,7 @@ body {
     font-size: 0.75rem;
   }
 }
-@media (max-width: 1050px) {
+@media (max-width: 1180px) {
   .kt-header-inner {
     height: 76px;
   }
