@@ -1,4 +1,6 @@
 import Image from "next/image";
+import { PricingPage } from "./pricing";
+import { KoreaCoverage } from "./korea-coverage";
 import {
   Network,
   Server,
@@ -245,6 +247,7 @@ function Footer({ locale }: { locale: Locale }) {
           <div>
             <h2>{ko ? "회사 및 자료" : "Company & resources"}</h2>
             {[
+              ["pricing", ko ? "요금 안내" : "Pricing"],
               ["about", ko ? "회사 소개" : "About us"],
               ["projects", ko ? "엔지니어링 경험" : "Engineering experience"],
               [
@@ -437,6 +440,7 @@ function Home({ locale }: { locale: Locale }) {
           <ServiceCards locale={locale} />
         </div>
       </section>
+      <KoreaCoverage locale={locale} />
       <section className="kt-global">
         <div className="kt-container">
           <div className="kt-global-top">
@@ -1461,6 +1465,7 @@ function Interior({ locale, slug }: { locale: Locale; slug: string }) {
         </div>
       </section>
     );
+  if (slug === "pricing") return <PricingPage locale={locale} />;
   if (slug === "projects") return <Projects locale={locale} />;
   if (slug === "technology-expertise") return <Technology locale={locale} />;
   if (slug === "about") return <About locale={locale} />;

@@ -54,6 +54,7 @@ export function Navigation({ locale, slug }: { locale: Locale; slug: string }) {
     };
   }, [mega, mobile]);
   const links = [
+    ["pricing", ko ? "요금 안내" : "Pricing"],
     ["industries", ko ? "산업별 지원" : "Industries"],
     ["projects", ko ? "프로젝트 경험" : "Projects"],
     ["technology-expertise", ko ? "기술 역량" : "Expertise"],

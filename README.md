@@ -4,16 +4,16 @@ Bilingual enterprise IT infrastructure and onsite engineering website for South 
 
 ## Development and verification
 
-Use Node >=20.9, `npm ci`, then `npm run dev`. Read installed Next.js guidance under node_modules/next/dist/docs before framework changes. Required checks: `npm run lint`, `npx tsc --noEmit`, `npm run build`.
+Use Node 24 (pinned in .node-version; Next.js minimum 20.9), `npm ci`, then `npm run dev`. Read installed Next.js guidance under node_modules/next/dist/docs before framework changes. Required checks: `npm run lint`, `npx tsc --noEmit`, `npm run build`. Set an explicit HTTPS NEXT_PUBLIC_SITE_URL for production builds.
 
-There are 34 pages per language, defined in src/lib/routes.ts. English uses `/`; Korean equivalents use `/ko/`. Original localized service and experience content is in src/content/koreatech.ts. Server rendering is in src/components/koreatech/website.tsx; interactive navigation/gallery are isolated in interactions.tsx. Styling is in src/app/koreatech.css. The established language root layouts and self-hosted fonts are retained.
+There are 35 pages per language, defined in src/lib/routes.ts. English uses `/`; Korean equivalents use `/ko/`. Original localized service and experience content is in src/content/koreatech.ts. Server rendering is in src/components/koreatech/website.tsx; interactive navigation/gallery are isolated in interactions.tsx. Styling is in src/app/koreatech.css. The established language root layouts and self-hosted fonts are retained.
 
 ## Review deployment
 
 Canonical origin: https://korea-it-services-website-4dav.vercel.app/
 Repository: https://github.com/Malang43/korea-it-services-website.git — main.
 
-Hosted builds require explicit HTTPS NEXT_PUBLIC_SITE_URL. The existing Vercel GitHub integration publishes authorized main pushes. No paid service or alternate hosting project is required.
+Hosted builds require explicit HTTPS NEXT_PUBLIC_SITE_URL. The existing Vercel GitHub integration publishes authorized main pushes. Netlify dashboard settings and the environment checklist are in netlify-migration-report.md; no Netlify deployment has been performed. Keep the Vercel project until Netlify verification is complete.
 
 This review enforces noindex and empty sitemap regardless of inherited launch flags. Contact API forces delivery disabled regardless of inherited email configuration. Do not remove those controls as part of routine deployment. Business contact channels and verified legal information remain unconfigured. Never use personal or prior-company details. Departmental email fields are prepared in business-config.ts and .env.example.
 
@@ -24,3 +24,5 @@ Only original Koreatech branding, six sanitized owner-provided engineering WebPs
 Experience cases describe previous professional engineering assignments, not contracts of the new company. Technology names imply no certification or partnership. No customer logos, testimonials, company statistics or unsupported guarantees are published.
 
 Local redesign reports and browser/Lighthouse evidence are stored in verification/koreatech-redesign and the named ignored report files. Git checkpoint: checkpoint/approved-before-koreatech-redesign. Existing historical audit documents describe earlier stages and are not current redesign verification.
+
+Pricing cards and the client-side estimate builder share `src/lib/pricing.ts`. No numeric rates are approved; null means quotation required. See `pricing-update-report.md`. Run `node scripts/verify-pricing.mjs` for arithmetic, input-boundary, origin-validation and indexing-gate checks.

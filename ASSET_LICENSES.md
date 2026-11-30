@@ -14,3 +14,5 @@
 Public WebP sizes and hashes are recorded in public/licenses/koreatech-publication-assets.json. Private source mappings, coordinates and metadata review stay under ignored verification/koreatech-redesign. Source JPEGs remain outside public and are ignored by Git.
 
 Former reference-company photographs, portrait, logo, icons and social images have been removed from the production tree and preserved in local historical evidence and Git history. No QR code or old PDF is published. Previous provenance documentation remains in the local historical-documents archive.
+
+The nationwide coverage schematic is original project SVG artwork and is not a cartographic boundary reference. The added `public/images/social/ko/pricing.png` is original typography rendered with the licensed local Pretendard font.

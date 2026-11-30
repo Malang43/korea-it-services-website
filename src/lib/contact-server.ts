@@ -21,7 +21,7 @@ function originAllowed(req: Request, env: Env) {
     const configured = new URL(env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").origin;
     if (origin === configured) return true;
     const url = new URL(req.url);
-    return env.VERCEL !== "1" && ["localhost", "127.0.0.1", "[::1]"].includes(url.hostname) && origin === url.origin;
+    return env.NODE_ENV !== "production" && env.VERCEL !== "1" && env.NETLIFY !== "true" && ["localhost", "127.0.0.1", "[::1]"].includes(url.hostname) && origin === url.origin;
   } catch { return false; }
 }
 function sign(value: string, secret: string) { return createHmac("sha256", secret).update(value).digest("base64url"); }
@@ -43,8 +43,8 @@ async function limitedJSON(req: Request) {
 }
 async function rateLimit(req: Request, env: Env, transport: Transport, kind: "challenge" | "send") {
   const settings = contactSettings(env);
-  // Vercel overwrites x-forwarded-for. Do not trust caller-supplied IPs off Vercel.
-  const rawIP = env.VERCEL === "1" ? req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() : "127.0.0.1";
+  // Trust only the active platform header; unknown hosted environments fail closed.
+  const rawIP = env.NETLIFY === "true" ? req.headers.get("x-nf-client-connection-ip")?.trim() : env.VERCEL === "1" ? req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() : env.NODE_ENV !== "production" ? "127.0.0.1" : undefined;
   if (!rawIP || !isIP(rawIP)) throw new Error("client-ip");
   const key = `contact:${kind}:${sign(rawIP, settings.secret)}`;
   const script = "local n=redis.call('INCR',KEYS[1]); if n==1 then redis.call('EXPIRE',KEYS[1],ARGV[1]) end; return n";

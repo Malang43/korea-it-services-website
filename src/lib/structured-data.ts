@@ -19,5 +19,6 @@ export function pageGraph(slug: string, locale: Locale, name: string, descriptio
       ...(slug.startsWith("work/") ? [{ "@type": "ListItem", position: 2, name: locale === "ko" ? "수행 사례" : "Work", item: `${home}work/` }] : []),
       ...(slug ? [{ "@type": "ListItem", position: slug.startsWith("work/") ? 3 : 2, name, item: url }] : []) ] },
     ...(service ? [{ "@type": "Service", "@id": `${url}#service`, name, description, url,
+      areaServed: { "@type": "Country", name: "South Korea" },
       provider: { "@id": `${root}#organization` }, mainEntityOfPage: { "@id": `${url}#webpage` } }] : []) ] };
 }

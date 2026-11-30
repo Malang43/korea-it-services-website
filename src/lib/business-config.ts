@@ -46,7 +46,7 @@ export function buildBusinessConfig(env: Environment): BusinessConfig {
   const pair = (key: string): OptionalText => ({ en: clean(env[`${key}_EN`]), ko: clean(env[`${key}_KO`]) });
   const url = new URL(env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000");
   if (!["https:", "http:"].includes(url.protocol) || url.username || url.password || url.search || url.hash || url.pathname !== "/") throw new Error("NEXT_PUBLIC_SITE_URL must be an HTTP(S) origin without credentials, path, query or fragment.");
-  if ((env.VERCEL === "1" || env.VERCEL_ENV) && (!env.NEXT_PUBLIC_SITE_URL || url.protocol !== "https:" || /^(localhost|127\.|\[::1\])/.test(url.hostname))) {
+  if ((env.NODE_ENV === "production" || env.VERCEL === "1" || env.VERCEL_ENV || env.NETLIFY === "true") && (!env.NEXT_PUBLIC_SITE_URL || url.protocol !== "https:" || /^(localhost|127\.|\[::1\])/.test(url.hostname))) {
     throw new Error("Hosted builds require an explicit approved HTTPS NEXT_PUBLIC_SITE_URL; localhost metadata is only permitted for local review.");
   }
   const whatsappNumber = phoneNumber(env.CONTACT_WHATSAPP_NUMBER);

@@ -1,0 +1,66 @@
+"use client";
+
+import { useState } from "react";
+import type { Locale } from "@/types/site";
+import { services } from "@/content/koreatech";
+import { calculateEstimate, pricing, type EstimateInput } from "@/lib/pricing";
+import { KoreaCoverage, regions } from "./korea-coverage";
+
+export function PricingPage({ locale }: { locale: Locale }) {
+  const ko = locale === "ko";
+  const t = (en: string, kr: string) => ko ? kr : en;
+  const [input, setInput] = useState<EstimateInput>({ mode: "onsite", engagement: "fullDay", engineers: 1, days: 1, hours: 1, additionalHours: 0, weekend: false, travel: false });
+  const [service, setService] = useState(services[0].slug);
+  const [region, setRegion] = useState<string>(regions[0][0]);
+  const [notice, setNotice] = useState("");
+  const result = calculateEstimate(input);
+  const quote = t("Quotation required", "견적 확인 필요");
+  const money = (n: number | null) => n === null ? quote : new Intl.NumberFormat(ko ? "ko-KR" : "en-US", { style: "currency", currency: pricing.currency }).format(n);
+  const engagements = { hourly: t("Hourly", "시간제"), halfDay: t("Half-day", "반일"), fullDay: t("Full-day engineering", "종일 엔지니어링") };
+  const summary = [t("Koreatech Services — nonbinding estimate request", "코리아테크 서비스 — 확정 전 견적 요청"), `${t("Service", "서비스")}: ${services.find(s => s.slug === service)?.title[locale]}`, `${t("Support", "지원")}: ${input.mode === "onsite" ? t("Onsite", "현장") : t("Remote", "원격")}`, `${t("Region", "지역")}: ${regions.find(r => r[0] === region)?.[ko ? 1 : 0]}`, `${engagements[input.engagement]} · ${input.engineers} ${t("engineer(s)", "명")} × ${input.days} ${t("day(s)", "일")}${input.engagement === "hourly" ? ` × ${input.hours} ${t("hours/day", "시간/일")}` : ""}`, `${t("Additional hours per engineer per day", "엔지니어 1명당 일일 추가 시간")}: ${input.additionalHours}`, `${t("Weekend / holiday", "주말 / 공휴일")}: ${input.weekend ? t("Requested", "요청") : t("Not requested", "요청 없음")}`, `${t("Travel", "출장")}: ${input.mode === "remote" ? t("Not applicable", "해당 없음") : input.travel ? t("Requested", "요청") : t("Confirm with project", "프로젝트별 확인")}`, `${t("Base cost", "기본 비용")}: ${money(result.base)}`, `${t("Additional hours cost", "추가 시간 비용")}: ${money(result.additional)}`, `${t("Estimated total (USD)", "예상 합계 (USD)")}: ${result.valid ? money(result.total) : t("Check inputs", "입력 확인")}`, t("Rates, duration, taxes, travel, inclusions and exclusions require a written quotation. No booking or email is sent.", "요금, 작업 시간, 세금, 출장비, 포함 및 제외 항목은 서면 견적 확인이 필요합니다. 예약이나 이메일은 전송되지 않습니다.")].join("\n");
+  function download() {
+    const url = URL.createObjectURL(new Blob([summary], { type: "text/plain;charset=utf-8" }));
+    const a = document.createElement("a"); a.href = url; a.download = `koreatech-estimate-${locale}.txt`; a.click(); URL.revokeObjectURL(url);
+  }
+  const numeric = (key: "engineers" | "days" | "hours" | "additionalHours", label: string, min: number, max: number) => <label>{label}<input type="number" min={min} max={max} step="1" required value={Number.isNaN(input[key]) ? "" : input[key]} onChange={e => setInput({ ...input, [key]: e.target.value === "" ? NaN : Number(e.target.value) })} /></label>;
+  return <>
+    <section className="kt-section"><div className="kt-container">
+      <span className="kt-eyebrow">{t("CLEAR SCOPE. CONFIRMED QUOTATION.", "명확한 범위. 확인된 견적.")}</span>
+      <h2>{t("Support shaped around your project", "프로젝트에 맞춘 지원")}</h2>
+      <p>{t("All services currently require a written quotation. No numeric rate schedule has been approved. Use this planner to prepare your requirements; it does not reserve engineers or send an enquiry.", "현재 모든 서비스는 서면 견적이 필요합니다. 승인된 금액표는 아직 없습니다. 아래 도구로 요구사항을 준비할 수 있으며 엔지니어 예약이나 문의 전송은 이루어지지 않습니다.")}</p>
+      <div className="kt-pricing-cards">{(["hourly", "halfDay", "fullDay"] as const).map(key => <article key={key}><h3>{engagements[key]}</h3><strong>{money(pricing.onsite[key])}</strong><p>{t("Onsite support · Scope and working hours confirmed before booking.", "현장 지원 · 예약 전 작업 범위와 근무 시간을 확인합니다.")}</p></article>)}</div>
+      <div className="kt-pricing-policies"><h3>{t("Options to include in your quotation", "견적에 포함할 옵션")}</h3><ul>
+        <li>{t("Remote support and additional hours: quotation required.", "원격 지원 및 추가 시간: 견적 확인 필요.")}</li>
+        <li>{t("Multiple engineers, multiple working days and long-term projects: confirm staffing, schedule and commercial terms.", "여러 엔지니어, 다일 작업 및 장기 프로젝트: 인원, 일정, 계약 조건 확인 필요.")}</li>
+        <li>{t("Weekend, holiday and travel requirements: availability and charges confirmed per project.", "주말, 공휴일 및 출장: 프로젝트별 가능 여부와 비용 확인 필요.")}</li>
+        <li>{t("All estimates use USD. Taxes, travel, equipment, consumables and other inclusions or exclusions must be confirmed in writing; no tax rate or travel policy is assumed.", "견적 통화는 USD입니다. 세금, 출장, 장비, 소모품 및 기타 포함·제외 항목은 서면 확인이 필요하며 세율이나 출장 정책을 가정하지 않습니다.")}</li>
+      </ul></div>
+      <div className="kt-estimate-layout" id="estimate-builder">
+        <form className="kt-estimate-fields" onSubmit={e => e.preventDefault()} aria-labelledby="estimate-title">
+          <h2 id="estimate-title">{t("Build your estimate request", "견적 요청 준비")}</h2>
+          <label>{t("Service category", "서비스 분류")}<select value={service} onChange={e => setService(e.target.value)}>{services.map(s => <option key={s.slug} value={s.slug}>{s.title[locale]}</option>)}</select></label>
+          <label>{t("Support mode", "지원 방식")}<select value={input.mode} onChange={e => setInput({ ...input, mode: e.target.value as EstimateInput["mode"], travel: false })}><option value="onsite">{t("Onsite", "현장")}</option><option value="remote">{t("Remote", "원격")}</option></select></label>
+          <label>{t("City or region", "도시 또는 지역")}<select value={region} onChange={e => setRegion(e.target.value)}>{regions.map(r => <option key={r[0]} value={r[0]}>{r[ko ? 1 : 0]}</option>)}</select></label>
+          <label>{t("Engagement", "작업 단위")}<select value={input.engagement} onChange={e => setInput({ ...input, engagement: e.target.value as EstimateInput["engagement"] })}>{Object.entries(engagements).map(([key, label]) => <option value={key} key={key}>{label}</option>)}</select></label>
+          {numeric("engineers", t("Number of engineers", "엔지니어 수"), 1, 50)}
+          {numeric("days", t("Working days", "작업 일수"), 1, 365)}
+          {input.engagement === "hourly" && numeric("hours", t("Base hours per engineer per day", "엔지니어 1명당 일일 기본 시간"), 1, 24)}
+          {numeric("additionalHours", t("Additional hours per engineer per day", "엔지니어 1명당 일일 추가 시간"), 0, 24)}
+          <label className="kt-check"><input type="checkbox" checked={input.weekend} onChange={e => setInput({ ...input, weekend: e.target.checked })}/>{t("Weekend or public holiday requested", "주말 또는 공휴일 요청")}</label>
+          <label className="kt-check"><input type="checkbox" checked={input.travel} disabled={input.mode === "remote"} onChange={e => setInput({ ...input, travel: e.target.checked })}/>{t("Travel required (onsite only)", "출장 필요 (현장 지원만 해당)")}</label>
+        </form>
+        <aside className="kt-estimate-summary" aria-labelledby="estimate-summary-title"><h2 id="estimate-summary-title">{t("Your estimate", "예상 견적")}</h2>
+          <div aria-live="polite" aria-atomic="true">
+            {!result.valid && <p role="alert">{t("Enter whole numbers: engineers 1–50, days 1–365, base hours 1–24, additional hours 0–24. Hourly base plus additional hours cannot exceed 24 per day.", "정수로 입력하세요: 엔지니어 1–50명, 작업 1–365일, 기본 시간 1–24, 추가 시간 0–24. 시간제의 기본 및 추가 시간 합계는 하루 24시간 이하여야 합니다.")}</p>}
+            <dl><dt>{t("Base service cost", "기본 서비스 비용")}</dt><dd>{money(result.base)}</dd><dt>{t("Engineer quantity", "엔지니어 수")}</dt><dd>{Number.isFinite(input.engineers) ? input.engineers : "—"}</dd><dt>{t("Duration", "작업 기간")}</dt><dd>{engagements[input.engagement]} × {Number.isFinite(input.days) ? input.days : "—"} {t("days", "일")}{input.engagement === "hourly" ? ` × ${Number.isFinite(input.hours) ? input.hours : "—"} ${t("hours/day", "시간/일")}` : ""}</dd><dt>{t("Additional hours cost", "추가 시간 비용")}</dt><dd>{money(result.additional)}</dd><dt>{t("Weekend / holiday charges", "주말 / 공휴일 비용")}</dt><dd>{input.weekend ? quote : t("Not requested", "요청 없음")}</dd><dt>{t("Travel charges", "출장비")}</dt><dd>{input.mode === "remote" ? t("Not applicable", "해당 없음") : quote}</dd><dt>{t("Estimated total (USD)", "예상 합계 (USD)")}</dt><dd className="kt-estimate-total">{result.valid ? money(result.total) : "—"}</dd></dl>
+          </div>
+          <p>{t("Nonbinding until confirmed. Unknown rates and charges are not treated as zero. Half-day and full-day working hours require agreement.", "확인 전 견적은 구속력이 없습니다. 미확정 요금과 비용을 0으로 계산하지 않습니다. 반일 및 종일의 근무 시간은 협의가 필요합니다.")}</p>
+          <a className="kt-button" href={ko ? "/ko/contact/" : "/contact/"}>{t("Request a Quote", "견적 요청")}</a>
+          <p>{t("Download or copy this estimate and keep it for your project discussion. Enquiry delivery is disabled during review.", "견적을 다운로드하거나 복사하여 프로젝트 상담 시 활용하세요. 검토 중에는 문의 전송이 비활성화되어 있습니다.")}</p>
+          <div className="kt-estimate-actions"><button type="button" disabled={!result.valid} onClick={async () => { try { await navigator.clipboard.writeText(summary); setNotice(t("Estimate copied.", "견적을 복사했습니다.")); } catch { setNotice(t("Copy unavailable. Please download the estimate.", "복사할 수 없습니다. 견적을 다운로드하세요.")); } }}>{t("Copy estimate", "견적 복사")}</button><button type="button" disabled={!result.valid} onClick={download}>{t("Download estimate", "견적 다운로드")}</button></div><p role="status">{notice}</p>
+        </aside>
+      </div>
+    </div></section>
+    <KoreaCoverage locale={locale} />
+  </>;
+}

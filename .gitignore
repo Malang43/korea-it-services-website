@@ -78,3 +78,6 @@ chrome-profile*/
 /koreatech-service-inventory.md
 /koreatech-seo-inventory.csv
 /final-verification-report.md
+
+# Local Netlify adapter state.
+.netlify/

@@ -6,6 +6,8 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   reactStrictMode: true,
   devIndicators: false,
+  // Keep WebP's lower encoding cost; Netlify also negotiates formats via Image CDN.
+  images: { formats: ["image/webp"], minimumCacheTTL: 86400 },
   experimental: { globalNotFound: true },
   turbopack: { root: process.cwd() },
   async redirects() {

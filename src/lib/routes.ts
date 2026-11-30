@@ -1,6 +1,7 @@
 import type { Locale, NavigationItem, PageDefinition } from "@/types/site";
 import { bi, services, projects, industries } from "@/content/koreatech";
 const fixed = [
+  { slug: "pricing", title: bi("South Korea IT Support Pricing & Estimate", "전국 IT 지원 요금 및 견적"), description: bi("Plan onsite and remote IT support across South Korea. Build a nonbinding USD estimate request; rates and travel require a confirmed quotation.", "대한민국 전국 현장 및 원격 IT 지원 견적을 준비하세요. 요금, 출장비, 일정은 서면 견적 확인이 필요합니다.") },
   {
     slug: "",
     title: bi(
@@ -124,6 +125,7 @@ export const pages: readonly PageDefinition[] = [
 ].map((p) => ({ ...p, stage: 4 as const }));
 export type PageSlug = string;
 export const primaryNavigation: NavigationItem[] = [
+  { slug: "pricing", label: bi("Pricing", "요금 안내") },
   { slug: "services", label: bi("Services", "서비스") },
   { slug: "industries", label: bi("Industries", "산업별 지원") },
   { slug: "projects", label: bi("Projects", "프로젝트 경험") },
