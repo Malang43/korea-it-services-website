@@ -54,6 +54,7 @@ export function Navigation({ locale, slug }: { locale: Locale; slug: string }) {
     };
   }, [mega, mobile]);
   const links = [
+    ["book-engineer", ko ? "엔지니어 요청" : "Book an Engineer"],
     ["pricing", ko ? "요금 안내" : "Pricing"],
     ["industries", ko ? "산업별 지원" : "Industries"],
     ["projects", ko ? "프로젝트 경험" : "Projects"],
@@ -68,11 +69,11 @@ export function Navigation({ locale, slug }: { locale: Locale; slug: string }) {
           className="kt-brand"
           href={path(locale)}
 
-          aria-label={ko ? "코리아테크 서비스 홈" : "Koreatech Services home"}
+          aria-label={ko ? "온사이트 IT 지원 홈" : "Onsite IT Support home"}
         >
           <BrandMark />
           <span>
-            KOREATECH<small>SERVICES</small>
+            ONSITE IT<small>SUPPORT</small>
           </span>
         </a>
         <button
@@ -118,7 +119,7 @@ export function Navigation({ locale, slug }: { locale: Locale; slug: string }) {
             {mega && (
               <div className="kt-mega" id="kt-mega">
                 <div className="kt-mega-intro">
-                  <span className="kt-eyebrow">KOREATECH SERVICES</span>
+                  <span className="kt-eyebrow">ONSITE IT SUPPORT</span>
                   <h2>
                     {ko
                       ? "현장과 기술을 연결합니다."
@@ -187,7 +188,7 @@ export function BrandMark() {
   return (
     <svg viewBox="0 0 44 44" width="42" height="42" aria-hidden="true">
       <path
-        d="M9 7v30M13 22 33 7M13 22l20 15"
+        d="M12 10h20v24H12zM6 22h12m8 0h12"
         fill="none"
         stroke="currentColor"
         strokeWidth="5"

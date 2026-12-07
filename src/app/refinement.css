@@ -32,3 +32,192 @@
 @media(max-width:800px){.kt-coverage{grid-template-columns:1fr}.kt-korea-map{order:2;max-width:540px;width:100%;justify-self:center}.kt-region-detail{min-height:0}.kt-global{overflow:hidden}.kt-global .home-world-map{width:900px;min-width:900px;margin-left:0}.map-city-label{font-size:18px;display:block}.map-seoul-label{font-size:20px}.kt-pricing-cards{grid-template-columns:1fr}.kt-pricing-cards article{padding:24px}.kt-map-note{font-size:.875rem}.kt-service-illustration text{font-size:14px}}
 @media(max-width:500px){.kt-estimate-layout{padding:20px 16px;margin-inline:-4px;gap:28px}.kt-estimate-summary{padding:20px 16px}.kt-korea-map{padding:20px 8px 16px}.kt-map-caption{padding:0 12px}.kt-map-source{font-size:.7rem!important}.kt-city text{font-size:18px}.kt-region-list{gap:7px}.kt-region-list button{padding:8px 10px}.kt-region-detail{padding:20px}.kt-hero-image-label{bottom:42px}.kt-hero-image-label strong{font-size:1rem}.kt-section{padding-block:56px}}
 @media(prefers-reduced-motion:reduce){.kt-site *,.kt-site *:before,.kt-site *:after{transition:none!important;animation:none!important}.kt-service-card:hover,.kt-process article:hover .kt-process-icon{transform:none}}
+
+.oit-request {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 32px;
+  background: #fff;
+  border: 1px solid #dbe4ee;
+  border-radius: 12px;
+  color: #0b1426;
+}
+.oit-request h2 {
+  font-size: 28px;
+  margin: 20px 0;
+}
+.oit-request p {
+  margin: 16px 0;
+  line-height: 1.7;
+}
+.oit-fields,
+.oit-search-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.oit-request label,
+.oit-search label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  min-width: 0;
+}
+.oit-request input,
+.oit-request select,
+.oit-request textarea,
+.oit-search input,
+.oit-search select {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid #b6c5d6;
+  border-radius: 6px;
+  background: #fff;
+  color: #0b1426;
+  padding: 12px;
+  font: inherit;
+}
+.oit-request input:focus,
+.oit-request textarea:focus,
+.oit-request select:focus {
+  outline: 3px solid #06b6d4;
+  outline-offset: 2px;
+}
+.oit-wide {
+  grid-column: 1/-1;
+}
+.oit-request .oit-check,
+.oit-engineer {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 12px;
+}
+.oit-check input,
+.oit-engineer input {
+  width: 20px;
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+.oit-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+  font-size: 13px;
+}
+.oit-steps [aria-current] {
+  color: #075fbd;
+  font-weight: 800;
+}
+.oit-actions {
+  display: flex;
+  gap: 16px;
+  margin-top: 28px;
+}
+.oit-honey {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.oit-notice {
+  padding: 16px;
+  background: #fff7df;
+  border-left: 3px solid #b77900;
+}
+.oit-summary > div {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  padding: 12px 0;
+  gap: 20px;
+  border-bottom: 1px solid #dbe4ee;
+}
+.oit-summary dt {
+  font-weight: 700;
+}
+.oit-summary dd {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.oit-engineer {
+  border: 1px solid #dbe4ee;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px 0;
+}
+.oit-search {
+  background: #f0f6fd;
+  padding: 20px;
+  border: 1px solid #c5d5e8;
+  border-radius: 10px;
+  color: #0b1426;
+  margin-top: 24px;
+}
+.oit-search p {
+  font-size: 14px !important;
+  color: #0b1426 !important;
+  margin: 0 0 16px !important;
+}
+.oit-search-grid {
+  gap: 12px;
+}
+.oit-search button {
+  margin-top: 16px;
+}
+.oit-request button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+@media (max-width: 600px) {
+  .oit-request {
+    margin: 24px 12px;
+    padding: 20px;
+  }
+  .oit-fields,
+  .oit-search-grid {
+    grid-template-columns: 1fr;
+  }
+  .oit-summary > div {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+  .oit-actions {
+    flex-wrap: wrap;
+  }
+  .oit-steps {
+    font-size: 12px;
+  }
+  .oit-search {
+    padding: 16px;
+  }
+}
+.kt-nav {
+  gap: 14px !important;
+}
+.kt-brand span {
+  white-space: nowrap;
+}
+.oit-popular {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 12px;
+}
+.oit-popular a {
+  font-size: 13px;
+  border: 1px solid #c5d5e8;
+  padding: 10px;
+  background: white;
+  border-radius: 5px;
+}
+.oit-search summary {
+  cursor: pointer;
+  margin-top: 18px;
+  font-weight: 700;
+  font-size: 14px;
+}

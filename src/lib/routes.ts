@@ -1,6 +1,8 @@
 import type { Locale, NavigationItem, PageDefinition } from "@/types/site";
 import { bi, services, projects, industries } from "@/content/koreatech";
 const fixed = [
+ { slug: "book-engineer", title: bi("Book an Engineer", "엔지니어 요청"), description: bi("Request onsite IT engineering in South Korea. All requests require manual confirmation.", "한국 현장 IT 엔지니어를 요청하세요.") },
+ { slug: "get-quotation", title: bi("Get a Quotation", "견적 요청"), description: bi("Request a manually prepared project quotation.", "IT 프로젝트 견적을 요청하세요.") },
   { slug: "pricing", title: bi("South Korea IT Support Pricing & Estimate", "전국 IT 지원 요금 및 견적"), description: bi("Plan onsite and remote IT support across South Korea. Build a nonbinding USD estimate request; rates and travel require a confirmed quotation.", "대한민국 전국 현장 및 원격 IT 지원 견적을 준비하세요. 요금, 출장비, 일정은 서면 견적 확인이 필요합니다.") },
   {
     slug: "",
@@ -9,8 +11,8 @@ const fixed = [
       "한국 현장 IT 지원 및 인프라 엔지니어링",
     ),
     description: bi(
-      "Koreatech Services connects international teams with onsite IT engineering, network infrastructure, remote hands and enterprise endpoint support in South Korea.",
-      "코리아테크 서비스는 해외 및 국내 기업을 위한 한국 현장 IT 엔지니어링, 네트워크 인프라, 스마트 핸즈, 기업 엔드포인트 지원을 제공합니다.",
+      "Onsite IT Support connects international teams with onsite IT engineering, network infrastructure, remote hands and enterprise endpoint support in South Korea.",
+      "온사이트 IT 지원은 해외 및 국내 기업을 위한 한국 현장 IT 엔지니어링, 네트워크 인프라, 스마트 핸즈, 기업 엔드포인트 지원을 제공합니다.",
     ),
   },
   {
@@ -47,7 +49,7 @@ const fixed = [
   },
   {
     slug: "about",
-    title: bi("About Koreatech Services", "코리아테크 서비스 소개"),
+    title: bi("About Onsite IT Support", "온사이트 IT 지원 소개"),
     description: bi(
       "An independent South Korea-focused IT infrastructure service brand built around practical engineering, remote coordination and clear documentation.",
       "실무 엔지니어링, 원격 협업, 명확한 문서화를 바탕으로 한국 현장에 집중하는 독립 IT 인프라 서비스 브랜드입니다.",
@@ -84,24 +86,24 @@ const fixed = [
     slug: "contact",
     title: bi("Request IT Engineering Support", "IT 엔지니어링 지원 문의"),
     description: bi(
-      "Prepare your South Korean onsite IT project requirements. Contact delivery remains disabled during the Koreatech Services review deployment.",
-      "한국 현장 IT 프로젝트의 요구사항을 준비하세요. 코리아테크 서비스 검토 사이트의 문의 전송은 현재 비활성화되어 있습니다.",
+      "Prepare your South Korean onsite IT project requirements. Contact delivery remains disabled during the Onsite IT Support review deployment.",
+      "한국 현장 IT 프로젝트의 요구사항을 준비하세요. 온사이트 IT 지원 검토 사이트의 문의 전송은 현재 비활성화되어 있습니다.",
     ),
   },
   {
     slug: "privacy",
     title: bi("Privacy & Review Notice", "개인정보 및 검토 사이트 안내"),
     description: bi(
-      "Understand how the Koreatech Services review website handles local form entries, hosting requests and future business contact configuration.",
-      "코리아테크 서비스 검토 사이트의 양식 입력, 호스팅 요청, 향후 사업 연락 수단 설정에 대해 안내합니다.",
+      "Understand how the Onsite IT Support review website handles local form entries, hosting requests and future business contact configuration.",
+      "온사이트 IT 지원 검토 사이트의 양식 입력, 호스팅 요청, 향후 사업 연락 수단 설정에 대해 안내합니다.",
     ),
   },
   {
     slug: "capability-statement",
     title: bi("Engineering Capabilities", "엔지니어링 역량 안내"),
     description: bi(
-      "Review Koreatech Services technical scope, delivery process and engagement boundaries for onsite IT projects in South Korea.",
-      "한국 현장 IT 프로젝트를 위한 코리아테크 서비스의 기술 범위, 수행 절차, 협의 사항을 확인하세요.",
+      "Review Onsite IT Support technical scope, delivery process and engagement boundaries for onsite IT projects in South Korea.",
+      "한국 현장 IT 프로젝트를 위한 온사이트 IT 지원의 기술 범위, 수행 절차, 협의 사항을 확인하세요.",
     ),
   },
 ];

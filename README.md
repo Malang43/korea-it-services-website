@@ -1,4 +1,4 @@
-# Koreatech Services
+# Onsite IT Support
 
 Bilingual enterprise IT infrastructure and onsite engineering website for South Korea. Built in the existing Next.js 16.4.6 / React 19 / TypeScript / Tailwind App Router project.
 
@@ -10,7 +10,7 @@ There are 35 pages per language, defined in src/lib/routes.ts. English uses `/`;
 
 ## Review deployment
 
-Canonical origin: https://korea-it-services-website.netlify.app/
+Canonical origin: https://onsiteitdesk.com/
 Repository: https://github.com/Malang43/korea-it-services-website.git — main.
 
 Hosted builds require explicit HTTPS NEXT_PUBLIC_SITE_URL. Netlify is the primary host; Vercel is disconnected. Netlify dashboard settings and the environment checklist are in netlify-migration-report.md; see netlify-live-verification-report.md for the final live verification. Do not reconnect Vercel.
@@ -26,3 +26,9 @@ Experience cases describe previous professional engineering assignments, not con
 Local redesign reports and browser/Lighthouse evidence are stored in verification/koreatech-redesign and the named ignored report files. Git checkpoint: checkpoint/approved-before-koreatech-redesign. Existing historical audit documents describe earlier stages and are not current redesign verification.
 
 Pricing cards and the client-side estimate builder share `src/lib/pricing.ts`. No numeric rates are approved; null means quotation required. See `pricing-update-report.md`. Run `node scripts/verify-pricing.mjs` for arithmetic, input-boundary, origin-validation and indexing-gate checks.
+
+## Onsite IT Support request workflows
+
+Official origin: https://onsiteitdesk.com. New bilingual booking and quotation request pages use the existing site and a shared server-only Resend endpoint. Requests require manual confirmation; production email remains approval-gated. No engineer profiles or numeric rates have been invented.
+
+See [development report](onsite-it-support-development-report.md), [workflow report](booking-and-quotation-workflow-report.md), [email setup](transactional-email-integration-guide.md), [engineer management](engineer-profile-management-guide.md) and [production verification](netlify-production-verification-report.md). Routine checks: npm run lint, npm run typecheck, npm run build, node scripts/verify-requests.mjs and node scripts/verify-pricing.mjs. Browser harnesses use optional Playwright tooling installed in TEMP/oit-browser and a local Chromium path; adapt these paths to your machine. Captured fixtures use reserved example.test addresses and never send real emails.

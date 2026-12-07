@@ -1,0 +1,613 @@
+"use client";
+import { useEffect, useRef, useState } from "react";
+import {
+  requestServices,
+  limits,
+  validateRequest,
+} from "@/lib/request-validation";
+import type { Engineer } from "@/lib/engineers";
+import Image from "next/image";
+import type { Locale } from "@/types/site";
+const koreanServices = [
+  "네트워크 스마트 핸즈",
+  "랙 설치",
+  "데스크톱 지원",
+  "데이터센터 지원",
+  "네트워크 설치",
+  "하드웨어 교체",
+  "서버 지원",
+  "구조화 배선",
+  "엔드포인트 관리",
+  "기타 기업 IT 서비스",
+];
+const labels: Record<string, [string, string]> = {
+  name: ["Full name", "성명"],
+  company: ["Company", "회사명"],
+  email: ["Business email", "업무 이메일"],
+  phone: ["Phone with country code (+82…)", "국가 코드 포함 전화번호 (+82…)"],
+  whatsapp: ["WhatsApp (+ country code)", "WhatsApp (국가 코드 포함)"],
+  country: ["Country", "국가"],
+  city: ["City / region", "도시 / 지역"],
+  address: ["Site address / general location", "현장 주소 / 위치"],
+  date: ["Preferred date", "희망 날짜"],
+  time: ["Preferred start time", "희망 시작 시간"],
+  duration: ["Duration (hours, 1–720)", "작업 시간 (1–720시간)"],
+  engineers: ["Number of engineers (1–50)", "엔지니어 수 (1–50명)"],
+  message: ["Detailed work description", "상세 작업 설명"],
+  technical: ["Technical requirements", "기술 요구 사항"],
+  access: ["Site access requirements", "현장 출입 요건"],
+  notes: ["Additional instructions", "추가 안내"],
+};
+export function BookingSearch({ locale }: { locale: Locale }) {
+  const ko = locale === "ko";
+  return (
+    <form className="oit-search" action={`${ko ? "/ko" : ""}/book-engineer/`}>
+      <p>
+        {ko
+          ? "한국 현장 엔지니어 요청 · 수동 확인 필요"
+          : "Request onsite engineers in South Korea · Manually confirmed"}
+      </p>
+      <div className="oit-search-grid">
+        <label>
+          {ko ? "도시 / 지역" : "City / region"}
+          <input name="city" required maxLength={120} placeholder="Seoul" />
+        </label>
+        <label>
+          {ko ? "서비스" : "Service"}
+          <select name="service">
+            {requestServices.map((s, i) => (
+              <option key={s} value={s}>
+                {ko ? koreanServices[i] : s}
+              </option>
+            ))}
+          </select>
+        </label>
+        <label>
+          {ko ? "날짜" : "Date"}
+          <input name="date" type="date" required />
+        </label>
+        <label>
+          {ko ? "시작 시간 (한국)" : "Start time (Korea)"}
+          <input name="time" type="time" required />
+        </label>
+        <label>
+          {ko ? "작업 시간" : "Hours"}
+          <input
+            name="duration"
+            type="number"
+            min="1"
+            max="720"
+            defaultValue="4"
+          />
+        </label>
+        <label>
+          {ko ? "엔지니어 수" : "Engineers"}
+          <input
+            name="engineers"
+            type="number"
+            min="1"
+            max="50"
+            defaultValue="1"
+          />
+        </label>
+      </div>
+      <button className="kt-button">
+        {ko ? "엔지니어 옵션 찾기" : "Find Engineer Options"}
+      </button>
+      <details>
+        <summary>{ko ? "인기 IT 서비스" : "Popular IT services"}</summary>
+        <div className="oit-popular">
+          {requestServices.map((service, i) => (
+            <a
+              key={service}
+              href={`${ko ? "/ko" : ""}/book-engineer/?service=${encodeURIComponent(service)}`}
+            >
+              {ko ? koreanServices[i] : service}
+            </a>
+          ))}
+        </div>
+      </details>
+    </form>
+  );
+}
+export function RequestForm({
+  locale,
+  kind,
+  whatsappUrl,
+  approvedEngineers = [],
+}: {
+  locale: Locale;
+  kind: "booking" | "quotation";
+  whatsappUrl?: string;
+  approvedEngineers?: readonly Engineer[];
+}) {
+  const ko = locale === "ko",
+    t = (en: string, kr: string) => (ko ? kr : en);
+  const [stage, setStage] = useState(0),
+    [data, setData] = useState<Record<string, string>>({
+      country: "South Korea",
+      timezone: "Asia/Seoul",
+      duration: "4",
+      engineers: "1",
+      level: "recommend",
+      preferredEngineer: "",
+      communication: "email",
+      service: requestServices[0],
+    }),
+    [consent, setConsent] = useState(false),
+    [whatsappConsent, setWhatsappConsent] = useState(false),
+    [busy, setBusy] = useState(false),
+    [error, setError] = useState(""),
+    [result, setResult] = useState<{
+      reference: string;
+      partial: boolean;
+    } | null>(null),
+    [enabled, setEnabled] = useState<boolean | null>(null),
+    [filter, setFilter] = useState("");
+  const token = useRef(""),
+    requestId = useRef(""),
+    heading = useRef<HTMLHeadingElement>(null),
+    snapshot = useRef(""),
+    submittedAt = useRef("");
+  useEffect(() => {
+    const q = new URLSearchParams(window.location.search);
+    Promise.resolve().then(() =>
+      setData((d) => {
+        const next = { ...d };
+        for (const key of [
+          "city",
+          "service",
+          "date",
+          "time",
+          "duration",
+          "engineers",
+        ]) {
+          const value = q.get(key);
+          if (value) next[key] = value;
+        }
+        return next;
+      }),
+    );
+    fetch("/api/contact/")
+      .then((r) => r.json())
+      .then((v) => {
+        setEnabled(v.enabled === true);
+        token.current = v.token || "";
+      })
+      .catch(() => setEnabled(false));
+    requestId.current = crypto.randomUUID();
+  }, []);
+  useEffect(() => {
+    if (stage > 0) heading.current?.focus();
+  }, [stage]);
+  const update = (key: string, value: string) => {
+    setData((d) => ({ ...d, [key]: value }));
+    setError("");
+  };
+  const field = (key: keyof typeof labels, required = false, type = "text") => (
+    <label key={key}>
+      {labels[key][ko ? 1 : 0]} {required ? "*" : t("(optional)", "(선택)")}
+      {["message", "technical", "access", "notes"].includes(key) ? (
+        <textarea
+          name={key}
+          value={data[key] || ""}
+          required={required}
+          maxLength={limits[key as keyof typeof limits]}
+          onChange={(e) => update(key, e.target.value)}
+          rows={4}
+        />
+      ) : (
+        <input
+          name={key}
+          value={data[key] || ""}
+          required={required}
+          type={type}
+          maxLength={limits[key as keyof typeof limits]}
+          min={key === "duration" ? "1" : key === "engineers" ? "1" : undefined}
+          max={
+            key === "duration" ? "720" : key === "engineers" ? "50" : undefined
+          }
+          onChange={(e) => update(key, e.target.value)}
+        />
+      )}
+    </label>
+  );
+  async function submit() {
+    if (!submittedAt.current) submittedAt.current = new Date().toISOString();
+    const payload = {
+      ...data,
+      locale,
+      kind,
+      consent,
+      whatsappConsent,
+      submittedAt: submittedAt.current,
+      website: data.website || "",
+    };
+    const validation = validateRequest(
+      payload,
+      new Date(),
+      approvedEngineers.map((e) => e.id),
+    );
+    if (validation.errors.length) {
+      setError(
+        t("Please check: ", "다음 항목을 확인하세요: ") +
+          validation.errors.map((k) => labels[k]?.[ko ? 1 : 0] || k).join(", "),
+      );
+      return;
+    }
+    const serialized = JSON.stringify(payload);
+    if (snapshot.current && snapshot.current !== serialized)
+      requestId.current = crypto.randomUUID();
+    snapshot.current = serialized;
+    setBusy(true);
+    setError("");
+    try {
+      const response = await fetch("/api/contact/", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          ...payload,
+          token: token.current,
+          requestId: requestId.current,
+        }),
+      });
+      const value = await response.json();
+      if (!response.ok || !value.accepted) throw new Error();
+      setResult(value);
+    } catch {
+      setError(
+        t(
+          "We could not confirm receipt. Your details remain here. Retry this same request, or email info@onsiteitdesk.com.",
+          "접수를 확인하지 못했습니다. 입력 내용은 유지됩니다. 다시 시도하거나 info@onsiteitdesk.com으로 문의해 주세요.",
+        ),
+      );
+    } finally {
+      setBusy(false);
+    }
+  }
+  if (result)
+    return (
+      <section className="oit-request" role="status">
+        <h2>
+          {t("Your request has been received.", "요청이 접수되었습니다.")}
+        </h2>
+        <p>{result.reference}</p>
+        <p>
+          {t(
+            "Availability, scope, travel expenses, pricing and final scheduling require manual confirmation.",
+            "가용성, 작업 범위, 출장비, 가격 및 최종 일정은 담당자의 확인이 필요합니다.",
+          )}
+        </p>
+        <p>
+          {result.partial
+            ? t(
+                "Your request was accepted by our email provider. The acknowledgement could not be sent. Please keep your reference.",
+                "이메일 제공업체가 요청을 접수했으나 확인 이메일을 보내지 못했습니다. 참조 번호를 보관하세요.",
+              )
+            : t(
+                "Our email provider accepted the owner notification and your acknowledgement. Inbox delivery is not guaranteed.",
+                "이메일 제공업체가 담당자 알림과 고객 확인 이메일을 접수했습니다.",
+              )}
+        </p>
+        {whatsappUrl && (
+          <a
+            className="kt-button"
+            href={`${whatsappUrl}?text=${encodeURIComponent(result.reference)}`}
+          >
+            {t("Continue on WhatsApp", "WhatsApp으로 계속하기")}
+          </a>
+        )}
+      </section>
+    );
+  const stages = [
+    t("Requirements", "요구 사항"),
+    t("Engineer options", "엔지니어 옵션"),
+    t("Contact details", "연락처"),
+    t("Review & submit", "검토 및 제출"),
+  ];
+  return (
+    <section className="oit-request">
+      <ol className="oit-steps">
+        {stages.map((s, i) => (
+          <li key={s} aria-current={stage === i ? "step" : undefined}>
+            {i + 1}. {s}
+          </li>
+        ))}
+      </ol>
+      <h2 ref={heading} tabIndex={-1}>
+        {stages[stage]}
+      </h2>
+      <p>
+        {t(
+          "No account needed. Requests are reviewed manually. Pricing upon confirmation.",
+          "계정이 필요하지 않습니다. 요청은 담당자가 검토합니다. 가격은 확인 후 안내합니다.",
+        )}
+      </p>
+      {enabled === false && (
+        <p className="oit-notice">
+          {t(
+            "Online delivery is awaiting business approval. You can prepare your request below or email info@onsiteitdesk.com.",
+            "온라인 접수는 사업자 승인 대기 중입니다. 아래에서 요청을 준비하거나 info@onsiteitdesk.com으로 이메일을 보내세요.",
+          )}
+        </p>
+      )}
+      <form
+        onSubmit={(e) => {
+          e.preventDefault();
+          if (stage < 3) setStage(stage + 1);
+          else void submit();
+        }}
+      >
+        <div className="oit-fields">
+          {stage === 0 && (
+            <>
+              <label>
+                {t("Service *", "서비스 *")}
+                <select
+                  value={data.service}
+                  onChange={(e) => update("service", e.target.value)}
+                >
+                  {requestServices.map((s, i) => (
+                    <option key={s} value={s}>
+                      {ko ? koreanServices[i] : s}
+                    </option>
+                  ))}
+                </select>
+              </label>
+              {field("country", true)}
+              {field("city", true)}
+              {field("address", kind === "booking")}
+              {field("date", kind === "booking", "date")}
+              {field("time", kind === "booking", "time")}
+              <label>
+                {t("Time zone", "시간대")}
+                <input readOnly value="Asia/Seoul (UTC+09:00)" />
+              </label>
+              {field("duration", true, "number")}
+              {field("engineers", true, "number")}
+              <label>
+                {t("Technical level", "기술 수준")}
+                <select
+                  value={data.level}
+                  onChange={(e) => update("level", e.target.value)}
+                >
+                  <option value="recommend">
+                    {t("Please recommend", "추천 요청")}
+                  </option>
+                  <option value="standard">{t("Standard", "일반")}</option>
+                  <option value="senior">{t("Senior", "고급")}</option>
+                </select>
+              </label>
+            </>
+          )}
+          {stage === 1 && (
+            <div className="oit-wide">
+              <label>
+                {t(
+                  "Filter published profiles by city, service, skill, level or language",
+                  "공개 프로필 검색: 도시, 서비스, 기술, 수준 또는 언어",
+                )}
+                <input
+                  value={filter}
+                  onChange={(e) => setFilter(e.target.value)}
+                />
+              </label>
+              <label className="oit-engineer">
+                <input
+                  type="radio"
+                  name="engineer"
+                  checked={!data.preferredEngineer}
+                  onChange={() => update("preferredEngineer", "")}
+                />
+                {t(
+                  "Request a suitable engineer — let Onsite IT Support recommend",
+                  "적합한 엔지니어 추천 요청",
+                )}
+              </label>
+              {approvedEngineers
+                .filter((e) =>
+                  [
+                    ...e.regions,
+                    ...e.services,
+                    ...e.skills,
+                    e.level,
+                    ...e.languages,
+                  ]
+                    .join(" ")
+                    .toLowerCase()
+                    .includes(filter.toLowerCase()),
+                )
+                .map((e) => (
+                  <article className="oit-engineer" key={e.id}>
+                    {e.photo && (
+                      <Image
+                        src={e.photo}
+                        alt={e.displayName}
+                        width={80}
+                        height={80}
+                      />
+                    )}
+                    <h3>{e.displayName}</h3>
+                    <p>
+                      {e.title} · {e.level} · {e.yearsExperience}{" "}
+                      {t("years experience", "년 경력")}
+                    </p>
+                    <p>{e.skills.join(", ")}</p>
+                    <p>
+                      {e.certifications.join(", ")} · {e.languages.join(", ")} ·{" "}
+                      {e.regions.join(", ")}
+                    </p>
+                    <p>
+                      {t(
+                        "Rates and availability upon confirmation",
+                        "요금 및 가용성은 확인 후 안내",
+                      )}
+                    </p>
+                    <p>
+                      {Object.entries(e.rates)
+                        .filter(([, rate]) => rate !== null)
+                        .map(([period, rate]) => `${period}: USD ${rate}`)
+                        .join(" · ")}
+                    </p>
+                    <label>
+                      <input
+                        type="radio"
+                        name="engineer"
+                        checked={data.preferredEngineer === e.id}
+                        onChange={() => update("preferredEngineer", e.id)}
+                      />
+                      {t("Request This Engineer", "이 엔지니어 요청")}
+                    </label>
+                  </article>
+                ))}
+              <p>
+                {t(
+                  "Engineer preferences are subject to manual confirmation. No live availability is shown.",
+                  "희망 엔지니어는 수동 확인이 필요합니다. 실시간 가용성을 표시하지 않습니다.",
+                )}
+              </p>
+            </div>
+          )}
+          {stage === 2 && (
+            <>
+              {field("name", true)}
+              {field("company", true)}
+              {field("email", true, "email")}
+              {field("phone", true, "tel")}
+              {field("whatsapp", false, "tel")}
+              <label>
+                {t("Preferred communication", "희망 연락 방법")}
+                <select
+                  value={data.communication}
+                  onChange={(e) => update("communication", e.target.value)}
+                >
+                  <option value="email">{t("Email", "이메일")}</option>
+                  <option value="phone">{t("Phone", "전화")}</option>
+                  <option value="whatsapp">WhatsApp</option>
+                </select>
+              </label>
+              {field("message", true)}
+              {field("technical")}
+              {field("access")}
+              {field("notes")}
+              <p className="oit-wide">
+                {t(
+                  "Do not include passwords, credentials or confidential network configurations.",
+                  "비밀번호, 인증 정보 또는 기밀 네트워크 설정을 입력하지 마세요.",
+                )}
+              </p>
+              <label className="oit-wide oit-check">
+                <input
+                  type="checkbox"
+                  checked={whatsappConsent}
+                  onChange={(e) => setWhatsappConsent(e.target.checked)}
+                />
+                {t(
+                  "I agree to manual WhatsApp communication about this request (optional).",
+                  "이 요청에 대한 수동 WhatsApp 연락에 동의합니다 (선택).",
+                )}
+              </label>
+            </>
+          )}
+          {stage === 3 && (
+            <div className="oit-wide">
+              <dl className="oit-summary">
+                {Object.entries(data)
+                  .filter(([k, v]) => v && k !== "website")
+                  .map(([k, v]) => (
+                    <div key={k}>
+                      <dt>
+                        {labels[k]?.[ko ? 1 : 0] ||
+                          {
+                            service: t("Service", "서비스"),
+                            timezone: t("Time zone", "시간대"),
+                            level: t("Level", "수준"),
+                            communication: t("Communication", "연락 방법"),
+                            preferredEngineer: t(
+                              "Preferred engineer",
+                              "희망 엔지니어",
+                            ),
+                          }[k] ||
+                          k}
+                      </dt>
+                      <dd>{v}</dd>
+                    </div>
+                  ))}
+                <div>
+                  <dt>{t("Engineer", "엔지니어")}</dt>
+                  <dd>
+                    {approvedEngineers.find(
+                      (e) => e.id === data.preferredEngineer,
+                    )?.displayName ||
+                      t("Request a suitable engineer", "적합한 엔지니어 요청")}
+                  </dd>
+                </div>
+                <div>
+                  <dt>{t("Pricing", "가격")}</dt>
+                  <dd>{t("Pricing upon confirmation", "확인 후 가격 안내")}</dd>
+                </div>
+              </dl>
+              <label className="oit-check">
+                <input
+                  type="checkbox"
+                  required
+                  checked={consent}
+                  onChange={(e) => setConsent(e.target.checked)}
+                />
+                <span>
+                  {t(
+                    "I have read the privacy notice and agree to processing for this request. This request is not a confirmed booking or binding quotation.",
+                    "개인정보 처리방침을 읽었으며 이 요청 처리를 위한 정보 이용에 동의합니다. 이 요청은 예약 확정 또는 구속력 있는 견적이 아닙니다.",
+                  )}{" "}
+                  <a href={`${ko ? "/ko" : ""}/privacy/`}>
+                    {t("Privacy notice", "개인정보 처리방침")}
+                  </a>
+                </span>
+              </label>
+            </div>
+          )}
+        </div>
+        <div className="oit-honey" aria-hidden="true">
+          <label>
+            Website
+            <input
+              tabIndex={-1}
+              autoComplete="off"
+              value={data.website || ""}
+              onChange={(e) => update("website", e.target.value)}
+            />
+          </label>
+        </div>
+        {error && (
+          <p role="alert" className="oit-notice">
+            {error}
+          </p>
+        )}
+        <div className="oit-actions">
+          {stage > 0 && (
+            <button
+              type="button"
+              className="kt-button kt-button-secondary"
+              disabled={busy}
+              onClick={() => setStage(stage - 1)}
+            >
+              {t("Back", "이전")}
+            </button>
+          )}
+          <button
+            className="kt-button"
+            disabled={busy || (stage === 3 && !enabled)}
+          >
+            {busy
+              ? t("Submitting…", "전송 중…")
+              : stage === 3
+                ? kind === "booking"
+                  ? t("Submit Booking Request", "예약 요청 제출")
+                  : t("Submit Quotation Request", "견적 요청 제출")
+                : t("Continue", "다음")}
+          </button>
+        </div>
+      </form>
+    </section>
+  );
+}

@@ -14,3 +14,17 @@
 - Retain owner authorization for the six sanitized publication photographs and review any future image for labels, identifiers, privacy and copyright before adding it to `public/`.
 
 The final report and live evidence are presented for approval after the authorized technical release. No additional business service should be activated as a consequence of that approval unless explicitly requested.
+
+
+## Onsite IT Support release ? 7 December 2026
+
+- [ ] Review the bilingual privacy draft, retention/deletion process, contracting identity and international transfer arrangements.
+- [ ] Set the exact public and secret variables in transactional-email-integration-guide.md; retain the existing Resend key. Generate CONTACT_TOKEN_SECRET separately.
+- [ ] Confirm the deployed Netlify edge rate rule in post-processing logs and test 429 behavior before CONTACT_RATE_LIMIT_VERIFIED=true.
+- [ ] Authorize a controlled owner-address-only E2E test, then enable the delivery/privacy/E2E flags in production for that test. Verify owner notification and customer acknowledgement in actual inboxes. Disable delivery immediately if any check fails.
+- [ ] Supply approved engineer profiles/photos and numeric rates if desired. The empty-list recommendation flow already works.
+- [ ] Supply an approved business WhatsApp number if desired. Public buttons remain hidden until configured.
+- [ ] Approve content and search publication separately. Search remains source-locked off; environment flags alone cannot enable it.
+- [ ] Monitor Zoho/Resend logs and quotas. Email-only acceptance has no independent durable submission backup.
+
+Implementation evidence and screenshots are in onsite-it-support-development-report.md and verification/onsite-*. All routine email tests were mocked. No DNS or verification records changed.

@@ -1,96 +1,225 @@
+import { publishedEngineers } from "./engineers";
 import { createHmac, randomUUID, timingSafeEqual } from "node:crypto";
-import { isIP } from "node:net";
-import { configuredEmail } from "@/lib/business-config";
-import { validateEnquiry, type Enquiry } from "@/lib/contact-validation";
-type Env = Readonly<Record<string, string | undefined>>;
-type Transport = typeof fetch;
+import { validateRequest, type RequestData } from "./request-validation";
+import { configuredEmail } from "./business-config";
+type Env = Record<string, string | undefined>;
+const json = (status: number, body: object) =>
+  Response.json(body, { status, headers: { "Cache-Control": "no-store" } });
+const sign = (text: string, secret: string) =>
+  createHmac("sha256", secret).update(text).digest("hex");
 export function contactSettings(env: Env) {
-  const secret = env.CONTACT_TOKEN_SECRET || "";
-  let from: string | undefined, to: string | undefined, redis: URL | undefined;
-  try { from = configuredEmail(env.CONTACT_FROM_EMAIL); to = configuredEmail(env.CONTACT_TO_EMAIL); redis = env.UPSTASH_REDIS_REST_URL ? new URL(env.UPSTASH_REDIS_REST_URL) : undefined; } catch { /* Fail closed; never return configuration or secrets to the browser. */ }
-  const redisReady = !!redis && redis.protocol === "https:" && redis.hostname.endsWith(".upstash.io") && !redis.username && !redis.password && redis.pathname === "/" && !redis.search && !redis.hash && !!env.UPSTASH_REDIS_REST_TOKEN;
-  const enabled = env.CONTACT_DELIVERY_ENABLED === "true" && env.CONTACT_PRIVACY_APPROVED === "true" && env.CONTACT_PROVIDER === "resend" && !!env.RESEND_API_KEY && !!from && !!to && secret.length >= 32 && redisReady;
-  return { enabled, secret, from, to, redis: redisReady ? redis!.origin : undefined };
-}
-const WINDOW = 900, MAX_BYTES = 24000;
-const json = (status: number, body: object, headers?: Record<string, string>) => Response.json(body, { status, headers: { "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff", ...headers } });
-function originAllowed(req: Request, env: Env) {
-  const origin = req.headers.get("origin");
-  if (!origin) return false;
+  let from: string | undefined, to: string | undefined;
   try {
-    const configured = new URL(env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").origin;
-    if (origin === configured) return true;
-    const url = new URL(req.url);
-    return env.NODE_ENV !== "production" && env.VERCEL !== "1" && env.NETLIFY !== "true" && ["localhost", "127.0.0.1", "[::1]"].includes(url.hostname) && origin === url.origin;
-  } catch { return false; }
-}
-function sign(value: string, secret: string) { return createHmac("sha256", secret).update(value).digest("base64url"); }
-function validToken(token: unknown, secret: string, now: number) {
-  if (typeof token !== "string" || token.length > 200) return false;
-  const [time, nonce, signature, extra] = token.split(".");
-  if (extra || !/^\d{13}$/.test(time || "") || !/^[\da-f-]{36}$/.test(nonce || "") || !/^[\w-]{43}$/.test(signature || "")) return false;
-  const expected = Buffer.from(sign(`${time}.${nonce}`, secret)), actual = Buffer.from(signature);
-  const age = now - Number(time);
-  return age >= 2000 && age < 1800000 && expected.length === actual.length && timingSafeEqual(expected, actual);
-}
-async function limitedJSON(req: Request) {
-  const reader = req.body?.getReader();
-  if (!reader) throw new Error("empty");
-  const chunks: Uint8Array[] = []; let size = 0;
-  try { while (true) { const { value, done } = await reader.read(); if (done) break; size += value.length; if (size > MAX_BYTES) { await reader.cancel(); throw new Error("large"); } chunks.push(value); } }
-  finally { reader.releaseLock(); }
-  return JSON.parse(Buffer.concat(chunks).toString("utf8"));
-}
-async function rateLimit(req: Request, env: Env, transport: Transport, kind: "challenge" | "send") {
-  const settings = contactSettings(env);
-  // Trust only the active platform header; unknown hosted environments fail closed.
-  const rawIP = env.NETLIFY === "true" ? req.headers.get("x-nf-client-connection-ip")?.trim() : env.VERCEL === "1" ? req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() : env.NODE_ENV !== "production" ? "127.0.0.1" : undefined;
-  if (!rawIP || !isIP(rawIP)) throw new Error("client-ip");
-  const key = `contact:${kind}:${sign(rawIP, settings.secret)}`;
-  const script = "local n=redis.call('INCR',KEYS[1]); if n==1 then redis.call('EXPIRE',KEYS[1],ARGV[1]) end; return n";
-  const response = await transport(settings.redis!, { method: "POST", headers: { Authorization: `Bearer ${env.UPSTASH_REDIS_REST_TOKEN}`, "Content-Type": "application/json" }, body: JSON.stringify(["EVAL", script, "1", key, String(WINDOW)]), signal: AbortSignal.timeout(5000), cache: "no-store" });
-  const body = await response.json();
-  if (!response.ok || typeof body.result !== "number" || body.error) throw new Error("rate-store");
-  return body.result <= (kind === "challenge" ? 20 : 5);
-}
-export function createContactHandlers(env: Env, transport: Transport = fetch, now = Date.now) {
+    from = configuredEmail(
+      env.CONTACT_FROM_EMAIL || "bookings@notify.onsiteitdesk.com",
+    );
+    to = configuredEmail(env.CONTACT_TO_EMAIL || "info@onsiteitdesk.com");
+  } catch {
+    /* Invalid configuration fails closed. */
+  }
   return {
-    async GET(req: Request) {
-      const settings = contactSettings(env);
-      if (req.headers.has("origin") && !originAllowed(req, env)) return json(403, { code: "origin" });
-      if (!settings.enabled) return json(200, { enabled: false });
-      try {
-        if (!await rateLimit(req, env, transport, "challenge")) return json(429, { enabled: false, code: "rate" }, { "Retry-After": String(WINDOW) });
-        const value = `${now()}.${randomUUID()}`;
-        return json(200, { enabled: true, token: `${value}.${sign(value, settings.secret)}` });
-      } catch { return json(503, { enabled: false, code: "unavailable" }); }
+    from,
+    to,
+    enabled:
+      !!from &&
+      from.endsWith("@notify.onsiteitdesk.com") &&
+      !!to &&
+      [
+        "CONTACT_DELIVERY_ENABLED",
+        "CONTACT_PRIVACY_APPROVED",
+        "CONTACT_E2E_APPROVED",
+        "CONTACT_RATE_LIMIT_VERIFIED",
+      ].every((k) => env[k] === "true") &&
+      env.NETLIFY === "true" &&
+      env.CONTEXT === "production" &&
+      !!env.RESEND_API_KEY &&
+      (env.CONTACT_TOKEN_SECRET?.length || 0) >= 32 &&
+      env.NEXT_PUBLIC_SITE_URL === "https://onsiteitdesk.com",
+    secret: env.CONTACT_TOKEN_SECRET || "",
+  };
+}
+const escape = (s: string) =>
+  s.replace(
+    /[&<>"']/g,
+    (c) =>
+      ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[
+        c
+      ]!,
+  );
+export function emailTemplates(
+  data: RequestData,
+  reference: string,
+  submittedAt = "Not supplied",
+) {
+  const type =
+    data.kind === "booking" ? "Engineer Booking Request" : "Quotation Request";
+  const summary = Object.entries(data)
+    .map(([k, v]) => `${k}: ${v || "(not provided)"}`)
+    .join("\n");
+  const owner = `${type} | ${reference}\nSubmitted (UTC): ${submittedAt}\nStatus: Pending Manual Confirmation\nPricing upon confirmation\n\n${summary}`;
+  const acknowledgement =
+    data.locale === "ko"
+      ? `${data.name} 님,\nOnsite IT Support에 문의해 주셔서 감사합니다. 요청을 접수했습니다.\n참조 번호: ${reference}\n담당자가 요구 사항을 검토하고 가용성, 작업 범위, 일정 및 가격을 확인하기 위해 연락드립니다. 이 이메일은 예약 확정을 의미하지 않습니다. 추가 정보는 이 이메일에 회신해 주세요.`
+      : `Dear ${data.name},\nThank you for contacting Onsite IT Support. We have received your ${type.toLowerCase()}.\nReference: ${reference}\nOur team will review your requirements and contact you to confirm engineer availability, scope, scheduling, travel expenses and pricing. This acknowledgement does not represent a confirmed booking or binding quotation. Reply to this email with any additional information.`;
+  const html = (text: string) =>
+    `<div style="font-family:Arial,sans-serif;max-width:640px;margin:auto;color:#0b1426"><h1 style="border-bottom:3px solid #06b6d4">Onsite IT Support</h1><div style="white-space:pre-wrap;line-height:1.7">${escape(text)}</div></div>`;
+  const whatsapp =
+    data.whatsapp && data.whatsappConsent
+      ? `https://wa.me/${data.whatsapp.slice(1)}?text=${encodeURIComponent(`Onsite IT Support | ${reference}`)}`
+      : "";
+  const customer =
+    acknowledgement +
+    "\n\nOnsite IT Support\ninfo@onsiteitdesk.com\nhttps://onsiteitdesk.com";
+  return {
+    owner: {
+      subject: `New ${type} | ${reference}`,
+      text: owner + (whatsapp ? `\nWhatsApp: ${whatsapp}` : ""),
+      html:
+        html(owner) +
+        (whatsapp ? `<p><a href="${escape(whatsapp)}">WhatsApp</a></p>` : ""),
     },
-    async POST(req: Request) {
-      if (!originAllowed(req, env)) return json(403, { code: "origin" });
-      if (req.headers.get("content-type")?.split(";")[0].trim() !== "application/json") return json(415, { code: "format" });
-      if (Number(req.headers.get("content-length")) > MAX_BYTES) return json(413, { code: "size" });
-      if (!contactSettings(env).enabled) return json(503, { code: "disabled" });
-      try {
-        if (!await rateLimit(req, env, transport, "send")) return json(429, { code: "rate" }, { "Retry-After": String(WINDOW) });
-        let raw: Record<string, unknown>;
-        try { raw = await limitedJSON(req); } catch (error) { return json(error instanceof Error && error.message === "large" ? 413 : 400, { code: "format" }); }
-        if (!raw || typeof raw !== "object" || Array.isArray(raw)) return json(400, { code: "validation" });
-        if (typeof raw.website !== "string" || raw.website !== "" || !validToken(raw.token, contactSettings(env).secret, now())) return json(400, { code: "spam" });
-        if (typeof raw.requestId !== "string" || !/^[\da-f]{8}-[\da-f]{4}-4[\da-f]{3}-[89ab][\da-f]{3}-[\da-f]{12}$/i.test(raw.requestId)) return json(400, { code: "validation" });
-        const { data, errors } = validateEnquiry(raw);
-        if (!data) return json(422, { code: "validation", fields: errors });
-        const settings = contactSettings(env);
-        const text = enquiryText(data);
-        // Hash the normalized payload so a UUID cannot be reused for different content.
-        const idempotency = `quote/${sign(`${raw.requestId}:${text}`, settings.secret)}`;
-        const sent = await transport("https://api.resend.com/emails", { method: "POST", headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, "Content-Type": "application/json", "Idempotency-Key": idempotency }, body: JSON.stringify({ from: settings.from, to: [settings.to], reply_to: data.email, subject: `[${data.locale.toUpperCase()}] Website enquiry: ${data.service}`, text }), signal: AbortSignal.timeout(10000) });
-        const result = await sent.json();
-        if (!sent.ok || typeof result.id !== "string" || !result.id) return json(502, { code: "delivery" });
-        return json(200, { accepted: true });
-      } catch { return json(503, { code: "unavailable" }); }
+    customer: {
+      subject: `${data.locale === "ko" ? "요청이 접수되었습니다" : "Your Request Has Been Received"} | ${reference}`,
+      text: customer,
+      html: html(customer),
     },
   };
 }
-function enquiryText(data: Enquiry) {
-  return ["Website quote request", ...Object.entries(data).map(([key, value]) => `${key}: ${value || "(not provided)"}`)].join("\n\n");
+export function createContactHandlers(
+  env: Env,
+  transport: typeof fetch = fetch,
+  now = Date.now,
+) {
+  const allowed = (req: Request) =>
+    req.headers.get("origin") === env.NEXT_PUBLIC_SITE_URL;
+  async function send(body: object, key: string) {
+    try {
+      const res = await transport("https://api.resend.com/emails", {
+        method: "POST",
+        headers: {
+          Authorization: `Bearer ${env.RESEND_API_KEY}`,
+          "Content-Type": "application/json",
+          "Idempotency-Key": key,
+        },
+        body: JSON.stringify(body),
+        signal: AbortSignal.timeout(10000),
+      });
+      const result = await res.json();
+      return res.ok && typeof result.id === "string";
+    } catch {
+      return false;
+    }
+  }
+  return {
+    async GET(req: Request) {
+      if (req.headers.has("origin") && !allowed(req))
+        return json(403, { code: "origin" });
+      const settings = contactSettings(env);
+      if (!settings.enabled) return json(200, { enabled: false });
+      const value = `${now()}.${randomUUID()}`;
+      return json(200, {
+        enabled: true,
+        token: `${value}.${sign(value, settings.secret)}`,
+      });
+    },
+    async POST(req: Request) {
+      if (!allowed(req)) return json(403, { code: "origin" });
+      if (!contactSettings(env).enabled) return json(503, { code: "disabled" });
+      if (!req.headers.get("content-type")?.startsWith("application/json"))
+        return json(415, { code: "format" });
+      if (Number(req.headers.get("content-length")) > 24000)
+        return json(413, { code: "size" });
+      let raw: Record<string, unknown>;
+      try {
+        const reader = req.body?.getReader();
+        if (!reader) return json(400, { code: "format" });
+        const chunks: Uint8Array[] = [];
+        let size = 0;
+        try {
+          while (true) {
+            const item = await reader.read();
+            if (item.done) break;
+            size += item.value.length;
+            if (size > 24000) {
+              await reader.cancel();
+              return json(413, { code: "size" });
+            }
+            chunks.push(item.value);
+          }
+        } finally {
+          reader.releaseLock();
+        }
+        raw = JSON.parse(Buffer.concat(chunks).toString("utf8"));
+        if (!raw || Array.isArray(raw) || typeof raw !== "object")
+          return json(400, { code: "format" });
+      } catch {
+        return json(400, { code: "format" });
+      }
+      const token = typeof raw.token === "string" ? raw.token : "";
+      const [time, nonce, signature] = token.split(".");
+      const expected = sign(`${time}.${nonce}`, contactSettings(env).secret);
+      if (
+        raw.website !== "" ||
+        !/^\d{13}\.[\da-f-]{36}\.[\da-f]{64}$/.test(token) ||
+        now() - Number(time) < 2000 ||
+        now() - Number(time) > 1800000 ||
+        signature.length !== expected.length ||
+        !timingSafeEqual(Buffer.from(signature), Buffer.from(expected))
+      )
+        return json(400, { code: "spam" });
+      if (
+        typeof raw.requestId !== "string" ||
+        !/^[\da-f]{8}-[\da-f]{4}-4[\da-f]{3}-[89ab][\da-f]{3}-[\da-f]{12}$/i.test(
+          raw.requestId,
+        )
+      )
+        return json(422, { code: "validation" });
+      const { data, errors } = validateRequest(
+        raw,
+        new Date(now()),
+        publishedEngineers.map((e) => e.id),
+      );
+      if (errors.length)
+        return json(422, { code: "validation", fields: errors });
+      const reference = `OIT-${data.kind === "booking" ? "BKG" : "QTE"}-${raw.requestId.toUpperCase()}`;
+      if (
+        typeof raw.submittedAt !== "string" ||
+        !/^\d{4}-\d{2}-\d{2}T[\d:.]+Z$/.test(raw.submittedAt) ||
+        !Number.isFinite(Date.parse(raw.submittedAt)) ||
+        Math.abs(now() - Date.parse(raw.submittedAt)) > 86400000
+      )
+        return json(422, { code: "validation" });
+      const settings = contactSettings(env);
+      const payload = emailTemplates(data, reference, raw.submittedAt);
+      const base = { from: `Onsite IT Support <${settings.from}>` };
+      if (
+        !(await send(
+          {
+            ...base,
+            to: [settings.to],
+            reply_to: data.email,
+            ...payload.owner,
+          },
+          `${reference}/owner`,
+        ))
+      )
+        return json(502, { accepted: false, code: "delivery" });
+      const customer = await send(
+        {
+          ...base,
+          to: [data.email],
+          reply_to: "info@onsiteitdesk.com",
+          ...payload.customer,
+        },
+        `${reference}/customer`,
+      );
+      return json(200, {
+        accepted: true,
+        reference,
+        ownerNotification: "provider-accepted",
+        acknowledgement: customer ? "provider-accepted" : "failed",
+        partial: !customer,
+      });
+    },
+  };
 }

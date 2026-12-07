@@ -44,20 +44,20 @@ function approvedLink(value: string | undefined, hosts: readonly string[]) {
 }
 export function buildBusinessConfig(env: Environment): BusinessConfig {
   const pair = (key: string): OptionalText => ({ en: clean(env[`${key}_EN`]), ko: clean(env[`${key}_KO`]) });
-  const url = new URL(env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000");
+  const url = new URL(env.NEXT_PUBLIC_SITE_URL || "https://onsiteitdesk.com");
   if (!["https:", "http:"].includes(url.protocol) || url.username || url.password || url.search || url.hash || url.pathname !== "/") throw new Error("NEXT_PUBLIC_SITE_URL must be an HTTP(S) origin without credentials, path, query or fragment.");
   if ((env.NODE_ENV === "production" || env.VERCEL === "1" || env.VERCEL_ENV || env.NETLIFY === "true") && (!env.NEXT_PUBLIC_SITE_URL || url.protocol !== "https:" || /^(localhost|127\.|\[::1\])/.test(url.hostname))) {
     throw new Error("Hosted builds require an explicit approved HTTPS NEXT_PUBLIC_SITE_URL; localhost metadata is only permitted for local review.");
   }
-  const whatsappNumber = phoneNumber(env.CONTACT_WHATSAPP_NUMBER);
-  const whatsappUrl = approvedLink(env.CONTACT_WHATSAPP_URL, ["wa.me", "api.whatsapp.com"]);
+  const whatsappNumber = phoneNumber(env.BUSINESS_WHATSAPP_NUMBER);
+
   return {
-    name: "Koreatech Services", nameKo: "코리아테크 서비스", origin: url.origin,
+    name: clean(env.COMPANY_NAME) || "Onsite IT Support", nameKo: clean(env.COMPANY_NAME_KO) || "온사이트 IT 지원", origin: url.origin,
     legalName: clean(env.BUSINESS_LEGAL_NAME), registration: clean(env.BUSINESS_REGISTRATION),
-    email: configuredEmail(env.CONTACT_EMAIL), phone: phoneNumber(env.CONTACT_PHONE), whatsappNumber,
+    email: configuredEmail(env.CONTACT_EMAIL || "info@onsiteitdesk.com"), phone: phoneNumber(env.CONTACT_PHONE), whatsappNumber,
     generalInquiryEmail: configuredEmail(env.CONTACT_GENERAL_EMAIL), salesEmail: configuredEmail(env.CONTACT_SALES_EMAIL),
     technicalSupportEmail: configuredEmail(env.CONTACT_SUPPORT_EMAIL), partnershipEmail: configuredEmail(env.CONTACT_PARTNERSHIP_EMAIL),
-    whatsappUrl: whatsappNumber ? `https://wa.me/${whatsappNumber.slice(1)}` : whatsappUrl,
+    whatsappUrl: whatsappNumber ? `https://wa.me/${whatsappNumber.slice(1)}` : undefined,
     linkedinUrl: approvedLink(env.CONTACT_LINKEDIN_URL, ["linkedin.com", "www.linkedin.com"]),
     address: pair("BUSINESS_ADDRESS"), hours: pair("BUSINESS_HOURS"),
     descriptions: {

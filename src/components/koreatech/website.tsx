@@ -1,3 +1,7 @@
+import { publishedEngineers } from "@/lib/engineers";
+import { siteConfig } from "@/lib/site-config";
+import { RequestPrivacy } from "@/components/forms/request-privacy";
+import { RequestForm, BookingSearch } from "@/components/forms/request-form";
 import Image from "next/image";
 import { PricingPage } from "./pricing";
 import { KoreaCoverage } from "./korea-coverage";
@@ -33,7 +37,7 @@ import { localizedPath as path, getPage } from "@/lib/routes";
 import { pageGraph } from "@/lib/structured-data";
 import { Navigation, BrandMark, Gallery, MapMotion } from "./interactions";
 import { WorldMap } from "@/components/sections/world-map";
-import { QuoteFormClient } from "@/components/forms/quote-form-client";
+
 
 const icons = {
   field: Wrench,
@@ -200,7 +204,7 @@ function CTA({ locale }: { locale: Locale }) {
           </p>
         </div>
         <Button locale={locale}>
-          {locale === "ko" ? "프로젝트 문의 준비" : "Discuss your project"}
+          {locale === "ko" ? "프로젝트 문의 준비" : "Book an Engineer"}
         </Button>
       </div>
     </section>
@@ -216,7 +220,7 @@ function Footer({ locale }: { locale: Locale }) {
             <a className="kt-brand" href={path(locale)}>
               <BrandMark />
               <span>
-                KOREATECH<small>SERVICES</small>
+                ONSITE IT<small>SUPPORT</small>
               </span>
             </a>
             <p>
@@ -246,7 +250,7 @@ function Footer({ locale }: { locale: Locale }) {
             ))}
           </div>
           <div>
-            <h2>{ko ? "회사 및 자료" : "Company & resources"}</h2>
+            <h2>{ko ? "회사 및 자료" : "Company & resources"}</h2><a href="mailto:info@onsiteitdesk.com">info@onsiteitdesk.com</a><a href={path(locale, "book-engineer")}>{ko ? "엔지니어 요청" : "Book an Engineer"}</a><a href={path(locale, "get-quotation")}>{ko ? "견적 요청" : "Get a Quotation"}</a>
             {[
               ["pricing", ko ? "요금 안내" : "Pricing"],
               ["about", ko ? "회사 소개" : "About us"],
@@ -267,11 +271,11 @@ function Footer({ locale }: { locale: Locale }) {
           </div>
         </div>
         <div className="kt-footer-bottom">
-          <span>© {new Date().getUTCFullYear()} Koreatech Services</span>
+          <span>© {new Date().getUTCFullYear()} Onsite IT Support</span>
           <span>
             {ko
-              ? "공식 연락 수단 준비 중 · 문의 전송 비활성화"
-              : "Business contact channels being prepared · Enquiry delivery disabled"}
+              ? "info@onsiteitdesk.com · 모든 요청은 수동 확인"
+              : "info@onsiteitdesk.com · All requests require manual confirmation"}
           </span>
           <a href={path(ko ? "en" : "ko")} lang={ko ? "en" : "ko"}>
             {ko ? "English" : "한국어"}
@@ -307,7 +311,7 @@ function Home({ locale }: { locale: Locale }) {
                 </>
               ) : (
                 <>
-                  Global businesses.
+                  Global IT services.
                   <br />
                   Local engineering.
                   <br />
@@ -321,14 +325,14 @@ function Home({ locale }: { locale: Locale }) {
                 : "Professional onsite IT support, network infrastructure, server and enterprise technology services. Connecting global teams with practical engineering in South Korea."}
             </p>
             <div className="kt-hero-actions">
-              <Button locale={locale}>
-                {ko ? "프로젝트 상담 준비" : "Discuss your project"}
+              <Button locale={locale} slug="book-engineer">
+                {ko ? "엔지니어 요청" : "Book an Engineer"}
               </Button>
-              <Button locale={locale} slug="services" secondary>
-                {ko ? "서비스 살펴보기" : "Explore our services"}
+              <Button locale={locale} slug="get-quotation" secondary>
+                {ko ? "견적 요청" : "Get a Quotation"}
               </Button>
             </div>
-            <div className="kt-hero-assurance">
+            <BookingSearch locale={locale} /><div className="kt-hero-assurance">
               <span>
                 <Check size={15} />
                 {ko ? "실무 엔지니어링 경험" : "Practical engineering"}
@@ -509,7 +513,7 @@ function Home({ locale }: { locale: Locale }) {
       <section className="kt-section kt-soft">
         <div className="kt-container kt-why">
           <SectionHeading
-            label={ko ? "KOREATECH의 접근 방식" : "WHY KOREATECH SERVICES"}
+            label={ko ? "ONSITE IT의 접근 방식" : "WHY ONSITE IT SUPPORT"}
             title={
               ko
                 ? "현장을 이해하는 기술 파트너."
@@ -736,7 +740,7 @@ function InteriorHero({ locale, slug }: { locale: Locale; slug: string }) {
                 ? locale === "ko"
                   ? "이전 전문 엔지니어링 경험"
                   : "PRIOR PROFESSIONAL ENGINEERING EXPERIENCE"
-                : "KOREATECH SERVICES / SOUTH KOREA"}
+                : "ONSITE IT SUPPORT / SOUTH KOREA"}
             </span>
             <h1>{page.title[locale]}</h1>
             <p>{page.description[locale]}</p>
@@ -931,8 +935,8 @@ function ProjectDetail({
         <div>
           <div className="kt-note">
             {ko
-              ? "이 사례는 이전 전문 엔지니어링 경험입니다. 코리아테크 서비스가 체결한 계약이나 고객 관계를 의미하지 않습니다."
-              : "This case describes prior professional engineering experience. It does not represent a contract or customer relationship held by Koreatech Services."}
+              ? "이 사례는 이전 전문 엔지니어링 경험입니다. 온사이트 IT 지원이 체결한 계약이나 고객 관계를 의미하지 않습니다."
+              : "This case describes prior professional engineering experience. It does not represent a contract or customer relationship held by Onsite IT Support."}
           </div>
           <h2>{ko ? "기술적 배경" : "Technical context"}</h2>
           <p>{p.context[locale]}</p>
@@ -1076,7 +1080,7 @@ function About({ locale }: { locale: Locale }) {
       <section className="kt-section">
         <div className="kt-container kt-detail-grid">
           <SectionHeading
-            label={ko ? "소개" : "ABOUT KOREATECH"}
+            label={ko ? "소개" : "ABOUT ONSITE IT"}
             title={
               ko
                 ? "한국 현장에 집중하는 독립 IT 서비스 브랜드."
@@ -1086,8 +1090,8 @@ function About({ locale }: { locale: Locale }) {
           <div className="kt-prose">
             <p>
               {ko
-                ? "코리아테크 서비스는 국내외 기업의 한국 현장 IT 인프라 작업을 지원하기 위한 독립 서비스 브랜드입니다. 실제 엔지니어링 경험을 바탕으로 업무 범위, 기술 협업, 명확한 기록을 중요하게 생각합니다."
-                : "Koreatech Services is an independent IT services brand focused on supporting local and international businesses with onsite infrastructure work in South Korea. Its approach is grounded in practical engineering experience, technical coordination and clear records."}
+                ? "온사이트 IT 지원은 국내외 기업의 한국 현장 IT 인프라 작업을 지원하기 위한 독립 서비스 브랜드입니다. 실제 엔지니어링 경험을 바탕으로 업무 범위, 기술 협업, 명확한 기록을 중요하게 생각합니다."
+                : "Onsite IT Support is an independent IT services brand focused on supporting local and international businesses with onsite infrastructure work in South Korea. Its approach is grounded in practical engineering experience, technical coordination and clear records."}
             </p>
             <p>
               {ko
@@ -1101,8 +1105,8 @@ function About({ locale }: { locale: Locale }) {
             </p>
             <p>
               {ko
-                ? "코리아테크 서비스는 한국기술교육대학교 또는 다른 유사 명칭의 기관과 무관한 독립 브랜드입니다."
-                : "Koreatech Services is independent and is not affiliated with Korea University of Technology and Education or other similarly named institutions."}
+                ? "온사이트 IT 지원은 한국기술교육대학교 또는 다른 유사 명칭의 기관과 무관한 독립 브랜드입니다."
+                : "Onsite IT Support is independent and is not affiliated with Korea University of Technology and Education or other similarly named institutions."}
             </p>
           </div>
         </div>
@@ -1240,123 +1244,6 @@ function Resources({ locale, slug }: { locale: Locale; slug: string }) {
     </section>
   );
 }
-function Contact({ locale }: { locale: Locale }) {
-  const ko = locale === "ko";
-  return (
-    <section className="kt-section">
-      <div className="kt-container kt-contact-layout">
-        <div>
-          <SectionHeading
-            label={ko ? "프로젝트 요건" : "YOUR PROJECT BRIEF"}
-            title={
-              ko
-                ? "필요한 기술 지원을 정리해 보세요."
-                : "Good engineering starts with a clear brief."
-            }
-            description={
-              ko
-                ? "위치, 장비, 작업 범위, 일정을 준비하면 정확한 기술 협의에 도움이 됩니다."
-                : "Have the location, equipment, scope and schedule ready for an informed technical discussion."
-            }
-          />
-          <div className="kt-note">
-            <strong>
-              {ko
-                ? "문의 전송은 준비 중입니다."
-                : "Enquiry delivery is not yet available."}
-            </strong>
-            <p>
-              {ko
-                ? "양식을 검토할 수 있지만 제출하거나 이메일을 발송할 수 없습니다. 공식 연락 수단은 확인 후 추가됩니다."
-                : "You can review the form, but it cannot submit a request or send email. Verified business contact channels will be added when ready."}
-            </p>
-          </div>
-          <ul className="kt-check-list">
-            {[
-              bi(
-                "Site location and access requirements",
-                "현장 위치 및 출입 요건",
-              ),
-              bi(
-                "Equipment models and scope of work",
-                "장비 모델 및 작업 범위",
-              ),
-              bi(
-                "Preferred schedule and change window",
-                "희망 일정 및 변경 시간",
-              ),
-              bi(
-                "Remote contact and handover requirements",
-                "원격 담당자 및 인수인계 요건",
-              ),
-            ].map((t) => (
-              <li key={t.en}>
-                <Check size={18} />
-                {t[locale]}
-              </li>
-            ))}
-          </ul>
-        </div>
-        <div className="kt-form-panel">
-          <QuoteFormClient locale={locale} />
-        </div>
-      </div>
-    </section>
-  );
-}
-function Privacy({ locale }: { locale: Locale }) {
-  return (
-    <section className="kt-section">
-      <div className="kt-container kt-article">
-        {[
-          {
-            title: bi("Review deployment", "검토 사이트"),
-            text: bi(
-              "This website is a business review deployment for Koreatech Services. Search indexing and enquiry delivery are disabled. Official contact channels, contracting details and a final operational privacy notice are pending.",
-              "이 웹사이트는 코리아테크 서비스의 사업 검토 사이트입니다. 검색 색인과 문의 전송은 비활성화되어 있습니다. 공식 연락 수단, 계약 정보, 최종 운영 개인정보처리방침은 준비 중입니다.",
-            ),
-          },
-          {
-            title: bi("Form entries", "양식 입력 정보"),
-            text: bi(
-              "Form entries remain in the current browser page and are not sent as an enquiry while delivery is disabled. No successful submission is simulated. Do not enter passwords, access credentials, personal identity documents or confidential infrastructure information.",
-              "전송이 비활성화된 동안 입력 내용은 현재 브라우저 페이지에만 유지되며 문의로 발송되지 않습니다. 제출 성공을 모의로 표시하지 않습니다. 비밀번호, 접근 인증 정보, 신분증, 기밀 인프라 정보를 입력하지 마세요.",
-            ),
-          },
-          {
-            title: bi("Hosting and technical requests", "호스팅 및 기술 요청"),
-            text: bi(
-              "The site is hosted on Netlify. Loading pages and checking form availability creates ordinary hosting requests. Hosting logs may include technical request information; we have not asserted an unverified retention period. No third-party analytics or marketing tracker is added by this redesign.",
-              "이 사이트는 Netlify에서 호스팅됩니다. 페이지 로딩 및 양식 가용성 확인 시 일반적인 호스팅 요청이 발생합니다. 호스팅 로그에는 기술 요청 정보가 포함될 수 있으며 미확인 보관 기간은 제시하지 않습니다. 이번 개편에는 외부 분석 또는 마케팅 추적기를 추가하지 않았습니다.",
-            ),
-          },
-          {
-            title: bi("Photographs and confidentiality", "사진 및 기밀 보호"),
-            text: bi(
-              "Publication photographs are separate, metadata-free copies with visible identifying labels permanently masked. Source photographs stay outside the production asset directory. Case notes omit customer identities and do not attribute prior assignments to the new company.",
-              "공개 사진은 메타데이터를 제거하고 식별 가능한 라벨을 영구 가림 처리한 별도 사본입니다. 원본은 운영 자산 폴더 외부에 보관합니다. 사례에는 고객사를 공개하지 않으며 이전 경력을 신설 회사의 실적으로 귀속하지 않습니다.",
-            ),
-          },
-          {
-            title: bi(
-              "Before enquiry delivery is enabled",
-              "문의 전송 활성화 전",
-            ),
-            text: bi(
-              "The business must confirm its privacy contact, data controller details, delivery provider, retention policy, request-handling process and any international transfer arrangements. A verified policy and contact route must be available before real enquiries are accepted.",
-              "사업자는 개인정보 담당 연락처, 처리 주체 정보, 전송 제공업체, 보관 정책, 요청 처리 절차, 국외 이전 관련 사항을 확인해야 합니다. 실제 문의 접수 전에 확인된 정책과 연락 경로를 마련해야 합니다.",
-            ),
-          },
-        ].map((s) => (
-          <section key={s.title.en}>
-            <h2>{s.title[locale]}</h2>
-            <p>{s.text[locale]}</p>
-          </section>
-        ))}
-      </div>
-    </section>
-  );
-}
 function Interior({ locale, slug }: { locale: Locale; slug: string }) {
   const ko = locale === "ko";
   const s = services.find((s) => slug === `services/${s.slug}`),
@@ -1473,8 +1360,10 @@ function Interior({ locale, slug }: { locale: Locale; slug: string }) {
   if (slug === "about") return <About locale={locale} />;
   if (slug.startsWith("insights"))
     return <Resources locale={locale} slug={slug} />;
-  if (slug === "contact") return <Contact locale={locale} />;
-  if (slug === "privacy") return <Privacy locale={locale} />;
+  if (slug === "book-engineer") return <RequestForm approvedEngineers={publishedEngineers} locale={locale} kind="booking" whatsappUrl={siteConfig.whatsappUrl} />;
+  if (slug === "get-quotation") return <RequestForm approvedEngineers={publishedEngineers} locale={locale} kind="quotation" whatsappUrl={siteConfig.whatsappUrl} />;
+  if (slug === "contact") return <RequestForm approvedEngineers={publishedEngineers} locale={locale} kind="quotation" whatsappUrl={siteConfig.whatsappUrl} />;
+  if (slug === "privacy") return <RequestPrivacy locale={locale} />;
   return null;
 }
 export function KoreatechPage({

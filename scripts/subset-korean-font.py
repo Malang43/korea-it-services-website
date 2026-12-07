@@ -11,6 +11,8 @@ available=set(font.getBestCmap())
 # Include the active bilingual presentation and form, not archived reference copy.
 active=[root/'src/content/koreatech.ts',root/'src/lib/routes.ts',root/'src/lib/coverage.ts',root/'src/components/forms/quote-form-client.tsx',root/'src/components/sections/world-map.tsx',root/'src/app/global-not-found.tsx']
 active+=list((root/'src/components/koreatech').glob('*.tsx'))
+active+=list((root/'src/components/forms').glob('request-*.tsx'))
+active.append(root/'src/lib/contact-server.ts')
 text=''.join(p.read_text(encoding='utf-8') for p in active)
 common=(set(map(ord,text)) | set(range(32,256))) & available
 rare=available-common

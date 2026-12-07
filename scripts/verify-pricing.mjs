@@ -30,5 +30,5 @@ for(const platform of [{NODE_ENV:'production'},{NETLIFY:'true'},{VERCEL:'1'}]){
   for(const url of [undefined,'http://example.com','https://localhost','https://127.0.0.1','https://user:secret@example.com','https://example.com/path','https://example.com/?query=1','https://example.com/#fragment'])assert.throws(()=>buildBusinessConfig({...platform,NEXT_PUBLIC_SITE_URL:url}));
   assert.equal(buildBusinessConfig({...platform,NEXT_PUBLIC_SITE_URL:'https://example.netlify.app'}).origin,'https://example.netlify.app');
 }
-assert.equal(buildBusinessConfig({NODE_ENV:'development'}).origin,'http://localhost:3000');
+assert.equal(buildBusinessConfig({NODE_ENV:'development'}).origin,'https://onsiteitdesk.com');
 console.log('PASS pricing arithmetic, unapproved rates, bounds, unknown charges, indexing gates and production origin validation');
