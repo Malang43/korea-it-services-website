@@ -143,6 +143,7 @@ export function RequestForm({
       partial: boolean;
     } | null>(null),
     [enabled, setEnabled] = useState<boolean | null>(null),
+    [availabilityError, setAvailabilityError] = useState(""),
     [filter, setFilter] = useState("");
   const token = useRef(""),
     requestId = useRef(""),
@@ -169,12 +170,22 @@ export function RequestForm({
       }),
     );
     fetch("/api/contact/")
-      .then((r) => r.json())
+      .then(async (r) => {
+        if (!r.ok) throw new Error(String(r.status));
+        return r.json();
+      })
       .then((v) => {
         setEnabled(v.enabled === true);
         token.current = v.token || "";
       })
-      .catch(() => setEnabled(false));
+      .catch((reason) => {
+        setEnabled(false);
+        setAvailabilityError(
+          reason instanceof Error && reason.message === "429"
+            ? "rate"
+            : "unavailable",
+        );
+      });
     requestId.current = crypto.randomUUID();
   }, []);
   useEffect(() => {
@@ -242,6 +253,17 @@ export function RequestForm({
     setBusy(true);
     setError("");
     try {
+      // Renew an expired challenge without losing the request or its retry ID.
+      const issuedAt = Number(token.current.split(".")[0]);
+      if (!issuedAt || Date.now() - issuedAt > 25 * 60 * 1000) {
+        const challenge = await fetch("/api/contact/");
+        if (!challenge.ok)
+          throw new Error(challenge.status === 429 ? "rate" : "unavailable");
+        const fresh = await challenge.json();
+        if (!fresh.enabled || !fresh.token) throw new Error("disabled");
+        token.current = fresh.token;
+        await new Promise((resolve) => setTimeout(resolve, 2100));
+      }
       const response = await fetch("/api/contact/", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -251,15 +273,27 @@ export function RequestForm({
           requestId: requestId.current,
         }),
       });
+      if (response.status === 429) throw new Error("rate");
       const value = await response.json();
+      if (value.code === "disabled") throw new Error("disabled");
       if (!response.ok || !value.accepted) throw new Error();
       setResult(value);
-    } catch {
+    } catch (reason) {
       setError(
-        t(
-          "We could not confirm receipt. Your details remain here. Retry this same request, or email info@onsiteitdesk.com.",
-          "접수를 확인하지 못했습니다. 입력 내용은 유지됩니다. 다시 시도하거나 info@onsiteitdesk.com으로 문의해 주세요.",
-        ),
+        reason instanceof Error && reason.message === "rate"
+          ? t(
+              "Too many requests. Wait several minutes, then retry this same request. Your details remain here.",
+              "요청이 너무 많습니다. 입력 내용은 유지됩니다. 몇 분 후 같은 요청을 다시 시도해 주세요.",
+            )
+          : reason instanceof Error && reason.message === "disabled"
+            ? t(
+                "Online delivery is currently disabled. Your request has not been submitted. Contact info@onsiteitdesk.com.",
+                "온라인 전송이 비활성화되어 요청이 제출되지 않았습니다. 이메일로 문의해 주세요.",
+              )
+            : t(
+                "We could not confirm receipt. Your details remain here. Retry this same request, or email info@onsiteitdesk.com.",
+                "접수를 확인하지 못했습니다. 입력 내용은 유지됩니다. 다시 시도하거나 info@onsiteitdesk.com으로 문의해 주세요.",
+              ),
       );
     } finally {
       setBusy(false);
@@ -281,8 +315,8 @@ export function RequestForm({
         <p>
           {result.partial
             ? t(
-                "Your request was accepted by our email provider. The acknowledgement could not be sent. Please keep your reference.",
-                "이메일 제공업체가 요청을 접수했으나 확인 이메일을 보내지 못했습니다. 참조 번호를 보관하세요.",
+                "Your request was accepted by our email provider. We could not confirm your acknowledgement email. Please keep your reference.",
+                "이메일 제공업체가 요청을 접수했으나 확인 이메일 전송 여부는 확인하지 못했습니다. 참조 번호를 보관하세요.",
               )
             : t(
                 "Our email provider accepted the owner notification and your acknowledgement. Inbox delivery is not guaranteed.",
@@ -325,10 +359,20 @@ export function RequestForm({
       </p>
       {enabled === false && (
         <p className="oit-notice">
-          {t(
-            "Online delivery is awaiting business approval. You can prepare your request below or email info@onsiteitdesk.com.",
-            "온라인 접수는 사업자 승인 대기 중입니다. 아래에서 요청을 준비하거나 info@onsiteitdesk.com으로 이메일을 보내세요.",
-          )}
+          {availabilityError === "rate"
+            ? t(
+                "Too many requests. Wait several minutes, then reload this page before completing your request.",
+                "요청이 너무 많습니다. 몇 분 후 페이지를 새로 고침해 주세요.",
+              )
+            : availabilityError
+              ? t(
+                  "Online submission is temporarily unavailable. Please reload later or email info@onsiteitdesk.com.",
+                  "온라인 접수를 일시적으로 사용할 수 없습니다. 나중에 다시 시도하거나 이메일로 문의해 주세요.",
+                )
+              : t(
+                  "Online delivery is currently disabled. You can prepare your request below or email info@onsiteitdesk.com.",
+                  "온라인 접수가 현재 비활성화되어 있습니다. 아래에서 요청을 준비하거나 info@onsiteitdesk.com으로 이메일을 보내세요.",
+                )}
         </p>
       )}
       <form

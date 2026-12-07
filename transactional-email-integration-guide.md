@@ -1,52 +1,76 @@
-﻿# Transactional email integration guide
+﻿# Transactional email integration — final activation guide
 
-## Configuration
+The existing booking and quotation forms share /api/contact/. No separate test system or owner-only access is implemented. Enabling delivery enables public customer submissions, including /contact/. Search indexing remains source-locked disabled.
 
-Existing RESEND_API_KEY remains server-only in Netlify; never retrieve or paste it into files/logs. The API does not expose its value. Public settings are not secrets.
+## Required Netlify variables
 
-Set or retain these production variables:
+Project: korea-it-services-website. Set the listed values in the Production deploy context only. If scope selection is available, include Functions for email settings and both Builds and Functions for NEXT_PUBLIC_SITE_URL. On plans without individual scopes, use the default available scope; no plan upgrade is needed.
 
-- COMPANY_NAME=Onsite IT Support
-- COMPANY_NAME_KO=온사이트 IT 지원
-- NEXT_PUBLIC_SITE_URL=https://onsiteitdesk.com
-- CONTACT_EMAIL=info@onsiteitdesk.com
-- CONTACT_PROVIDER=resend (compatibility setting; implementation uses Resend only)
-- CONTACT_FROM_EMAIL=bookings@notify.onsiteitdesk.com
-- CONTACT_TO_EMAIL=info@onsiteitdesk.com
-- CONTACT_TOKEN_SECRET: generate a separate random value of at least 32 characters; mark secret. Do not reuse the Resend key.
-- RESEND_API_KEY: retain existing secret, do not overwrite.
-- CONTACT_DELIVERY_ENABLED=false
-- CONTACT_PRIVACY_APPROVED=false
-- CONTACT_E2E_APPROVED=false
-- CONTACT_RATE_LIMIT_VERIFIED=false
-- SEARCH_INDEXING_APPROVED=false
-- CONTENT_PUBLICATION_APPROVED=false
-- BUSINESS_WHATSAPP_NUMBER: blank until publication approval, then international + format.
+| Variable | Activation value | Contains secret values | Context / scope | Known status |
+| --- | --- | --- | --- | --- |
+| RESEND_API_KEY | Retain existing secret unchanged | Yes | Production / Functions | Already configured, confirmed by owner; not retrieved |
+| CONTACT_TOKEN_SECRET | Separate cryptographically random secret of at least 32 characters; retain existing valid value | Yes | Production / Functions | Dashboard status unavailable; create if absent |
+| NEXT_PUBLIC_SITE_URL | https://onsiteitdesk.com | No | Production / Builds + Functions | Existing production build uses this origin; confirm Functions availability |
+| CONTACT_FROM_EMAIL | bookings@notify.onsiteitdesk.com | No | Production / Functions | Dashboard status unavailable; set or update (same code default) |
+| CONTACT_TO_EMAIL | info@onsiteitdesk.com | No | Production / Functions | Dashboard status unavailable; set or update (same code default) |
+| CONTACT_DELIVERY_ENABLED | true | No | Production / Functions | Live endpoint was disabled at audit; individual flag status unavailable |
+| CONTACT_PRIVACY_APPROVED | true only after owner approves the privacy notice and handling process | No | Production / Functions | Dashboard status unavailable; create/update after approval |
+| CONTACT_E2E_APPROVED | true to authorize the real website email test and rollout | No | Production / Functions | Dashboard status unavailable; create/update |
+| CONTACT_RATE_LIMIT_VERIFIED | true after checking rate-rule deployment registration | No | Production / Functions | HTTP 429 was observed in prior deployed-site testing; recheck deploy log registration |
+| SEARCH_INDEXING_APPROVED | false | No | Production / Builds | Dashboard status unavailable; keep/create false |
+| CONTENT_PUBLICATION_APPROVED | false | No | Production / Builds | Dashboard status unavailable; keep/create false |
 
-NETLIFY=true and CONTEXT=production are supplied by Netlify, not customer input. Preview and development cannot send. No Redis/Upstash account is required. Remove obsolete unused Upstash/contact variables only after confirming no other application uses them. Public configuration changes used in static pages need a rebuild.
+Do not add NEXT_PUBLIC_RESEND_API_KEY. Do not add a customer-email variable or EMAIL_REPLY_TO: acknowledgements use the submitted customer email, with a fixed business Reply-To. CONTACT_PROVIDER is unused and unnecessary. Existing COMPANY_NAME, COMPANY_NAME_KO and CONTACT_EMAIL are website identity settings, not additional email-delivery requirements; retain existing values. BUSINESS_WHATSAPP_NUMBER remains optional and blank until a public number is approved.
 
-## Sender and replies
+Do not manually create NETLIFY, CONTEXT or CONTACT_PRODUCTION_BUILD. The updated next.config.ts compiles the non-secret CONTACT_PRODUCTION_BUILD constant only when Netlify's build context is production. This avoids relying on build-only NETLIFY/CONTEXT variables being present in function runtime. It is false for local and preview builds. No API key is embedded by this configuration. Delivery flags and credentials remain runtime-only.
 
-Sender is Onsite IT Support at the configured address on notify.onsiteitdesk.com. Owner recipient is server configuration, never a browser field. Owner notification Reply-To is the validated customer email. Customer acknowledgement Reply-To is info@onsiteitdesk.com. English/Korean HTML and plain text include references and manual-confirmation terms. No arbitrary recipients, From headers or customer HTML are accepted.
+## Approvals before activation
 
-## Activation and controlled testing
+Review /privacy/ in both languages. Approve the collected fields, Netlify/Resend/Zoho processing, manual engineer coordination, optional WhatsApp contact, retention/deletion procedure and applicable international transfer arrangements. The notice still identifies retention and transfer decisions as awaiting business review; setting an environment flag does not resolve those business decisions or rewrite the published notice. Complete any required notice wording before unrestricted customer use. This guide does not assert legal compliance.
 
-1. Approve privacy text, retention and transfer arrangements. Confirm Resend sender/domain and owner recipient in their dashboards without exporting secrets.
-2. Inspect Netlify deployment post-processing logs for the request-limit edge function and its rate rule (five requests per IP/domain per 180 seconds). Keep CONTACT_RATE_LIMIT_VERIFIED=false until this is confirmed. Exercise the hosted endpoint without sending mail and verify 429 responses; platform counters may enforce asynchronously.
-3. Use the mocked scripts for ordinary tests. Arrange a controlled owner-address-only E2E window and approve its execution before setting CONTACT_E2E_APPROVED=true. No owner-authorized test recipient was supplied in this task, so no live E2E test was run.
-4. Only after business approval set the privacy, rate verification, E2E and delivery flags true in production. Submit one controlled request using the authorized owner's email and verify both inbox messages and Reply-To headers. If any check fails, immediately set CONTACT_DELIVERY_ENABLED=false. Do not open normal customer use until both messages are verified.
-5. Search remains source-locked off pending a separate publication approval/change. Setting environment flags alone will not index the site.
+Inspect Netlify deployment post-processing logs for request-limit and its five-requests-per-IP/domain-per-180-seconds rule. Both form availability GET and submission POST requests count. Rate-limit enforcement can lag counters. Never claim verified registration from an environment flag alone.
 
-## Failures and retries
+## Deploy and activate
 
-Timeout is 10 seconds per email. Owner provider rejection/timeout returns generic failure with no success claim. Customer-only failure returns accepted plus partial status. Retry the same unchanged request from the same page: deterministic per-recipient idempotency keys avoid duplicate accepted emails within Resend's retention window. Changed content receives a new UUID. Resend idempotency is not permanent deduplication. Do not retry indefinitely after 24 hours; consult owner inbox and provider logs first. No PII or provider error details are logged by application code.
+1. Keep CONTACT_DELIVERY_ENABLED=false while reviewing configuration and the code update. Configure public values and CONTACT_TOKEN_SECRET in Netlify; retain the existing Resend key. Never export or paste the key into chat or logs.
+2. Approve the privacy/rate/E2E flags as described above, then set CONTACT_DELIVERY_ENABLED=true when ready to accept public requests. A short test window is still publicly accessible; there is no owner-only restriction.
+3. Deploys → Trigger deploy → Deploy site on main. The authorized code push also starts automatic deployment; if you change variables afterwards, trigger a fresh deploy. Netlify runtime variables are snapshotted per deployment; saving them alone does not change running functions. No DNS changes are needed.
+4. Check /api/contact/ once after publication. HTTP 200 with enabled:true means configuration gates passed, not that Resend accepted a message. HTTP 200 enabled:false means a required flag/secret/origin/build gate is missing. HTTP 429 means wait; it does not prove delivery is disabled. Refresh an already-open form after deployment.
 
-Email-only limitation: no app database, durable queue or independent Netlify Forms backup. Resend logs can show acceptance; Zoho holds messages actually received. Neither API success nor send acknowledgement guarantees inbox delivery. Monitor bounces and quotas manually. Long-idle form challenges expire after 30 minutes; reload before entering a new request if needed.
+## Actual website verification
 
-## Free limits checked 7 December 2026
+Use aliraza57616@gmail.com in the customer email field. Submit one clearly marked TEST request at /book-engineer/ and one at /get-quotation/. Use valid international phone details and a future booking date; select the recommendation fallback. State TEST — no real service or dispatch required. Record each OIT-BKG-/OIT-QTE- reference. Test WhatsApp only with your own approved number and consent; the link only opens WhatsApp for manual sending.
 
-Resend Free lists 3,000 emails/month and 100/day: two messages/request means at most 1,500 requests/month or 50/day before other mail and retries. Quota exhaustion is handled as provider failure, never zero-cost pricing or false receipt. Source: https://resend.com/pricing and https://resend.com/docs/api-reference/introduction
+For each request:
 
-Netlify Free currently lists 300 monthly credits; deployments, requests, bandwidth and compute consume allowance. Account may use legacy terms; check its actual dashboard. No upgrade or credits purchase performed. Forms are free on credit plans but were not configured here as durable backup. Sources: https://www.netlify.com/pricing/ and https://docs.netlify.com/manage/accounts-and-billing/billing/billing-for-credit-based-plans/how-credits-work/
+- Owner notification: To info@onsiteitdesk.com; From Onsite IT Support <bookings@notify.onsiteitdesk.com>; Reply-To aliraza57616@gmail.com. All validated request fields, submission timestamp and status are included.
+- Customer acknowledgement: To aliraza57616@gmail.com; same From; Reply-To info@onsiteitdesk.com. Includes the reference and manual confirmation terms. The team will contact the customer shortly about requirements and availability.
 
-Netlify rate rules are available on Free, with two rules/project. Verify registration because an invalid rule may not fail deployment: https://docs.netlify.com/manage/security/secure-access-to-sites/rate-limiting/
+In Resend → Emails, find both messages by the reference in their subjects. Verify each recipient and delivery event. Sent/accepted is not the same as Delivered. Inspect any bounced, suppressed or failed event in Resend. Check both Zoho and Gmail inboxes/Spam and confirm actual receipt with the assistant; no mailbox or authenticated Resend dashboard access is available in this workspace. Do not share API keys or full message content with confidential customer data.
+
+## Failures and diagnostics
+
+- Owner API rejection or timeout: generic failure; form retains its details. No successful receipt is shown. The email may still have been accepted after a network timeout, so retry the unchanged request from the same page.
+- Owner accepted/customer rejected: request accepted with explicit acknowledgement failure. Record the reference and inspect Resend. Do not submit a new request just to resend the acknowledgement.
+- Missing config: disabled, no Resend call. Preview/local builds cannot send.
+- Platform 429: wait several minutes. Initial GET failures now show temporary unavailability/rate-limit wording instead of falsely claiming missing business approval.
+- Form sessions older than 25 minutes obtain a fresh signed challenge before submitting without changing the request ID.
+- Netlify function logs record only contact.email.failure, HTTP status, safe provider error category and owner/customer audience. No API key, provider message/body or customer fields are logged. Check 401 for key validity, 403 for permission/domain restrictions, 429 for quota/rate issues, and 409 for idempotency conflicts. Inspect precise provider details privately in Resend; do not paste secrets into logs.
+
+Resend sender must belong to the existing verified notify.onsiteitdesk.com domain. A sending-only key is sufficient for email sends; dashboard access is used to check delivery events, so no expanded API-key permissions or new account is required.
+
+## Reliability, limits and rollback
+
+Provider idempotency keys are stable per request and recipient. Retry unchanged input from the same page within 24 hours; no automatic blind retry is performed. There is no application database, durable queue or independent submission backup. Provider acceptance is not a guarantee of inbox delivery. Netlify/Resend quotas still apply; each normal form request consumes two emails. Monitor the actual account allowance; do not purchase upgrades.
+
+To disable delivery, set CONTACT_DELIVERY_ENABLED=false and deploy again. Saving the flag alone does not stop a currently published deployment. For urgent rollback, republish the previously verified disabled deployment, provided its original environment snapshot had delivery disabled. Code rollback point before this correction: 96f1b7d7c2f562101978f7f2a7cbc811d2568dd2. Reverting code alone is not a substitute for disabling delivery in configuration. Preserve both indexing flags as false.
+
+Official references: https://docs.netlify.com/build/functions/environment-variables/ ; https://resend.com/docs/api-reference/errors ; https://resend.com/docs/dashboard/emails/idempotency-keys
+
+## Implementation verification — 7 December 2026
+
+Local lint, TypeScript, normal and Netlify-production-context builds passed. Existing request tests passed for both request kinds and both languages, fixed recipients/sender, Reply-To headers, unique references, WhatsApp consent links, HTML escaping, bounds, spam/origin/size checks, disabled/preview/missing-secret gates, unchanged idempotent retries, full/partial provider failures and timeouts. Privacy-safe diagnostic output was checked against secrets and customer fields.
+
+Mobile browser tests passed for both forms with all email calls intercepted: success, partial acknowledgement, provider failure and empty-body platform GET/POST 429. Axe reported no WCAG A/AA violations on five representative pages. These are local/mock results, not evidence of real email delivery.
+
+At the initial live audit the contact endpoint returned HTTP 200 with enabled:false. The API key and other Netlify configuration were not retrieved; only the owner-confirmed existence of the API key is known. No actual booking/quotation emails were sent during implementation. Provider delivery events and actual receipt in both inboxes remain to be verified after manual configuration.

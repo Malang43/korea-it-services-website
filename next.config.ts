@@ -2,6 +2,9 @@ import type { NextConfig } from "next";
 import { publicIndexing } from "./src/lib/indexing";
 
 const nextConfig: NextConfig = {
+  // Netlify's deployment context is build-time data, not a guaranteed function env.
+  // This non-secret constant is compiled by Next; credentials remain runtime-only.
+  env: { CONTACT_PRODUCTION_BUILD: process.env.NETLIFY === "true" && process.env.CONTEXT === "production" ? "true" : "false" },
   trailingSlash: true,
   poweredByHeader: false,
   reactStrictMode: true,

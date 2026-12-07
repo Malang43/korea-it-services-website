@@ -30,8 +30,8 @@ export function contactSettings(env: Env) {
         "CONTACT_E2E_APPROVED",
         "CONTACT_RATE_LIMIT_VERIFIED",
       ].every((k) => env[k] === "true") &&
-      env.NETLIFY === "true" &&
-      env.CONTEXT === "production" &&
+      env.CONTACT_PRODUCTION_BUILD === "true" &&
+      (!env.CONTEXT || env.CONTEXT === "production") &&
       !!env.RESEND_API_KEY &&
       (env.CONTACT_TOKEN_SECRET?.length || 0) >= 32 &&
       env.NEXT_PUBLIC_SITE_URL === "https://onsiteitdesk.com",
@@ -59,8 +59,8 @@ export function emailTemplates(
   const owner = `${type} | ${reference}\nSubmitted (UTC): ${submittedAt}\nStatus: Pending Manual Confirmation\nPricing upon confirmation\n\n${summary}`;
   const acknowledgement =
     data.locale === "ko"
-      ? `${data.name} 님,\nOnsite IT Support에 문의해 주셔서 감사합니다. 요청을 접수했습니다.\n참조 번호: ${reference}\n담당자가 요구 사항을 검토하고 가용성, 작업 범위, 일정 및 가격을 확인하기 위해 연락드립니다. 이 이메일은 예약 확정을 의미하지 않습니다. 추가 정보는 이 이메일에 회신해 주세요.`
-      : `Dear ${data.name},\nThank you for contacting Onsite IT Support. We have received your ${type.toLowerCase()}.\nReference: ${reference}\nOur team will review your requirements and contact you to confirm engineer availability, scope, scheduling, travel expenses and pricing. This acknowledgement does not represent a confirmed booking or binding quotation. Reply to this email with any additional information.`;
+      ? `${data.name} 님,\nOnsite IT Support에 문의해 주셔서 감사합니다. 요청을 접수했습니다.\n참조 번호: ${reference}\n담당자가 요구 사항을 검토하고 빠른 시일 내에 엔지니어 가용성, 작업 범위, 일정 및 가격을 확인하기 위해 연락드립니다. 이 이메일은 예약 확정을 의미하지 않습니다. 추가 정보는 이 이메일에 회신해 주세요.`
+      : `Dear ${data.name},\nThank you for contacting Onsite IT Support. We have received your ${type.toLowerCase()}.\nReference: ${reference}\nOur team will review your requirements and contact you shortly to confirm engineer availability, scope, scheduling, travel expenses and pricing. This acknowledgement does not represent a confirmed booking or binding quotation. Reply to this email with any additional information.`;
   const html = (text: string) =>
     `<div style="font-family:Arial,sans-serif;max-width:640px;margin:auto;color:#0b1426"><h1 style="border-bottom:3px solid #06b6d4">Onsite IT Support</h1><div style="white-space:pre-wrap;line-height:1.7">${escape(text)}</div></div>`;
   const whatsapp =
@@ -105,8 +105,35 @@ export function createContactHandlers(
         signal: AbortSignal.timeout(10000),
       });
       const result = await res.json();
-      return res.ok && typeof result.id === "string";
+      const accepted =
+        res.ok && typeof result.id === "string" && result.id.length > 0;
+      if (!accepted) {
+        // Never log provider messages/bodies: they can contain customer data.
+        const knownErrors = [
+          "validation_error",
+          "missing_api_key",
+          "restricted_api_key",
+          "invalid_permission",
+          "rate_limit_exceeded",
+          "daily_quota_exceeded",
+          "monthly_quota_exceeded",
+          "invalid_idempotent_request",
+          "concurrent_idempotent_requests",
+        ];
+        console.warn("contact.email.failure", {
+          status: res.status,
+          code: knownErrors.includes(result.name)
+            ? result.name
+            : "provider-rejected",
+          audience: key.endsWith("/owner") ? "owner" : "customer",
+        });
+      }
+      return accepted;
     } catch {
+      console.warn("contact.email.failure", {
+        code: "network-timeout-or-invalid-response",
+        audience: key.endsWith("/owner") ? "owner" : "customer",
+      });
       return false;
     }
   }

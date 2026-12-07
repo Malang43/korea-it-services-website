@@ -40,7 +40,7 @@ if (process.argv.includes("--all")) {
   const output = {
     ...result,
     routes: results,
-    api: { status: api.status, body: await api.json() },
+    api: { status: api.status, body: await api.text() },
     www: { status: www.status, url: www.url },
     http: { status: http.status, url: http.url },
   };

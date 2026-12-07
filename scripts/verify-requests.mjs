@@ -80,7 +80,7 @@ const env = {
   CONTACT_PRIVACY_APPROVED: "true",
   CONTACT_E2E_APPROVED: "true",
   CONTACT_RATE_LIMIT_VERIFIED: "true",
-  NETLIFY: "true",
+  CONTACT_PRODUCTION_BUILD: "true",
   CONTEXT: "production",
   RESEND_API_KEY: "mock-not-a-real-key",
   CONTACT_TOKEN_SECRET: "x".repeat(32),
@@ -89,6 +89,9 @@ const env = {
 let time = Date.now();
 const calls = [];
 let mode = "ok";
+const warnings = [],
+  originalWarn = console.warn;
+console.warn = (...args) => warnings.push(args);
 const transport = async (url, opts) => {
   calls.push(opts);
   return Response.json(
@@ -141,6 +144,56 @@ assert.equal(
   calls[2].headers["Idempotency-Key"],
 );
 assert.equal(calls[0].body, calls[2].body);
+// Netlify functions need no build-only NETLIFY/CONTEXT runtime variables.
+const runtimeOnly = createContactHandlers(
+  { ...env, CONTEXT: undefined },
+  transport,
+  () => time,
+);
+assert.equal(
+  (
+    await (
+      await runtimeOnly.GET(
+        new Request(env.NEXT_PUBLIC_SITE_URL + "/api/contact/"),
+      )
+    ).json()
+  ).enabled,
+  true,
+);
+for (const kind of ["booking", "quotation"]) {
+  for (const locale of ["en", "ko"]) {
+    calls.length = 0;
+    const reply = await (
+      await post({
+        ...raw,
+        kind,
+        locale,
+        requestId: crypto.randomUUID(),
+        whatsapp: "+82 10 1234 5678",
+        whatsappConsent: true,
+      })
+    ).json();
+    assert.equal(reply.accepted, true);
+    assert.equal(reply.partial, false);
+    assert.match(
+      reply.reference,
+      kind === "booking" ? /^OIT-BKG-/ : /^OIT-QTE-/,
+    );
+    const owner = JSON.parse(calls[0].body),
+      customer = JSON.parse(calls[1].body);
+    assert.deepEqual(owner.to, ["info@onsiteitdesk.com"]);
+    assert.deepEqual(customer.to, [data.email]);
+    assert.equal(
+      owner.from,
+      "Onsite IT Support <bookings@notify.onsiteitdesk.com>",
+    );
+    assert.equal(owner.reply_to, data.email);
+    assert.equal(customer.reply_to, "info@onsiteitdesk.com");
+    assert.ok(owner.html.includes("https://wa.me/821012345678"));
+    assert.ok(owner.text.includes("Pending Manual Confirmation"));
+    assert.ok(customer.text.includes(reply.reference));
+  }
+}
 mode = "partial";
 calls.length = 0;
 result = await (await post()).json();
@@ -148,12 +201,38 @@ assert.equal(result.accepted, true);
 assert.equal(result.partial, true);
 mode = "fail";
 assert.equal((await post()).status, 502);
+const timeoutHandlers = createContactHandlers(
+  env,
+  async () => {
+    throw new Error("mock timeout");
+  },
+  () => time,
+);
+assert.equal(
+  (
+    await timeoutHandlers.POST(
+      new Request(env.NEXT_PUBLIC_SITE_URL + "/api/contact/", {
+        method: "POST",
+        headers,
+        body: JSON.stringify(raw),
+      }),
+    )
+  ).status,
+  502,
+);
+assert.equal((await post({ ...raw, token: "malformed" })).status, 400);
+assert.equal(
+  (await post({ ...raw, service: "unapproved-service" })).status,
+  422,
+);
 assert.equal((await post({ ...raw, website: "spam" })).status, 400);
 assert.equal((await post(raw, { origin: "https://evil.test" })).status, 403);
 assert.equal((await post({ ...raw, message: "a".repeat(25000) })).status, 413);
 for (const override of [
   { RESEND_API_KEY: "" },
   { CONTEXT: "deploy-preview" },
+  { CONTACT_PRODUCTION_BUILD: "false" },
+  { CONTACT_PRODUCTION_BUILD: undefined },
   { CONTACT_DELIVERY_ENABLED: "false" },
   { CONTACT_PRIVACY_APPROVED: "false" },
   { CONTACT_E2E_APPROVED: "false" },
@@ -183,7 +262,26 @@ const templates = emailTemplates(
 );
 assert.ok(!templates.owner.html.includes("<script>"));
 assert.ok(templates.owner.html.includes("&lt;script&gt;"));
+assert.ok(
+  !emailTemplates(
+    {
+      ...validateRequest(data).data,
+      whatsapp: "+821012345678",
+      whatsappConsent: false,
+    },
+    "OIT-BKG-TEST",
+  ).owner.html.includes("wa.me"),
+);
 assert.equal(load("src/lib/engineers.ts").publishedEngineers.length, 0);
+assert.ok(warnings.length >= 3);
+for (const privateValue of [
+  env.RESEND_API_KEY,
+  env.CONTACT_TOKEN_SECRET,
+  data.email,
+  data.message,
+])
+  assert.ok(!JSON.stringify(warnings).includes(privateValue));
+console.warn = originalWarn;
 console.log(
   "PASS: validation, bounds, consent, no-profile fallback, HTML escaping, origin, size, honeypot, preview and activation guards, dual emails, stable retries, full and partial provider failures. No real emails sent.",
 );
