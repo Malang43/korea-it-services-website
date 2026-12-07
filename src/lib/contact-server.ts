@@ -1,6 +1,8 @@
+import { emailTemplates } from "./email-templates";
+export { emailTemplates } from "./email-templates";
 import { publishedEngineers } from "./engineers";
 import { createHmac, randomUUID, timingSafeEqual } from "node:crypto";
-import { validateRequest, type RequestData } from "./request-validation";
+import { validateRequest } from "./request-validation";
 import { configuredEmail } from "./business-config";
 type Env = Record<string, string | undefined>;
 const json = (status: number, body: object) =>
@@ -36,53 +38,6 @@ export function contactSettings(env: Env) {
       (env.CONTACT_TOKEN_SECRET?.length || 0) >= 32 &&
       env.NEXT_PUBLIC_SITE_URL === "https://onsiteitdesk.com",
     secret: env.CONTACT_TOKEN_SECRET || "",
-  };
-}
-const escape = (s: string) =>
-  s.replace(
-    /[&<>"']/g,
-    (c) =>
-      ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[
-        c
-      ]!,
-  );
-export function emailTemplates(
-  data: RequestData,
-  reference: string,
-  submittedAt = "Not supplied",
-) {
-  const type =
-    data.kind === "booking" ? "Engineer Booking Request" : "Quotation Request";
-  const summary = Object.entries(data)
-    .map(([k, v]) => `${k}: ${v || "(not provided)"}`)
-    .join("\n");
-  const owner = `${type} | ${reference}\nSubmitted (UTC): ${submittedAt}\nStatus: Pending Manual Confirmation\nPricing upon confirmation\n\n${summary}`;
-  const acknowledgement =
-    data.locale === "ko"
-      ? `${data.name} 님,\nOnsite IT Support에 문의해 주셔서 감사합니다. 요청을 접수했습니다.\n참조 번호: ${reference}\n담당자가 요구 사항을 검토하고 빠른 시일 내에 엔지니어 가용성, 작업 범위, 일정 및 가격을 확인하기 위해 연락드립니다. 이 이메일은 예약 확정을 의미하지 않습니다. 추가 정보는 이 이메일에 회신해 주세요.`
-      : `Dear ${data.name},\nThank you for contacting Onsite IT Support. We have received your ${type.toLowerCase()}.\nReference: ${reference}\nOur team will review your requirements and contact you shortly to confirm engineer availability, scope, scheduling, travel expenses and pricing. This acknowledgement does not represent a confirmed booking or binding quotation. Reply to this email with any additional information.`;
-  const html = (text: string) =>
-    `<div style="font-family:Arial,sans-serif;max-width:640px;margin:auto;color:#0b1426"><h1 style="border-bottom:3px solid #06b6d4">Onsite IT Support</h1><div style="white-space:pre-wrap;line-height:1.7">${escape(text)}</div></div>`;
-  const whatsapp =
-    data.whatsapp && data.whatsappConsent
-      ? `https://wa.me/${data.whatsapp.slice(1)}?text=${encodeURIComponent(`Onsite IT Support | ${reference}`)}`
-      : "";
-  const customer =
-    acknowledgement +
-    "\n\nOnsite IT Support\ninfo@onsiteitdesk.com\nhttps://onsiteitdesk.com";
-  return {
-    owner: {
-      subject: `New ${type} | ${reference}`,
-      text: owner + (whatsapp ? `\nWhatsApp: ${whatsapp}` : ""),
-      html:
-        html(owner) +
-        (whatsapp ? `<p><a href="${escape(whatsapp)}">WhatsApp</a></p>` : ""),
-    },
-    customer: {
-      subject: `${data.locale === "ko" ? "요청이 접수되었습니다" : "Your Request Has Been Received"} | ${reference}`,
-      text: customer,
-      html: html(customer),
-    },
   };
 }
 export function createContactHandlers(

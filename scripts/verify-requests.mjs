@@ -190,7 +190,11 @@ for (const kind of ["booking", "quotation"]) {
     assert.equal(owner.reply_to, data.email);
     assert.equal(customer.reply_to, "info@onsiteitdesk.com");
     assert.ok(owner.html.includes("https://wa.me/821012345678"));
-    assert.ok(owner.text.includes("Pending Manual Confirmation"));
+    assert.ok(
+      owner.text.includes(
+        locale === "en" ? "Pending Manual Confirmation" : "담당자 확인 대기",
+      ),
+    );
     assert.ok(customer.text.includes(reply.reference));
   }
 }
@@ -273,6 +277,107 @@ assert.ok(
   ).owner.html.includes("wa.me"),
 );
 assert.equal(load("src/lib/engineers.ts").publishedEngineers.length, 0);
+const { displayReference } = load("src/lib/email-templates.ts");
+const fullReference = "OIT-BKG-12345678-1234-4123-8123-123456789012";
+const compact = displayReference(fullReference);
+assert.ok(compact.length < fullReference.length);
+// Recover every UUID bit from the display reference: no truncation or collisions.
+const alphabet = "0123456789ABCDEFGHJKMNPQRSTVWXYZ";
+let decoded = 0n;
+for (const char of compact.slice(4))
+  decoded = decoded * 32n + BigInt(alphabet.indexOf(char));
+assert.equal(
+  decoded.toString(16).padStart(32, "0"),
+  fullReference.slice(8).replaceAll("-", ""),
+);
+assert.notEqual(compact, displayReference(fullReference.slice(0, -1) + "3"));
+assert.equal(displayReference("OIT-BKG-LEGACY"), "OIT-BKG-LEGACY");
+for (const kind of ["booking", "quotation"]) {
+  for (const locale of ["en", "ko"]) {
+    const ref = fullReference.replace(
+      "BKG",
+      kind === "booking" ? "BKG" : "QTE",
+    );
+    const previewData = {
+      ...validateRequest(data).data,
+      kind,
+      locale,
+      name: "TEST Preview Customer",
+      company: "TEST Example Operations",
+      technical: "TEST — Record port status; no configuration changes.",
+      message:
+        "TEST — Email presentation preview only.\nNo engineer dispatch required.",
+      notes: "TEST — Contact by email.",
+      whatsapp: "+821012345678",
+      whatsappConsent: true,
+    };
+    const preview = emailTemplates(
+      previewData,
+      ref,
+      "2026-12-07T10:00:00.000Z",
+    );
+    for (const audience of ["owner", "customer"]) {
+      const template = preview[audience];
+      assert.ok(template.html.includes('<meta charset="utf-8">'));
+      assert.ok(template.html.includes('role="presentation"'));
+      assert.ok(template.html.includes("onsite-email-logo.png"));
+      assert.ok(template.text.includes(ref));
+      assert.ok(template.subject.includes(ref));
+      assert.ok(!template.html.includes("(not provided)"));
+      assert.ok(!template.text.includes("kind:"));
+      assert.ok(!template.text.includes("locale:"));
+      assert.ok(!template.text.includes("whatsappConsent:"));
+      assert.ok(!template.html.includes("<script"));
+      assert.ok(template.html.includes("—"));
+      assert.ok(
+        Buffer.byteLength(template.html) < 90000,
+        "Stay below Gmail HTML clipping size",
+      );
+      if (locale === "en") {
+        assert.ok(template.text.includes("4 hours"));
+        assert.ok(template.text.includes("Korea Standard Time (KST"));
+        assert.ok(template.text.includes("1 January 2099"));
+      }
+      if (process.argv.includes("--previews")) {
+        fs.mkdirSync("verification/email-previews", { recursive: true });
+        fs.writeFileSync(
+          `verification/email-previews/${kind}-${audience}-${locale}.html`,
+          template.html,
+          "utf8",
+        );
+        fs.writeFileSync(
+          `verification/email-previews/${kind}-${audience}-${locale}.txt`,
+          template.text,
+          "utf8",
+        );
+      }
+    }
+  }
+}
+const emptyOptional = emailTemplates(
+  {
+    ...validateRequest(data).data,
+    technical: "",
+    access: "",
+    notes: "",
+    date: "",
+    time: "",
+    kind: "quotation",
+  },
+  fullReference,
+);
+assert.ok(!emptyOptional.owner.text.includes("Technical requirements\n"));
+assert.ok(!emptyOptional.owner.text.includes("Additional instructions\n"));
+assert.ok(
+  !emailTemplates(
+    {
+      ...validateRequest(data).data,
+      whatsapp: "invalid",
+      whatsappConsent: true,
+    },
+    fullReference,
+  ).owner.html.includes("wa.me"),
+);
 assert.ok(warnings.length >= 3);
 for (const privateValue of [
   env.RESEND_API_KEY,
