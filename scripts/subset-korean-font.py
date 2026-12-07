@@ -13,6 +13,7 @@ active=[root/'src/content/koreatech.ts',root/'src/lib/routes.ts',root/'src/lib/c
 active+=list((root/'src/components/koreatech').glob('*.tsx'))
 active+=list((root/'src/components/forms').glob('request-*.tsx'))
 active.append(root/'src/lib/contact-server.ts')
+active += [root/'src/content/search.ts', root/'src/content/field-guides.ts']
 text=''.join(p.read_text(encoding='utf-8') for p in active)
 common=(set(map(ord,text)) | set(range(32,256))) & available
 rare=available-common

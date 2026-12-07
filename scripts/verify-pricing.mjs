@@ -22,8 +22,14 @@ for(const n of [-1,0,1.5,NaN,Infinity,366])assert.equal(calculateEstimate({...in
 assert.equal(calculateEstimate({...input,engineers:51},fixture).valid,false);
 assert.equal(calculateEstimate({...input,engagement:'hourly',hours:24,additionalHours:1},fixture).valid,false);
 assert.equal(calculateEstimate(input,{...fixture,onsite:{...rates,fullDay:-20}}).total,null);
-const {indexingAllowed,publicIndexing}=load('src/lib/indexing.ts');assert.equal(publicIndexing,false);
-const env={NODE_ENV:'production',NEXT_PUBLIC_SITE_URL:'https://example.netlify.app',SEARCH_INDEXING_APPROVED:'true',CONTENT_PUBLICATION_APPROVED:'true'};
+const {indexingAllowed,publicIndexing,searchEligible}=load('src/lib/indexing.ts');assert.equal(publicIndexing,false);
+assert.equal(searchEligible('privacy'),false);assert.equal(searchEligible('contact'),false);
+const {pages}=load('src/lib/routes.ts');
+assert.equal(new Set(pages.map(page=>page.slug)).size,pages.length);
+assert.equal(pages.length,40);assert.equal(pages.filter(page=>searchEligible(page.slug)).length*2,76);
+const env={NODE_ENV:'production',NETLIFY:'true',CONTEXT:'production',NEXT_PUBLIC_SITE_URL:'https://onsiteitdesk.com',SEARCH_LAUNCH_APPROVED:'true',SEARCH_INDEXING_APPROVED:'true',CONTENT_PUBLICATION_APPROVED:'true'};
+for(const flag of ['SEARCH_LAUNCH_APPROVED','SEARCH_INDEXING_APPROVED','CONTENT_PUBLICATION_APPROVED','NETLIFY','CONTEXT']) assert.equal(indexingAllowed({...env,[flag]:undefined}),false);
+assert.equal(indexingAllowed({...env,NEXT_PUBLIC_SITE_URL:'https://branch.netlify.app'}),false);
 assert.equal(indexingAllowed({...env,CONTEXT:'deploy-preview'}),false);assert.equal(indexingAllowed({...env,VERCEL_ENV:'preview'}),false);assert.equal(indexingAllowed(env),true);assert.equal(indexingAllowed({...env,NEXT_PUBLIC_SITE_URL:'http://localhost'}),false);
 const {buildBusinessConfig}=load('src/lib/business-config.ts');
 for(const platform of [{NODE_ENV:'production'},{NETLIFY:'true'},{VERCEL:'1'}]){

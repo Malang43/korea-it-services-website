@@ -37,7 +37,9 @@ import { localizedPath as path, getPage } from "@/lib/routes";
 import { pageGraph } from "@/lib/structured-data";
 import { Navigation, BrandMark, Gallery, MapMotion } from "./interactions";
 import { WorldMap } from "@/components/sections/world-map";
-
+import { fieldGuides } from "@/content/field-guides";
+import { regions } from "@/lib/coverage";
+import { teamPreparation } from "@/content/search";
 
 const icons = {
   field: Wrench,
@@ -250,7 +252,14 @@ function Footer({ locale }: { locale: Locale }) {
             ))}
           </div>
           <div>
-            <h2>{ko ? "회사 및 자료" : "Company & resources"}</h2><a href="mailto:info@onsiteitdesk.com">info@onsiteitdesk.com</a><a href={path(locale, "book-engineer")}>{ko ? "엔지니어 요청" : "Book an Engineer"}</a><a href={path(locale, "get-quotation")}>{ko ? "견적 요청" : "Get a Quotation"}</a>
+            <h2>{ko ? "회사 및 자료" : "Company & resources"}</h2>
+            <a href="mailto:info@onsiteitdesk.com">info@onsiteitdesk.com</a>
+            <a href={path(locale, "book-engineer")}>
+              {ko ? "엔지니어 요청" : "Book an Engineer"}
+            </a>
+            <a href={path(locale, "get-quotation")}>
+              {ko ? "견적 요청" : "Get a Quotation"}
+            </a>
             {[
               ["pricing", ko ? "요금 안내" : "Pricing"],
               ["about", ko ? "회사 소개" : "About us"],
@@ -260,6 +269,7 @@ function Footer({ locale }: { locale: Locale }) {
                 ko ? "기술 역량" : "Technology expertise",
               ],
               ["insights", ko ? "자료실" : "Insights & resources"],
+              ["service-areas", ko ? "지원 요청 지역" : "Service areas"],
               ["capability-statement", ko ? "역량 안내" : "Capabilities"],
               ["contact", ko ? "문의" : "Contact"],
               ["privacy", ko ? "개인정보 안내" : "Privacy notice"],
@@ -303,19 +313,19 @@ function Home({ locale }: { locale: Locale }) {
             <h1>
               {ko ? (
                 <>
-                  글로벌 비즈니스.
+                  한국 현장 IT 지원.
                   <br />
-                  현지 엔지니어링.
+                  현장 엔지니어링.
                   <br />
                   <em>신뢰할 수 있는 인프라.</em>
                 </>
               ) : (
                 <>
-                  Global IT services.
+                  Onsite IT Support &
                   <br />
-                  Local engineering.
+                  Field Engineering
                   <br />
-                  <em>Reliable infrastructure.</em>
+                  <em>in South Korea.</em>
                 </>
               )}
             </h1>
@@ -332,7 +342,8 @@ function Home({ locale }: { locale: Locale }) {
                 {ko ? "견적 요청" : "Get a Quotation"}
               </Button>
             </div>
-            <BookingSearch locale={locale} /><div className="kt-hero-assurance">
+            <BookingSearch locale={locale} />
+            <div className="kt-hero-assurance">
               <span>
                 <Check size={15} />
                 {ko ? "실무 엔지니어링 경험" : "Practical engineering"}
@@ -843,6 +854,37 @@ function ServiceDetail({
                 </li>
               ))}
             </ul>
+            <h3 className="kt-spaced">
+              {ko ? "작업 전 준비" : "Prepare before the visit"}
+            </h3>
+            <p>
+              {ko
+                ? `${s.title.ko} 요청 시 장비 모델, 현장 위치, 희망 일정, 출입 승인 상태와 원격 담당자를 알려 주세요. ${s.capabilities.ko.split("|")[0]} 관련 작업도 승인된 범위와 현장 조건을 먼저 확인합니다. 민감한 접근 정보는 공개 양식에 넣지 마세요.`
+                : `For ${s.title.en.toLowerCase()}, share equipment models, the site location, preferred schedule, access approval status and your remote technical contact. Work involving ${s.capabilities.en.split("|")[0].toLowerCase()} still requires an approved scope and suitable site conditions. Keep sensitive access details out of public forms.`}
+            </p>
+            <p>
+              {ko
+                ? "완료 작업, 관찰 결과, 시험 및 미확인 사항을 기록하고 고객 담당자와 인수 기준을 협의합니다. 요청 접수는 일정, 가용 여부 또는 비용 확정이 아닙니다."
+                : "Agree the handover evidence: completed actions, observations, test results and unresolved items. A submitted request does not confirm the schedule, availability or pricing."}
+            </p>
+            <div className="kt-hero-actions">
+              <Button locale={locale} slug="book-engineer">
+                {ko ? "엔지니어 요청" : "Book an Engineer"}
+              </Button>
+              <Button locale={locale} slug="get-quotation" secondary>
+                {ko ? "견적 요청" : "Get a Quotation"}
+              </Button>
+            </div>
+            <p>
+              <a
+                className="kt-text-link"
+                href={path(locale, "insights/onsite-project-checklist")}
+              >
+                {ko
+                  ? "현장 작업 준비 체크리스트"
+                  : "Onsite work order checklist"}
+              </a>
+            </p>
           </div>
           <div className="kt-capabilities">
             <ServiceIllustration kind={s.icon} locale={locale} />
@@ -1100,8 +1142,8 @@ function About({ locale }: { locale: Locale }) {
             </p>
             <p>
               {ko
-                ? "공식 사업 연락 수단과 계약 정보를 준비 중입니다. 작업 위치, 일정, 담당자, 인수인계 기준은 개별 프로젝트의 기술 범위에 따라 확인합니다."
-                : "Official business contact channels and contracting information are being prepared. Location, timing, responsibilities and handover criteria are confirmed for each proposed engagement."}
+                ? "info@onsiteitdesk.com 또는 웹사이트 요청 양식으로 문의하세요. 작업 위치, 일정, 담당자, 계약 조건과 인수인계 기준은 개별 프로젝트의 기술 범위에 따라 확인합니다."
+                : "Contact info@onsiteitdesk.com or use the website request forms. Location, timing, responsibilities, contracting terms and handover criteria are confirmed for each proposed engagement."}
             </p>
             <p>
               {ko
@@ -1131,6 +1173,7 @@ function About({ locale }: { locale: Locale }) {
 function Resources({ locale, slug }: { locale: Locale; slug: string }) {
   const ko = locale === "ko";
   const guides = [
+    ...fieldGuides,
     {
       slug: "onsite-project-checklist",
       title: bi(
@@ -1215,6 +1258,60 @@ function Resources({ locale, slug }: { locale: Locale; slug: string }) {
                 <p>{s.text[locale]}</p>
               </section>
             ))}
+            {fieldGuides.some((item) => item.slug === guide.slug) && (
+              <>
+                <p className="kt-caption">
+                  {ko
+                    ? "게시일: 2026년 12월 7일 · 온사이트 IT 지원"
+                    : "Published 7 December 2026 · Onsite IT Support"}
+                </p>
+                <p>
+                  <a
+                    className="kt-text-link"
+                    href={path(
+                      locale,
+                      guide.slug === "rack-and-stack-readiness"
+                        ? "services/server-data-center"
+                        : "services/remote-smart-hands",
+                    )}
+                  >
+                    {ko
+                      ? "관련 서비스 범위 확인"
+                      : "Review the relevant service scope"}
+                  </a>
+                </p>
+                <p>
+                  {ko
+                    ? "설치 작업 전 해당 모델의 제조사 문서를 확인하세요: "
+                    : "Before installation, consult the manufacturer's model-specific documentation: "}
+                  <a
+                    className="kt-text-link"
+                    href="https://www.cisco.com/c/en/us/support/index.html"
+                  >
+                    Cisco Support
+                  </a>
+                  {" · "}
+                  <a
+                    className="kt-text-link"
+                    href="https://www.dell.com/support/home/en-us/products"
+                  >
+                    Dell Product Support
+                  </a>
+                  .{" "}
+                  {ko
+                    ? "이 링크는 제조사 인증이나 파트너 관계를 의미하지 않습니다."
+                    : "These references do not imply certification or a vendor partnership."}
+                </p>
+                <div className="kt-hero-actions">
+                  <Button locale={locale} slug="book-engineer">
+                    {ko ? "엔지니어 요청" : "Book an Engineer"}
+                  </Button>
+                  <Button locale={locale} slug="get-quotation" secondary>
+                    {ko ? "견적 요청" : "Get a Quotation"}
+                  </Button>
+                </div>
+              </>
+            )}
             <a className="kt-text-link" href={path(locale, "insights")}>
               {ko ? "전체 자료 보기" : "All resources"}
             </a>
@@ -1246,6 +1343,63 @@ function Resources({ locale, slug }: { locale: Locale; slug: string }) {
 }
 function Interior({ locale, slug }: { locale: Locale; slug: string }) {
   const ko = locale === "ko";
+  if (slug === "service-areas")
+    return (
+      <section className="kt-section">
+        <div className="kt-container kt-article">
+          <h2>
+            {ko
+              ? "현장 위치를 기준으로 계획합니다"
+              : "Plan around the actual site"}
+          </h2>
+          <p>
+            {ko
+              ? "아래 지역은 지원을 요청할 수 있는 위치이며 지점, 상주 인력 또는 가용 일정의 보장이 아닙니다. 고객의 현장, 필요한 기술, 출장 조건과 출입 승인을 확인한 후 작업 가능 여부를 안내합니다."
+              : "These are request locations, not offices, resident engineer locations or guaranteed availability. Feasibility depends on the actual site, required skills, travel arrangements and entry approval."}
+          </p>
+          <h2>{ko ? "서울·인천·경기도" : "Seoul, Incheon and Gyeonggi-do"}</h2>
+          <p>
+            {ko
+              ? "서울 사무실, 인천 시설, 수원·평택 등 경기도 현장은 정확한 주소와 건물 출입 절차를 확인합니다. 도시가 같아도 이동 시간, 주차, 장비 반입과 시설 담당자 동행 조건에 따라 계획이 달라질 수 있습니다."
+              : "For Seoul offices, Incheon facilities and Gyeonggi-do sites including Suwon and Pyeongtaek, confirm the exact address and building access process. Travel time, parking, equipment intake and facility escort requirements can vary even within one city."}
+          </p>
+          <h2>{ko ? "기타 국내 지역" : "Other South Korean regions"}</h2>
+          <p>
+            {ko
+              ? "대전·세종의 업무 현장, 부산·울산의 사업장과 대구·광주·제주 등 지역 요청은 이동, 숙박 필요 여부, 장비 도착과 작업 시간을 함께 검토합니다. 전국 동일 요금이나 즉시 출동을 약속하지 않습니다."
+              : "Requests in Daejeon, Sejong, Busan, Ulsan, Daegu, Gwangju, Jeju and other regions need a review of travel, possible accommodation, equipment delivery and the work window. Nationwide flat pricing and immediate dispatch are not promised."}
+          </p>
+          <ul className="kt-check-list">
+            {regions.map((r) => (
+              <li key={r[0]}>{r[ko ? 1 : 0]}</li>
+            ))}
+          </ul>
+          <h2>
+            {ko
+              ? "지역 지원 요청 시 필요한 정보"
+              : "Information for a regional request"}
+          </h2>
+          <p>
+            {ko
+              ? "도시와 우편번호, 서비스, 장비 종류, 예상 시간, Asia/Seoul 기준 희망 날짜, 출입 신청 기한과 원격 담당자의 연락 가능 시간을 알려 주세요. 정확한 현장 위치와 민감한 출입 정보는 승인된 채널로 확인합니다. 엔지니어 가용 여부와 비용은 담당자 협의 후 확정합니다."
+              : "Provide the city and postcode, service, equipment category, expected duration, preferred date in Asia/Seoul, access application deadline and remote contact window. Confirm precise site details and sensitive access information through an approved channel. Engineer availability and costs require manual agreement."}
+          </p>
+          <p>
+            <a className="kt-text-link" href={path(locale, "services")}>
+              {ko ? "서비스 범위 확인" : "Review service scope"}
+            </a>
+          </p>
+          <div className="kt-hero-actions">
+            <Button locale={locale} slug="book-engineer">
+              {ko ? "엔지니어 요청" : "Book an Engineer"}
+            </Button>
+            <Button locale={locale} slug="get-quotation" secondary>
+              {ko ? "견적 요청" : "Get a Quotation"}
+            </Button>
+          </div>
+        </div>
+      </section>
+    );
   const s = services.find((s) => slug === `services/${s.slug}`),
     p = projects.find((p) => slug === `projects/${p.slug}`),
     industry = industries.find((i) => slug === `industries/${i.slug}`);
@@ -1256,11 +1410,22 @@ function Interior({ locale, slug }: { locale: Locale; slug: string }) {
       <>
         <section className="kt-section">
           <div className="kt-container kt-detail-grid">
-            <SectionHeading
-              label={ko ? "협업 방식" : "HOW WE SUPPORT YOUR TEAM"}
-              title={industry.title[locale]}
-              description={industry.text[locale]}
-            />
+            <div>
+              <SectionHeading
+                label={ko ? "협업 방식" : "HOW WE SUPPORT YOUR TEAM"}
+                title={industry.title[locale]}
+                description={industry.text[locale]}
+              />
+              <p>{teamPreparation[industry.slug]?.[locale]}</p>
+              <div className="kt-hero-actions">
+                <Button locale={locale} slug="book-engineer">
+                  {ko ? "엔지니어 요청" : "Book an Engineer"}
+                </Button>
+                <Button locale={locale} slug="get-quotation" secondary>
+                  {ko ? "견적 요청" : "Get a Quotation"}
+                </Button>
+              </div>
+            </div>
             <div className="kt-capabilities">
               <h3>
                 {ko ? "프로젝트 전 확인 사항" : "What we agree before work"}
@@ -1360,9 +1525,33 @@ function Interior({ locale, slug }: { locale: Locale; slug: string }) {
   if (slug === "about") return <About locale={locale} />;
   if (slug.startsWith("insights"))
     return <Resources locale={locale} slug={slug} />;
-  if (slug === "book-engineer") return <RequestForm approvedEngineers={publishedEngineers} locale={locale} kind="booking" whatsappUrl={siteConfig.whatsappUrl} />;
-  if (slug === "get-quotation") return <RequestForm approvedEngineers={publishedEngineers} locale={locale} kind="quotation" whatsappUrl={siteConfig.whatsappUrl} />;
-  if (slug === "contact") return <RequestForm approvedEngineers={publishedEngineers} locale={locale} kind="quotation" whatsappUrl={siteConfig.whatsappUrl} />;
+  if (slug === "book-engineer")
+    return (
+      <RequestForm
+        approvedEngineers={publishedEngineers}
+        locale={locale}
+        kind="booking"
+        whatsappUrl={siteConfig.whatsappUrl}
+      />
+    );
+  if (slug === "get-quotation")
+    return (
+      <RequestForm
+        approvedEngineers={publishedEngineers}
+        locale={locale}
+        kind="quotation"
+        whatsappUrl={siteConfig.whatsappUrl}
+      />
+    );
+  if (slug === "contact")
+    return (
+      <RequestForm
+        approvedEngineers={publishedEngineers}
+        locale={locale}
+        kind="quotation"
+        whatsappUrl={siteConfig.whatsappUrl}
+      />
+    );
   if (slug === "privacy") return <RequestPrivacy locale={locale} />;
   return null;
 }

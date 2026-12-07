@@ -107,6 +107,15 @@ body {
 .kt-button-secondary:hover {
   background: #ffffff10;
 }
+/* Request actions added to light editorial/service sections, outside dark heroes. */
+.kt-section .kt-hero-actions .kt-button-secondary {
+  background: #fff;
+  border-color: #6b85a5;
+  color: #173b66;
+}
+.kt-section .kt-hero-actions .kt-button-secondary:hover {
+  background: #edf5ff;
+}
 .kt-text-link {
   display: inline-block;
   font-weight: 600;

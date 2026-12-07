@@ -497,8 +497,8 @@ export const faqs = [
       "견적 요청 시 어떤 정보가 필요한가요?",
     ),
     a: bi(
-      "Prepare the site location, equipment models, scope, preferred timing, access requirements and expected deliverables. Enquiry delivery is currently disabled during review; no request is sent by the form.",
-      "현장 위치, 장비 모델, 작업 범위, 희망 일정, 출입 요건, 결과물 기준을 준비해 주세요. 현재 검토 사이트의 문의 전송은 비활성화되어 있으며 양식으로 요청이 발송되지 않습니다.",
+      "Prepare the site location, equipment models, scope, preferred timing, access requirements and expected deliverables. Submit a booking or quotation request for manual review; scope and engineer availability must be confirmed before work begins.",
+      "현장 위치, 장비 모델, 작업 범위, 희망 일정, 출입 요건, 결과물 기준을 준비해 주세요. 엔지니어 또는 견적 요청을 보내시면 담당자가 검토합니다. 작업 전 범위와 엔지니어 가용 여부를 확인해야 합니다.",
     ),
   },
   {

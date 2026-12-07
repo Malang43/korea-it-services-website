@@ -1,0 +1,44 @@
+language,keyword,intent,canonical_path,primary_page_topic,role,qualification
+en,Onsite IT support South Korea,commercial,/,Onsite IT support South Korea,primary,Manual scope and availability confirmation
+en,IT support Korea,commercial,/,Onsite IT support South Korea,secondary,No separate competing generic landing page
+en,IT support Seoul,commercial,/service-areas/,South Korea onsite service request areas,secondary,Request coverage is not an office
+en,Onsite IT engineer Korea,commercial,/services/onsite-it-field-engineering/,Onsite field engineering Korea,secondary,Skills and availability confirmed individually
+en,IT field engineering South Korea,commercial,/services/onsite-it-field-engineering/,Onsite field engineering Korea,primary,Approved technical scope
+en,Book IT engineer Korea,transactional,/book-engineer/,Request an engineer in Korea,primary,Request is not a confirmed booking
+en,Smart hands Korea,commercial,/services/remote-smart-hands/,Smart hands and remote hands Korea,primary,Physical actions agreed with remote owner
+en,Remote hands Korea,commercial,/services/remote-smart-hands/,Smart hands and remote hands Korea,secondary,One page covers overlapping intent
+en,Data center support Korea,commercial,/services/server-data-center/,Server and data center support Korea,primary,Facility approval required
+en,Rack and stack Korea,commercial,/services/server-data-center/,Server and data center support Korea,secondary,Preparation guide supports commercial service page
+en,Network smart hands Seoul,commercial,/services/network-infrastructure/,Network infrastructure support Korea,secondary,No guaranteed Seoul dispatch
+en,Network installation Korea,commercial,/services/network-infrastructure/,Network infrastructure support Korea,primary,Customer-approved configuration ownership
+en,Server maintenance Korea,commercial,/services/server-data-center/,Server and data center support Korea,secondary,No unverified maintenance SLA
+en,Server hardware replacement Korea,commercial,/services/server-data-center/,Server and data center support Korea,secondary,Model and procedure reviewed before acceptance
+en,Desktop support Seoul,commercial,/services/desktop-euc-support/,Desktop and EUC support Korea,secondary,Regional feasibility confirmed
+en,Enterprise IT support Korea,commercial,/industries/enterprise-organizations/,Enterprise onsite IT coordination,primary,Actual supported scope only
+en,IT infrastructure support Korea,commercial,/services/,Korea IT infrastructure services,primary,Service index links nine specific categories
+en,IT support for foreign companies Korea,commercial,/industries/enterprise-organizations/,Enterprise onsite IT coordination,secondary,No invented customer relationships
+en,English-speaking IT engineer Korea,commercial,/services/onsite-it-field-engineering/,Onsite field engineering Korea,secondary,Language requirements confirmed per engagement
+en,IT field services for MSPs Korea,commercial,/industries/managed-service-providers/,Korea field support for MSP work orders,primary,No assumed white-label or response commitment
+en,On-demand IT engineer Korea,transactional,/book-engineer/,Request an engineer in Korea,secondary,No instant dispatch promise
+en,IT engineer dispatch Korea,transactional,/book-engineer/,Request an engineer in Korea,secondary,Pending manual confirmation
+en,IT asset management Korea,commercial,/services/it-asset-lifecycle/,IT asset lifecycle assistance Korea,primary,No certified data destruction claim
+en,Microsoft Intune support Korea,commercial,/services/microsoft-endpoint-support/,Microsoft endpoint support Korea,primary,Customer permissions and scope required
+en,Windows Autopilot support Korea,commercial,/services/microsoft-endpoint-support/,Microsoft endpoint support Korea,secondary,Same endpoint topic avoids cannibalization
+en,Structured cabling Korea,commercial,/services/structured-cabling-migration/,Structured cabling and migration Korea,primary,No invented certification
+en,IT equipment installation Korea,commercial,/services/onsite-it-field-engineering/,Onsite field engineering Korea,secondary,Equipment models and prerequisites required
+en,IT site survey Korea,commercial,/services/network-infrastructure/,Network infrastructure support Korea,secondary,Survey deliverables agreed individually
+en,Smart hands vs remote hands,informational,/insights/smart-hands-vs-remote-hands/,Define hands-on support responsibilities,primary,Service labels vary by provider
+en,Rack and stack preparation checklist,informational,/insights/rack-and-stack-readiness/,Prepare a supervised rack installation,primary,Follow manufacturer and facility instructions
+ko,IT 현장 지원,commercial,/ko/,한국 현장 IT 지원,primary,범위와 일정은 담당자 확인
+ko,서울 IT 지원,commercial,/ko/service-areas/,한국 현장 지원 요청 지역,secondary,서울 지점이나 상주 인력 보장 아님
+ko,IT 엔지니어 출장,transactional,/ko/book-engineer/,한국 현장 엔지니어 요청,primary,출장 가능 여부 개별 확인
+ko,데이터센터 유지보수,commercial,/ko/services/server-data-center/,한국 서버 및 데이터센터 지원,primary,시설 승인과 기술 범위 확인
+ko,네트워크 설치 및 유지보수,commercial,/ko/services/network-infrastructure/,한국 네트워크 인프라 지원,primary,승인된 작업과 원격 책임 구분
+ko,서버 유지보수,commercial,/ko/services/server-data-center/,한국 서버 및 데이터센터 지원,secondary,가용성 약정 보장 없음
+ko,기업 IT 지원,commercial,/ko/industries/enterprise-organizations/,기업 현장 IT 협업,primary,고객 권한 정책 준수
+ko,외국계 기업 IT 지원,commercial,/ko/industries/enterprise-organizations/,기업 현장 IT 협업,secondary,미확인 고객이나 파트너 관계 주장 없음
+ko,스마트 핸즈 서비스,commercial,/ko/services/remote-smart-hands/,한국 스마트 핸즈 및 리모트 핸즈,primary,물리적 작업 범위 확인
+ko,IT 엔지니어 예약,transactional,/ko/book-engineer/,한국 현장 엔지니어 요청,secondary,요청만으로 예약 확정 아님
+ko,전산 장비 유지보수,commercial,/ko/services/desktop-euc-support/,한국 데스크톱 및 사용자 지원,secondary,장비 종류와 작업 가능 여부 확인
+ko,현장 기술 지원,commercial,/ko/services/onsite-it-field-engineering/,한국 현장 엔지니어링,secondary,승인된 기술 범위
+ko,네트워크 장애 대응,commercial,/ko/services/network-infrastructure/,한국 네트워크 인프라 지원,secondary,복구 시간 또는 즉시 출동 보장 없음

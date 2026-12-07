@@ -59,7 +59,7 @@ export function PricingPage({ locale }: { locale: Locale }) {
           </div>
           <p>{t("Nonbinding until confirmed. Unknown rates and charges are not treated as zero. Half-day and full-day working hours require agreement.", "확인 전 견적은 구속력이 없습니다. 미확정 요금과 비용을 0으로 계산하지 않습니다. 반일 및 종일의 근무 시간은 협의가 필요합니다.")}</p>
           <a className="kt-button" href={ko ? "/ko/contact/" : "/contact/"}>{t("Request a Quote", "견적 요청")}</a>
-          <p>{t("Download or copy this estimate and keep it for your project discussion. Enquiry delivery is disabled during review.", "견적을 다운로드하거나 복사하여 프로젝트 상담 시 활용하세요. 검토 중에는 문의 전송이 비활성화되어 있습니다.")}</p>
+          <p>{t("Download or copy this estimate for your project discussion, then submit your requirements through Get a Quotation. Scope, rates and availability require manual confirmation.", "견적을 다운로드하거나 복사한 후 견적 요청 양식으로 요구사항을 보내 주세요. 작업 범위, 요금과 가용 일정은 담당자 확인 후 확정합니다.")}</p>
           <div className="kt-estimate-actions"><button type="button" disabled={!result.valid} onClick={async () => { try { await navigator.clipboard.writeText(summary); setNotice(t("Estimate copied.", "견적을 복사했습니다.")); } catch { setNotice(t("Copy unavailable. Please download the estimate.", "복사할 수 없습니다. 견적을 다운로드하세요.")); } }}>{t("Copy estimate", "견적 복사")}</button><button type="button" disabled={!result.valid} onClick={download}>{t("Download estimate", "견적 다운로드")}</button></div><p role="status">{notice}</p>
         </aside>
       </div>

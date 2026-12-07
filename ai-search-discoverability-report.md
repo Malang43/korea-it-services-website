@@ -1,0 +1,13 @@
+# AI search discoverability
+
+7 December 2026. Search inclusion remains deliberately disabled. The release prepares discovery; it cannot guarantee recommendations, citations, rankings or inclusion in any answer engine.
+
+Implemented: direct business identity, descriptive bilingual titles and headings, server-rendered service scope, practical preparation guides, consistent Organization/WebSite/WebPage/Service/Article/BreadcrumbList identifiers and a real email ContactPoint. Service preparation and customer-team responsibilities explain actual actions and manual acceptance. The added content does not invent engineer counts, certifications, partnerships or performance guarantees.
+
+Google says established SEO and helpful original content apply to its generative search experiences; no special AI markup or additional machine-readable file is required. No `llms.txt` file was added. See [Google's AI optimization guide](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide). The visible FAQ remains useful to people; this implementation does not promise FAQ rich results. Google's [Search updates](https://developers.google.com/search/updates) record the 2026 FAQ feature retirement.
+
+[OpenAI's crawler documentation](https://developers.openai.com/api/docs/bots) distinguishes `OAI-SearchBot` for search from `GPTBot` for training. After checking that documentation, this release explicitly disallows GPTBot, while retaining the existing ordinary crawler access so search crawlers can read noindex. Search access is not a promise of inclusion. No new permission for another training crawler was introduced; the prior wildcard rule remains unchanged for other agents. That wildcard is not a comprehensive training opt-out. Owner review of any additional training-specific opt-outs should use each provider's current official documentation, not guessed agent names.
+
+Google AI experiences and Gemini discovery, Bing/Copilot grounding, ChatGPT Search and Perplexity discovery depend on their respective systems. This release does not add platform-specific guarantees or claim to have tested personalized recommendations. Public source access, accurate identity, original explanations and legitimate independent references are the practical priorities. Preview, legal-draft, API and verification restrictions are preserved.
+
+After explicit launch approval: inspect real crawler responses and webmaster reports, keep approved pages crawlable, request indexing only for priority URLs, and monitor actual referral sources without customer PII. Distinguish a search citation from a training use, and a crawler visit from an indexed page. No claims about current AI recommendation share are made.

@@ -1,9 +1,34 @@
 import type { Locale, NavigationItem, PageDefinition } from "@/types/site";
 import { bi, services, projects, industries } from "@/content/koreatech";
+import { fieldGuides } from "@/content/field-guides";
 const fixed = [
- { slug: "book-engineer", title: bi("Book an Engineer", "엔지니어 요청"), description: bi("Request onsite IT engineering in South Korea. All requests require manual confirmation.", "한국 현장 IT 엔지니어를 요청하세요.") },
- { slug: "get-quotation", title: bi("Get a Quotation", "견적 요청"), description: bi("Request a manually prepared project quotation.", "IT 프로젝트 견적을 요청하세요.") },
-  { slug: "pricing", title: bi("South Korea IT Support Pricing & Estimate", "전국 IT 지원 요금 및 견적"), description: bi("Plan onsite and remote IT support across South Korea. Build a nonbinding USD estimate request; rates and travel require a confirmed quotation.", "대한민국 전국 현장 및 원격 IT 지원 견적을 준비하세요. 요금, 출장비, 일정은 서면 견적 확인이 필요합니다.") },
+  {
+    slug: "book-engineer",
+    title: bi("Book an Engineer", "엔지니어 요청"),
+    description: bi(
+      "Request onsite IT engineering in South Korea. All requests require manual confirmation.",
+      "한국 현장 IT 엔지니어를 요청하세요.",
+    ),
+  },
+  {
+    slug: "get-quotation",
+    title: bi("Get a Quotation", "견적 요청"),
+    description: bi(
+      "Request a manually prepared project quotation.",
+      "IT 프로젝트 견적을 요청하세요.",
+    ),
+  },
+  {
+    slug: "pricing",
+    title: bi(
+      "South Korea IT Support Pricing & Estimate",
+      "전국 IT 지원 요금 및 견적",
+    ),
+    description: bi(
+      "Plan onsite and remote IT support across South Korea. Build a nonbinding USD estimate request; rates and travel require a confirmed quotation.",
+      "대한민국 전국 현장 및 원격 IT 지원 견적을 준비하세요. 요금, 출장비, 일정은 서면 견적 확인이 필요합니다.",
+    ),
+  },
   {
     slug: "",
     title: bi(
@@ -86,8 +111,8 @@ const fixed = [
     slug: "contact",
     title: bi("Request IT Engineering Support", "IT 엔지니어링 지원 문의"),
     description: bi(
-      "Prepare your South Korean onsite IT project requirements. Contact delivery remains disabled during the Onsite IT Support review deployment.",
-      "한국 현장 IT 프로젝트의 요구사항을 준비하세요. 온사이트 IT 지원 검토 사이트의 문의 전송은 현재 비활성화되어 있습니다.",
+      "Share your South Korean onsite IT project requirements for manual scope, schedule and availability confirmation.",
+      "한국 현장 IT 프로젝트의 요구사항을 보내 주세요. 담당자가 범위, 일정 및 엔지니어 가용 여부를 확인합니다.",
     ),
   },
   {
@@ -109,6 +134,22 @@ const fixed = [
 ];
 export const pages: readonly PageDefinition[] = [
   ...fixed,
+  {
+    slug: "service-areas",
+    title: bi(
+      "Onsite IT Support Service Areas in South Korea",
+      "한국 현장 IT 지원 요청 지역",
+    ),
+    description: bi(
+      "Plan onsite IT work in Seoul, Incheon, Gyeonggi-do and other South Korean regions. Site access, travel and engineer availability require confirmation.",
+      "서울, 인천, 경기도 및 전국 현장 IT 지원을 요청하세요. 지역별 출입 조건, 출장과 엔지니어 가용 여부는 개별 확인이 필요합니다.",
+    ),
+  },
+  ...fieldGuides.map((g) => ({
+    slug: `insights/${g.slug}`,
+    title: g.title,
+    description: g.text,
+  })),
   ...services.map((s) => ({
     slug: `services/${s.slug}`,
     title: s.title,
