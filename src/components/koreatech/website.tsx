@@ -1,9 +1,9 @@
 import { publishedEngineers } from "@/lib/engineers";
 import { siteConfig } from "@/lib/site-config";
 import { RequestPrivacy } from "@/components/forms/request-privacy";
-import { RequestForm, BookingSearch } from "@/components/forms/request-form";
+import { RequestForm, PricingPage } from "./page-interactions";
+import { BookingSearch } from "@/components/forms/booking-search";
 import Image from "next/image";
-import { PricingPage } from "./pricing";
 import { KoreaCoverage } from "./korea-coverage";
 import { ServiceIllustration } from "./service-illustration";
 import {
@@ -35,7 +35,9 @@ import {
 } from "@/content/koreatech";
 import { localizedPath as path, getPage } from "@/lib/routes";
 import { pageGraph } from "@/lib/structured-data";
-import { Navigation, BrandMark, Gallery, MapMotion } from "./interactions";
+import { Navigation, MapMotion } from "./interactions";
+import { BrandMark } from "./brand-mark";
+import { Gallery } from "./gallery";
 import { WorldMap } from "@/components/sections/world-map";
 import { fieldGuides } from "@/content/field-guides";
 import { regions } from "@/lib/coverage";
@@ -222,7 +224,7 @@ function Footer({ locale }: { locale: Locale }) {
             <a className="kt-brand" href={path(locale)}>
               <BrandMark />
               <span>
-                ONSITE IT<small>SUPPORT</small>
+                ONSITE IT{" "}<small>SUPPORT</small>
               </span>
             </a>
             <p>
@@ -313,17 +315,17 @@ function Home({ locale }: { locale: Locale }) {
             <h1>
               {ko ? (
                 <>
-                  한국 현장 IT 지원.
+                  한국 현장 IT 지원 및
                   <br />
-                  현장 엔지니어링.
+                  필드 엔지니어링.
                   <br />
-                  <em>신뢰할 수 있는 인프라.</em>
+                  <em>기업 IT 인프라 지원.</em>
                 </>
               ) : (
                 <>
-                  Onsite IT Support &
+                  Onsite IT Support &{" "}
                   <br />
-                  Field Engineering
+                  Field Engineering{" "}
                   <br />
                   <em>in South Korea.</em>
                 </>
@@ -440,8 +442,8 @@ function Home({ locale }: { locale: Locale }) {
               label={ko ? "서비스 포트폴리오" : "OUR SERVICES"}
               title={
                 ko
-                  ? "인프라를 위한 실질적인 기술 지원."
-                  : "Technical depth. Practical delivery."
+                  ? "한국 기업을 위한 IT 서비스"
+                  : "Enterprise IT Services in South Korea"
               }
               description={
                 ko
@@ -464,8 +466,8 @@ function Home({ locale }: { locale: Locale }) {
               label={ko ? "글로벌 협업" : "GLOBAL REACH. LOCAL FOCUS."}
               title={
                 ko
-                  ? "글로벌 팀과 한국 현장을 연결합니다."
-                  : "Your team, anywhere. Your engineering support, in Korea."
+                  ? "글로벌 기업을 위한 한국 현장 IT 엔지니어링"
+                  : "Local IT Engineering for Global Businesses"
               }
               description={
                 ko
@@ -500,8 +502,8 @@ function Home({ locale }: { locale: Locale }) {
               label={ko ? "실무 엔지니어링" : "ENGINEERING IN PRACTICE"}
               title={
                 ko
-                  ? "기술은 현장에서 구체화됩니다."
-                  : "A closer look at the work."
+                  ? "IT 인프라 엔지니어링 경험"
+                  : "IT Infrastructure Engineering Experience"
               }
               description={
                 ko
@@ -527,8 +529,8 @@ function Home({ locale }: { locale: Locale }) {
             label={ko ? "ONSITE IT의 접근 방식" : "WHY ONSITE IT SUPPORT"}
             title={
               ko
-                ? "현장을 이해하는 기술 파트너."
-                : "Engineering that understands the assignment."
+                ? "온사이트 IT 지원을 선택하는 이유"
+                : "Why Choose Onsite IT Support?"
             }
             description={
               ko
@@ -560,8 +562,8 @@ function Home({ locale }: { locale: Locale }) {
             label={ko ? "산업별 지원" : "BUILT FOR YOUR DELIVERY MODEL"}
             title={
               ko
-                ? "글로벌 서비스의 현지 실행을 지원합니다."
-                : "An extension of your technical team."
+                ? "MSP와 기업을 위한 현장 IT 서비스"
+                : "IT Field Services for MSPs and Enterprises"
             }
           />
           <IndustryCards locale={locale} />
@@ -573,8 +575,8 @@ function Home({ locale }: { locale: Locale }) {
             label={ko ? "진행 절차" : "HOW WE WORK"}
             title={
               ko
-                ? "첫 요구사항부터 최종 인수인계까지."
-                : "A clear path from brief to handover."
+                ? "IT 서비스 진행 절차"
+                : "Our IT Service Delivery Process"
             }
           />
           <Process locale={locale} />
@@ -585,7 +587,7 @@ function Home({ locale }: { locale: Locale }) {
           <SectionHeading
             label={ko ? "자주 묻는 질문" : "YOUR QUESTIONS, ANSWERED"}
             title={
-              ko ? "프로젝트 준비에 필요한 안내." : "Before we get to work."
+              ko ? "자주 묻는 질문" : "Frequently Asked Questions"
             }
           />
           <FAQ locale={locale} />
@@ -636,8 +638,8 @@ function Technology({
             label={ko ? "기술 역량" : "TECHNOLOGY EXPERTISE"}
             title={
               ko
-                ? "기업 IT 환경의 실무 경험."
-                : "Familiar with your environment."
+                ? "기업 IT 기술 역량"
+                : "Enterprise IT Technology Expertise"
             }
             description={
               ko
@@ -1519,7 +1521,7 @@ function Interior({ locale, slug }: { locale: Locale; slug: string }) {
         </div>
       </section>
     );
-  if (slug === "pricing") return <PricingPage locale={locale} />;
+  if (slug === "pricing") return <PricingPage locale={locale} serviceOptions={services.map(s => ({ slug: s.slug, title: s.title[locale] }))} />;
   if (slug === "projects") return <Projects locale={locale} />;
   if (slug === "technology-expertise") return <Technology locale={locale} />;
   if (slug === "about") return <About locale={locale} />;
@@ -1570,11 +1572,11 @@ export function KoreatechPage({
     page.description[locale],
   );
   return (
-    <div className="kt-site">
+    <div className={slug === "" ? "kt-site kt-home" : "kt-site"}>
       <a href="#main" className="skip-link">
         {locale === "ko" ? "본문으로 이동" : "Skip to content"}
       </a>
-      <Navigation locale={locale} slug={slug} />
+      <Navigation locale={locale} slug={slug} serviceLinks={services.map(s => ({ slug: s.slug, title: s.title[locale] }))} />
       <main id="main" tabIndex={-1}>
         <script
           type="application/ld+json"

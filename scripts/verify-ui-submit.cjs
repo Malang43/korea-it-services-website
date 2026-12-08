@@ -11,6 +11,8 @@ const assert = require("node:assert/strict");
       "/ms-playwright/chromium-1243/chrome-win64/chrome.exe",
   });
   const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
+  const base = process.env.AUDIT_BASE || "http://localhost:3000";
+  if (process.env.AUDIT_STATIC_BUILD === "true") await require("./audit-static-build.cjs")(page, base);
   let mode = "success";
   await page.route("**/api/contact/", async (route) => {
     if (route.request().method() === "GET")
@@ -42,7 +44,7 @@ const assert = require("node:assert/strict");
   });
   async function fill(kind) {
     await page.goto(
-      `http://localhost:3000/${kind === "booking" ? "book-engineer" : "get-quotation"}/?city=Seoul&date=2099-01-01&time=09%3A00`,
+      `${base}/${kind === "booking" ? "book-engineer" : "get-quotation"}/?city=Seoul&date=2099-01-01&time=09%3A00`,
     );
     await page
       .getByRole("textbox", { name: "Site address / general location" })
@@ -98,7 +100,7 @@ const assert = require("node:assert/strict");
       }
     }
   mode = "initial-rate";
-  await page.goto("http://localhost:3000/book-engineer/");
+  await page.goto(`${base}/book-engineer/`);
   await page
     .getByText("Too many requests. Wait several minutes, then reload", {
       exact: false,

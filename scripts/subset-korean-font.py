@@ -12,6 +12,7 @@ available=set(font.getBestCmap())
 active=[root/'src/content/koreatech.ts',root/'src/lib/routes.ts',root/'src/lib/coverage.ts',root/'src/components/forms/quote-form-client.tsx',root/'src/components/sections/world-map.tsx',root/'src/app/global-not-found.tsx']
 active+=list((root/'src/components/koreatech').glob('*.tsx'))
 active+=list((root/'src/components/forms').glob('request-*.tsx'))
+active.append(root/'src/components/forms/booking-search.tsx')
 active.append(root/'src/lib/contact-server.ts')
 active += [root/'src/content/search.ts', root/'src/content/field-guides.ts']
 text=''.join(p.read_text(encoding='utf-8') for p in active)

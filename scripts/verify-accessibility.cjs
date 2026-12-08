@@ -17,6 +17,8 @@ const fs = require("fs");
     viewport: { width: 390, height: 844 },
   });
   const page = await context.newPage();
+  const base = process.env.AUDIT_BASE || "http://localhost:3000";
+  if (process.env.AUDIT_STATIC_BUILD === "true") await require("./audit-static-build.cjs")(page, base);
   const results = [];
   for (const route of [
     "/",
@@ -25,7 +27,7 @@ const fs = require("fs");
     "/get-quotation/",
     "/privacy/",
   ]) {
-    await page.goto("http://localhost:3000" + route);
+    await page.goto(base + route);
     const result = await new AxeBuilder({ page })
       .withTags(["wcag2a", "wcag2aa", "wcag21aa"])
       .analyze();

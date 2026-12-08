@@ -39,7 +39,7 @@ export function KoreaCoverage({ locale }: { locale: Locale }) {
         <p className="kt-map-source">{ko ? "Natural Earth 지리 데이터 · 실제 위치 기반 표시" : "Natural Earth geography · Markers use sourced coordinates"}</p>
       </div>
       <div className="kt-coverage-copy"><span className="kt-eyebrow">{ko ? "대한민국 전국 서비스 요청" : "LOCAL ENGINEERING. NATIONWIDE POSSIBILITIES."}</span>
-        <h2 id={titleId}>{ko ? "프로젝트가 있는 곳에서 함께 준비합니다." : "Your next project. Anywhere in Korea."}</h2>
+        <h2 id={titleId}>{ko ? "한국 전역의 현장 IT 지원" : "Nationwide Onsite IT Support Across Korea"}</h2>
         <p>{ko ? "현장 IT 엔지니어링, 네트워크, 서버, 엔드포인트 및 원격 지원 요청을 전국에서 검토합니다. 지역을 선택해 프로젝트를 준비하세요." : "From enterprise workplaces to data-center environments, we review onsite and remote IT support requests throughout South Korea. Select a region to plan your engagement."}</p>
         <div className="kt-region-list" role="group" aria-label={ko?"서비스 요청 지역":"Service request regions"}>{regions.map(r=><button type="button" key={r[0]} aria-pressed={selected===r[0]} onClick={()=>setSelected(r[0])}>{r[ko?1:0]}</button>)}</div>
         <div className="kt-region-detail" aria-live="polite" aria-atomic="true"><span className="kt-eyebrow">{ko?"선택한 요청 지역":"YOUR REQUEST LOCATION"}</span><h3>{name}</h3>

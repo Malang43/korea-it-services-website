@@ -3,7 +3,15 @@
 .kt-site :is(a,button,input,select,summary,[tabindex]):focus-visible{outline:3px solid var(--kt-focus);outline-offset:5px}
 .kt-site :is(.kt-hero,.kt-global,.kt-cta,.kt-interior-hero) :is(a,button):focus-visible{outline-color:#67e8f9}
 .kt-header-inner{gap:24px}.kt-nav{gap:clamp(13px,1.5vw,24px)}.kt-brand>span{font-size:1.15rem}.kt-nav-link{white-space:nowrap}.kt-nav-quote{flex-shrink:0}
-.kt-hero h1{letter-spacing:-.045em}.kt-hero-photo{border:1px solid #60718c66;box-shadow:0 32px 80px #02091655}.kt-hero-image-label{bottom:44px}.kt-coordination-card{bottom:-12px;background:linear-gradient(120deg,#17283e,#10213a)}
+.kt-hero h1{letter-spacing:-.045em;font-size:clamp(2rem,4.05vw,3.85rem);overflow-wrap:normal;word-break:normal;hyphens:none;text-wrap:balance}
+.kt-site:lang(en){word-break:normal;overflow-wrap:break-word}
+.kt-site:lang(ko){word-break:normal;line-break:strict}
+.kt-site:lang(en) :is(h1,h2,h3){overflow-wrap:normal;word-break:normal;hyphens:none}
+.kt-site:lang(ko) :is(h1,h2,h3){word-break:normal;overflow-wrap:normal;line-break:strict}
+.kt-hero-copy{min-width:0}
+/* Skip offscreen layout/paint while keeping section content in HTML and search. */
+.kt-home main > :is(.kt-section,.kt-global){content-visibility:auto;contain-intrinsic-block-size:auto 800px}
+.kt-hero-photo{border:1px solid #60718c66;box-shadow:0 32px 80px #02091655}.kt-hero-image-label{bottom:44px}.kt-coordination-card{bottom:-12px;background:linear-gradient(120deg,#17283e,#10213a)}
 .kt-section{padding-block:clamp(56px,6.2vw,94px)}
 .kt-section-heading h2{letter-spacing:-.035em}.kt-service-card,.kt-industry-card,.kt-project-card{border-radius:var(--kt-radius);transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
 .kt-service-card:hover,.kt-service-card:focus-visible,.kt-industry-card:hover,.kt-project-card:hover{border-color:#73a7ef;box-shadow:var(--kt-elevation);transform:translateY(-4px)}

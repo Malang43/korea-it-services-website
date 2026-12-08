@@ -6,7 +6,7 @@ Bilingual enterprise IT infrastructure and onsite engineering website for South 
 
 Use Node 24 (pinned in .node-version; Next.js minimum 20.9), `npm ci`, then `npm run dev`. Read installed Next.js guidance under node_modules/next/dist/docs before framework changes. Required checks: `npm run lint`, `npx tsc --noEmit`, `npm run build`. Set an explicit HTTPS NEXT_PUBLIC_SITE_URL for production builds.
 
-There are 35 pages per language, defined in src/lib/routes.ts. English uses `/`; Korean equivalents use `/ko/`. Original localized service and experience content is in src/content/koreatech.ts. Server rendering is in src/components/koreatech/website.tsx; interactive navigation/gallery are isolated in interactions.tsx. Styling is in src/app/koreatech.css. The established language root layouts and self-hosted fonts are retained.
+There are 40 pages per language, defined in src/lib/routes.ts. English uses `/`; Korean equivalents use `/ko/`. Original localized service and experience content is in src/content/koreatech.ts. Server rendering is in src/components/koreatech/website.tsx; interactive navigation and gallery are isolated in interactions.tsx and gallery.tsx. The gallery lightbox loads on demand; the homepage booking search is a server component. Styling is in src/app/koreatech.css and src/app/refinement.css. The established language root layouts and self-hosted fonts are retained.
 
 ## Review deployment
 

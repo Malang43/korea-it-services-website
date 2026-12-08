@@ -9,7 +9,7 @@ export const englishSeo = {
   "work/catalyst-9300-stack-seoul": { title: "Catalyst 9300 switch-stack case in Seoul", description: "Reference case notes on a three-switch Catalyst 9300 stack and re-cabling in Seoul. Approval to publish as company work and project images are pending." },
   "work/server-decommission-gyeonggi": { title: "Server decommissioning case in Gyeonggi", description: "Reference case notes on server removal, drive handling and disposal handover in Gyeonggi. Approval to publish as company work remains pending." },
   "work/cable-connectivity-seoul-office": { title: "Office cable connectivity case in Seoul", description: "Reference case notes on on-site cable connectivity support with remote vendor engineers in Seoul. Company publication approval and images are pending." },
-  contact: { description: "Describe your site, work window and required outcome to prepare a quote enquiry. Enquiry delivery remains disabled pending business and privacy approval." },
+  contact: { description: "Describe your site, work window and required outcome to prepare a quote enquiry. Requests are reviewed manually; scope, availability and scheduling require confirmation." },
   "ai-engineering": { description: "Explore AI deployment, integration and localisation with Korean enterprise teams. Customer environment, scope and handover require prior agreement." },
   privacy: { description: "Read the draft privacy notice for this inactive preview. Controller details, providers, retention and effective date require approval before enquiries open." },
 } as const;
