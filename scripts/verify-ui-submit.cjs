@@ -49,17 +49,17 @@ const assert = require("node:assert/strict");
     await page
       .getByRole("textbox", { name: "Site address / general location" })
       .fill("TEST site");
-    await page.getByRole("button", { name: "Continue", exact: true }).click();
-    await page.getByRole("button", { name: "Continue", exact: true }).click();
+    await page.getByRole("button", { name: "Next", exact: true }).click();
+    await page.getByRole("button", { name: "Next", exact: true }).click();
     for (const [name, value] of [
       ["Full name", "TEST Owner"],
       ["Company", "TEST Company"],
       ["Business email", "owner@example.test"],
-      ["Phone with country code", "+821012345678"],
+      ["Phone number", "+821012345678"],
       ["Detailed work description", "TEST mocked UI only"],
     ])
       await page.getByRole("textbox", { name, exact: false }).fill(value);
-    await page.getByRole("button", { name: "Continue", exact: true }).click();
+    await page.getByRole("button", { name: "Next", exact: true }).click();
     await page.getByRole("checkbox").check();
     await page
       .getByRole("button", {

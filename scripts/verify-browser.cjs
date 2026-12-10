@@ -62,8 +62,8 @@ const fs = require("fs");
   await page
     .getByRole("textbox", { name: "Site address / general location" })
     .fill("Test site");
-  await page.getByRole("button", { name: "Continue", exact: true }).click();
-  await page.getByRole("button", { name: "Continue", exact: true }).click();
+  await page.getByRole("button", { name: "Next", exact: true }).click();
+  await page.getByRole("button", { name: "Next", exact: true }).click();
   await page.getByRole("textbox", { name: "Full name" }).fill("Owner Test");
   await page
     .getByRole("textbox", { name: "Company", exact: false })
@@ -72,12 +72,12 @@ const fs = require("fs");
     .getByRole("textbox", { name: "Business email" })
     .fill("owner@example.test");
   await page
-    .getByRole("textbox", { name: "Phone with country code" })
+    .getByRole("textbox", { name: "Phone number" })
     .fill("+821012345678");
   await page
     .getByRole("textbox", { name: "Detailed work description" })
     .fill("Mocked UI test only");
-  await page.getByRole("button", { name: "Continue", exact: true }).click();
+  await page.getByRole("button", { name: "Next", exact: true }).click();
   const disabled = await page
     .getByRole("button", { name: "Submit Booking Request" })
     .isDisabled();

@@ -53,13 +53,11 @@ export function Navigation({ locale, slug, serviceLinks }: { locale: Locale; slu
     };
   }, [mega, mobile]);
   const links = [
-    ["book-engineer", ko ? "엔지니어 요청" : "Book an Engineer"],
+    ["#coverage", ko ? "지원 지역" : "Coverage"],
     ["pricing", ko ? "요금 안내" : "Pricing"],
     ["industries", ko ? "산업별 지원" : "Industries"],
-    ["projects", ko ? "프로젝트 경험" : "Projects"],
-    ["technology-expertise", ko ? "기술 역량" : "Expertise"],
-    ["about", ko ? "회사 소개" : "About"],
     ["insights", ko ? "자료실" : "Resources"],
+    ["about", ko ? "회사 소개" : "About"],
   ];
   return (
     <header className="kt-header">
@@ -159,7 +157,7 @@ export function Navigation({ locale, slug, serviceLinks }: { locale: Locale; slu
                   ? "kt-nav-link active"
                   : "kt-nav-link"
               }
-              href={path(locale, s)}
+              href={s === "#coverage" ? `${path(locale)}#coverage` : path(locale, s)}
               onClick={() => setMobile(false)}
               aria-current={slug === s ? "page" : undefined}
             >
@@ -168,15 +166,17 @@ export function Navigation({ locale, slug, serviceLinks }: { locale: Locale; slu
           ))}
           <a
             className="kt-language"
+            aria-label={ko ? "View in English" : "한국어로 보기"}
             href={path(ko ? "en" : "ko", slug)}
             lang={ko ? "en" : "ko"}
             hrefLang={ko ? "en" : "ko"}
           >
             <Globe2 size={15} />
-            {ko ? "EN" : "한국어"}
+            {ko ? "EN" : "KR"}
           </a>
-          <a className="kt-button kt-nav-quote" href={path(locale, "contact")}>
-            {ko ? "견적 요청" : "Request a quote"}
+          <a className="kt-button kt-nav-quote" href={path(locale, "book-engineer")}>
+            {ko ? "엔지니어 요청" : "Book an Engineer"}
+            <span className="kt-button-arrow" aria-hidden="true">→</span>
           </a>
         </nav>
       </div>

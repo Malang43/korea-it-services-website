@@ -1,4 +1,6 @@
 "use client";
+import type { CountryCode } from "libphonenumber-js";
+import { InternationalPhone } from "./international-phone";
 import { useEffect, useRef, useState } from "react";
 import {
   requestServices,
@@ -24,8 +26,8 @@ const labels: Record<string, [string, string]> = {
   name: ["Full name", "성명"],
   company: ["Company", "회사명"],
   email: ["Business email", "업무 이메일"],
-  phone: ["Phone with country code (+82…)", "국가 코드 포함 전화번호 (+82…)"],
-  whatsapp: ["WhatsApp (+ country code)", "WhatsApp (국가 코드 포함)"],
+  phone: ["Contact phone", "국가 코드 포함 전화번호 (+82…)"],
+  whatsapp: ["WhatsApp", "WhatsApp (국가 코드 포함)"],
   country: ["Country", "국가"],
   city: ["City / region", "도시 / 지역"],
   address: ["Site address / general location", "현장 주소 / 위치"],
@@ -52,6 +54,8 @@ export function RequestForm({
   const ko = locale === "ko",
     t = (en: string, kr: string) => (ko ? kr : en);
   const [stage, setStage] = useState(0),
+    [sameWhatsapp, setSameWhatsapp] = useState(false),
+    [phoneCountries,setPhoneCountries] = useState<Record<string,CountryCode>>({phone:"KR",whatsapp:"KR"}),
     [data, setData] = useState<Record<string, string>>({
       country: "South Korea",
       timezone: "Asia/Seoul",
@@ -119,11 +123,19 @@ export function RequestForm({
   useEffect(() => {
     if (stage > 0) heading.current?.focus();
   }, [stage]);
+  useEffect(() => {
+    window.history.replaceState({...window.history.state, bookingStep:0}, "");
+    const back = (event:PopStateEvent) => {setStage(Number.isInteger(event.state?.bookingStep) ? event.state.bookingStep : 0);setError("");};
+    window.addEventListener("popstate",back);
+    return ()=>window.removeEventListener("popstate",back);
+  }, []);
+  function navigate(next:number){setError("");setStage(next);window.history.pushState({...window.history.state,bookingStep:next}, "");}
   const update = (key: string, value: string) => {
-    setData((d) => ({ ...d, [key]: value }));
+    setData((d) => ({ ...d, [key]: value, ...(key === "phone" && sameWhatsapp ? {whatsapp:value} : {}) }));
     setError("");
   };
   const field = (key: keyof typeof labels, required = false, type = "text") => (
+    key === "phone" || key === "whatsapp" ? <div key={key}><span>{labels[key][ko ? 1 : 0]} {required ? "*" : t("(optional)","(선택)")}</span><InternationalPhone initialCountry={phoneCountries[key]} onCountryChange={country=>setPhoneCountries(previous=>({...previous,[key]:country}))} name={key} value={data[key] || ""} locale={locale} required={required} disabled={key === "whatsapp" && sameWhatsapp} onChange={value=>update(key,value)} /></div> :
     <label key={key}>
       {labels[key][ko ? 1 : 0]} {required ? "*" : t("(optional)", "(선택)")}
       {["message", "technical", "access", "notes"].includes(key) ? (
@@ -152,6 +164,7 @@ export function RequestForm({
     </label>
   );
   async function submit() {
+    if (busy) return;
     if (!submittedAt.current) submittedAt.current = new Date().toISOString();
     const payload = {
       ...data,
@@ -271,8 +284,8 @@ export function RequestForm({
     <section className="oit-request">
       <ol className="oit-steps">
         {stages.map((s, i) => (
-          <li key={s} aria-current={stage === i ? "step" : undefined}>
-            {i + 1}. {s}
+          <li className={i < stage ? "is-complete" : ""} key={s} aria-current={stage === i ? "step" : undefined}>
+            {i < stage ? "✓" : i + 1}. {s}
           </li>
         ))}
       </ol>
@@ -306,7 +319,13 @@ export function RequestForm({
       <form
         onSubmit={(e) => {
           e.preventDefault();
-          if (stage < 3) setStage(stage + 1);
+          if (stage < 3) {
+            const checks = validateRequest({...data, kind, locale, consent:true, whatsappConsent}, new Date(), approvedEngineers.map(e=>e.id));
+            const relevant = stage===0 ? ["country","city","address","date","time","schedule","duration","engineers","service","timezone"] : stage===2 ? ["name","company","email","phone","whatsapp","message","communication"] : ["preferredEngineer","level"];
+            const invalid=checks.errors.filter(k=>relevant.includes(k));
+            if(invalid.length){setError(t("Please check: ","확인해 주세요: ")+invalid.map(k=>labels[k]?.[ko?1:0]||k).join(", "));return;}
+            navigate(stage + 1);
+          }
           else void submit();
         }}
       >
@@ -446,6 +465,7 @@ export function RequestForm({
               {field("company", true)}
               {field("email", true, "email")}
               {field("phone", true, "tel")}
+              <label className="oit-wide oit-check"><input type="checkbox" checked={sameWhatsapp} onChange={e=>{setSameWhatsapp(e.target.checked);if(e.target.checked)update("whatsapp",data.phone||"");}}/>{t("My WhatsApp number is the same as my contact number.","WhatsApp 번호가 연락처와 같습니다.")}</label>
               {field("whatsapp", false, "tel")}
               <label>
                 {t("Preferred communication", "희망 연락 방법")}
@@ -483,6 +503,7 @@ export function RequestForm({
           )}
           {stage === 3 && (
             <div className="oit-wide">
+              <div className="oit-actions">{stages.slice(0,3).map((label,i)=><button key={label} type="button" className="kt-button kt-button-secondary" onClick={()=>{navigate(i);}}>{t("Edit ","수정: ")}{label}</button>)}</div>
               <dl className="oit-summary">
                 {Object.entries(data)
                   .filter(([k, v]) => v && k !== "website")
@@ -561,9 +582,9 @@ export function RequestForm({
               type="button"
               className="kt-button kt-button-secondary"
               disabled={busy}
-              onClick={() => setStage(stage - 1)}
+              onClick={() => {navigate(stage - 1);}}
             >
-              {t("Back", "이전")}
+              {t("Previous", "이전")}
             </button>
           )}
           <button
@@ -576,7 +597,7 @@ export function RequestForm({
                 ? kind === "booking"
                   ? t("Submit Booking Request", "예약 요청 제출")
                   : t("Submit Quotation Request", "견적 요청 제출")
-                : t("Continue", "다음")}
+                : t("Next", "다음")}
           </button>
         </div>
       </form>

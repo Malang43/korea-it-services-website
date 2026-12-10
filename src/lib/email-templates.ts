@@ -1,3 +1,4 @@
+import { parsePhoneNumberFromString } from "libphonenumber-js/max";
 import type { RequestData } from "./request-validation";
 import { publishedEngineers } from "./engineers";
 const SITE = "https://onsiteitdesk.com";
@@ -89,7 +90,7 @@ export function emailTemplates(
   const ownerTitle = booking
     ? t("New Engineer Booking Request", "새 엔지니어 예약 요청")
     : t("New Quotation Request", "새 견적 요청");
-  const status = t("Pending Confirmation", "확인 대기");
+  const status = t("Awaiting availability & service confirmation", "엔지니어 가용성 및 서비스 확인 대기");
   const pending = t("Pending Manual Confirmation", "담당자 확인 대기");
   const duration = data.duration
     ? `${data.duration} ${t(Number(data.duration) === 1 ? "hour" : "hours", "시간")}`
@@ -134,7 +135,7 @@ export function emailTemplates(
     : t("Request a suitable engineer", "적합한 엔지니어 추천 요청");
   const whatsappNumber = (data.whatsapp || "").replace(/[ ()-]/g, "");
   const whatsapp =
-    data.whatsappConsent && /^\+[1-9]\d{6,14}$/.test(whatsappNumber)
+    data.whatsappConsent && parsePhoneNumberFromString(whatsappNumber, {extract:false})?.isValid()
       ? `https://wa.me/${whatsappNumber.slice(1)}?text=${encodeURIComponent(`Onsite IT Support | ${reference}`)}`
       : "";
   const reply = `mailto:${encodeURIComponent(data.email)}?subject=${encodeURIComponent(`Re: ${reference}`)}`;

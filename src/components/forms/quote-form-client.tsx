@@ -1,4 +1,5 @@
 "use client";
+import { InternationalPhone } from "./international-phone";
 import Link from "next/link";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { fieldLimits, services, urgencies, validateEnquiry, type ContactErrors, type ContactField } from "@/lib/contact-validation";
@@ -33,6 +34,7 @@ const copy = {
 } as const;
 type State = "idle" | "loading" | "success" | "failure";
 export function QuoteFormClient({ locale }: { locale: Locale }) {
+  const [phone,setPhone]=useState("");
   const t = copy[locale], [availability, setAvailability] = useState<"checking" | "ready" | "disabled">(enquiryDeliveryLocked ? "disabled" : "checking");
   const [token, setToken] = useState(""), [state, setState] = useState<State>("idle"), [errors, setErrors] = useState<ContactErrors>({}), [notice, setNotice] = useState("");
   const status = useRef<HTMLDivElement>(null), formRef = useRef<HTMLFormElement>(null), requestId = useRef<string>("");
@@ -52,6 +54,7 @@ export function QuoteFormClient({ locale }: { locale: Locale }) {
   const attributes = (name: ContactField) => ({ id: `quote-${name}`, "aria-invalid": !!errors[name], "aria-describedby": errors[name] ? `quote-${name}-error` : undefined });
   const error = (name: ContactField) => errors[name] && <span className="quote-field-error" id={`quote-${name}-error`}>{errorText(name)}</span>;
   function input(name: keyof typeof fieldLimits, required = false, type = "text", autoComplete?: string) {
+    if(name === "phone") return <div className="ref-field"><span>{t.labels.phone}</span><InternationalPhone name="phone" value={phone} onChange={setPhone} locale={locale}/>{error(name)}</div>;
     return <label className="ref-field"><span>{t.labels[name]}{required && <> <span className="ref-required">*</span></>}</span><input {...attributes(name)} name={name} type={type} autoComplete={autoComplete} required={required} maxLength={fieldLimits[name]} />{error(name)}</label>;
   }
   async function submit(event: FormEvent<HTMLFormElement>) {
@@ -66,7 +69,7 @@ export function QuoteFormClient({ locale }: { locale: Locale }) {
     try {
       const response = await fetch("/api/contact/", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...checked.data, website: raw.website || "", token, requestId: requestId.current }), signal: AbortSignal.timeout(20000) });
       const data = await response.json();
-      if (response.ok && data.accepted === true) { setState("success"); setNotice(t.success); requestId.current = ""; formRef.current?.reset(); }
+      if (response.ok && data.accepted === true) { setState("success"); setNotice(t.success); requestId.current = ""; formRef.current?.reset(); setPhone(""); }
       else {
         setState("failure");
         if (response.status === 422 && data.fields) { const allowed: ContactErrors = {}; for (const field of [...Object.keys(fieldLimits), "service", "urgency"] as ContactField[]) if (["required", "invalid", "tooLong"].includes(data.fields[field])) allowed[field] = data.fields[field]; setErrors(allowed); }

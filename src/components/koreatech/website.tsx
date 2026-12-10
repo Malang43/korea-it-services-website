@@ -17,7 +17,6 @@ import {
   Laptop,
   PanelsTopLeft,
   Check,
-  ShieldCheck,
   ClipboardCheck,
   MapPin,
   Layers3,
@@ -35,10 +34,9 @@ import {
 } from "@/content/koreatech";
 import { localizedPath as path, getPage } from "@/lib/routes";
 import { pageGraph } from "@/lib/structured-data";
-import { Navigation, MapMotion } from "./interactions";
+import { Navigation } from "./interactions";
 import { BrandMark } from "./brand-mark";
 import { Gallery } from "./gallery";
-import { WorldMap } from "@/components/sections/world-map";
 import { fieldGuides } from "@/content/field-guides";
 import { regions } from "@/lib/coverage";
 import { teamPreparation } from "@/content/search";
@@ -75,6 +73,7 @@ function Button({
       href={path(locale, slug)}
     >
       {children}
+      <span className="kt-button-arrow" aria-hidden="true">→</span>
     </a>
   );
 }
@@ -207,7 +206,7 @@ function CTA({ locale }: { locale: Locale }) {
               : "From the first technical brief to the final handover. Start with a clearly defined scope."}
           </p>
         </div>
-        <Button locale={locale}>
+        <Button locale={locale} slug="book-engineer">
           {locale === "ko" ? "프로젝트 문의 준비" : "Book an Engineer"}
         </Button>
       </div>
@@ -323,11 +322,11 @@ function Home({ locale }: { locale: Locale }) {
                 </>
               ) : (
                 <>
-                  Onsite IT Support &{" "}
+                  Enterprise IT Support.
                   <br />
-                  Field Engineering{" "}
+                  On Demand in
                   <br />
-                  <em>in South Korea.</em>
+                  <em>South Korea.</em>
                 </>
               )}
             </h1>
@@ -344,7 +343,6 @@ function Home({ locale }: { locale: Locale }) {
                 {ko ? "견적 요청" : "Get a Quotation"}
               </Button>
             </div>
-            <BookingSearch locale={locale} />
             <div className="kt-hero-assurance">
               <span>
                 <Check size={15} />
@@ -414,25 +412,15 @@ function Home({ locale }: { locale: Locale }) {
           </a>
         </div>
       </section>
+      <div className="kt-container premium-booking"><BookingSearch locale={locale} /></div>
       <section id="capabilities" className="kt-capability-strip">
         <div className="kt-container">
-          {[0, 1, 2, 5, 3, 6].map((n) => (
-            <a key={n} href={path(locale, `services/${services[n].slug}`)}>
-              <Icon name={services[n].icon} />
-              <span>
-                {
-                  [
-                    bi("Field engineering", "현장 엔지니어링"),
-                    bi("Network infrastructure", "네트워크 인프라"),
-                    bi("Server support", "서버 지원"),
-                    bi("Endpoint management", "엔드포인트 관리"),
-                    bi("Remote hands", "리모트 핸즈"),
-                    bi("Asset management", "자산 관리"),
-                  ][[0, 1, 2, 5, 3, 6].indexOf(n)][locale]
-                }
-              </span>
-            </a>
-          ))}
+          {[
+            {icon:"field",slug:"service-areas",text:bi("South Korea coverage","대한민국 서비스 지역")},
+            {icon:"remote",slug:"contact",text:bi("English & Korean communication","영어 · 한국어 소통")},
+            {icon:"server",slug:"technology-expertise",text:bi("Enterprise IT engineering","기업 IT 엔지니어링")},
+            {icon:"network",slug:"industries",text:bi("Project-based support","프로젝트 단위 지원")},
+          ].map(item=><a key={item.slug} href={path(locale,item.slug)}><Icon name={item.icon}/><span>{item.text[locale]}</span></a>)}
         </div>
       </section>
       <section className="kt-section">
@@ -459,42 +447,6 @@ function Home({ locale }: { locale: Locale }) {
         </div>
       </section>
       <KoreaCoverage locale={locale} />
-      <section className="kt-global">
-        <div className="kt-container">
-          <div className="kt-global-top">
-            <SectionHeading
-              label={ko ? "글로벌 협업" : "GLOBAL REACH. LOCAL FOCUS."}
-              title={
-                ko
-                  ? "글로벌 기업을 위한 한국 현장 IT 엔지니어링"
-                  : "Local IT Engineering for Global Businesses"
-              }
-              description={
-                ko
-                  ? "해외 서비스 제공업체와 기업 IT 부서가 현장 작업을 명확하게 조율할 수 있도록 지원합니다."
-                  : "A local connection for international service providers and enterprise teams. Coordinate the plan remotely. Execute the physical work locally."
-              }
-              light
-            />
-            <div className="kt-korea-label">
-              <MapPin />
-              <span>
-                {ko ? "대한민국" : "SOUTH KOREA"}
-                <strong>
-                  {ko ? "현장 엔지니어링 중심" : "Our service focus"}
-                </strong>
-              </span>
-            </div>
-          </div>
-          <WorldMap locale={locale} />
-          <MapMotion />
-          <p className="kt-map-note">
-            {ko
-              ? "연결선은 글로벌 협업 방식을 설명하는 예시이며 실제 고객 위치나 해외 사무소를 의미하지 않습니다. 서울은 지리적 기준점입니다."
-              : "Illustrative connections show our coordination model, not verified client locations or international offices. Seoul is a geographic reference."}
-          </p>
-        </div>
-      </section>
       <section className="kt-section">
         <div className="kt-container">
           <div className="kt-heading-row">
@@ -523,38 +475,6 @@ function Home({ locale }: { locale: Locale }) {
           </p>
         </div>
       </section>
-      <section className="kt-section kt-soft">
-        <div className="kt-container kt-why">
-          <SectionHeading
-            label={ko ? "ONSITE IT의 접근 방식" : "WHY ONSITE IT SUPPORT"}
-            title={
-              ko
-                ? "온사이트 IT 지원을 선택하는 이유"
-                : "Why Choose Onsite IT Support?"
-            }
-            description={
-              ko
-                ? "실제 업무 경험을 바탕으로 현장 요건과 원격팀의 기대를 함께 확인합니다."
-                : "Practical enterprise experience meets careful coordination. We focus on the details that make onsite work easier to manage."
-            }
-          />
-          <div className="kt-why-grid">
-            {[
-              bi("Practical technical experience", "실무 기술 경험"),
-              bi("Professional remote coordination", "전문적인 원격 협업"),
-              bi("Flexible project-based support", "프로젝트 단위 지원"),
-              bi("Clear technical documentation", "명확한 기술 문서화"),
-              bi("Infrastructure expertise", "인프라 기술 역량"),
-              bi("South Korea-focused execution", "한국 현장 중심 수행"),
-            ].map((t, i) => (
-              <div key={t.en}>
-                {i % 2 ? <ClipboardCheck /> : <ShieldCheck />}
-                <h3>{t[locale]}</h3>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
       <Technology locale={locale} compact />
       <section className="kt-section kt-soft">
         <div className="kt-container">
@@ -580,6 +500,12 @@ function Home({ locale }: { locale: Locale }) {
             }
           />
           <Process locale={locale} />
+        </div>
+      </section>
+      <section className="kt-section premium-resources">
+        <div className="kt-container">
+          <SectionHeading label={ko ? "기술 자료" : "FIELD NOTES"} title={ko ? "현장 작업을 위한 실용 가이드" : "Plan a better onsite engagement"}/>
+          <div className="kt-grid-three">{fieldGuides.slice(0,3).map(guide=><a className="kt-info-card" key={guide.slug} href={path(locale,`insights/${guide.slug}`)}><h3>{guide.title[locale]}</h3><p>{guide.text[locale]}</p><span className="kt-text-link">{ko ? "가이드 읽기" : "Read the guide →"}</span></a>)}</div>
         </div>
       </section>
       <section className="kt-section kt-soft">
@@ -841,7 +767,6 @@ function ServiceDetail({
               label={ko ? "기술 지원 범위" : "TECHNICAL CAPABILITIES"}
               title={s.short[locale]}
             />
-            <p className="kt-body-large">{s.description[locale]}</p>
             {serviceNote(s.slug, locale) && (
               <aside className="kt-note">{serviceNote(s.slug, locale)}</aside>
             )}

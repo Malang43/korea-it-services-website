@@ -1,3 +1,4 @@
+import { parsePhoneNumberFromString } from "libphonenumber-js/max";
 export const requestServices = [
   "Network Smart Hands",
   "Rack & Stack",
@@ -40,7 +41,7 @@ export type RequestData = Record<keyof typeof limits, string> & {
   whatsappConsent: boolean;
 };
 export function normalizePhone(value: string) {
-  return value.replace(/[ ()-]/g, "");
+  return parsePhoneNumberFromString(value, { extract: false })?.number || value.replace(/[ ()-]/g, "");
 }
 export function validateRequest(
   raw: Record<string, unknown>,
@@ -76,7 +77,7 @@ export function validateRequest(
     errors.push("email");
   for (const key of ["phone", "whatsapp"] as const) {
     data[key] = normalizePhone(data[key]);
-    if (data[key] && !/^\+[1-9]\d{6,14}$/.test(data[key])) errors.push(key);
+    if (data[key] && !parsePhoneNumberFromString(data[key], { extract: false })?.isValid()) errors.push(key);
   }
   if (
     !requestServices.includes(raw.service as (typeof requestServices)[number])

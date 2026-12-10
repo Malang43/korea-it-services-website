@@ -1,0 +1,191 @@
+﻿/* Shared type and interaction system for all 80 English/Korean routes.
+   #main deliberately replaces the earlier per-template type sizes. */
+.kt-site {
+  --type-body: clamp(1rem, .94rem + .2vw, 1.125rem);
+  --type-home: clamp(2.25rem, 1.5rem + 3vw, 4.5rem);
+  --type-h1: clamp(2rem, 1.5rem + 2vw, 3.5rem);
+  --type-h2: clamp(1.75rem, 1.25rem + 1.7vw, 2.75rem);
+  --type-h3: clamp(1.375rem, 1.1rem + .75vw, 1.875rem);
+  --type-card: clamp(1.25rem, 1.1rem + .4vw, 1.625rem);
+  --type-control: 1rem;
+  --type-label: 1rem;
+  --type-small: .875rem;
+  --interaction-time: 210ms;
+  font-size: var(--type-body);
+  line-height: 1.75;
+}
+.kt-site #main h1 { font-size:var(--type-h1); line-height:1.14; letter-spacing:-.035em; text-wrap:balance; }
+.kt-home #main .kt-hero h1 { font-size:var(--type-home); line-height:1.12; }
+.kt-site #main h2 { font-size:var(--type-h2); line-height:1.22; letter-spacing:-.03em; text-wrap:balance; }
+.kt-site #main h3 { font-size:var(--type-h3); line-height:1.35; letter-spacing:-.02em; }
+.kt-site #main :is(.kt-service-card,.kt-industry-card,.kt-project-card,.kt-info-card,.kt-process,.kt-pricing-cards) h3 { font-size:var(--type-card); }
+.kt-site #main :is(p,li,dt,dd) { font-size:var(--type-body); line-height:1.75; }
+.kt-site #main p { margin-block: 1em; }
+.kt-site #main :is(.kt-eyebrow,.kt-caption,.kt-coverage-caveat,.kt-map-note,.kt-map-source,.kt-photo-caption,.kt-service-illustration>span) { font-size:var(--type-small); line-height:1.65; }
+.kt-site #main .kt-map-source { font-size:.875rem!important; }
+.kt-site #main :is(.kt-hero-eyebrow,.kt-map-caption,.kt-hero-bottom,.kt-pricing-unit) { font-size:.875rem; letter-spacing:.08em; }
+.kt-site #main .kt-eyebrow { margin-bottom:16px; }
+.kt-site #main .kt-section-heading > p { max-width:68ch; }
+.kt-site #main :is(.kt-text-link,.kt-card-action,.kt-capability-strip a,.kt-technologies span,.kt-faq summary,.kt-region-list button,.kt-filters button,.oit-popular a,.oit-search summary) { font-size:1rem; }
+.kt-site #main :is(.kt-capability-strip a,.kt-technologies span) { line-height:1.5; }
+.kt-site #main .kt-service-card { min-height:270px; height:auto; }
+.kt-site #main :is(.kt-service-card,.kt-industry-card) h3 { max-width:none; }
+.kt-site #main .kt-hero { padding-top:32px; }
+.kt-site #main :is(.kt-form-group-title,.kt-pricing-unit) { font-size:1rem; }
+.kt-site #main .kt-hero-photo { min-height:340px; }
+.kt-site #main .kt-hero-image-label strong { font-size:1.125rem; line-height:1.5; }
+.kt-site #main .kt-coordination-card strong { font-size:1rem; }
+.kt-site #main .kt-coordination-card small { font-size:.75rem; line-height:1.6; }
+.kt-site #main .kt-hero-bottom > span { font-size:.875rem; max-width:none; }
+.kt-site #main .kt-hero-bottom a { font-size:1rem; }
+
+/* Dark, compact sticky header. The booking action appears exactly once. */
+.kt-site .kt-header { background:#0b1b30; color:#e4eefb; border-bottom:1px solid #2d445e; backdrop-filter:none; }
+.kt-site .kt-header-inner { height:82px; gap:20px; width:min(1472px,calc(100% - 48px)); }
+.kt-site .kt-header .kt-brand { color:#fff; gap:12px; }
+.kt-site .kt-header .kt-brand > svg { width:48px; height:48px; flex-shrink:0; }
+.kt-site .kt-header .kt-brand > span { font-size:1.3rem; line-height:1.15; letter-spacing:.035em; }
+.kt-site .kt-header .kt-brand small { color:#a6d5ec; font-size:.75rem; letter-spacing:.3em; margin-top:5px; }
+.kt-site .kt-nav { gap:4px!important; }
+.kt-site :is(.kt-nav-link,.kt-language) { padding:10px; font-size:1rem; font-weight:550; line-height:1.4; min-height:44px; border:1px solid transparent; border-radius:7px; color:#d7e4f5; transition:background-color var(--interaction-time),color var(--interaction-time),border-color var(--interaction-time); }
+.kt-site .kt-nav-link::after { display:none; }
+.kt-site :is(.kt-nav-link,.kt-language):is(:hover,:focus-visible) { background:#163651; color:#a7eef6; border-color:#38647f; box-shadow:none; }
+.kt-site .kt-nav-link.active { background:#173954; color:#fff; border-color:#43738c; box-shadow:inset 0 -2px #65d5e6; }
+.kt-site .kt-nav-link:active,.kt-site .kt-language:active { background:#24516e; color:#fff; }
+.kt-site .kt-nav-link > svg { transition:transform var(--interaction-time); }
+.kt-site .kt-nav-link[aria-expanded=true] > svg { transform:rotate(180deg); }
+.kt-site .kt-header :is(a,button):focus-visible { outline:3px solid #7fe1ee; outline-offset:3px; }
+.kt-site .kt-nav-quote { margin-left:8px; font-size:1rem; padding:11px 16px; min-height:46px; }
+.kt-site .kt-menu-toggle { color:#e3efff; border:1px solid #53708e; border-radius:7px; background:#122c46; }
+.kt-site .kt-menu-toggle:hover { background:#24516e; }
+.kt-site .kt-mega { background:#10263e; color:#e2edfb; border-bottom:1px solid #385773; box-shadow:0 20px 36px #07142450; padding-block:28px; gap:32px; }
+.kt-site .kt-mega-intro h2 { font-size:1.625rem; line-height:1.4; }
+.kt-site .kt-mega :is(.kt-eyebrow,.kt-mega-intro a) { color:#9de6f2; font-size:.9375rem; }
+.kt-site .kt-mega-grid a { font-size:1rem; line-height:1.5; color:#e1edfa; border-color:#37536e; border-radius:8px; transition:background-color var(--interaction-time),color var(--interaction-time),border-color var(--interaction-time); }
+.kt-site .kt-mega-grid a:is(:hover,:focus-visible,:active) { background:#204964; color:#fff; border-color:#6ad2e5; }
+
+/* Full-background CTA responses; secondary actions remain clear on light/dark surfaces. */
+.kt-site .kt-button { font-size:var(--type-control); line-height:1.45; font-weight:650; gap:10px; min-height:48px; background:#2563eb; border:1px solid #2563eb; color:#fff; transition:background-color var(--interaction-time),color var(--interaction-time),border-color var(--interaction-time),box-shadow var(--interaction-time),transform var(--interaction-time); }
+.kt-site .kt-button:is(:hover,:focus-visible) { background:#62d9ed; border-color:#62d9ed; color:#08233d; box-shadow:0 7px 22px #207cc333; transform:translateY(-2px); }
+.kt-site .kt-button-arrow { display:inline-block; transition:transform var(--interaction-time); }
+.kt-site .kt-button:is(:hover,:focus-visible) .kt-button-arrow { transform:translateX(4px); }
+.kt-site .kt-button:active { background:#a2edf5; color:#08233d; transform:translateY(0); box-shadow:inset 0 2px 5px #08233d22; }
+.kt-site .kt-button-secondary,.kt-site #main .oit-actions .kt-button-secondary,.kt-site #main .kt-section .kt-hero-actions .kt-button-secondary { background:#edf4fc; border-color:#92adc9; color:#153c61; }
+.kt-site :is(.kt-hero,.kt-interior-hero) .kt-button-secondary { background:#152f49; border-color:#6084a4; color:#f1f7ff; }
+.kt-site .kt-button-secondary:is(:hover,:focus-visible),.kt-site #main .oit-actions .kt-button-secondary:is(:hover,:focus-visible),.kt-site #main .kt-section .kt-hero-actions .kt-button-secondary:is(:hover,:focus-visible) { background:#c9eff5; border-color:#3389a6; color:#0b3654; box-shadow:0 7px 20px #12608720; }
+.kt-site .kt-button:disabled { background:#d8e1ec; color:#526276; border-color:#bdcad9; opacity:1; cursor:not-allowed; transform:none; box-shadow:none; }
+.kt-site #main :is(.kt-estimate-actions button,.kt-pricing-cards button,.kt-filters button,.kt-region-list button,.premium-country-toggle,.premium-country-options button) { font-size:1rem; line-height:1.5; min-height:46px; transition:background-color var(--interaction-time),color var(--interaction-time),border-color var(--interaction-time),box-shadow var(--interaction-time); }
+.kt-site #main :is(.kt-estimate-actions button,.kt-pricing-cards button,.kt-filters button,.kt-region-list button,.premium-country-toggle,.premium-country-options button):is(:hover,:focus-visible) { background:#d4eff7; border-color:#3486a7; color:#0a3b58; }
+.kt-site #main :is(.kt-region-list button,.kt-filters button,.kt-pricing-cards button)[aria-pressed=true] { background:#1553a1; color:#fff; border-color:#1553a1; }
+.kt-site #main :is(.kt-estimate-actions button,.kt-pricing-cards button,.kt-filters button,.kt-region-list button,.premium-country-options button):active { background:#b4e0ec; color:#10374f; }
+
+/* Coordinated service cards and other linked surfaces. */
+.kt-site #main .kt-service-card { background:#102944; border:1px solid #31516d; color:#fff; transition:background-color var(--interaction-time),border-color var(--interaction-time),box-shadow var(--interaction-time),transform var(--interaction-time); }
+.kt-site #main .kt-service-card h3 { color:#f4f8ff; }
+.kt-site #main .kt-service-card p { color:#c3d4e7; }
+.kt-site #main .kt-service-card .kt-card-action { color:#a1e8f0; }
+.kt-site #main .kt-service-icon { width:48px; height:48px; display:flex; align-items:center; justify-content:center; border-radius:10px; border:1px solid #3e647e; color:#84dfed; background:#1a3b55; margin-bottom:18px; transition:background-color var(--interaction-time),color var(--interaction-time),transform var(--interaction-time); }
+.kt-site #main .kt-service-card:is(:hover,:focus-visible) { background:#194561; border-color:#6ce1ed; box-shadow:0 15px 30px #09253d25; transform:translateY(-4px); }
+.kt-site #main .kt-service-card:is(:hover,:focus-visible) .kt-service-icon { background:#bcecf4; color:#11445c; transform:translateY(-2px); }
+.kt-site #main .kt-service-card:active { background:#21536f; transform:translateY(-1px); }
+.kt-site #main .kt-service-card .kt-card-action::after { content:'→'; display:inline-block; margin-left:10px; transition:transform var(--interaction-time); }
+.kt-site #main .kt-service-card:is(:hover,:focus-visible) .kt-card-action::after { transform:translateX(5px); }
+.kt-site #main .kt-card-graphic { display:none; }
+.kt-site #main :is(.kt-industry-card,.kt-info-card,.kt-project-card,.kt-pricing-cards article,.oit-engineer) { transition:background-color var(--interaction-time),border-color var(--interaction-time),box-shadow var(--interaction-time),transform var(--interaction-time); }
+.kt-site #main :is(.kt-industry-card,.kt-info-card,.kt-project-card,.kt-pricing-cards article,.oit-engineer):is(:hover,:focus-visible,:focus-within) { background:#eaf4fd; border-color:#5c9dc5; box-shadow:0 12px 30px #10294412; transform:translateY(-3px); }
+.kt-site #main :is(.kt-industry-card,.kt-info-card,.kt-project-card):active { background:#d8eafa; transform:translateY(0); }
+.kt-site #main .kt-photo-card:is(:hover,:focus-visible) img { transform:scale(1.035); }
+.kt-site #main .kt-faq summary { padding:18px 12px; border:1px solid transparent; border-radius:8px; transition:background-color var(--interaction-time),color var(--interaction-time),border-color var(--interaction-time); }
+.kt-site #main .kt-faq summary:is(:hover,:focus-visible,:active) { background:#dfeefb; color:#154f86; border-color:#a5c7e4; }
+.kt-site #main .kt-city:is(:hover,:focus-visible) .kt-city-halo { fill:#7aebf64d; stroke:#b5f5ff; stroke-width:2; }
+.kt-site #main .kt-text-link { white-space:normal; border:1px solid transparent; border-radius:6px; padding:6px 8px; transition:background-color var(--interaction-time),color var(--interaction-time),border-color var(--interaction-time); }
+.kt-site #main .kt-text-link:is(:hover,:focus-visible,:active) { background:#dcedfc; color:#113c75; border-color:#9dbfe6; }
+
+/* Booking hierarchy, including every stage and the international selector. */
+.kt-site #main :is(label,.oit-fields>div>span) { font-size:var(--type-label); font-weight:600; line-height:1.5; }
+.kt-site #main :is(input,select,textarea) { font-size:var(--type-control); line-height:1.5; }
+.kt-site #main :is(input,select):not([type=checkbox],[type=radio],[type=hidden]) { min-height:50px; }
+.kt-site #main :is(.oit-fields,.oit-search-grid,.kt-estimate-fields) { gap:22px; }
+.kt-site #main .oit-steps { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; }
+.kt-site #main .oit-steps li { font-size:1rem; line-height:1.45; padding:14px; }
+.kt-site #main .oit-request h2 { font-size:clamp(1.875rem,1.4rem + 1.4vw,2.5rem); margin-block:24px 12px; }
+.kt-site #main .oit-summary :is(dt,dd) { font-size:var(--type-body); }
+.kt-site #main .oit-search p { font-size:1rem!important; }
+.kt-site #main .premium-phone small { font-size:.875rem; font-weight:400; }
+.kt-site #main .premium-phone-row { flex-wrap:wrap; }
+.kt-site #main .premium-country-toggle { max-width:100%; white-space:normal; }
+.kt-site #main .premium-phone-row input[type=tel] { width:100%; flex-basis:100%; }
+.kt-site #main .premium-country-panel { width:100%; }
+.kt-site #main .premium-country-options button { font-weight:400; }
+.kt-site #main .premium-phone button:disabled { opacity:.7; cursor:not-allowed; }
+.kt-site #main .oit-actions { gap:12px; }
+.kt-site #main .oit-actions .kt-button { padding:12px 22px; }
+
+.kt-site .kt-footer { font-size:1rem; }
+.kt-site .kt-footer :is(p,a,span) { font-size:.9375rem; line-height:1.7; }
+.kt-site .kt-footer h2 { font-size:1rem; font-weight:700; letter-spacing:.01em; }
+.kt-site .kt-footer a:not(.kt-brand) { padding:4px 6px; margin-inline:-6px; border:1px solid transparent; border-radius:5px; transition:background-color var(--interaction-time),color var(--interaction-time),border-color var(--interaction-time); }
+.kt-site .kt-footer a:not(.kt-brand):is(:hover,:focus-visible,:active) { background:#173a56; color:#abedf5; border-color:#365e7b; }
+.kt-site .kt-footer .kt-brand > span { font-size:1.3rem; }
+.kt-site .kt-footer .kt-brand small { font-size:.75rem; }
+
+@media (min-width:1280px) and (max-width:1399px) {
+  .kt-site .kt-header-inner { width:calc(100% - 40px); gap:12px; }
+  .kt-site .kt-header .kt-brand > span { font-size:1.2rem; }
+  .kt-site :is(.kt-nav-link,.kt-language) { padding-inline:8px; font-size:.9375rem; }
+  .kt-site .kt-nav-quote { padding-inline:12px; margin-left:4px; }
+}
+@media (max-width:1279px) {
+  .kt-site .kt-header-inner { height:76px; }
+  .kt-site .kt-menu-toggle { display:flex; align-items:center; justify-content:center; width:46px; height:46px; }
+  .kt-site .kt-nav { display:none; position:absolute; top:100%; inset-inline:0; padding:16px 24px 22px; background:#0c2037; max-height:calc(100dvh - 76px); overflow-y:auto; box-shadow:0 16px 32px #06132640; }
+  .kt-site .kt-nav.is-open { display:flex; flex-direction:column; align-items:stretch; gap:6px!important; }
+  .kt-site .kt-nav-link { justify-content:space-between; width:100%; font-size:1rem; min-height:48px; }
+  .kt-site .kt-nav-quote { margin:10px 0 0; }
+  .kt-site .kt-mega { position:static; display:block; padding:12px 0; border-bottom:0; box-shadow:none; }
+  .kt-site .kt-mega-intro { display:none; }
+  .kt-site .kt-mega-grid { grid-template-columns:1fr 1fr; gap:8px; }
+  .kt-site .kt-language { align-self:flex-start; }
+}
+@media (max-width:767px) {
+  .kt-site { --type-body:1rem; --type-home:clamp(2.25rem,7vw,2.75rem); --type-h1:clamp(1.875rem,5.5vw,2.375rem); --type-h2:clamp(1.625rem,4.5vw,2rem); --type-h3:1.375rem; --type-card:clamp(1.25rem,3vw,1.375rem); }
+  .kt-site .kt-header-inner { width:calc(100% - 32px); height:72px; }
+  .kt-site .kt-header .kt-brand > svg { width:42px; height:42px; }
+  .kt-site .kt-header .kt-brand > span { font-size:1.2rem; }
+  .kt-site .kt-nav { max-height:calc(100dvh - 72px); padding-inline:16px; }
+  /* Fixed minimums avoid repeated intrinsic sizing of nested mobile content. */
+  .kt-site #main :is(.kt-service-grid,.kt-hero-content,.kt-coverage) { grid-template-columns:minmax(0,1fr); }
+  .kt-site #main .kt-service-card:last-child { grid-column:auto; }
+  .kt-site #main .kt-service-card { min-height:250px; }
+  .kt-site #main .kt-hero { padding-top:16px; }
+  .kt-site #main .kt-hero-photo { min-height:260px; }
+  .kt-site #main .kt-hero-bottom { flex-wrap:wrap; gap:16px; }
+  .kt-site #main .kt-hero-bottom > span { width:100%; }
+  .kt-site #main .oit-steps { grid-template-columns:1fr 1fr; }
+  .kt-site #main .oit-steps li { font-size:.9375rem; padding:12px; }
+  .kt-site #main .oit-search-grid { grid-template-columns:minmax(0,1fr); }
+  .kt-site #main .kt-service-illustration text { font-size:14px; }
+  .kt-site #main .kt-hero-actions { gap:12px; }
+  .kt-site #main .kt-hero-actions .kt-button { white-space:normal; }
+  .kt-site .kt-footer-grid { gap:28px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .kt-site *, .kt-site *::before,.kt-site *::after { transition:none!important; animation:none!important; scroll-behavior:auto!important; }
+  .kt-site #main :is(.kt-service-card,.kt-industry-card,.kt-info-card,.kt-project-card,.kt-pricing-cards article,.oit-engineer):is(:hover,:focus-visible,:focus-within),.kt-site .kt-button:is(:hover,:focus-visible,:active),.kt-site .kt-button:is(:hover,:focus-visible) .kt-button-arrow { transform:none; }
+}
+/* Supporting metadata remains smaller than primary content, but readable. */
+.kt-site #main :is(.kt-breadcrumb,.kt-hero-assurance span,.kt-hero-image-label > span) { font-size:.875rem; line-height:1.6; }
+.kt-site #main :is(td,th) { font-size:var(--type-body); line-height:1.65; }
+.kt-site #main :is(.kt-region-list button,.kt-filters button,.kt-pricing-cards button)[aria-pressed=true]:is(:hover,:focus-visible) { background:#0e426f; color:#fff; }
+.kt-site #main :is(.kt-estimate-actions button,.kt-pricing-cards button,.kt-filters button):disabled { background:#d8e1ec; color:#526276; border-color:#bdcad9; cursor:not-allowed; box-shadow:none; transform:none; }
+@media print {
+  .kt-site { --type-body:10pt; --type-h1:24pt; --type-h2:16pt; --type-h3:12pt; --type-card:12pt; }
+}
+.kt-site #main .oit-search-grid > label { justify-content:space-between; }
+/* Interactive mobile sections need real layout bounds for target hit-testing. */
+@media (max-width:767px) {
+  .kt-home #main > .kt-section:has(.kt-service-grid,.kt-coverage,.kt-gallery,.kt-industry-grid,.kt-faq,.kt-info-card) {
+    content-visibility:visible;
+    contain-intrinsic-block-size:none;
+  }
+}

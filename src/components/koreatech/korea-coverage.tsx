@@ -18,7 +18,7 @@ export function KoreaCoverage({ locale }: { locale: Locale }) {
   const [selected, setSelected] = useState("Seoul");
   const name = regions.find(r => r[0] === selected)?.[ko ? 1 : 0] || selected;
   const activeCity = selected === "Gyeonggi-do" ? "Suwon" : selected;
-  return <section className="kt-section kt-coverage-section" aria-labelledby={titleId}>
+  return <section id="coverage" className="kt-section kt-coverage-section" aria-labelledby={titleId}>
     <div className="kt-container kt-coverage">
       <div className="kt-korea-map">
         <div className="kt-map-caption"><span>{ko ? "대한민국" : "REPUBLIC OF KOREA"}</span><span>{ko ? "전국 프로젝트 요청" : "NATIONWIDE PROJECT REQUESTS"}</span></div>
