@@ -1,6 +1,7 @@
 import { parsePhoneNumberFromString } from "libphonenumber-js/max";
 import type { RequestData } from "./request-validation";
 import { publishedEngineers } from "./engineers";
+import { requestPricing, pricing, engineerLevels } from "./pricing";
 const SITE = "https://onsiteitdesk.com";
 const EMAIL = "info@onsiteitdesk.com";
 const escape = (value: string) =>
@@ -62,6 +63,26 @@ export function emailTemplates(
   const ko = data.locale === "ko",
     booking = data.kind === "booking";
   const t = (en: string, kr: string) => (ko ? kr : en);
+  // Prices are recomputed from the trusted server configuration, never client totals.
+  const costs = requestPricing(data, data.locale);
+  const priceRows: readonly Row[] = [
+    [
+      t(
+        "Approved hourly rates (USD per engineer)",
+        "승인된 시간당 요금 (USD · 1명 기준)",
+      ),
+      engineerLevels
+        .map(
+          (level) =>
+            `${level}: $${pricing.engineerHourly[level]}${ko ? "/시간" : "/hour"}`,
+        )
+        .join(" · "),
+    ],
+    [t("Selected engineer rate", "선택한 엔지니어 요금"), costs.rateLabel],
+    [t("Hourly labour estimate", "시간제 인건비 예상 금액"), costs.labourLabel],
+    [t("Applicable travel", "해당 출장비"), costs.travelLabel],
+    [t("Final confirmation", "최종 확인"), costs.confirmationLabel],
+  ];
   const language = ko ? "ko-KR" : "en-GB";
   const zone = data.timezone || "Asia/Seoul";
   const zoneLabel =
@@ -90,7 +111,10 @@ export function emailTemplates(
   const ownerTitle = booking
     ? t("New Engineer Booking Request", "새 엔지니어 예약 요청")
     : t("New Quotation Request", "새 견적 요청");
-  const status = t("Awaiting availability & service confirmation", "엔지니어 가용성 및 서비스 확인 대기");
+  const status = t(
+    "Awaiting availability & service confirmation",
+    "엔지니어 가용성 및 서비스 확인 대기",
+  );
   const pending = t("Pending Manual Confirmation", "담당자 확인 대기");
   const duration = data.duration
     ? `${data.duration} ${t(Number(data.duration) === 1 ? "hour" : "hours", "시간")}`
@@ -135,7 +159,8 @@ export function emailTemplates(
     : t("Request a suitable engineer", "적합한 엔지니어 추천 요청");
   const whatsappNumber = (data.whatsapp || "").replace(/[ ()-]/g, "");
   const whatsapp =
-    data.whatsappConsent && parsePhoneNumberFromString(whatsappNumber, {extract:false})?.isValid()
+    data.whatsappConsent &&
+    parsePhoneNumberFromString(whatsappNumber, { extract: false })?.isValid()
       ? `https://wa.me/${whatsappNumber.slice(1)}?text=${encodeURIComponent(`Onsite IT Support | ${reference}`)}`
       : "";
   const reply = `mailto:${encodeURIComponent(data.email)}?subject=${encodeURIComponent(`Re: ${reference}`)}`;
@@ -226,19 +251,7 @@ export function emailTemplates(
       t("Technical requirements", "기술 요구 사항"),
       [[t("Requirements", "요구 사항"), data.technical]],
     ],
-    [
-      t("Pricing information", "가격 정보"),
-      [
-        [
-          t("Engineering fees", "엔지니어링 비용"),
-          t("Pricing upon confirmation", "확인 후 가격 안내"),
-        ],
-        [
-          t("Travel, overtime and taxes", "출장비, 초과 근무 및 세금"),
-          t("To be confirmed in the final quotation", "최종 견적에서 확인"),
-        ],
-      ],
-    ],
+    [t("Pricing information", "가격 정보"), priceRows],
     [
       t("Additional instructions", "추가 안내"),
       [[t("Instructions / notes", "안내 / 참고 사항"), data.notes]],
@@ -288,6 +301,7 @@ export function emailTemplates(
     [t("Duration", "작업 시간"), duration],
     [t("Engineers requested", "요청 엔지니어 수"), data.engineers],
     [t("Engineer preference", "희망 엔지니어"), engineer],
+    ...priceRows,
   ];
   const nextSteps = [
     [

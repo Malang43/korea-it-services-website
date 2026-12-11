@@ -15,6 +15,7 @@ active+=list((root/'src/components/forms').glob('request-*.tsx'))
 active.append(root/'src/components/forms/booking-search.tsx')
 active.append(root/'src/lib/contact-server.ts')
 active += [root/'src/content/search.ts', root/'src/content/field-guides.ts']
+active += [root/'src/lib/pricing.ts', root/'src/lib/email-templates.ts', root/'src/components/forms/international-phone.tsx']
 text=''.join(p.read_text(encoding='utf-8') for p in active)
 common=(set(map(ord,text)) | set(range(32,256))) & available
 rare=available-common

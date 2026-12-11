@@ -1,4 +1,5 @@
 import { parsePhoneNumberFromString } from "libphonenumber-js/max";
+import { isEngineerLevel } from "./pricing";
 export const requestServices = [
   "Network Smart Hands",
   "Rack & Stack",
@@ -41,7 +42,10 @@ export type RequestData = Record<keyof typeof limits, string> & {
   whatsappConsent: boolean;
 };
 export function normalizePhone(value: string) {
-  return parsePhoneNumberFromString(value, { extract: false })?.number || value.replace(/[ ()-]/g, "");
+  return (
+    parsePhoneNumberFromString(value, { extract: false })?.number ||
+    value.replace(/[ ()-]/g, "")
+  );
 }
 export function validateRequest(
   raw: Record<string, unknown>,
@@ -77,7 +81,11 @@ export function validateRequest(
     errors.push("email");
   for (const key of ["phone", "whatsapp"] as const) {
     data[key] = normalizePhone(data[key]);
-    if (data[key] && !parsePhoneNumberFromString(data[key], { extract: false })?.isValid()) errors.push(key);
+    if (
+      data[key] &&
+      !parsePhoneNumberFromString(data[key], { extract: false })?.isValid()
+    )
+      errors.push(key);
   }
   if (
     !requestServices.includes(raw.service as (typeof requestServices)[number])
@@ -117,7 +125,11 @@ export function validateRequest(
     +data.engineers > 50
   )
     errors.push("engineers");
-  if (!["standard", "senior", "recommend"].includes(data.level))
+  // Legacy requests remain valid; no numeric rate is inferred for legacy levels.
+  if (
+    !["standard", "senior", "recommend"].includes(data.level) &&
+    !isEngineerLevel(data.level)
+  )
     errors.push("level");
   if (
     !["email", "phone", "whatsapp"].includes(data.communication) ||

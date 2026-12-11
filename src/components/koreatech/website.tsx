@@ -1,3 +1,5 @@
+import { CompactHome } from "./compact-home";
+import "@/app/compact-home.css";
 import { publishedEngineers } from "@/lib/engineers";
 import { siteConfig } from "@/lib/site-config";
 import { RequestPrivacy } from "@/components/forms/request-privacy";
@@ -1496,6 +1498,7 @@ export function KoreatechPage({
     page.title[locale],
     page.description[locale],
   );
+  if (slug === "") return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(graph).replace(/</g,"\\u003c")}}/><CompactHome locale={locale} phone={siteConfig.phone}/></>;
   return (
     <div className={slug === "" ? "kt-site kt-home" : "kt-site"}>
       <a href="#main" className="skip-link">
