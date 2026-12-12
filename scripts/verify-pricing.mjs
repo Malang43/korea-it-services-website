@@ -1,9 +1,7 @@
-import fs from 'node:fs';
-import ts from 'typescript';
 import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
-function load(file){const output=ts.transpileModule(fs.readFileSync(file,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2020}}).outputText;const mod={exports:{}};const localRequire=id=>id.startsWith('@/')?load('src/'+id.slice(2)+'.ts'):require(id);new Function('exports','require','module',output)(mod.exports,localRequire,mod);return mod.exports;}
+import { loadTypeScript as load } from './test-loader.mjs';
 const {calculateEstimate,pricing}=load('src/lib/pricing.ts');
 const input={mode:'onsite',engagement:'fullDay',engineers:2,days:3,hours:4,additionalHours:0,weekend:false,travel:false};
 assert.equal(calculateEstimate(input).total,null);
@@ -26,7 +24,9 @@ const {indexingAllowed,publicIndexing,searchEligible}=load('src/lib/indexing.ts'
 assert.equal(searchEligible('privacy'),false);assert.equal(searchEligible('contact'),false);
 const {pages}=load('src/lib/routes.ts');
 assert.equal(new Set(pages.map(page=>page.slug)).size,pages.length);
-assert.equal(pages.length,40);assert.equal(pages.filter(page=>searchEligible(page.slug)).length*2,76);
+assert.equal(pages.length,42);assert.equal(pages.filter(page=>searchEligible(page.slug)).length*2,80);
+const baselineRoutes=require('./audit-routes.cjs');
+for(const {slug} of baselineRoutes)assert(pages.some(p=>p.slug===slug),`Preserved existing route: ${slug}`);
 const env={NODE_ENV:'production',NETLIFY:'true',CONTEXT:'production',NEXT_PUBLIC_SITE_URL:'https://onsiteitdesk.com',SEARCH_LAUNCH_APPROVED:'true',SEARCH_INDEXING_APPROVED:'true',CONTENT_PUBLICATION_APPROVED:'true'};
 for(const flag of ['SEARCH_LAUNCH_APPROVED','SEARCH_INDEXING_APPROVED','CONTENT_PUBLICATION_APPROVED','NETLIFY','CONTEXT']) assert.equal(indexingAllowed({...env,[flag]:undefined}),false);
 assert.equal(indexingAllowed({...env,NEXT_PUBLIC_SITE_URL:'https://branch.netlify.app'}),false);

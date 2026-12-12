@@ -1,0 +1,23 @@
+/* Shared palette and document background; legacy template rules load on interior routes. */
+@theme inline {
+  --color-brand: #2563eb;
+  --color-brand-text: #1d4ed8;
+  --color-brand-dark: #1e40af;
+  --color-brand-soft: #eff6ff;
+  --color-ink: #0b1426;
+  --color-paper: #fff;
+  --color-line: #dce3ed;
+  --color-mute: #536176;
+}
+:root {
+  --kt-navy: #0b1426;
+  --kt-blue: #2563eb;
+  --kt-cyan: #06b6d4;
+  --kt-muted: #526175;
+  --kt-line: #dce4ee;
+  --kt-soft: #f1f5f9;
+}
+body {
+  background: #fff;
+  color: var(--kt-navy);
+}

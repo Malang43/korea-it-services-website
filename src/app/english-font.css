@@ -1,0 +1,4 @@
+/* Same licensed font and next/font fallback metrics, preloaded only for English. */
+@font-face{font-family:LocalLatinSubset;src:url(/fonts/pretendard/LocalLatinSubset.woff2) format("woff2");font-style:normal;font-weight:45 920;font-display:swap}
+@font-face{font-family:LocalLatinFallback;src:local(Arial);ascent-override:93.76%;descent-override:23.75%;line-gap-override:0%;size-adjust:101.55%}
+.font-english{--font-pretendard:LocalLatinSubset,LocalLatinFallback,Arial,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}

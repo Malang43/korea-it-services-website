@@ -2,6 +2,8 @@ import { parsePhoneNumberFromString } from "libphonenumber-js/max";
 import type { RequestData } from "./request-validation";
 import { publishedEngineers } from "./engineers";
 import { requestPricing, pricing, engineerLevels } from "./pricing";
+import { enquiryTitles, enquiryFieldDefinitions } from "./platform-enquiries";
+import { roleTemplates } from "./platform-catalog";
 const SITE = "https://onsiteitdesk.com";
 const EMAIL = "info@onsiteitdesk.com";
 const escape = (value: string) =>
@@ -18,7 +20,7 @@ type Row = readonly [string, string | undefined];
 /** Lossless 128-bit encoding, never a truncated UUID or a separate tracking ID. */
 export function displayReference(reference: string) {
   const match =
-    /^OIT-(BKG|QTE)-([\da-f]{8}-[\da-f]{4}-[\da-f]{4}-[\da-f]{4}-[\da-f]{12})$/i.exec(
+    /^OIT-(BKG|QTE|PRT|EQP|DEC)-([\da-f]{8}-[\da-f]{4}-[\da-f]{4}-[\da-f]{4}-[\da-f]{12})$/i.exec(
       reference,
     );
   if (!match) return reference;
@@ -60,12 +62,75 @@ export function emailTemplates(
   reference: string,
   submittedAt = "",
 ) {
+  if (data.enquiryType) {
+    const ko = data.locale === "ko",
+      t = (en: string, kr: string) => (ko ? kr : en);
+    const title = enquiryTitles[data.enquiryType][data.locale];
+    const manual = t(
+      "Your enquiry will be reviewed manually. No partnership, order, service scope, disposal arrangement or schedule is confirmed by this acknowledgement.",
+      "담당자가 문의를 수동으로 검토합니다. 이 안내만으로 파트너 승인, 주문, 서비스 범위, 폐기 절차 또는 일정이 확정되지 않습니다.",
+    );
+    const rows: Row[] = [
+      [t("Reference", "참조 번호"), reference],
+      [t("Name", "성명"), data.name],
+      [t("Company / professional name", "회사 / 전문가명"), data.company],
+      [t("Business email", "업무 이메일"), data.email],
+      [t("Telephone", "전화번호"), data.phone],
+      [t("Country", "국가"), data.country],
+      [t("Service region", "지원 지역"), data.city],
+      ...Object.entries(data.enquiryFields || {}).map(
+        ([k, v]) =>
+          [
+            enquiryFieldDefinitions[k as keyof typeof enquiryFieldDefinitions]
+              ?.label[ko ? 1 : 0] || k,
+            v,
+          ] as Row,
+      ),
+      [t("Additional information", "추가 정보"), data.message],
+      [t("Privacy consent", "개인정보 동의"), t("Provided", "동의함")],
+    ];
+    const text = rows
+      .filter(([, v]) => v)
+      .map(([k, v]) => `${k}: ${v}`)
+      .join("\n");
+    const html = `<!doctype html><html lang="${data.locale}"><body style="background:#f4f7fc;font:16px Arial,sans-serif;color:#14283f"><main style="max-width:640px;margin:24px auto;background:white;padding:28px"><p>ONSITE IT DESK</p><h1>${escape(title)}</h1><p>${escape(manual)}</p><table style="border-collapse:collapse;width:100%">${rows
+      .filter(([, v]) => v)
+      .map(
+        ([k, v]) =>
+          `<tr><th style="text-align:left;padding:10px;border-bottom:1px solid #ddd">${escape(k)}</th><td style="padding:10px;border-bottom:1px solid #ddd">${lines(v || "")}</td></tr>`,
+      )
+      .join(
+        "",
+      )}</table><p><a href="mailto:${EMAIL}">${EMAIL}</a></p><p>Onsite IT Desk · Registered business: Onsite IT Support<br>온사이트 아이티 서포트 · 477-76-00656<br>Seoul, Republic of Korea</p></main></body></html>`;
+    return {
+      owner: {
+        subject: `${t("New enquiry", "새 문의")} · ${title} | ${reference}`,
+        html,
+        text: `${title}\n${manual}\n${text}`,
+      },
+      customer: {
+        subject: `${title} · ${t("Received", "접수 완료")} | ${reference}`,
+        html,
+        text: `${title}\n${manual}\n${text}`,
+      },
+    };
+  }
   const ko = data.locale === "ko",
     booking = data.kind === "booking";
   const t = (en: string, kr: string) => (ko ? kr : en);
   // Prices are recomputed from the trusted server configuration, never client totals.
   const costs = requestPricing(data, data.locale);
   const priceRows: readonly Row[] = [
+    [
+      t("Requested service-role template", "요청 서비스 역할 템플릿"),
+      data.requestedRole
+        ? `${data.requestedRole} · ${roleTemplates.find((r) => r.id === data.requestedRole)?.title[data.locale] || ""} · ${data.level}`
+        : "",
+    ],
+    [
+      t("Approved engineer identifier", "승인된 엔지니어 ID"),
+      data.preferredEngineer ? `${data.preferredEngineer} · ${data.level}` : "",
+    ],
     [
       t(
         "Approved hourly rates (USD per engineer)",
@@ -133,6 +198,9 @@ export function emailTemplates(
     "Structured Cabling": "구조화 배선",
     "Endpoint Management": "엔드포인트 관리",
     "Other Enterprise IT Services": "기타 기업 IT 서비스",
+    "AV & Workplace Technology": "AV 및 업무 공간 기술",
+    "IT Asset Decommissioning & Secure Disposal": "IT 자산 철거 및 안전한 폐기 협의",
+    "IT Equipment Supply & Fiber Optics": "IT 장비 공급 및 광 연결 문의",
   };
   const service = ko
     ? koreanServices[data.service] || data.service
@@ -161,7 +229,7 @@ export function emailTemplates(
   const whatsapp =
     data.whatsappConsent &&
     parsePhoneNumberFromString(whatsappNumber, { extract: false })?.isValid()
-      ? `https://wa.me/${whatsappNumber.slice(1)}?text=${encodeURIComponent(`Onsite IT Support | ${reference}`)}`
+      ? `https://wa.me/${whatsappNumber.slice(1)}?text=${encodeURIComponent(`Onsite IT Desk | ${reference}`)}`
       : "";
   const reply = `mailto:${encodeURIComponent(data.email)}?subject=${encodeURIComponent(`Re: ${reference}`)}`;
   const contact = `mailto:${EMAIL}?subject=${encodeURIComponent(`Re: ${reference}`)}`;
@@ -185,7 +253,7 @@ export function emailTemplates(
       "Professional onsite IT support in South Korea",
       "대한민국 현장 IT 전문 지원",
     );
-    return `<!doctype html><html lang="${data.locale}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="format-detection" content="telephone=no"><title>${escape(heading)} | Onsite IT Support</title></head><body style="margin:0;padding:0;background-color:#eef2f7;font-family:Arial,'Malgun Gothic','Apple SD Gothic Neo',sans-serif;-webkit-text-size-adjust:100%"><div style="display:none;font-size:1px;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden;mso-hide:all">${escape(heading)} — ${escape(shortReference)} — ${escape(status)}</div><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#eef2f7"><tr><td align="center" style="padding:24px 8px"><!--[if mso]><table role="presentation" width="640" cellpadding="0" cellspacing="0" border="0"><tr><td><![endif]--><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff" style="width:100%;max-width:640px;border-collapse:collapse"><tr><td bgcolor="#0b1426" style="padding:30px 24px 28px;border-bottom:4px solid #06b6d4"><a href="${SITE}" style="text-decoration:none"><img src="${SITE}/images/brand/onsite-email-logo.png" width="232" height="40" alt="Onsite IT Support" border="0" style="display:block;width:232px;max-width:100%;height:auto;color:#ffffff;font-size:20px;font-weight:bold"></a><p style="margin:27px 0 9px;font-size:11px;line-height:18px;letter-spacing:2px;text-transform:uppercase;color:#67d6e7">${owner ? t("REQUEST DESK · INTERNAL NOTIFICATION", "요청 데스크 · 내부 알림") : t("ONSITE ENGINEERING · SOUTH KOREA", "현장 엔지니어링 · 대한민국")}</p><h1 style="margin:0;font-size:27px;line-height:36px;letter-spacing:-0.4px;font-weight:bold;color:#ffffff">${escape(heading)}</h1></td></tr><tr><td style="padding:28px 24px 10px">${content}</td></tr><tr><td bgcolor="#f6f8fc" style="padding:24px;border-top:1px solid #e1e8f1"><p style="margin:0 0 6px;font-size:15px;font-weight:bold;color:#0b1426">Onsite IT Support</p><p style="margin:0 0 12px;font-size:12px;line-height:20px;color:#52657e">${footer}</p><p style="margin:0;font-size:13px;line-height:22px"><a href="mailto:${EMAIL}" style="color:#155ed2;text-decoration:underline">${EMAIL}</a><br><a href="${SITE}" style="color:#155ed2;text-decoration:underline">onsiteitdesk.com</a></p><p style="margin:18px 0 0;font-size:10px;line-height:17px;word-break:break-all;color:#65758b">${t("Full tracking reference", "전체 추적 참조 번호")}: ${escape(reference)}</p></td></tr></table><!--[if mso]></td></tr></table><![endif]--></td></tr></table></body></html>`;
+    return `<!doctype html><html lang="${data.locale}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="format-detection" content="telephone=no"><title>${escape(heading)} | Onsite IT Desk</title></head><body style="margin:0;padding:0;background-color:#eef2f7;font-family:Arial,'Malgun Gothic','Apple SD Gothic Neo',sans-serif;-webkit-text-size-adjust:100%"><div style="display:none;font-size:1px;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden;mso-hide:all">${escape(heading)} — ${escape(shortReference)} — ${escape(status)}</div><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#eef2f7"><tr><td align="center" style="padding:24px 8px"><!--[if mso]><table role="presentation" width="640" cellpadding="0" cellspacing="0" border="0"><tr><td><![endif]--><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff" style="width:100%;max-width:640px;border-collapse:collapse"><tr><td bgcolor="#0b1426" style="padding:30px 24px 28px;border-bottom:4px solid #06b6d4"><a href="${SITE}" style="text-decoration:none"><img src="${SITE}/images/brand/onsite-email-logo.png" width="232" height="40" alt="Onsite IT Desk" border="0" style="display:block;width:232px;max-width:100%;height:auto;color:#ffffff;font-size:20px;font-weight:bold"></a><p style="margin:27px 0 9px;font-size:11px;line-height:18px;letter-spacing:2px;text-transform:uppercase;color:#67d6e7">${owner ? t("REQUEST DESK · INTERNAL NOTIFICATION", "요청 데스크 · 내부 알림") : t("ONSITE ENGINEERING · SOUTH KOREA", "현장 엔지니어링 · 대한민국")}</p><h1 style="margin:0;font-size:27px;line-height:36px;letter-spacing:-0.4px;font-weight:bold;color:#ffffff">${escape(heading)}</h1></td></tr><tr><td style="padding:28px 24px 10px">${content}</td></tr><tr><td bgcolor="#f6f8fc" style="padding:24px;border-top:1px solid #e1e8f1"><p style="margin:0 0 6px;font-size:15px;font-weight:bold;color:#0b1426">Onsite IT Desk</p><p style="margin:0 0 12px;font-size:12px;line-height:20px;color:#52657e">${footer}</p><p style="margin:0;font-size:13px;line-height:22px"><a href="mailto:${EMAIL}" style="color:#155ed2;text-decoration:underline">${EMAIL}</a><br><a href="${SITE}" style="color:#155ed2;text-decoration:underline">onsiteitdesk.com</a></p><p style="margin:18px 0 0;font-size:10px;line-height:17px;word-break:break-all;color:#65758b">${t("Full tracking reference", "전체 추적 참조 번호")}: ${escape(reference)}</p></td></tr></table><!--[if mso]></td></tr></table><![endif]--></td></tr></table></body></html>`;
   }
   const ownerSections: readonly [string, readonly Row[]][] = [
     [
@@ -329,8 +397,8 @@ export function emailTemplates(
   const nextHtml = `<h2 style="margin:0 0 16px;font-size:18px;line-height:26px;color:#0b1426">${t("What happens next", "다음 단계")}</h2><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;margin-bottom:24px">${nextSteps.map(([heading, body], i) => `<tr><td width="38" valign="top" style="padding:3px 10px 18px 0;font-size:18px;line-height:26px;font-weight:bold;color:#155ed2">0${i + 1}</td><td valign="top" style="padding:0 0 18px"><p style="margin:0 0 4px;font-size:14px;line-height:23px;font-weight:bold;color:#14253d">${heading}</p><p style="margin:0;font-size:13px;line-height:22px;color:#52657e">${body}</p></td></tr>`).join("")}</table>`;
   const greeting = ko ? `${data.name} 님, 안녕하세요.` : `Dear ${data.name},`;
   const acknowledgement = t(
-    "Thank you for contacting Onsite IT Support. We have received your request and will contact you to confirm the requirements and engineer availability.",
-    "Onsite IT Support에 문의해 주셔서 감사합니다. 요청을 접수했으며 담당자가 요구 사항과 엔지니어 가용성을 확인하기 위해 연락드립니다.",
+    "Thank you for contacting Onsite IT Desk. We have received your request and will contact you to confirm the requirements and engineer availability.",
+    "Onsite IT Desk에 문의해 주셔서 감사합니다. 요청을 접수했으며 담당자가 요구 사항과 엔지니어 가용성을 확인하기 위해 연락드립니다.",
   );
   const customerHtml = shell(
     title,
@@ -356,7 +424,7 @@ export function emailTemplates(
       ? `${heading}\n${visible.map(([k, v]) => `${k}: ${v}`).join("\n")}\n\n`
       : "";
   };
-  const footer = `Onsite IT Support\n${EMAIL}\n${SITE}\n${t("Full tracking reference", "전체 추적 참조 번호")}: ${reference}`;
+  const footer = `Onsite IT Desk\n${EMAIL}\n${SITE}\n${t("Full tracking reference", "전체 추적 참조 번호")}: ${reference}`;
   const ownerText = `${ownerTitle}\n\n${ownerSections.map(([h, r]) => textSection(h, r)).join("")}${t("Reply to Customer", "고객에게 회신")}: ${reply}\n${whatsapp ? `WhatsApp: ${whatsapp}\n` : ""}\n${textSection(t("Internal consent record", "내부 동의 기록"), consentRows)}${footer}`;
   const customerText = `${title}\n\n${greeting}\n\n${acknowledgement}\n\n${t("Request reference", "요청 참조 번호")}: ${shortReference}\n${t("Status", "상태")}: ${status}\n\n${textSection(t("Your request at a glance", "요청 요약"), summaryRows)}${t("What happens next", "다음 단계")}\n${nextSteps.map(([h, b], i) => `${i + 1}. ${h}\n${b}`).join("\n\n")}\n\n${terms}\n\n${t("Contact Our Team", "담당 팀에 문의")}: ${contact}\n${t("Visit Our Website", "웹사이트 방문")}: ${SITE}\n\n${footer}`;
   return {

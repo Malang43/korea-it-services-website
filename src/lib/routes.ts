@@ -2,6 +2,7 @@ import type { Locale, NavigationItem, PageDefinition } from "@/types/site";
 import { bi, services, projects, industries } from "@/content/koreatech";
 import { fieldGuides } from "@/content/field-guides";
 const fixed = [
+  {slug:"become-a-partner",title:bi("Become Our IT Service Partner in South Korea","한국 IT 서비스 파트너 신청"),description:bi("Apply for technical collaboration with Onsite IT Desk in South Korea. Engineers, MSPs, specialist service companies and suppliers can submit a secure application for manual review.","Onsite IT Desk와 한국 현장 기술 협력을 신청하세요. 엔지니어, MSP, 전문 서비스 기업 및 공급사는 안전한 신청서를 제출하고 담당자 검토를 받을 수 있습니다.")},
   {
     slug: "book-engineer",
     title: bi("Book an Engineer", "엔지니어 요청"),
@@ -44,8 +45,8 @@ const fixed = [
     slug: "services",
     title: bi("IT Infrastructure Services", "IT 인프라 서비스"),
     description: bi(
-      "Explore nine technical services for enterprise infrastructure, onsite engineering and workplace IT in South Korea.",
-      "한국 기업 현장을 위한 인프라, 현장 엔지니어링, 업무용 IT 분야의 9개 기술 서비스를 살펴보세요.",
+      "Explore technical services for enterprise infrastructure, onsite engineering and workplace IT in South Korea.",
+      "한국 기업 현장을 위한 인프라, 현장 엔지니어링, 업무용 IT 분야의 기술 서비스를 살펴보세요.",
     ),
   },
   {
@@ -74,7 +75,7 @@ const fixed = [
   },
   {
     slug: "about",
-    title: bi("About Onsite IT Support", "온사이트 IT 지원 소개"),
+    title: bi("About Onsite IT Desk", "온사이트 IT 지원 소개"),
     description: bi(
       "An independent South Korea-focused IT infrastructure service brand built around practical engineering, remote coordination and clear documentation.",
       "실무 엔지니어링, 원격 협업, 명확한 문서화를 바탕으로 한국 현장에 집중하는 독립 IT 인프라 서비스 브랜드입니다.",

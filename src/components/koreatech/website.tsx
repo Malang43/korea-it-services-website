@@ -1,5 +1,15 @@
-import { CompactHome } from "./compact-home";
+import "@/app/koreatech.css";
+import "@/app/refinement.css";
+import "@/app/premium.css";
+import "@/app/enterprise.css";
+import { PlatformFooter } from "./platform-footer";
+import { EnterpriseHome } from "./enterprise-home";
+import { BusinessPage } from "./business-pages";
+import { PlatformPage } from "./platform-pages";
+import { PlatformHeader, SupportConsole } from "./platform-ui";
+import { platformServices } from "@/lib/platform-catalog";
 import "@/app/compact-home.css";
+import "@/app/platform.css";
 import { publishedEngineers } from "@/lib/engineers";
 import { siteConfig } from "@/lib/site-config";
 import { RequestPrivacy } from "@/components/forms/request-privacy";
@@ -20,7 +30,6 @@ import {
   PanelsTopLeft,
   Check,
   ClipboardCheck,
-  MapPin,
   Layers3,
 } from "lucide-react";
 import type { ReactNode } from "react";
@@ -36,8 +45,6 @@ import {
 } from "@/content/koreatech";
 import { localizedPath as path, getPage } from "@/lib/routes";
 import { pageGraph } from "@/lib/structured-data";
-import { Navigation } from "./interactions";
-import { BrandMark } from "./brand-mark";
 import { Gallery } from "./gallery";
 import { fieldGuides } from "@/content/field-guides";
 import { regions } from "@/lib/coverage";
@@ -216,87 +223,7 @@ function CTA({ locale }: { locale: Locale }) {
   );
 }
 function Footer({ locale }: { locale: Locale }) {
-  const ko = locale === "ko";
-  return (
-    <footer className="kt-footer">
-      <div className="kt-container">
-        <div className="kt-footer-grid">
-          <div>
-            <a className="kt-brand" href={path(locale)}>
-              <BrandMark />
-              <span>
-                ONSITE IT{" "}<small>SUPPORT</small>
-              </span>
-            </a>
-            <p>
-              {ko
-                ? "한국 현장의 IT 인프라를 함께 지원하는 기술 파트너."
-                : "Your Trusted IT Infrastructure Partner in South Korea"}
-            </p>
-            <span className="kt-footer-location">
-              <MapPin size={16} />
-              {ko ? "대한민국 현장 지원" : "South Korea · Onsite engineering"}
-            </span>
-          </div>
-          <div>
-            <h2>{ko ? "서비스" : "Services"}</h2>
-            {services.map((s) => (
-              <a key={s.slug} href={path(locale, `services/${s.slug}`)}>
-                {s.title[locale]}
-              </a>
-            ))}
-          </div>
-          <div>
-            <h2>{ko ? "산업별 지원" : "Who we support"}</h2>
-            {industries.map((i) => (
-              <a key={i.slug} href={path(locale, `industries/${i.slug}`)}>
-                {i.title[locale]}
-              </a>
-            ))}
-          </div>
-          <div>
-            <h2>{ko ? "회사 및 자료" : "Company & resources"}</h2>
-            <a href="mailto:info@onsiteitdesk.com">info@onsiteitdesk.com</a>
-            <a href={path(locale, "book-engineer")}>
-              {ko ? "엔지니어 요청" : "Book an Engineer"}
-            </a>
-            <a href={path(locale, "get-quotation")}>
-              {ko ? "견적 요청" : "Get a Quotation"}
-            </a>
-            {[
-              ["pricing", ko ? "요금 안내" : "Pricing"],
-              ["about", ko ? "회사 소개" : "About us"],
-              ["projects", ko ? "엔지니어링 경험" : "Engineering experience"],
-              [
-                "technology-expertise",
-                ko ? "기술 역량" : "Technology expertise",
-              ],
-              ["insights", ko ? "자료실" : "Insights & resources"],
-              ["service-areas", ko ? "지원 요청 지역" : "Service areas"],
-              ["capability-statement", ko ? "역량 안내" : "Capabilities"],
-              ["contact", ko ? "문의" : "Contact"],
-              ["privacy", ko ? "개인정보 안내" : "Privacy notice"],
-            ].map(([s, t]) => (
-              <a key={s} href={path(locale, s)}>
-                {t}
-              </a>
-            ))}
-          </div>
-        </div>
-        <div className="kt-footer-bottom">
-          <span>© {new Date().getUTCFullYear()} Onsite IT Support</span>
-          <span>
-            {ko
-              ? "info@onsiteitdesk.com · 모든 요청은 수동 확인"
-              : "info@onsiteitdesk.com · All requests require manual confirmation"}
-          </span>
-          <a href={path(ko ? "en" : "ko")} lang={ko ? "en" : "ko"}>
-            {ko ? "English" : "한국어"}
-          </a>
-        </div>
-      </div>
-    </footer>
-  );
+  return <PlatformFooter locale={locale} contacts={{phone:siteConfig.phone,whatsappUrl:siteConfig.whatsappUrl,linkedinUrl:siteConfig.linkedinUrl,facebookUrl:siteConfig.facebookUrl}}/>;
 }
 
 function Home({ locale }: { locale: Locale }) {
@@ -907,7 +834,7 @@ function ProjectDetail({
           <div className="kt-note">
             {ko
               ? "이 사례는 이전 전문 엔지니어링 경험입니다. 온사이트 IT 지원이 체결한 계약이나 고객 관계를 의미하지 않습니다."
-              : "This case describes prior professional engineering experience. It does not represent a contract or customer relationship held by Onsite IT Support."}
+              : "This case describes prior professional engineering experience. It does not represent a contract or customer relationship held by Onsite IT Desk."}
           </div>
           <h2>{ko ? "기술적 배경" : "Technical context"}</h2>
           <p>{p.context[locale]}</p>
@@ -1062,7 +989,7 @@ function About({ locale }: { locale: Locale }) {
             <p>
               {ko
                 ? "온사이트 IT 지원은 국내외 기업의 한국 현장 IT 인프라 작업을 지원하기 위한 독립 서비스 브랜드입니다. 실제 엔지니어링 경험을 바탕으로 업무 범위, 기술 협업, 명확한 기록을 중요하게 생각합니다."
-                : "Onsite IT Support is an independent IT services brand focused on supporting local and international businesses with onsite infrastructure work in South Korea. Its approach is grounded in practical engineering experience, technical coordination and clear records."}
+                : "Onsite IT Desk is an independent IT services brand focused on supporting local and international businesses with onsite infrastructure work in South Korea. Its approach is grounded in practical engineering experience, technical coordination and clear records."}
             </p>
             <p>
               {ko
@@ -1077,7 +1004,7 @@ function About({ locale }: { locale: Locale }) {
             <p>
               {ko
                 ? "온사이트 IT 지원은 한국기술교육대학교 또는 다른 유사 명칭의 기관과 무관한 독립 브랜드입니다."
-                : "Onsite IT Support is independent and is not affiliated with Korea University of Technology and Education or other similarly named institutions."}
+                : "Onsite IT Desk is independent and is not affiliated with Korea University of Technology and Education or other similarly named institutions."}
             </p>
           </div>
         </div>
@@ -1192,7 +1119,7 @@ function Resources({ locale, slug }: { locale: Locale; slug: string }) {
                 <p className="kt-caption">
                   {ko
                     ? "게시일: 2026년 12월 7일 · 온사이트 IT 지원"
-                    : "Published 7 December 2026 · Onsite IT Support"}
+                    : "Published 7 December 2026 · Onsite IT Desk"}
                 </p>
                 <p>
                   <a
@@ -1498,13 +1425,16 @@ export function KoreatechPage({
     page.title[locale],
     page.description[locale],
   );
-  if (slug === "") return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(graph).replace(/</g,"\\u003c")}}/><CompactHome locale={locale} phone={siteConfig.phone}/></>;
+  const contacts={phone:siteConfig.phone,whatsappUrl:siteConfig.whatsappUrl,linkedinUrl:siteConfig.linkedinUrl,facebookUrl:siteConfig.facebookUrl};
+  if (slug === "") return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(graph).replace(/</g,"\\u003c")}}/><EnterpriseHome locale={locale} contacts={contacts}/></>;
+  if (["about","contact","services"].includes(slug)) return <BusinessPage locale={locale} slug={slug} graph={graph} contacts={contacts}/>;
+  if (slug === "become-a-partner" || platformServices.some(s=>slug===`services/${s.slug}`)) return <PlatformPage locale={locale} slug={slug} graph={graph} contacts={contacts}/>;
   return (
     <div className={slug === "" ? "kt-site kt-home" : "kt-site"}>
       <a href="#main" className="skip-link">
         {locale === "ko" ? "본문으로 이동" : "Skip to content"}
       </a>
-      <Navigation locale={locale} slug={slug} serviceLinks={services.map(s => ({ slug: s.slug, title: s.title[locale] }))} />
+      <PlatformHeader locale={locale} slug={slug} />
       <main id="main" tabIndex={-1}>
         <script
           type="application/ld+json"
@@ -1522,7 +1452,7 @@ export function KoreatechPage({
         )}
         {slug !== "contact" && slug !== "privacy" && <CTA locale={locale} />}
       </main>
-      <Footer locale={locale} />
+      <Footer locale={locale} /><SupportConsole locale={locale}/>
     </div>
   );
 }

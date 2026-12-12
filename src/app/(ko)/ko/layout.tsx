@@ -9,10 +9,12 @@ export default function KoreanLayout({ children }: { children: ReactNode }) {
   return <SiteDocument locale="ko" fontClass="font-korean">{children}</SiteDocument>;
 }
 
-import "@/app/koreatech.css";
 
-import "@/app/refinement.css";
 
-import "@/app/premium.css";
 
-import "@/app/enterprise.css";
+
+
+
+
+
+import "@/app/enterprise-base.css";

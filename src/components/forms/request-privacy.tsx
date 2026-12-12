@@ -48,6 +48,7 @@ export function RequestPrivacy({ locale }: { locale: Locale }) {
         ];
   return (
     <div className="kt-container kt-article">
+      <section><h2>{locale==="ko"?"사업자 및 신규 문의 유형":"Business identity and additional enquiries"}</h2><p>{locale==="ko"?"공개 브랜드는 Onsite IT Desk이며 등록 사업자는 Onsite IT Support(온사이트 아이티 서포트), 사업자등록번호 477-76-00656입니다. 소재지는 대한민국 서울이며 문의 이메일은 info@onsiteitdesk.com입니다. 파트너 신청에는 신청 유형, 회사 또는 전문가명, 업무 연락처, 국가와 지원 지역, 선택 URL, 전문 분야, 경험 및 협력 관심 정보를 사용합니다. 장비 공급 문의에는 분류, 제조사, 모델, 수량, 배송지와 희망 날짜를 사용하며 자산 철거 문의에는 장비와 인수인계 요건을 사용합니다. 모두 문의 검토 및 수동 답변 목적으로 처리합니다. 신분증, 은행 정보, 인증 정보 또는 원본 이력서는 수집하지 않습니다.":"The public brand is Onsite IT Desk. The registered business is Onsite IT Support (온사이트 아이티 서포트), registration 477-76-00656, located in Seoul, Republic of Korea. Contact: info@onsiteitdesk.com. Partner applications use applicant type, company/professional name, business contact details, country, service region, optional URL, specializations, experience and collaboration interests. Equipment enquiries use category, manufacturer, model, quantity, destination and requested date; retirement enquiries use equipment and handover requirements. These are used to review the enquiry and respond manually. Identity documents, bank details, credentials and original CV uploads are not collected."}</p></section>
       {sections.map(([title, text]) => (
         <section key={title}>
           <h2>{title}</h2>

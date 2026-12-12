@@ -1,3 +1,4 @@
+import { publishedEngineers } from "./engineers";
 /** USD per engineer. Null means no approved rate, never a free service. */
 export const pricing = {
   currency: "USD",
@@ -24,14 +25,29 @@ export function isEngineerLevel(value: string): value is EngineerLevel {
   return engineerLevels.includes(value as EngineerLevel);
 }
 export function requestPricing(
-  input: { level?: string; duration?: string; engineers?: string },
+  input: {
+    level?: string;
+    duration?: string;
+    engineers?: string;
+    preferredEngineer?: string;
+  },
   locale: "en" | "ko",
 ) {
   const ko = locale === "ko";
-  const rate =
+  const selected = publishedEngineers.find(
+    (e) => e.id === input.preferredEngineer && e.level === input.level,
+  );
+  const standardRate =
     input.level && isEngineerLevel(input.level)
       ? pricing.engineerHourly[input.level]
       : null;
+  const rate =
+    selected?.individualRateApproved &&
+    selected.rates.hourly !== null &&
+    Number.isFinite(selected.rates.hourly) &&
+    selected.rates.hourly >= 0
+      ? selected.rates.hourly
+      : standardRate;
   const hours = Number(input.duration),
     quantity = Number(input.engineers);
   const valid =

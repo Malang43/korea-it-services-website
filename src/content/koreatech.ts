@@ -193,6 +193,16 @@ export const services = [
   },
 ];
 
+export const equipmentSupplyService = {
+  slug:"it-equipment-supply-fiber-optics",
+  title:bi("IT Equipment Supply & Fiber Optic Enquiries","IT 장비 공급 및 광 연결 문의"),
+  short:bi("The right specification starts the conversation.","정확한 사양에서 시작하는 공급 협의"),
+  description:bi("Submit enterprise hardware and fiber connectivity requirements for a South Korea sourcing review. Product suitability, sourcing feasibility, stock, delivery and commercial terms are confirmed individually; this is not an online store.","한국 기업용 IT 장비 및 광 연결 요구사항을 보내 공급 가능 여부를 문의하세요. 제품 적합성, 공급 가능성, 재고, 배송 및 거래 조건은 개별 확인합니다. 온라인 쇼핑몰이 아닙니다."),
+  capabilities:bi("Enterprise router enquiries|Network switch enquiries|Server and rack accessories|Network cables|Fiber optic patch cords|Optical transceivers and SFP/SFP+ enquiries|Patch panels|IT peripheral enquiries|Fiber connectivity scope review","기업용 라우터 문의|네트워크 스위치 문의|서버 및 랙 부속품|네트워크 케이블|광 패치 코드|광 트랜시버 및 SFP/SFP+ 문의|패치 패널|IT 주변기기 문의|광 연결 범위 검토"),
+  uses:bi("Provide a part number, quantity and delivery destination.|Discuss fiber connector and transceiver compatibility.|Ask about sourcing feasibility before planning a deployment.","부품 번호, 수량 및 배송지 제공|광 커넥터와 트랜시버 호환성 협의|구축 계획 전 공급 가능 여부 문의"),photo:undefined,icon:"cable"
+};
+services.push(equipmentSupplyService);
+
 export const projects = [
   {
     slug: "enterprise-network-deployment",

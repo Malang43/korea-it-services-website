@@ -1,5 +1,7 @@
 import { parsePhoneNumberFromString } from "libphonenumber-js/max";
 import { isEngineerLevel } from "./pricing";
+import { roleTemplates } from "./platform-catalog";
+import { publishedEngineers } from "./engineers";
 export const requestServices = [
   "Network Smart Hands",
   "Rack & Stack",
@@ -11,6 +13,9 @@ export const requestServices = [
   "Structured Cabling",
   "Endpoint Management",
   "Other Enterprise IT Services",
+  "AV & Workplace Technology",
+  "IT Asset Decommissioning & Secure Disposal",
+  "IT Equipment Supply & Fiber Optics",
 ] as const;
 export const limits = {
   name: 120,
@@ -28,6 +33,7 @@ export const limits = {
   engineers: 2,
   level: 40,
   preferredEngineer: 80,
+  requestedRole: 80,
   communication: 20,
   message: 4000,
   technical: 2000,
@@ -35,6 +41,8 @@ export const limits = {
   notes: 1500,
 } as const;
 export type RequestData = Record<keyof typeof limits, string> & {
+  enquiryType?: "partner" | "equipment" | "decommission";
+  enquiryFields?: Record<string, string>;
   locale: "en" | "ko";
   kind: "booking" | "quotation";
   service: string;
@@ -142,6 +150,15 @@ export function validateRequest(
     !allowedEngineerIds.includes(data.preferredEngineer)
   )
     errors.push("preferredEngineer");
+  if (data.requestedRole) {
+    const role = roleTemplates.find((r) => r.id === data.requestedRole);
+    if (!role || role.level !== data.level || data.preferredEngineer)
+      errors.push("requestedRole");
+  }
+  const person = publishedEngineers.find(
+    (e) => e.id === data.preferredEngineer,
+  );
+  if (person && person.level !== data.level) errors.push("level");
   return {
     data: {
       ...data,

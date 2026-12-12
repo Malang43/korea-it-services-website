@@ -3,6 +3,7 @@ export { emailTemplates } from "./email-templates";
 import { publishedEngineers } from "./engineers";
 import { createHmac, randomUUID, timingSafeEqual } from "node:crypto";
 import { validateRequest } from "./request-validation";
+import { validatePlatformEnquiry } from "./platform-enquiries";
 import { configuredEmail } from "./business-config";
 type Env = Record<string, string | undefined>;
 const json = (status: number, body: object) =>
@@ -156,14 +157,18 @@ export function createContactHandlers(
         )
       )
         return json(422, { code: "validation" });
-      const { data, errors } = validateRequest(
-        raw,
-        new Date(now()),
-        publishedEngineers.map((e) => e.id),
-      );
-      if (errors.length)
+      const validation =
+        raw.enquiryType !== undefined
+          ? validatePlatformEnquiry(raw, new Date(now()))
+          : validateRequest(
+              raw,
+              new Date(now()),
+              publishedEngineers.map((e) => e.id),
+            );
+      const { data, errors } = validation;
+      if (errors.length || !data)
         return json(422, { code: "validation", fields: errors });
-      const reference = `OIT-${data.kind === "booking" ? "BKG" : "QTE"}-${raw.requestId.toUpperCase()}`;
+      const reference = `OIT-${data.enquiryType === "partner" ? "PRT" : data.enquiryType === "equipment" ? "EQP" : data.enquiryType === "decommission" ? "DEC" : data.kind === "booking" ? "BKG" : "QTE"}-${raw.requestId.toUpperCase()}`;
       if (
         typeof raw.submittedAt !== "string" ||
         !/^\d{4}-\d{2}-\d{2}T[\d:.]+Z$/.test(raw.submittedAt) ||
@@ -173,7 +178,7 @@ export function createContactHandlers(
         return json(422, { code: "validation" });
       const settings = contactSettings(env);
       const payload = emailTemplates(data, reference, raw.submittedAt);
-      const base = { from: `Onsite IT Support <${settings.from}>` };
+      const base = { from: `Onsite IT Desk <${settings.from}>` };
       if (
         !(await send(
           {

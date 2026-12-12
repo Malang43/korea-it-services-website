@@ -185,7 +185,7 @@ for (const kind of ["booking", "quotation"]) {
     assert.deepEqual(customer.to, [data.email]);
     assert.equal(
       owner.from,
-      "Onsite IT Support <bookings@notify.onsiteitdesk.com>",
+      "Onsite IT Desk <bookings@notify.onsiteitdesk.com>",
     );
     assert.equal(owner.reply_to, data.email);
     assert.equal(customer.reply_to, "info@onsiteitdesk.com");

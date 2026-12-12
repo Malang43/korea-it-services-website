@@ -6,7 +6,7 @@ export interface BusinessConfig {
   readonly name: string; readonly nameKo: string; readonly origin: string;
   readonly legalName?: string; readonly registration?: string; readonly email?: string; readonly phone?: string;
   readonly generalInquiryEmail?: string; readonly salesEmail?: string; readonly technicalSupportEmail?: string; readonly partnershipEmail?: string;
-  readonly whatsappNumber?: string; readonly whatsappUrl?: string; readonly linkedinUrl?: string;
+  readonly whatsappNumber?: string; readonly whatsappUrl?: string; readonly linkedinUrl?: string; readonly facebookUrl?: string; readonly legalNameKo?: string;
   readonly address: OptionalText; readonly hours: OptionalText; readonly descriptions: Localized;
   readonly coverage: OptionalText; readonly paymentTerms: OptionalText; readonly businessType: OptionalText;
   readonly founded: OptionalText; readonly representative: OptionalText; readonly biography: OptionalText;
@@ -52,13 +52,14 @@ export function buildBusinessConfig(env: Environment): BusinessConfig {
   const whatsappNumber = phoneNumber(env.BUSINESS_WHATSAPP_NUMBER);
 
   return {
-    name: clean(env.COMPANY_NAME) || "Onsite IT Support", nameKo: clean(env.COMPANY_NAME_KO) || "온사이트 IT 지원", origin: url.origin,
-    legalName: clean(env.BUSINESS_LEGAL_NAME), registration: clean(env.BUSINESS_REGISTRATION),
+    name: "Onsite IT Desk", nameKo: "온사이트 IT 데스크", origin: url.origin,
+    legalName: "Onsite IT Support", legalNameKo: "온사이트 아이티 서포트", registration: "477-76-00656",
     email: configuredEmail(env.CONTACT_EMAIL || "info@onsiteitdesk.com"), phone: phoneNumber(env.CONTACT_PHONE), whatsappNumber,
     generalInquiryEmail: configuredEmail(env.CONTACT_GENERAL_EMAIL), salesEmail: configuredEmail(env.CONTACT_SALES_EMAIL),
     technicalSupportEmail: configuredEmail(env.CONTACT_SUPPORT_EMAIL), partnershipEmail: configuredEmail(env.CONTACT_PARTNERSHIP_EMAIL),
     whatsappUrl: whatsappNumber ? `https://wa.me/${whatsappNumber.slice(1)}` : undefined,
-    linkedinUrl: approvedLink(env.CONTACT_LINKEDIN_URL, ["linkedin.com", "www.linkedin.com"]),
+    linkedinUrl: clean(env.CONTACT_LINKEDIN_URL) ? (env.CONTACT_LINKEDIN_VERIFIED === "true" ? approvedLink(env.CONTACT_LINKEDIN_URL, ["linkedin.com", "www.linkedin.com"]) : undefined) : "https://www.linkedin.com/company/onsiteitdesk/",
+    facebookUrl: clean(env.CONTACT_FACEBOOK_URL) ? (env.CONTACT_FACEBOOK_VERIFIED === "true" ? approvedLink(env.CONTACT_FACEBOOK_URL, ["facebook.com", "www.facebook.com"]) : undefined) : "https://www.facebook.com/people/Onsite-It-Desk/61597081510828/",
     address: pair("BUSINESS_ADDRESS"), hours: pair("BUSINESS_HOURS"),
     descriptions: {
       en: clean(env.BUSINESS_DESCRIPTION_EN) || "On-site technical support for international teams working in Korea. Field deployment, smart hands, office IT, data-centre installations and equipment retirement, with local coordination and clearly defined project handovers.",

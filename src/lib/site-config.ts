@@ -19,7 +19,7 @@ export function organizationData() {
     "@type": "Organization",
     "@id": `${siteConfig.origin}/#organization`,
     name: siteConfig.name,
-    alternateName: siteConfig.nameKo,
+    alternateName: [siteConfig.nameKo, siteConfig.legalName, siteConfig.legalNameKo].filter(Boolean),
     url: `${siteConfig.origin}/`,
     ...(siteConfig.email
       ? {
@@ -39,7 +39,7 @@ export function organizationData() {
     ...(siteConfig.logoPath
       ? { logo: new URL(siteConfig.logoPath, siteConfig.origin).href }
       : {}),
-    ...(siteConfig.linkedinUrl ? { sameAs: [siteConfig.linkedinUrl] } : {}),
+    ...((siteConfig.linkedinUrl || siteConfig.facebookUrl) ? { sameAs: [siteConfig.linkedinUrl, siteConfig.facebookUrl].filter(Boolean) } : {}),
     description: siteConfig.descriptions.en,
   };
 }

@@ -8,6 +8,7 @@ import {
   validateRequest,
 } from "@/lib/request-validation";
 import type { Engineer } from "@/lib/engineers";
+import { roleTemplates } from "@/lib/platform-catalog";
 import Image from "next/image";
 import type { Locale } from "@/types/site";
 import {
@@ -27,7 +28,11 @@ const koreanServices = [
   "구조화 배선",
   "엔드포인트 관리",
   "기타 기업 IT 서비스",
+  "AV 및 업무 공간 기술",
+  "IT 자산 철거 및 안전한 폐기 협의",
+  "IT 장비 공급 및 광 연결 문의",
 ];
+const noEngineers: readonly Engineer[] = [];
 const labels: Record<string, [string, string]> = {
   name: ["Full name", "성명"],
   company: ["Company", "회사명"],
@@ -50,7 +55,7 @@ export function RequestForm({
   locale,
   kind,
   whatsappUrl,
-  approvedEngineers = [],
+  approvedEngineers = noEngineers,
 }: {
   locale: Locale;
   kind: "booking" | "quotation";
@@ -98,6 +103,21 @@ export function RequestForm({
         const requestedLevel = q.get("level");
         if (requestedLevel && isEngineerLevel(requestedLevel))
           next.level = requestedLevel;
+        const role = roleTemplates.find((r) => r.id === q.get("requestedRole"));
+        const person = approvedEngineers.find(
+          (e) => e.id === q.get("preferredEngineer"),
+        );
+        if (role) {
+          next.requestedRole = role.id;
+          next.level = role.level;
+          next.city = role.region;
+        }
+        if (person) {
+          next.preferredEngineer = person.id;
+          next.level = person.level;
+          next.city = person.regions[0] || next.city;
+          next.requestedRole = "";
+        }
         for (const key of [
           "technical",
           "city",
@@ -131,7 +151,7 @@ export function RequestForm({
         );
       });
     requestId.current = crypto.randomUUID();
-  }, []);
+  }, [approvedEngineers]);
   useEffect(() => {
     if (stage > 0) heading.current?.focus();
   }, [stage]);
@@ -163,6 +183,15 @@ export function RequestForm({
     setData((d) => ({
       ...d,
       [key]: value,
+      ...(key === "level" ? { requestedRole: "", preferredEngineer: "" } : {}),
+      ...(key === "preferredEngineer"
+        ? {
+            requestedRole: "",
+            ...(approvedEngineers.find((e) => e.id === value)
+              ? { level: approvedEngineers.find((e) => e.id === value)!.level }
+              : {}),
+          }
+        : {}),
       ...(key === "phone" && sameWhatsapp ? { whatsapp: value } : {}),
     }));
     setError("");
@@ -364,6 +393,23 @@ export function RequestForm({
         className="oit-approved-pricing"
         aria-label={t("Approved engineer pricing", "승인된 엔지니어 요금")}
       >
+        {data.requestedRole && (
+          <p>
+            <strong>
+              {data.requestedRole} ·{" "}
+              {
+                roleTemplates.find((r) => r.id === data.requestedRole)?.title[
+                  locale
+                ]
+              }
+            </strong>
+            <br />
+            {t(
+              "Service-role template; an individual engineer is not yet assigned.",
+              "서비스 역할 템플릿이며 실제 엔지니어는 아직 배정되지 않았습니다.",
+            )}
+          </p>
+        )}
         <div>
           {engineerLevels.map((level) => (
             <span
@@ -506,6 +552,42 @@ export function RequestForm({
             <div className="oit-wide">
               <label>
                 {t(
+                  "Requested service-role template",
+                  "요청 서비스 역할 템플릿",
+                )}
+                <select
+                  name="requestedRole"
+                  value={data.requestedRole || ""}
+                  onChange={(e) => {
+                    const role = roleTemplates.find(
+                      (r) => r.id === e.target.value,
+                    );
+                    setData((d) => ({
+                      ...d,
+                      requestedRole: role?.id || "",
+                      preferredEngineer: "",
+                      ...(role
+                        ? {
+                            level: role.level,
+                            city: role.region,
+                            technical: role.skills.join(", "),
+                          }
+                        : {}),
+                    }));
+                  }}
+                >
+                  <option value="">
+                    {t("No role preference", "역할 지정 없음")}
+                  </option>
+                  {roleTemplates.map((r) => (
+                    <option value={r.id} key={r.id}>
+                      {r.id} · {r.title[locale]} · {r.level} · ${r.hourly}/hr
+                    </option>
+                  ))}
+                </select>
+              </label>
+              <label>
+                {t(
                   "Filter published profiles by city, service, skill, level or language",
                   "공개 프로필 검색: 도시, 서비스, 기술, 수준 또는 언어",
                 )}
@@ -522,7 +604,7 @@ export function RequestForm({
                   onChange={() => update("preferredEngineer", "")}
                 />
                 {t(
-                  "Request a suitable engineer — let Onsite IT Support recommend",
+                  "Request a suitable engineer — let Onsite IT Desk recommend",
                   "적합한 엔지니어 추천 요청",
                 )}
               </label>
@@ -541,7 +623,7 @@ export function RequestForm({
                 )
                 .map((e) => (
                   <article className="oit-engineer" key={e.id}>
-                    {e.photo && (
+                    {e.photo && e.photoPublicationApproved && (
                       <Image
                         src={e.photo}
                         alt={e.displayName}
@@ -556,7 +638,7 @@ export function RequestForm({
                     </p>
                     <p>{e.skills.join(", ")}</p>
                     <p>
-                      {e.certifications.join(", ")} · {e.languages.join(", ")} ·{" "}
+                      {e.credentialsVerified ? e.certifications.join(", ") : ""} · {e.languages.join(", ")} ·{" "}
                       {e.regions.join(", ")}
                     </p>
                     <p>
@@ -566,10 +648,7 @@ export function RequestForm({
                       )}
                     </p>
                     <p>
-                      {Object.entries(e.rates)
-                        .filter(([, rate]) => rate !== null)
-                        .map(([period, rate]) => `${period}: USD ${rate}`)
-                        .join(" · ")}
+                      {requestPricing({preferredEngineer:e.id,level:e.level,duration:"1",engineers:"1"},locale).rateLabel}
                     </p>
                     <label>
                       <input
@@ -677,6 +756,10 @@ export function RequestForm({
                             preferredEngineer: t(
                               "Preferred engineer",
                               "희망 엔지니어",
+                            ),
+                            requestedRole: t(
+                              "Requested service role",
+                              "요청 서비스 역할",
                             ),
                           }[k] ||
                           k}

@@ -1,5 +1,6 @@
 import type { Locale, PageDefinition } from "@/types/site";
 import { bi } from "@/content/koreatech";
+import { platformSeo } from "@/content/platform-seo";
 
 const summaries: Record<
   string,
@@ -7,8 +8,8 @@ const summaries: Record<
 > = {
   "": {
     title: bi(
-      "Onsite IT Support Korea | Smart Hands & IT Engineers",
-      "한국 현장 IT 지원 · 스마트 핸즈 | 온사이트 IT 지원",
+      "Onsite IT Desk Korea | Smart Hands & IT Engineers",
+      "한국 현장 IT 지원 · 스마트 핸즈 | Onsite IT Desk",
     ),
     description: bi(
       "Onsite IT support, smart hands, network installation and field engineering in South Korea for international businesses, MSPs and enterprise IT teams.",
@@ -17,8 +18,8 @@ const summaries: Record<
   },
   "book-engineer": {
     title: bi(
-      "Book an IT Engineer in Korea | Onsite IT Support",
-      "한국 현장 IT 엔지니어 요청 | 온사이트 IT 지원",
+      "Book an IT Engineer in Korea | Onsite IT Desk",
+      "한국 현장 IT 엔지니어 요청 | Onsite IT Desk",
     ),
     description: bi(
       "Request an onsite engineer in South Korea. Share your service, location and preferred schedule; availability and scope require manual confirmation.",
@@ -27,8 +28,8 @@ const summaries: Record<
   },
   "get-quotation": {
     title: bi(
-      "IT Support Quotation Korea | Onsite IT Support",
-      "한국 IT 지원 견적 요청 | 온사이트 IT 지원",
+      "IT Support Quotation Korea | Onsite IT Desk",
+      "한국 IT 지원 견적 요청 | Onsite IT Desk",
     ),
     description: bi(
       "Request a project quotation for onsite IT support, smart hands or infrastructure work in South Korea. Scope, travel and pricing are confirmed individually.",
@@ -37,8 +38,8 @@ const summaries: Record<
   },
   pricing: {
     title: bi(
-      "IT Support Pricing in Korea | Onsite IT Support",
-      "한국 현장 IT 지원 요금 및 견적 | 온사이트 IT 지원",
+      "IT Support Pricing in Korea | Onsite IT Desk",
+      "한국 현장 IT 지원 요금 및 견적 | Onsite IT Desk",
     ),
     description: bi(
       "Plan onsite and remote IT support in South Korea. Prepare a nonbinding estimate request; rates, travel, scope and availability need a confirmed quotation.",
@@ -47,17 +48,19 @@ const summaries: Record<
   },
   contact: {
     title: bi(
-      "Contact Our Korea IT Support Team | Onsite IT Support",
-      "한국 IT 지원 문의 | 온사이트 IT 지원",
+      "Contact Our Korea IT Support Team | Onsite IT Desk",
+      "한국 IT 지원 문의 | Onsite IT Desk",
     ),
     description: bi(
-      "Contact Onsite IT Support about engineering requirements in South Korea. Submit your project details for manual review and scope confirmation.",
+      "Contact Onsite IT Desk about engineering requirements in South Korea. Submit your project details for manual review and scope confirmation.",
       "한국 현장 IT 작업을 문의하세요. 프로젝트 정보를 보내 주시면 담당자가 요구사항, 작업 범위 및 일정을 확인합니다.",
     ),
   },
 };
 
 export function searchMetadata(page: PageDefinition, locale: Locale) {
+  const serviceSeo = platformSeo[page.slug.replace(/^services\//, "")];
+  if (page.slug.startsWith("services/") && serviceSeo) return {title:serviceSeo.title[locale],description:serviceSeo.description[locale]};
   const override = summaries[page.slug];
   if (override)
     return {
@@ -69,9 +72,9 @@ export function searchMetadata(page: PageDefinition, locale: Locale) {
   return {
     title: service
       ? locale === "ko"
-        ? `${topic} · 한국 | 온사이트 IT 지원`
-        : `${topic} Korea | Onsite IT Support`
-      : `${topic} | ${locale === "ko" ? "온사이트 IT 지원" : "Onsite IT Support"}`,
+        ? `${topic} · 한국 | Onsite IT Desk`
+        : `${topic} Korea | Onsite IT Desk`
+      : `${topic} | ${locale === "ko" ? "Onsite IT Desk" : "Onsite IT Desk"}`,
     description: page.description[locale],
   };
 }

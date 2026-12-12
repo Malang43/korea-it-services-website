@@ -1,0 +1,13 @@
+{
+  "Pyeongtaek": {
+    "longitude": 127.11,
+    "latitude": 36.99,
+    "point": [
+      188.67,
+      195.17
+    ],
+    "source": "https://ungegn.un.org/dashboard/cities/details?crM49=410&id=2628",
+    "coordinateProvider": "National Geographic Information Institute, Republic of Korea, through UNGEGN",
+    "projection": "EPSG:32652, same uniform scale as korea-coast.svg"
+  }
+}
