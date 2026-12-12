@@ -7,7 +7,7 @@ import {
   Search,
   UserRound,
   ClipboardCheck,
-  Handshake,
+  CalendarDays,
 } from "lucide-react";
 import type { Locale } from "@/types/site";
 import { localizedPath as epPath } from "@/lib/routes";
@@ -23,7 +23,6 @@ import {
   LandscapeCoverage,
 } from "./enterprise-home-interactions";
 import { ServiceSection } from "./enterprise-services";
-import { EnterpriseMotion, MotionToggle } from "./enterprise-motion";
 const technologies = [
   "Cisco",
   "Cisco Meraki",
@@ -46,7 +45,7 @@ export function EnterpriseHome({
   const ko = locale === "ko",
     t = (a: string, b: string) => (ko ? b : a);
   return (
-    <EnterpriseMotion>
+    <div className="ep-site">
       <a className="skip-link" href="#main">
         {t("Skip to content", "본문으로 이동")}
       </a>
@@ -90,8 +89,8 @@ export function EnterpriseHome({
               )}
             </p>
             <div className="ep-actions">
-              <a className="ep-button" href={epPath(locale, "become-a-partner")}>
-                <Handshake size={19}/>{t("Become a Partner", "파트너 신청")}<ArrowUpRight size={18}/>
+              <a className="ep-button" href={epPath(locale, "book-engineer")}>
+                <CalendarDays size={19}/>{t("Book an Engineer", "엔지니어 예약")}<ArrowUpRight size={18}/>
               </a>
               <a
                 className="ep-button ep-button-outline"
@@ -116,13 +115,9 @@ export function EnterpriseHome({
               </span>
             </div>
           </div>
-          <MotionToggle locale={locale} hero />
           <div className="ep-hero-caption">
-            <span>
-              {t("ON THE GROUND. ON YOUR SIDE.", "현장에서, 함께합니다.")}
-            </span>
             <small>
-              {t("AI-generated illustration; not an actual employee", "AI 설명용 이미지 · 실제 직원이 아닙니다")}
+              {t("Illustrative image", "설명용 이미지")}
             </small>
           </div>
         </section>
@@ -176,7 +171,6 @@ export function EnterpriseHome({
                   )}
                 </p>
               </div>
-              <MotionToggle locale={locale} />
             </div>
             <div className="ep-tech-window">
               <div className="ep-tech-track">
@@ -198,6 +192,6 @@ export function EnterpriseHome({
       </main>
       <PlatformFooter locale={locale} contacts={contacts} />
       <SupportConsole locale={locale} />
-    </EnterpriseMotion>
+    </div>
   );
 }

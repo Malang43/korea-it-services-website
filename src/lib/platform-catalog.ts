@@ -111,6 +111,9 @@ export const platformServices = [
 export interface ServiceProfile {
   id: string;
   kind: "role" | "engineer";
+  displayName?: string;
+  languages?: string[];
+  premium?: boolean;
   title: { en: string; ko: string };
   region: string;
   level: EngineerLevel;
@@ -284,6 +287,9 @@ export function publicProfiles(): readonly ServiceProfile[] {
     .map((e) => ({
       id: e.id,
       kind: "engineer",
+      displayName: e.displayName,
+      languages: e.languagesConfirmed ? [...e.languages] : [],
+      premium: !!(e.premium && e.premiumApproved),
       title: text(e.title, e.titleKo || e.title),
       region: e.regions[0] || "South Korea",
       level: e.level as EngineerLevel,
@@ -315,7 +321,7 @@ export function publicProfiles(): readonly ServiceProfile[] {
         ? { completedAssignments: e.completedAssignmentCount }
         : {}),
     }));
-  return [...genuine, ...roleTemplates];
+  return genuine;
 }
 export function profileHref(profile: ServiceProfile, locale: "en" | "ko") {
   const q = new URLSearchParams({

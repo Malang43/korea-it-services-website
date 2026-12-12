@@ -5,6 +5,8 @@
 /test-results/
 /playwright-report/
 /verification/
+/Engineers/
+/engineers/
 /reference-screenshots/
 /reference-audit.md
 /implementation-plan.md

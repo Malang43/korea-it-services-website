@@ -8,7 +8,7 @@ import {
   validateRequest,
 } from "@/lib/request-validation";
 import type { Engineer } from "@/lib/engineers";
-import { roleTemplates } from "@/lib/platform-catalog";
+import { roleTemplates, bookingServiceFor, localizedSkill } from "@/lib/platform-catalog";
 import Image from "next/image";
 import type { Locale } from "@/types/site";
 import {
@@ -116,6 +116,8 @@ export function RequestForm({
           next.preferredEngineer = person.id;
           next.level = person.level;
           next.city = person.regions[0] || next.city;
+          next.technical = person.skills.join(", ");
+          next.service = bookingServiceFor(person.services[0] || "hands");
           next.requestedRole = "";
         }
         for (const key of [
@@ -188,7 +190,10 @@ export function RequestForm({
         ? {
             requestedRole: "",
             ...(approvedEngineers.find((e) => e.id === value)
-              ? { level: approvedEngineers.find((e) => e.id === value)!.level }
+              ? { level: approvedEngineers.find((e) => e.id === value)!.level,
+                  city: approvedEngineers.find((e) => e.id === value)!.regions[0] || d.city,
+                  technical: approvedEngineers.find((e) => e.id === value)!.skills.join(", "),
+                  service: bookingServiceFor(approvedEngineers.find((e) => e.id === value)!.services[0] || "hands") }
               : {}),
           }
         : {}),
@@ -396,7 +401,6 @@ export function RequestForm({
         {data.requestedRole && (
           <p>
             <strong>
-              {data.requestedRole} ·{" "}
               {
                 roleTemplates.find((r) => r.id === data.requestedRole)?.title[
                   locale
@@ -405,8 +409,8 @@ export function RequestForm({
             </strong>
             <br />
             {t(
-              "Service-role template; an individual engineer is not yet assigned.",
-              "서비스 역할 템플릿이며 실제 엔지니어는 아직 배정되지 않았습니다.",
+              "Your preferred expertise. Engineer assignment is confirmed after review.",
+              "희망 전문 분야입니다. 담당 엔지니어는 검토 후 확정됩니다.",
             )}
           </p>
         )}
@@ -552,8 +556,8 @@ export function RequestForm({
             <div className="oit-wide">
               <label>
                 {t(
-                  "Requested service-role template",
-                  "요청 서비스 역할 템플릿",
+                  "Preferred expertise",
+                  "희망 전문 분야",
                 )}
                 <select
                   name="requestedRole"
@@ -581,7 +585,7 @@ export function RequestForm({
                   </option>
                   {roleTemplates.map((r) => (
                     <option value={r.id} key={r.id}>
-                      {r.id} · {r.title[locale]} · {r.level} · ${r.hourly}/hr
+                      {r.title[locale]} · {r.level} · ${r.hourly}/hr
                     </option>
                   ))}
                 </select>
@@ -633,10 +637,10 @@ export function RequestForm({
                     )}
                     <h3>{e.displayName}</h3>
                     <p>
-                      {e.title} · {e.level} · {e.yearsExperience}{" "}
-                      {t("years experience", "년 경력")}
+                      {ko ? e.titleKo || e.title : e.title} · {e.level}
+                      {e.experienceVerified && e.yearsExperience > 0 && <> · {e.yearsExperience} {t("years experience", "년 경력")}</>}
                     </p>
-                    <p>{e.skills.join(", ")}</p>
+                    <p>{e.skills.map(s=>localizedSkill(s,locale)).join(", ")}</p>
                     <p>
                       {e.credentialsVerified ? e.certifications.join(", ") : ""} · {e.languages.join(", ")} ·{" "}
                       {e.regions.join(", ")}
@@ -764,7 +768,7 @@ export function RequestForm({
                           }[k] ||
                           k}
                       </dt>
-                      <dd>{v}</dd>
+                      <dd>{k === "preferredEngineer" ? approvedEngineers.find(e=>e.id===v)?.displayName || t("Request a suitable engineer", "적합한 엔지니어 요청") : k === "requestedRole" ? roleTemplates.find(r=>r.id===v)?.title[locale] || "" : v}</dd>
                     </div>
                   ))}
                 <div>

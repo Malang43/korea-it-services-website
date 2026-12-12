@@ -276,7 +276,9 @@ assert.ok(
     "OIT-BKG-TEST",
   ).owner.html.includes("wa.me"),
 );
-assert.equal(load("src/lib/engineers.ts").publishedEngineers.length, 0);
+const approvedProfiles = load("src/lib/engineers.ts").publishedEngineers;
+assert.equal(approvedProfiles.length, 10);
+assert.ok(approvedProfiles.every(e => e.publicationApproved && e.photoPublicationApproved && e.languagesConfirmed));
 const { displayReference } = load("src/lib/email-templates.ts");
 const fullReference = "OIT-BKG-12345678-1234-4123-8123-123456789012";
 const compact = displayReference(fullReference);

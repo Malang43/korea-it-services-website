@@ -124,11 +124,8 @@ export function PlatformHeader({
           </a>
           <a href={`${epPath(locale)}#engineers`}>{t("Pricing", "요금")}</a>
           <a href={epPath(locale, "about")}>{t("About", "소개")}</a>
-          <a
-            className="ep-partner-link"
-            href={epPath(locale, "become-a-partner")}
-          >
-            {t("Become a Partner", "파트너 신청")}
+          <a className="ep-button ep-mobile-partner-action" href={epPath(locale, "become-a-partner")}>
+            {t("Become a Partner", "파트너 신청")}<ArrowUpRight size={16}/>
           </a>
         </nav>
         <div className="ep-header-actions">
@@ -141,8 +138,8 @@ export function PlatformHeader({
             <Globe2 size={17} />
             {ko ? "EN" : "한국어"}
           </a>
-          <a className="ep-button" href={epPath(locale, "book-engineer")}>
-            {t("Book an Engineer", "엔지니어 예약")}
+          <a className="ep-button" href={epPath(locale, "become-a-partner")}>
+            {t("Become a Partner", "파트너 신청")}
             <ArrowUpRight size={16} />
           </a>
         </div>

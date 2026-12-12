@@ -122,14 +122,14 @@ export function emailTemplates(
   const costs = requestPricing(data, data.locale);
   const priceRows: readonly Row[] = [
     [
-      t("Requested service-role template", "요청 서비스 역할 템플릿"),
+      t("Preferred expertise", "희망 전문 분야"),
       data.requestedRole
-        ? `${data.requestedRole} · ${roleTemplates.find((r) => r.id === data.requestedRole)?.title[data.locale] || ""} · ${data.level}`
+        ? `${roleTemplates.find((r) => r.id === data.requestedRole)?.title[data.locale] || ""} · ${data.level}`
         : "",
     ],
     [
-      t("Approved engineer identifier", "승인된 엔지니어 ID"),
-      data.preferredEngineer ? `${data.preferredEngineer} · ${data.level}` : "",
+      t("Selected engineer", "선택한 엔지니어"),
+      data.preferredEngineer ? `${publishedEngineers.find(e=>e.id===data.preferredEngineer)?.displayName || data.preferredEngineer} · ${data.level}` : "",
     ],
     [
       t(

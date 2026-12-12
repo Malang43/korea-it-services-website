@@ -1,3 +1,6 @@
+import publishedRecords from "@/data/published-engineers";
+
+/** Public-safe fields only. Original filenames and approvals stay in Engineers/. */
 export interface Engineer {
   id: string;
   displayName: string;
@@ -13,6 +16,12 @@ export interface Engineer {
   publicationApproved: boolean;
   profileApprovalStatus?: "draft" | "approved" | "withdrawn";
   photoPublicationApproved?: boolean;
+  profileDataApproved?: boolean;
+  locationConfirmed?: boolean;
+  languagesConfirmed?: boolean;
+  photoConsentStatus?: "pending" | "approved" | "withdrawn";
+  premium?: boolean;
+  premiumApproved?: boolean;
   publicInitials?: string;
   initialsPublicationApproved?: boolean;
   technicalExperience?: string;
@@ -37,7 +46,10 @@ export interface Engineer {
   };
 }
 /** Add only real profiles with documented publication consent. No production samples. */
-export const engineers: readonly Engineer[] = [];
+export const engineers: readonly Engineer[] = publishedRecords as Engineer[];
 export const publishedEngineers = engineers.filter(
-  (e) => e.publicationApproved && (!e.profileApprovalStatus || e.profileApprovalStatus === "approved"),
+  (e) => e.publicationApproved && e.profileApprovalStatus === "approved" &&
+    e.photoPublicationApproved && e.photoConsentStatus === "approved" &&
+    e.profileDataApproved && e.locationConfirmed && e.languagesConfirmed &&
+    !!e.photo && ["L1", "L2", "L3"].includes(e.level),
 );
