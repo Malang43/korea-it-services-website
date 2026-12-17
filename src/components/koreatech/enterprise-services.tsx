@@ -7,6 +7,11 @@ import { platformServices } from "@/lib/platform-catalog";
 import type { Locale } from "@/types/site";
 import { epPath, serviceIcons } from "./platform-ui";
 const ServicePanel = dynamic(() => import("./enterprise-service-panel"));
+// Existing licensed/owner-approved publication photographs; see asset inventory.
+const servicePhotographs: Record<string, string> = {
+  hands: 'console', rack: 'rack', network: 'fiber', datacenter: 'server',
+  desktop: 'desktop', workplace: 'meeting', retirement: 'switch', supply: 'warehouse',
+};
 export function ServiceSection({ locale, directory=false }: { locale: Locale; directory?:boolean }) {
   const ko = locale === "ko",
     t = (a: string, b: string) => (ko ? b : a);
@@ -49,7 +54,7 @@ export function ServiceSection({ locale, directory=false }: { locale: Locale; di
                   onClick={() => setService(s)}
                 >
                   <Image
-                    src={`/images/compact/${s.image}.webp`}
+                    src={`/images/blog/${servicePhotographs[s.id] || 'server'}-1200.webp`}
                     alt=""
                     fill
                     sizes="(max-width: 760px) 46vw, 24vw"

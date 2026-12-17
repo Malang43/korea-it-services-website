@@ -8,8 +8,15 @@ import { publicArticles } from "./article-model";
 export function sitemapEntries(enabled: boolean, blogEnabled: boolean, values: unknown[]): MetadataRoute.Sitemap {
   if (!enabled) return [];
   const articles = blogEnabled ? publicArticles(values) : [];
+  // Only material page changes get a date; presentation-only changes do not
+  // manufacture a fresh lastmod for every URL.
+  const materialUpdates: Record<string, string> = {
+    '': '2026-12-17', contact: '2026-12-17',
+    'insights/onsite-project-checklist': '2026-12-17',
+    'insights/rack-and-stack-readiness': '2026-12-17',
+  };
   const entries = [
-    ...pages.filter(p=>searchEligible(p.slug)).map(p=>({slug:p.slug,lastModified:fieldGuides.some(g=>p.slug===`insights/${g.slug}`)?"2026-12-07":undefined})),
+    ...pages.filter(p=>searchEligible(p.slug)).map(p=>({slug:p.slug,lastModified:materialUpdates[p.slug] ?? (fieldGuides.some(g=>p.slug===`insights/${g.slug}`)?"2026-12-07":undefined)})),
     ...(articles.length ? [{slug:"blog",lastModified:undefined},...articles.map(a=>({slug:`blog/${a.slug}`,lastModified:a.updatedAt}))] : []),
   ];
   return entries.flatMap(entry=>(["en","ko"] as const).map(locale=>({

@@ -34,7 +34,7 @@ export function indexingAllowed(env: Record<string, string | undefined>) {
 export const publicIndexing = process.env.SITE_INDEXING_BUILD_APPROVED===undefined
   ? indexingAllowed(process.env) : process.env.SITE_INDEXING_BUILD_APPROVED==='true';
 export const indexingRobots = { index: publicIndexing, follow: true };
-// Draft legal content and the duplicate contact entry point stay out of search.
+// Draft legal content stays out of search; public contact pages are canonical.
 export function searchEligible(slug: string) {
-  return !["privacy", "contact"].includes(slug);
+  return !["privacy"].includes(slug);
 }

@@ -1,5 +1,7 @@
 # Production asset provenance
 
+17 December 2026 balanced design refinement: homepage hero and service previews reuse the existing licensed stock and owner-approved photographs from `/images/blog/`. Source URLs, licenses and privacy treatment remain in `blog-image-source-and-license-inventory.csv`. The hero visibly credits Sergei Starostin / Pexels as stock photography. These images do not establish new customer assignments, employment or partnerships. Original engineer portraits and the approved laptop/location-pin logo are retained.
+
 17 December 2026 official brand revision: the owner designated `Minimal laptop and location pin monogram.png` (1254 × 1254) as the new official mark, superseding the 16 December logo below. The original is preserved. Direct optimized derivatives replace the shared brand PNG, favicons and Apple Touch Icon; shared email/schema/English social routes use that path, and 42 Korean social cards were restamped. No AI image generation, tracing or recreation was used. The current source hash and generated file sizes are in `verification/official-branding/asset-generation.json`.
 
 | Asset | Provenance and treatment |

@@ -1,5 +1,5 @@
 /* Final corporate presentation, shared by both locales and every public page. */
-html{--pro-ink:#142438;--pro-copy:#475569;--pro-line:#dce2e8;--pro-blue:#005fcc}
+html{--pro-ink:#18232e;--pro-copy:#505b65;--pro-line:#deded8;--pro-blue:#174e86}
 html body .ep-site{--ep-ink:#142438;--ep-muted:#475569;--ep-blue:#005fcc;--ep-line:#dce2e8;--ep-bg:#fff;--ep-dark:#142438;background:#fff;color:#142438}
 html body .ep-content{max-width:1504px;width:100%;min-width:0}
 html body main h1,html body .ep-hero h1{font-size:clamp(2.25rem,3.6vw,3rem)!important}
@@ -74,3 +74,88 @@ html body .ep-site .ep-hero .ep-button-outline{background:#fff!important;color:#
 @media(max-width:1000px){html body .ep-footer .ep-footer-details{grid-template-columns:repeat(2,minmax(0,1fr))}.emergency-inner{gap:24px}.emergency-support{padding-inline:32px}}
 @media(max-width:760px){html body .ep-content{padding-inline:20px}html body .ep-header .ep-brand{font-size:24px;gap:8px}html body .ep-header .ep-brand>svg{width:44px;height:44px}html body .ep-brand small{font-size:13px;max-width:235px;white-space:normal;line-height:1.35}html body .ep-how{padding:22px 18px;gap:22px}html body .ep-how>div{display:block}html body .ep-how>div>.ep-button{margin-top:18px}html body .ep-how ol{grid-template-columns:1fr;gap:14px}html body .ep-how li{padding:20px}html body .commercial-scope>.kt-container{padding-inline:20px}.emergency-support{padding:28px 20px}.emergency-inner{grid-template-columns:1fr;padding:22px 18px;gap:24px}.emergency-email{font-size:15px}.emergency-actions>div{gap:16px}html body .ep-footer{padding-inline:20px}html body .ep-footer .ep-footer-bottom{margin-inline:-20px;padding:22px 20px 86px}html body .ep-footer .ep-brand{white-space:normal}html body .ep-site main h1{font-size:36px!important}}
 @media(min-width:1001px){.emergency-support{padding-inline:40px}}
+
+/* White and warm neutrals lead; technical blue, graphite and restrained gold
+   give each section its own hierarchy without a site-wide yellow treatment. */
+html body .ep-site{--ep-ink:#18232e;--ep-muted:#505b65;--ep-blue:#174e86;--ep-line:#deded8;--ep-dark:#18232e;color:#18232e}
+html body :is(.ep-button,.kt-button){min-height:46px;border-radius:4px;background:#174e86;border-color:#174e86;color:#fff;font-weight:650}
+html body .ep-button:hover{background:#123f6d;border-color:#123f6d}
+html body :is(.ep-button-outline,.ep-button-light){background:#fff;color:#174e86;border-color:#174e86}
+html body :is(.ep-button-outline,.ep-button-light):hover{background:#edf3f8;color:#123f6d}
+html body .ep-brand b,html body .ep-footer .ep-brand b{color:#174e86}
+html body .ep-kicker,html body .ep-text-link{color:#174e86}
+html body .ep-header{border-bottom:1px solid #deded8;box-shadow:0 2px 10px #18232e06}
+html body .ep-hero{background:#18232e}
+html body .ep-branded-hero .ep-hero-art{inset:0 0 0 45%;background:#18232e;z-index:0}
+html body .ep-hero-content{z-index:1}
+html body .ep-hero .ep-actions{align-items:stretch}
+html body .ep-hero .ep-actions>.ep-button{height:auto;align-self:stretch}
+html body .ep-branded-hero .ep-hero-art>.ep-branded-engineer{object-fit:cover;object-position:center;padding:0;animation:none}
+html body .ep-branded-hero .ep-hero-art:after{background:linear-gradient(90deg,#18232e, #18232e70 25%,#18232e10 70%)}
+html body .ep-hero h1 em{color:#d8b66a}
+html body .ep-hero .ep-kicker{color:#dce7ef}
+html body .ep-hero .ep-kicker i{background:#d8b66a;box-shadow:none}
+html body .ep-site .ep-hero .ep-actions>.ep-button:first-child{background:#d8b66a;border-color:#d8b66a;color:#18232e!important}
+html body .ep-hero .ep-actions>.ep-button:first-child:hover{background:#e4c782;border-color:#e4c782}
+html body .ep-site .ep-hero .ep-button-outline{color:#fff!important;border-color:#b7c4cf!important;background:#18232e!important}
+html body .ep-branded-hero .ep-hero-caption small{background:#18232ee6;color:#fff}
+html body .ep-service-card{border:0;border-bottom:1px solid #d5d8d9;border-radius:0;box-shadow:none}
+html body .ep-service-card:hover,html body .ep-service-card:focus-within{background:#18232e;border-color:#18232e;box-shadow:none}
+html body .ep-service-photo{border-radius:4px;overflow:hidden}
+html body .ep-service-icon{background:#fff;color:#174e86;border-radius:3px}
+html body .ep-service-number{color:#fff;background:#18232ee6}
+html body .ep-coverage-card{background:#edf2f5;border-color:#d7e0e5;border-radius:6px;box-shadow:none}
+html body #engineers{background:#f5f4f0;border-block:1px solid #e4e1d9;padding:30px 24px;border-radius:4px}
+html body .mc-profile-card{background:#fff;border-color:#deded8;border-top:3px solid #174e86}
+html body main .mc-profile-card .pro-card-identity .mc-engineer-photo img{background:#f1f0ec}
+html body main .mc-profile-card .mc-price strong{color:#18232e}
+html body .pro-classification{background:#edf2f6;border-color:#ccd8e1;color:#174e86;border-radius:3px}
+html body .ep-how{background:#18232e;border:0;border-radius:4px;padding:32px;color:#fff}
+html body .ep-how h2{color:#fff}
+html body .ep-how .ep-kicker{color:#d8b66a}
+html body .ep-how>div>p{color:#d0d8df}
+html body .ep-how>div>.ep-button{background:transparent;border-color:#9cadbb;color:#fff}
+html body .ep-how li{background:#18232e;border:0;border-top:1px solid #65717d;border-radius:0;padding:22px 0}
+html body .ep-how li>span,html body .ep-how li>svg{color:#d8b66a}
+html body .ep-how li>strong{color:#fff}
+html body .ep-how li>p{color:#d0d8df}
+html body .ep-tech{background:#fff;border-block:1px solid #deded8;padding-block:28px}
+html body .ep-tech-heading{flex-direction:row-reverse;justify-content:space-between}
+html body .ep-tech-heading>button{color:#174e86;border:1px solid #a5b9cd;background:#fff;border-radius:4px;min-height:44px;font-size:14px;padding:8px 14px}
+html body .ep-site.is-paused .ep-tech-track,html body .ep-tech-window:focus-within .ep-tech-track{animation-play-state:paused}
+@media(prefers-reduced-motion:no-preference){html body .ep-tech-track{animation:ep-marquee 70s linear infinite}html body .ep-tech-track>div[aria-hidden=true]{display:flex}}
+html body .commercial-scope{background:#f5f4f0;margin:32px 0;padding:36px 0;border-color:#deded8}
+html body .commercial-scope>.kt-container{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px;align-items:start}
+html body .scope-checklist{border-left:1px solid #cfcec7;padding-left:32px}
+html body .scope-checklist h3{margin:0 0 16px}
+html body .scope-checklist ul{list-style:none;padding:0;margin:0}
+html body .scope-checklist li{padding:9px 0 9px 23px;border-bottom:1px solid #deded8;position:relative}
+html body .scope-checklist li:before{content:'✓';position:absolute;left:0;color:#286348;font-weight:700}
+html body .scope-checklist>p{font-size:14px!important}
+html body .field-notes{display:grid;grid-template-columns:1fr 1fr;gap:48px;padding-block:30px;margin-block:12px}
+html body .field-notes h2{margin:12px 0}
+html body .field-notes p{color:#505b65}
+html body .field-notes nav>a{display:grid;grid-template-columns:28px 1fr 20px;align-items:center;gap:16px;border-bottom:1px solid #deded8;padding:22px 0;color:#18232e}
+html body .field-notes nav>a:hover{color:#174e86}
+html body .field-notes nav span{color:#8a6726;font-size:14px}
+html body .coverage-engineer-links{margin-block:28px}
+html body .coverage-engineer-links ul{display:grid;grid-template-columns:1fr 1fr;gap:12px 24px}
+@media(max-width:760px){html body .field-notes{grid-template-columns:1fr;gap:12px}html body .coverage-engineer-links ul{grid-template-columns:1fr}}
+.emergency-support{background:#fff;border-color:#deded8}
+.emergency-inner{background:#eef3f1;border-left:4px solid #347256;border-radius:4px}
+.emergency-eyebrow{color:#286348}
+html body .ep-footer{background:#18232e;border-color:#34414e;color:#fff}
+html body .ep-footer h3,html body .ep-footer .pro-trust-section h3,html body .ep-footer .ep-footer-details .ep-brand{color:#fff}
+html body .ep-footer .ep-brand b{color:#d8b66a}
+html body .ep-footer .ep-brand small{color:#c7cfd6}
+html body .ep-footer .ep-footer-details :is(p,a){color:#d0d8df}
+html body .ep-footer .ep-footer-details nav a:hover{background:#293744;color:#fff}
+html body .ep-footer .ep-footer-details .footer-availability{color:#a7d5b9}
+html body .ep-footer .ep-socials a{color:#d8b66a}
+html body .ep-footer .ep-footer-bottom{background:#121c25;border-top:1px solid #34414e}
+html body .pro-trust-card{background:#fff;border-color:#deded8}
+html body .pro-cv-identity{border-top:3px solid #174e86;background:#f5f4f0}
+html body .cv-engineer-faq details[open]{background:#f5f4f0}
+@media(max-width:760px){html body .ep-branded-hero .ep-hero-art{position:relative;inset:auto;height:220px}html body .ep-branded-hero .ep-hero-art:after{background:linear-gradient(0deg,#18232e40,transparent 65%)}html body .ep-branded-hero .ep-hero-caption{bottom:12px}html body .commercial-scope>.kt-container{grid-template-columns:1fr;gap:28px}html body .scope-checklist{padding:24px 0 0;border-left:0;border-top:1px solid #cfcec7}html body #engineers{padding:24px 16px}html body .ep-how{padding:24px 20px}html body .ep-how li{padding:18px 0}html body .ep-tech-heading{align-items:start;gap:16px}html body .ep-tech-heading>button{flex-shrink:0;max-width:112px}}
+@media(prefers-reduced-motion:no-preference){.ep-service-card,.mc-profile-card{transition:transform .2s,border-color .2s,background-color .2s}.mc-profile-card:hover{transform:translateY(-3px)}.ep-button svg{transition:transform .18s}.ep-button:hover svg:last-child{transform:translate(2px,-2px)}.cv-chips li{transition:border-color .18s}.cv-chips li:hover{border-color:#174e86!important}}
+@media(prefers-reduced-motion:reduce){html body .ep-site *,html body .ep-site *:before,html body .ep-site *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

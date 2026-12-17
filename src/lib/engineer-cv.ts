@@ -18,8 +18,8 @@ export function approvedValues<T>(facts?: ApprovedFact<T>[]): T[] { return (fact
 export const proficiencyLabels: Record<Proficiency, Bilingual> = {
  'full-professional':{en:'Full Professional Proficiency',ko:'완전한 전문 업무 능력'},
  'professional-working':{en:'Professional Working Proficiency',ko:'전문 업무 수행 능력'},
- advanced:{en:'Advanced',ko:'고급'},
- native:{en:'Native',ko:'모국어'},expert:{en:'Advanced',ko:'고급'},intermediate:{en:'Intermediate',ko:'중급'},conversational:{en:'Conversational',ko:'일상 회화 가능'},basic:{en:'Basic',ko:'기초'}
+ advanced:{en:'Advanced Professional',ko:'고급 업무 수준'},
+ native:{en:'Native',ko:'모국어'},expert:{en:'Advanced Professional',ko:'고급 업무 수준'},intermediate:{en:'Intermediate',ko:'중급'},conversational:{en:'Conversational',ko:'일상 회화 가능'},basic:{en:'Basic',ko:'기초'}
 };
 /** Public configuration only. Never put unapproved personal records in this module. */
 export const engineerCv: Readonly<Record<string, EngineerCv>> = {

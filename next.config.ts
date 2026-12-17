@@ -82,8 +82,6 @@ const nextConfig: NextConfig = {
         "/verification/:path*",
         "/privacy/",
         "/ko/privacy/",
-        "/contact/",
-        "/ko/contact/",
       ].map((source) => ({
         source,
         headers: [{ key: "X-Robots-Tag", value: "noindex, follow" }],

@@ -110,9 +110,12 @@ export function pageGraph(
               "@type": "Article",
               "@id": `${url}#article`,
               headline: name,
+              image: new URL(slug.includes('rack-and-stack') ? '/images/blog/rack-1200.webp' : '/images/blog/network-1200.webp', root).href,
               ...(newGuide
                 ? { datePublished: "2026-12-07", dateModified: "2026-12-07" }
-                : {}),
+                : slug === 'insights/onsite-project-checklist' || slug === 'insights/network-change-readiness'
+                  ? { datePublished: "2026-11-28", dateModified: "2026-11-28" }
+                  : {}),
               description,
               inLanguage: locale,
               url,

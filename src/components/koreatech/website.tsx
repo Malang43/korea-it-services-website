@@ -1245,6 +1245,11 @@ function Interior({ locale, slug }: { locale: Locale; slug: string }) {
               {ko ? "서비스 범위 확인" : "Review service scope"}
             </a>
           </p>
+              <nav className="coverage-engineer-links" aria-label={ko ? '\uC9C0\uC5ED\uBCC4 \uC5D4\uC9C0\uB2C8\uC5B4' : 'Engineers by service region'}>
+              <h2>{ko ? '\uC9C0\uC5ED\uBCC4 \uC5D4\uC9C0\uB2C8\uC5B4 \uD504\uB85C\uD544' : 'Explore engineers by service region'}</h2>
+              <ul>{publishedEngineers.map(engineer => <li key={engineer.id}><a href={path(locale, `engineers/${engineer.id}`)}>{engineer.displayName} {'\u00b7'} {engineer.regions.join(', ')} {'\u00b7'} {ko ? engineer.titleKo || engineer.title : engineer.title}</a></li>)}</ul>
+              <p><a href={path(locale, 'engineers')}>{ko ? '\uC804\uCCB4 \uC5D4\uC9C0\uB2C8\uC5B4 \uBCF4\uAE30' : 'Compare all engineer profiles and working languages'}</a></p>
+            </nav>
           <div className="kt-hero-actions">
             <Button locale={locale} slug="book-engineer">
               {ko ? "엔지니어 요청" : "Book an Engineer"}
@@ -1273,7 +1278,8 @@ function Interior({ locale, slug }: { locale: Locale; slug: string }) {
                 description={industry.text[locale]}
               />
               <p>{teamPreparation[industry.slug]?.[locale]}</p>
-              <div className="kt-hero-actions">
+
+            <div className="kt-hero-actions">
                 <Button locale={locale} slug="book-engineer">
                   {ko ? "엔지니어 요청" : "Book an Engineer"}
                 </Button>
