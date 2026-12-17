@@ -17,6 +17,7 @@ active.append(root/'src/lib/contact-server.ts')
 active += [root/'src/content/search.ts', root/'src/content/field-guides.ts']
 active += [root/'src/lib/pricing.ts', root/'src/lib/email-templates.ts', root/'src/components/forms/international-phone.tsx']
 active += [root/'src/lib/platform-catalog.ts', root/'src/lib/platform-enquiries.ts', root/'src/content/platform-seo.ts', root/'src/components/forms/platform-enquiry-form.tsx']
+active += [root/'src/content/engineer-mini-cv.json',root/'src/content/engineer-skill-details.ts',root/'src/content/engineer-faq.ts', root/'src/lib/engineer-classification.ts', root/'src/lib/engineer-cv.ts',root/'src/content/service-commercial-detail.ts']
 text=''.join(p.read_text(encoding='utf-8') for p in active)
 common=(set(map(ord,text)) | set(range(32,256))) & available
 rare=available-common

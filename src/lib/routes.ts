@@ -1,6 +1,7 @@
 import type { Locale, NavigationItem, PageDefinition } from "@/types/site";
 import { bi, services, projects, industries } from "@/content/koreatech";
 import { fieldGuides } from "@/content/field-guides";
+import { publishedEngineers } from "@/lib/engineers";
 const fixed = [
   {slug:"become-a-partner",title:bi("Become Our IT Service Partner in South Korea","한국 IT 서비스 파트너 신청"),description:bi("Apply for technical collaboration with Onsite IT Desk in South Korea. Engineers, MSPs, specialist service companies and suppliers can submit a secure application for manual review.","Onsite IT Desk와 한국 현장 기술 협력을 신청하세요. 엔지니어, MSP, 전문 서비스 기업 및 공급사는 안전한 신청서를 제출하고 담당자 검토를 받을 수 있습니다.")},
   {
@@ -135,6 +136,22 @@ const fixed = [
 ];
 export const pages: readonly PageDefinition[] = [
   ...fixed,
+  {
+    slug: "engineers",
+    title: bi("Book IT Engineers in South Korea", "한국 IT 엔지니어 예약"),
+    description: bi("Meet IT engineers in South Korea and explore profiles, technical skills, working languages and hourly rates. Request onsite engineering in South Korea.", "한국 IT 엔지니어의 전문 분야, 기술, 업무 언어와 시간당 요금을 확인하고 현장 IT 지원을 요청하세요."),
+  },
+  ...publishedEngineers.map((engineer) => ({
+    slug: `engineers/${engineer.id}`,
+    title: bi(
+      engineer.displayName==='Lee'?'Lee — Bilingual Network & Fiber Engineer in Busan, Korea':`${engineer.displayName} — ${engineer.title}${engineer.title.includes('Specialist')?'':' Engineer'} in ${engineer.regions.join(", ")}, Korea`,
+      `${engineer.displayName} — ${engineer.titleKo || engineer.title} 엔지니어`,
+    ),
+    description: bi(
+      engineer.displayName==='Lee'?'Book Lee, an L2 network and fiber optics engineer in Busan. Korean Native, English Advanced. Fiber connectivity, structured cabling and onsite network support.':`${engineer.displayName}: ${engineer.level} ${engineer.title.toLowerCase()} support in ${engineer.regions.join(", ")}, South Korea. Explore technical skills, working languages and hourly pricing.`,
+      `${engineer.displayName} 엔지니어의 ${engineer.titleKo || engineer.title} 전문 분야, ${engineer.level} 등급, 지원 지역, 언어 및 시간당 요금을 확인하고 예약을 요청하세요.`,
+    ),
+  })),
   {
     slug: "service-areas",
     title: bi(

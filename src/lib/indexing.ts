@@ -29,7 +29,10 @@ export function indexingAllowed(env: Record<string, string | undefined>) {
     return false;
   }
 }
-export const publicIndexing = indexingAllowed(process.env);
+// Freeze the approved build decision for dynamic Functions as well as static pages.
+// Netlify's build CONTEXT is not guaranteed to be present in the Function environment.
+export const publicIndexing = process.env.SITE_INDEXING_BUILD_APPROVED===undefined
+  ? indexingAllowed(process.env) : process.env.SITE_INDEXING_BUILD_APPROVED==='true';
 export const indexingRobots = { index: publicIndexing, follow: true };
 // Draft legal content and the duplicate contact entry point stay out of search.
 export function searchEligible(slug: string) {

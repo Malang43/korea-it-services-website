@@ -1,4 +1,5 @@
 import { bi } from "./koreatech";
+import {serviceCommercialDetail} from './service-commercial-detail';
 export const platformSeo: Record<
   string,
   {
@@ -182,3 +183,10 @@ export const platformSeo: Record<
     ],
   },
 };
+
+const categoryBySlug:Record<string,string>={'remote-smart-hands':'hands','server-data-center':'datacenter','network-infrastructure':'network','desktop-euc-support':'desktop','av-workplace-technology':'workplace','it-asset-lifecycle':'retirement','it-equipment-supply-fiber-optics':'supply'};
+for(const [slug,id] of Object.entries(categoryBySlug)){
+ const copy=serviceCommercialDetail[id];if(!platformSeo[slug]||!copy)continue;
+ platformSeo[slug].faq=copy.faq;
+ platformSeo[slug].description={en:copy.sections[0].body.en.split('. ')[0]+'.',ko:copy.sections[0].body.ko.split('. ')[0]+'.'};
+}

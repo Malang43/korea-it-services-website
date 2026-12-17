@@ -4,9 +4,11 @@
 
 This is the predeployment audit. Its release-state section records the state at that time; subsequent production deployment and before/after measurements are recorded separately after the authorized single push.
 
+**Measurement correction discovered during post-deployment verification:** the original programmatic runner ignored its desktop preset flag. All 60 original runs actually used mobile settings. The rows formerly labelled desktop are additional mobile cohorts, not valid desktop baselines. They are relabelled below and must not be compared with genuine desktop runs. See the subsequent deployment report and verification/performance-2026-12-08/profile-correction.json.
+
 ## Measurement protocol and limitations
 
-Actual Lighthouse 13.7.0 navigation audits in headless Chrome 153 on this Windows machine: 10 representative pages x 2 profiles x 3 samples = **60 production measurements**. These are per-metric medians of three comparable samples, not a single selected run. Mobile uses Lighthouse's standard simulated mobile network and 4x CPU slowdown; desktop uses the standard desktop preset. All settings, sample timestamps, benchmark indices, diagnostics and request lists are retained in the JSON evidence. No scripts, resources, functionality or indexing restrictions were bypassed for scoring. Lighthouse browser runs were serial; builds and browser screenshot tests ran afterward. The initial raw-HTML crawl and lightweight source inspection overlapped some runs. The host benchmark index ranged from 671 to 1298.5, so CPU variability is material. These measurements establish observed lab behavior, not a controlled causal percentage improvement.
+Actual Lighthouse 13.7.0 navigation audits in headless Chrome 153 on this Windows machine: 10 representative pages x 2 nominal cohorts x 3 samples = **60 production measurements, all using mobile settings**. These are per-metric medians of three samples, not a single selected run. Both original cohorts used Lighthouse's standard simulated mobile network and 4x CPU slowdown. The historical desktop labels were invalid; there is no genuine production desktop baseline from this capture. All settings, sample timestamps, benchmark indices, diagnostics and request lists are retained in the JSON evidence. No scripts, resources, functionality or indexing restrictions were bypassed for scoring. Lighthouse browser runs were serial; builds and browser screenshot tests ran afterward. The initial raw-HTML crawl and lightweight source inspection overlapped some runs. The host benchmark index ranged from 671 to 1298.5, so CPU variability is material. These measurements establish observed lab behavior, not a controlled causal percentage improvement.
 
 No CrUX, Search Console or real-user monitoring dataset was obtained. Lighthouse TBT is a laboratory diagnostic and is not field INP. These results do not establish real-user Core Web Vitals compliance.
 
@@ -16,25 +18,25 @@ Full machine-readable results: [all median metrics](verification/performance-202
 
 | Page | Profile | Performance | Accessibility | Best Practices | SEO |
 | --- | --- | ---: | ---: | ---: | ---: |
-| `/` | Desktop | 79 | 100 | 100 | 69 |
+| `/` | Additional mobile (mislabelled) | 79 | 100 | 100 | 69 |
 | `/` | Mobile | 67 | 100 | 100 | 69 |
-| `/book-engineer/` | Desktop | 80 | 100 | 100 | 66 |
+| `/book-engineer/` | Additional mobile (mislabelled) | 80 | 100 | 100 | 66 |
 | `/book-engineer/` | Mobile | 79 | 100 | 100 | 66 |
-| `/get-quotation/` | Desktop | 79 | 100 | 96 | 66 |
+| `/get-quotation/` | Additional mobile (mislabelled) | 79 | 100 | 96 | 66 |
 | `/get-quotation/` | Mobile | 79 | 100 | 96 | 66 |
-| `/insights/network-change-readiness/` | Desktop | 80 | 100 | 100 | 66 |
+| `/insights/network-change-readiness/` | Additional mobile (mislabelled) | 80 | 100 | 100 | 66 |
 | `/insights/network-change-readiness/` | Mobile | 76 | 100 | 100 | 66 |
-| `/ko/` | Desktop | 73 | 100 | 100 | 69 |
+| `/ko/` | Additional mobile (mislabelled) | 73 | 100 | 100 | 69 |
 | `/ko/` | Mobile | 68 | 100 | 100 | 69 |
-| `/ko/insights/rack-and-stack-readiness/` | Desktop | 77 | 100 | 100 | 66 |
+| `/ko/insights/rack-and-stack-readiness/` | Additional mobile (mislabelled) | 77 | 100 | 100 | 66 |
 | `/ko/insights/rack-and-stack-readiness/` | Mobile | 82 | 100 | 100 | 66 |
-| `/pricing/` | Desktop | 64 | 100 | 100 | 66 |
+| `/pricing/` | Additional mobile (mislabelled) | 64 | 100 | 100 | 66 |
 | `/pricing/` | Mobile | 77 | 100 | 100 | 66 |
-| `/service-areas/` | Desktop | 79 | 100 | 100 | 66 |
+| `/service-areas/` | Additional mobile (mislabelled) | 79 | 100 | 100 | 66 |
 | `/service-areas/` | Mobile | 76 | 100 | 100 | 66 |
-| `/services/network-infrastructure/` | Desktop | 78 | 100 | 100 | 69 |
+| `/services/network-infrastructure/` | Additional mobile (mislabelled) | 78 | 100 | 100 | 69 |
 | `/services/network-infrastructure/` | Mobile | 79 | 100 | 100 | 69 |
-| `/services/server-data-center/` | Desktop | 83 | 100 | 100 | 66 |
+| `/services/server-data-center/` | Additional mobile (mislabelled) | 83 | 100 | 100 | 66 |
 | `/services/server-data-center/` | Mobile | 78 | 100 | 100 | 66 |
 
 SEO scores of 66-69 reflect the retained pre-launch noindex gate; the score varies with the applicable audit set. The only failing scored SEO audit on the sampled homepage, booking page and article was `is-crawlable`. These results are not a claim of 95+ SEO readiness after approval. Quotation Best Practices medians are 96 because repeated audit visits generated HTTP 429 from the contact availability endpoint. One server-service sample also recorded a 429, while that group's median remained 100. The rate limiter and truthful unavailable/rate-limit UI remain intact; no real booking or quotation was submitted. Automated accessibility scores do not establish full WCAG conformance.
@@ -45,25 +47,25 @@ FCP, Speed Index and LCP are seconds; TBT is milliseconds; CLS is unitless.
 
 | Page | Profile | FCP s | Speed Index s | LCP s | TBT ms | CLS |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| `/` | Desktop | 1.436 | 2.337 | 1.436 | 932.0 | 0.0037 |
+| `/` | Additional mobile (mislabelled) | 1.436 | 2.337 | 1.436 | 932.0 | 0.0037 |
 | `/` | Mobile | 1.314 | 4.937 | 1.314 | 3577.5 | 0.0037 |
-| `/book-engineer/` | Desktop | 1.361 | 2.391 | 1.361 | 830.5 | 0.0037 |
+| `/book-engineer/` | Additional mobile (mislabelled) | 1.361 | 2.391 | 1.361 | 830.5 | 0.0037 |
 | `/book-engineer/` | Mobile | 1.252 | 2.697 | 1.252 | 920.0 | 0.0037 |
-| `/get-quotation/` | Desktop | 1.272 | 2.413 | 1.272 | 926.0 | 0.0037 |
+| `/get-quotation/` | Additional mobile (mislabelled) | 1.272 | 2.413 | 1.272 | 926.0 | 0.0037 |
 | `/get-quotation/` | Mobile | 1.238 | 2.944 | 1.238 | 895.5 | 0.0037 |
-| `/insights/network-change-readiness/` | Desktop | 1.337 | 3.718 | 1.337 | 477.0 | 0.0037 |
+| `/insights/network-change-readiness/` | Additional mobile (mislabelled) | 1.337 | 3.718 | 1.337 | 477.0 | 0.0037 |
 | `/insights/network-change-readiness/` | Mobile | 1.191 | 2.822 | 1.191 | 1118.0 | 0.0037 |
-| `/ko/` | Desktop | 1.379 | 4.039 | 1.379 | 1311.5 | 0.0037 |
+| `/ko/` | Additional mobile (mislabelled) | 1.379 | 4.039 | 1.379 | 1311.5 | 0.0037 |
 | `/ko/` | Mobile | 1.429 | 5.482 | 1.429 | 2845.5 | 0.0037 |
-| `/ko/insights/rack-and-stack-readiness/` | Desktop | 1.233 | 2.661 | 1.233 | 1084.0 | 0.0028 |
+| `/ko/insights/rack-and-stack-readiness/` | Additional mobile (mislabelled) | 1.233 | 2.661 | 1.233 | 1084.0 | 0.0028 |
 | `/ko/insights/rack-and-stack-readiness/` | Mobile | 1.157 | 2.744 | 1.157 | 683.0 | 0.0028 |
-| `/pricing/` | Desktop | 1.965 | 13.014 | 1.965 | 1299.5 | 0.0037 |
+| `/pricing/` | Additional mobile (mislabelled) | 1.965 | 13.014 | 1.965 | 1299.5 | 0.0037 |
 | `/pricing/` | Mobile | 1.563 | 3.551 | 1.563 | 776.5 | 0.0037 |
-| `/service-areas/` | Desktop | 1.368 | 3.855 | 1.368 | 801.0 | 0.0037 |
+| `/service-areas/` | Additional mobile (mislabelled) | 1.368 | 3.855 | 1.368 | 801.0 | 0.0037 |
 | `/service-areas/` | Mobile | 1.694 | 3.753 | 1.694 | 704.5 | 0.0037 |
-| `/services/network-infrastructure/` | Desktop | 1.579 | 2.483 | 1.879 | 921.5 | 0.0037 |
+| `/services/network-infrastructure/` | Additional mobile (mislabelled) | 1.579 | 2.483 | 1.879 | 921.5 | 0.0037 |
 | `/services/network-infrastructure/` | Mobile | 1.443 | 5.295 | 1.743 | 598.0 | 0.0037 |
-| `/services/server-data-center/` | Desktop | 1.410 | 4.171 | 1.410 | 514.0 | 0.0037 |
+| `/services/server-data-center/` | Additional mobile (mislabelled) | 1.410 | 4.171 | 1.410 | 514.0 | 0.0037 |
 | `/services/server-data-center/` | Mobile | 1.645 | 5.461 | 1.645 | 872.5 | 0.0037 |
 
 ## Production execution and resource diagnostics
@@ -72,25 +74,25 @@ Execution/main-thread values are milliseconds. Unused JS/CSS are Lighthouse esti
 
 | Page | Profile | JS execution ms | Main thread ms | Unused JS KiB | Unused CSS KiB | Transfer KiB | Blocking savings ms |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| `/` | Desktop | 961.7 | 3681.6 | 50.6 | 0.0 | 401.1 | 103 |
+| `/` | Additional mobile (mislabelled) | 961.7 | 3681.6 | 50.6 | 0.0 | 401.1 | 103 |
 | `/` | Mobile | 1301.3 | 8701.6 | 50.8 | 0.0 | 401.2 | 100 |
-| `/book-engineer/` | Desktop | 765.3 | 3239.6 | 48.9 | 0.0 | 240.1 | 110 |
+| `/book-engineer/` | Additional mobile (mislabelled) | 765.3 | 3239.6 | 48.9 | 0.0 | 240.1 | 110 |
 | `/book-engineer/` | Mobile | 882.2 | 3424.6 | 47.2 | 0.0 | 240.2 | 109 |
-| `/get-quotation/` | Desktop | 847.6 | 5171.5 | 47.5 | 0.0 | 239.4 | 124 |
+| `/get-quotation/` | Additional mobile (mislabelled) | 847.6 | 5171.5 | 47.5 | 0.0 | 239.4 | 124 |
 | `/get-quotation/` | Mobile | 776.8 | 5136.2 | 48.7 | 0.0 | 239.4 | 122 |
-| `/insights/network-change-readiness/` | Desktop | 736.5 | 3620.9 | 51.1 | 0.0 | 239.3 | 127 |
+| `/insights/network-change-readiness/` | Additional mobile (mislabelled) | 736.5 | 3620.9 | 51.1 | 0.0 | 239.3 | 127 |
 | `/insights/network-change-readiness/` | Mobile | 966.4 | 3961.6 | 49.5 | 0.0 | 239.3 | 127 |
-| `/ko/` | Desktop | 1002.0 | 4739.7 | 49.4 | 0.0 | 465.6 | 102 |
+| `/ko/` | Additional mobile (mislabelled) | 1002.0 | 4739.7 | 49.4 | 0.0 | 465.6 | 102 |
 | `/ko/` | Mobile | 1336.6 | 7318.2 | 50.8 | 0.0 | 465.6 | 104 |
-| `/ko/insights/rack-and-stack-readiness/` | Desktop | 760.2 | 3829.6 | 51.1 | 0.0 | 360.2 | 127 |
+| `/ko/insights/rack-and-stack-readiness/` | Additional mobile (mislabelled) | 760.2 | 3829.6 | 51.1 | 0.0 | 360.2 | 127 |
 | `/ko/insights/rack-and-stack-readiness/` | Mobile | 860.8 | 3260.4 | 51.1 | 0.0 | 360.2 | 129 |
-| `/pricing/` | Desktop | 846.1 | 5277.6 | 49.1 | 0.0 | 253.9 | 116 |
+| `/pricing/` | Additional mobile (mislabelled) | 846.1 | 5277.6 | 49.1 | 0.0 | 253.9 | 116 |
 | `/pricing/` | Mobile | 4474.5 | 8616.2 | 50.5 | 0.0 | 253.9 | 112 |
-| `/service-areas/` | Desktop | 3019.0 | 4893.0 | 49.5 | 0.0 | 239.5 | 105 |
+| `/service-areas/` | Additional mobile (mislabelled) | 3019.0 | 4893.0 | 49.5 | 0.0 | 239.5 | 105 |
 | `/service-areas/` | Mobile | 878.1 | 4024.4 | 49.6 | 0.0 | 239.5 | 130 |
-| `/services/network-infrastructure/` | Desktop | 870.1 | 2823.2 | 49.7 | 0.0 | 281.3 | 108 |
+| `/services/network-infrastructure/` | Additional mobile (mislabelled) | 870.1 | 2823.2 | 49.7 | 0.0 | 281.3 | 108 |
 | `/services/network-infrastructure/` | Mobile | 941.7 | 2835.9 | 49.7 | 0.0 | 281.3 | 102 |
-| `/services/server-data-center/` | Desktop | 1167.1 | 4333.3 | 51.1 | 0.0 | 243.0 | 116 |
+| `/services/server-data-center/` | Additional mobile (mislabelled) | 1167.1 | 4333.3 | 51.1 | 0.0 | 243.0 | 116 |
 | `/services/server-data-center/` | Mobile | 851.9 | 5149.2 | 49.2 | 0.0 | 243.1 | 107 |
 
 Observed render-blocking resources:
@@ -147,7 +149,7 @@ English uses a self-hosted, preloaded 49,040-byte Latin subset with `font-displa
 
 Passed: ESLint with zero warnings, TypeScript, the production build with the approved HTTPS origin, native Next bundle analysis, existing request-validation/provider-fixture tests, existing pricing/indexing-gate tests, 80-page production HTML and rendered heading checks, production interaction checks, and final compiled-artifact heading/layout/interaction checks. The mobile booking/quotation browser suite also passed success, partial acknowledgement, delivery failure and empty-body POST/GET 429 cases with all API calls intercepted. Axe found zero violations in the compiled homepage, English/Korean booking, quotation and privacy pages. These automated checks do not establish full WCAG conformance. All provider and submission checks used fixtures and sent no real email. Existing unrelated report edits were preserved.
 
-The production performance 90+ and TBT <=200 ms targets were **not met** by these medians. Accessibility medians meet 95+, Best Practices medians meet 95+, and all measured CLS medians are below 0.1. Most FCP medians meet 1.8 s; desktop pricing is an exception. Measured LCP medians meet 2.5 s. SEO 95+ cannot be verified while the intentional pre-indexing gate remains active. Do not approve public indexing merely because local compilation passes.
+The production performance 90+ and TBT <=200 ms targets were **not met** by these medians. Accessibility medians meet 95+, Best Practices medians meet 95+, and all measured CLS medians are below 0.1. Most FCP medians meet 1.8 s; the additional mobile pricing cohort is an exception. Measured LCP medians meet 2.5 s. SEO 95+ cannot be verified while the intentional pre-indexing gate remains active. Do not approve public indexing merely because local compilation passes.
 
 No source changes have been committed, pushed or deployed in this task. Production still serves `f48ef89`, so the production tables above describe the existing release, not the optimized source. Once the changes are deployed and the supported Netlify badge setting is resolved, rerun `node scripts/audit-performance.mjs` and `node scripts/summarize-performance.mjs` into a separate output directory, plus the production HTML/browser checks. Compare equivalent hosted conditions and collect field data once available.
 

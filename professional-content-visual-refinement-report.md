@@ -1,0 +1,21 @@
+# Professional content and visual refinement — local acceptance pending
+
+The current refinement is implemented in source but has not yet been accepted through the owner-rebuilt production server. Earlier release reports describe earlier revisions and do not establish acceptance of these changes.
+
+Implemented: shared two-column engineer CV layout; individualized English/Korean biographies; categorized descriptions of existing approved skills; eight engineer FAQs per locale; concise language and pricing presentation; responsive typography using existing self-hosted Pretendard; refined trust cards and enterprise footer; removal of the specified internal labels. Lee remains first with the existing photograph, Busan L2 USD59/hour, Korean Native and English Expert. Booking links, service URLs and pricing rules remain unchanged.
+
+Genuine-data limits: employment durations, years of experience, client achievements, qualifications and manufacturer-specific experience are absent from the approved records. They have not been invented. Ten private review drafts with the proposed overview and empty evidence fields are in `verification/professional-refinement/private-profile-approval-drafts.json`. Conditional experience/timeline sections remain hidden until genuine records are supplied. Biography lengths vary with the facts available; word count is not a basis for invented claims.
+
+Trust assets: authentic Google and GoodFirms identities are installed. Clutch and TechBehemoths retain neutral interface icons until authorized official artwork is available; this part of the requested official-logo treatment remains outstanding. Their confirmed public company links are preserved. Google Business Profile and GoodFirms public company URLs remain pending. No PRO badge, rating, award or fabricated platform certification is used.
+
+Passed for this source revision: TypeScript; full ESLint; 34 offline localized engineer/service renders and metadata/link checks; 20 shared localized card/popup checks; content-model checks including eight engineer FAQs and eight service FAQs; approved pricing regression (12 combinations); mocked booking/quotation/email validation and delivery guards; zero exposed credential files in the secret scan. Offline rendering is not HTTP, hydration or accessibility acceptance. No real emails were sent.
+
+Actual before screenshots: `verification/professional-refinement/before/`. Offline layout inspection: `verification/professional-refinement/offline-lee-layout.png` (explicitly not running-site evidence).
+
+Final source sweep: corrected a legacy CSS specificity conflict that otherwise kept the trust cards in the old flex-list layout. On small screens, the footer brand/contact blocks now span the available width, avoiding the narrow email column. All 72 offline responsive checks passed across 34 localized engineer/service pages plus two footer fixtures at 390px and 1440px. Screenshots and computed layout evidence are in `verification/professional-refinement/offline-layout/`. These are offline checks, not runtime acceptance.
+
+The owner approved the current trust configuration and assigned outstanding platform artwork/public URLs to Dot. Those inputs do not block this local refinement or require fabricated replacements. A dedicated read-only runtime typography/layout check is prepared in `scripts/verify-refinement-runtime-layout.mjs` for the consolidated rebuild. An older engineer SEO HTTP script defaulted to an inactive port3100 and failed to connect; it establishes no SEO result. Current-build SEO remains pending on port3103.
+
+Remaining after one owner rebuild: confirm current build, normal homepage navigation through all ten cards/popups, 20 localized profiles and 14 services, desktop/mobile typography and footer, actual forms and protected CMS, technical SEO, automated accessibility plus keyboard checks, performance and actual after screenshots. Keep the review server running. Do not mark this revision complete until those checks pass. Unconfirmed engineer facts remain separate owner inputs.
+
+No commit, push, deployment, article approval/publication, paid API activation or credential/database permission changes were performed for this refinement.

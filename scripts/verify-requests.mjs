@@ -7,6 +7,8 @@ const require = createRequire(import.meta.url),
   cache = new Map();
 function load(file) {
   file = path.resolve(file);
+  if(file.endsWith(".json.ts"))file=file.slice(0,-3);
+  if(file.endsWith(".json"))return JSON.parse(fs.readFileSync(file,"utf8"));
   if (cache.has(file)) return cache.get(file);
   const mod = { exports: {} };
   cache.set(file, mod.exports);
@@ -322,7 +324,7 @@ for (const kind of ["booking", "quotation"]) {
       const template = preview[audience];
       assert.ok(template.html.includes('<meta charset="utf-8">'));
       assert.ok(template.html.includes('role="presentation"'));
-      assert.ok(template.html.includes("onsite-email-logo.png"));
+      assert.ok(template.html.includes("onsiteitdesk-logo.png"));
       assert.ok(template.text.includes(ref));
       assert.ok(template.subject.includes(ref));
       assert.ok(!template.html.includes("(not provided)"));

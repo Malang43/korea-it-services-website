@@ -49,12 +49,12 @@ export function buildBusinessConfig(env: Environment): BusinessConfig {
   if ((env.NODE_ENV === "production" || env.VERCEL === "1" || env.VERCEL_ENV || env.NETLIFY === "true") && (!env.NEXT_PUBLIC_SITE_URL || url.protocol !== "https:" || /^(localhost|127\.|\[::1\])/.test(url.hostname))) {
     throw new Error("Hosted builds require an explicit approved HTTPS NEXT_PUBLIC_SITE_URL; localhost metadata is only permitted for local review.");
   }
-  const whatsappNumber = phoneNumber(env.BUSINESS_WHATSAPP_NUMBER);
+  const whatsappNumber = phoneNumber(env.BUSINESS_WHATSAPP_NUMBER || '+821064920015');
 
   return {
     name: "Onsite IT Desk", nameKo: "온사이트 IT 데스크", origin: url.origin,
     legalName: "Onsite IT Support", legalNameKo: "온사이트 아이티 서포트", registration: "477-76-00656",
-    email: configuredEmail(env.CONTACT_EMAIL || "info@onsiteitdesk.com"), phone: phoneNumber(env.CONTACT_PHONE), whatsappNumber,
+    email: configuredEmail(env.CONTACT_EMAIL || "info@onsiteitdesk.com"), phone: phoneNumber(env.CONTACT_PHONE || '+821064920015'), whatsappNumber,
     generalInquiryEmail: configuredEmail(env.CONTACT_GENERAL_EMAIL), salesEmail: configuredEmail(env.CONTACT_SALES_EMAIL),
     technicalSupportEmail: configuredEmail(env.CONTACT_SUPPORT_EMAIL), partnershipEmail: configuredEmail(env.CONTACT_PARTNERSHIP_EMAIL),
     whatsappUrl: whatsappNumber ? `https://wa.me/${whatsappNumber.slice(1)}` : undefined,

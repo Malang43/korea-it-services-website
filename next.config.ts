@@ -1,10 +1,16 @@
 import type { NextConfig } from "next";
-import { publicIndexing } from "./src/lib/indexing";
+import { indexingAllowed } from "./src/lib/indexing";
+const publicIndexing=indexingAllowed(process.env);
 
 const nextConfig: NextConfig = {
   // Netlify's deployment context is build-time data, not a guaranteed function env.
   // This non-secret constant is compiled by Next; credentials remain runtime-only.
   env: {
+    SITE_INDEXING_BUILD_APPROVED:publicIndexing?'true':'false',
+    CMS_PRODUCTION_BUILD:
+      process.env.NETLIFY === "true" && process.env.CONTEXT === "production"
+        ? "true"
+        : "false",
     CONTACT_PRODUCTION_BUILD:
       process.env.NETLIFY === "true" && process.env.CONTEXT === "production"
         ? "true"
@@ -14,6 +20,12 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   reactStrictMode: true,
   devIndicators: false,
+  // Local evidence/mock stores and unapproved source bodies are never deployed.
+  // Hosted publication uses Supabase; the authenticated draft viewer is local-only.
+  outputFileTracingExcludes: {
+    '/*': ['./verification/**/*','./content/articles.json','./content/editorial/**/*','./content/monthly-blog/**/*'],
+  },
+  allowedDevOrigins: ['127.0.0.1'],
   // Keep WebP's lower encoding cost; Netlify also negotiates formats via Image CDN.
   images: { formats: ["image/webp"], minimumCacheTTL: 86400 },
   experimental: { globalNotFound: true },
@@ -66,6 +78,7 @@ const nextConfig: NextConfig = {
       },
       ...[
         "/api/:path*",
+        "/admin/:path*",
         "/verification/:path*",
         "/privacy/",
         "/ko/privacy/",

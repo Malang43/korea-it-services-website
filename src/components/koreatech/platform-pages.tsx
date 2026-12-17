@@ -1,9 +1,15 @@
+import { ServiceCommercialSections } from "./service-commercial-sections";
+import {CustomerQuestions} from './customer-questions';
+import {serviceCommercialDetail} from '@/content/service-commercial-detail';
+import { RelatedArticles } from "./related-articles";
+import { CommercialScope } from "./commercial-scope";
 import { PlatformFooter } from "./platform-footer";
 import Image from "next/image";
-import { ArrowRight, ArrowUpRight, Handshake } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Handshake, ClipboardCheck } from "lucide-react";
 import type { Locale } from "@/types/site";
 import { platformServices, bookingServiceFor } from "@/lib/platform-catalog";
 import { pricing } from "@/lib/pricing";
+import { publishedEngineers } from "@/lib/engineers";
 import { localizedPath as epPath } from "@/lib/routes";
 import { platformSeo } from "@/content/platform-seo";
 import { services } from "@/content/koreatech";
@@ -260,6 +266,7 @@ export function PlatformPage({
                       <li key={c}>{c}</li>
                     ))}
                   </ul>
+                  {service&&<ServiceCommercialSections slug={service.slug} locale={locale} part="capabilities" embedded/>}
                   {isSupply && (
                     <p>
                       {t(
@@ -279,12 +286,7 @@ export function PlatformPage({
                 </section>
                 <section>
                   <h2>{t("Where & how we work", "지원 지역 및 진행 절차")}</h2>
-                  <p>
-                    {t(
-                      "Requests are reviewed for Seoul, Incheon, Gyeonggi-do, Suwon, Pyeongtaek, Daejeon, Sejong, Daegu, Busan, Ulsan, Gwangju and Jeju. The exact site, technical scope, travel and engineer assignment are confirmed individually.",
-                      "서울, 인천, 경기도, 수원, 평택, 대전, 세종, 대구, 부산, 울산, 광주 및 제주 요청을 검토합니다. 실제 현장, 기술 범위, 출장 및 담당자 배정은 개별 확인합니다.",
-                    )}
-                  </p>
+                  {platformServices.filter(item=>item.slug===service?.slug).map(item=><p key={item.id}>{serviceCommercialDetail[item.id]?.coverage[locale]}</p>)}
                   <ol>
                     <li>
                       {t(
@@ -318,12 +320,7 @@ export function PlatformPage({
                 <h2>
                   {t("Before you request support", "지원 요청 전 확인 사항")}
                 </h2>
-                {seo?.faq.map((f) => (
-                  <details key={f.q.en}>
-                    <summary>{f.q[locale]}</summary>
-                    <p>{f.a[locale]}</p>
-                  </details>
-                ))}
+                <ul className="cv-preparation">{platformServices.filter(item=>item.slug===service?.slug).flatMap(item=>serviceCommercialDetail[item.id]?.preparation||[]).map(item=><li key={item.en}><ClipboardCheck size={18} aria-hidden="true"/> {item[locale]}</li>)}</ul>
                 <details>
                   <summary>
                     {t(
@@ -358,9 +355,13 @@ export function PlatformPage({
                   {t("Engineer roles & pricing", "엔지니어 역할 및 요금")}
                 </a>
               </nav>
+              {service && <section><h2>{t("Relevant engineer profiles", "관련 엔지니어 프로필")}</h2><ul>{publishedEngineers.filter(engineer => engineer.services.some(id => platformServices.some(s => s.id === id && s.slug === service.slug))).map(engineer => <li key={engineer.id}><a href={epPath(locale, `engineers/${engineer.id}`)}>{engineer.displayName} · {ko ? engineer.titleKo || engineer.title : engineer.title}</a></li>)}</ul><p><a href={epPath(locale, "engineers")}>{t("Meet our engineers", "전체 공개 프로필 보기")}</a> · <a href={epPath(locale, "blog")}>{t("Technical resources and booking guides", "기술 자료 및 예약 가이드")}</a></p></section>}
             </section>
           )}
         </div>
+        {service&&<ServiceCommercialSections slug={service.slug} locale={locale} part="planning"/>}
+        <CommercialScope slug={slug} locale={locale}/>{slug.startsWith("services/")&&<RelatedArticles locale={locale} service={slug.slice(9)}/>}
+        <CustomerQuestions slug={slug} locale={locale}/>
       </main>
       <PlatformFooter locale={locale} contacts={contacts} />
       <SupportConsole locale={locale} />

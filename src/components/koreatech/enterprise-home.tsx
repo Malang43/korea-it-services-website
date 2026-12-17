@@ -1,3 +1,5 @@
+import { CommercialScope } from "./commercial-scope";
+import {EmergencySupport} from './emergency-support';
 import Image from "next/image";
 import {
   ArrowUpRight,
@@ -137,19 +139,21 @@ export function EnterpriseHome({
                   "요청 후 담당자와 협의합니다. 모든 예약은 수동 확인 후 확정됩니다.",
                 )}
               </p>
+              <a className="ep-button" href={epPath(locale,'book-engineer')}>{t('Book an Engineer','엔지니어 예약')}<ArrowUpRight size={18}/></a>
             </div>
             <ol>
               {[
-                [Search, t("Select Service", "서비스 선택")],
-                [UserRound, t("Choose Engineer", "엔지니어 역할 선택")],
-                [ClipboardCheck, t("Request Booking", "예약 요청")],
-              ].map(([I, label], i) => {
+                [Search, t("Select Your Service", "서비스 선택"), t('Tell us what needs attention, where and when.','필요한 지원과 현장 위치, 희망 일정을 알려 주세요.')],
+                [UserRound, t("Choose Your Engineer", "엔지니어 선택"), t('Review technical skills, working languages and rates.','기술 역량, 업무 언어 및 요금을 확인하세요.')],
+                [ClipboardCheck, t("Request Booking", "예약 요청"), t('Submit your request. We confirm scope and availability.','요청을 보내 주시면 업무 범위와 가능 일정을 확인합니다.')],
+              ].map(([I, label, description], i) => {
                 const Icon = I as typeof Search;
                 return (
                   <li key={i}>
                     <span>0{i + 1}</span>
                     <Icon size={23} />
                     <strong>{label as string}</strong>
+                    <p>{description as string}</p>
                   </li>
                 );
               })}
@@ -172,7 +176,7 @@ export function EnterpriseHome({
                 </p>
               </div>
             </div>
-            <div className="ep-tech-window">
+            <div className="ep-tech-window" tabIndex={0} role="region" aria-label={t('Technology overview','지원 기술 개요')}>
               <div className="ep-tech-track">
                 <div>
                   {technologies.map((n) => (
@@ -189,6 +193,8 @@ export function EnterpriseHome({
           </section>
 
         </div>
+        <CommercialScope slug="" locale={locale}/>
+        <EmergencySupport locale={locale}/>
       </main>
       <PlatformFooter locale={locale} contacts={contacts} />
       <SupportConsole locale={locale} />

@@ -7,6 +7,8 @@ const require = createRequire(import.meta.url),
   cache = new Map();
 function load(file) {
   file = path.resolve(file);
+  if(file.endsWith(".json.ts"))file=file.slice(0,-3);
+  if(file.endsWith(".json"))return JSON.parse(fs.readFileSync(file,"utf8"));
   if (cache.has(file)) return cache.get(file);
   const mod = { exports: {} };
   cache.set(file, mod.exports);
@@ -78,11 +80,11 @@ for (const [level, rate] of Object.entries({ L1: 39, L2: 59, L3: 79 })) {
   assert.equal(calculateEstimate({ ...estimate, weekend: true }).total, null);
   assert.equal(
     calculateEstimate({ ...estimate, engagement: "fullDay" }).total,
-    null,
+    rate * 16,
   );
   assert.equal(
     calculateEstimate({ ...estimate, additionalHours: 1 }).total,
-    null,
+    rate * 10,
   );
   for (const locale of ["en", "ko"])
     for (const kind of ["booking", "quotation"]) {

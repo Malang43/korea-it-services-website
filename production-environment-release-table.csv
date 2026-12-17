@@ -1,0 +1,33 @@
+Variable,Value or source,Scope,Secret,Local file configured,Actual Netlify setting
+NEXT_PUBLIC_SITE_URL,https://onsiteitdesk.com,Build + runtime,No,Present,Unknown - dashboard confirmation required
+CMS_PROVIDER,supabase,Build + runtime,No,Present,Unknown - dashboard confirmation required
+SUPABASE_URL,Existing korea-it-website-dev project URL; owner-approved initial production CMS,Server runtime,No,Present,Unknown - dashboard confirmation required
+CMS_ENVIRONMENT,production in Netlify; keep local development read-only,Server runtime,No,Present as development,Unknown - dashboard confirmation required
+SUPABASE_SECRET_KEY,Existing working server secret for korea-it-website-dev; copy privately; do not rotate or expose,Server runtime,Yes,Present,Unknown - dashboard confirmation required
+BLOG_ADMIN_ENABLED,true after acceptance,Build + runtime,No,Present,Unknown - dashboard confirmation required
+BLOG_ADMIN_SECRET,"Separate random production admin secret, at least32 characters",Server runtime,Yes,Present,Unknown - dashboard confirmation required
+BLOG_ADMIN_NAME,Owner-approved genuine reviewer name/team,Server runtime,No,Not set,Unknown - dashboard confirmation required
+BLOG_ADMIN_ORIGIN,https://onsiteitdesk.com,Server runtime,No,Present,Unknown - dashboard confirmation required
+BLOG_PUBLICATION_APPROVED,true for approved CMS release; drafts still require editorial approval,Build + runtime,No,Present,Unknown - dashboard confirmation required
+SEARCH_LAUNCH_APPROVED,true for approved launch,Build,No,Present,Unknown - dashboard confirmation required
+SEARCH_INDEXING_APPROVED,true for approved launch,Build,No,Present,Unknown - dashboard confirmation required
+CONTENT_PUBLICATION_APPROVED,true for approved launch,Build,No,Present,Unknown - dashboard confirmation required
+RESEND_API_KEY,Retain existing working Netlify value,Server runtime,Yes,Not set,Unknown - dashboard confirmation required
+CONTACT_TOKEN_SECRET,Retain existing working strong value,Server runtime,Yes,Not set,Unknown - dashboard confirmation required
+CONTACT_FROM_EMAIL,Retain verified sender on notify.onsiteitdesk.com,Server runtime,No,Not set,Unknown - dashboard confirmation required
+CONTACT_TO_EMAIL,Retain working Zoho recipient; default info@onsiteitdesk.com,Server runtime,No,Not set,Unknown - dashboard confirmation required
+CONTACT_DELIVERY_ENABLED,Retain existing true only if corresponding production acceptance is satisfied,Server runtime,No,Not set,Unknown - dashboard confirmation required
+CONTACT_PRIVACY_APPROVED,Retain existing true only if corresponding production acceptance is satisfied,Server runtime,No,Not set,Unknown - dashboard confirmation required
+CONTACT_E2E_APPROVED,Retain existing true only if corresponding production acceptance is satisfied,Server runtime,No,Not set,Unknown - dashboard confirmation required
+CONTACT_RATE_LIMIT_VERIFIED,Retain existing true only if corresponding production acceptance is satisfied,Server runtime,No,Not set,Unknown - dashboard confirmation required
+GOOGLE_SITE_VERIFICATION,Preserve existing verified-property token if configured; optional,Build + runtime,No,Not set,Unknown - dashboard confirmation required
+BING_SITE_VERIFICATION,Preserve existing verified-property token if configured; optional,Build + runtime,No,Not set,Unknown - dashboard confirmation required
+NAVER_SITE_VERIFICATION,Preserve existing verified-property token if configured; optional,Build + runtime,No,Not set,Unknown - dashboard confirmation required
+CONTACT_PHONE,+821064920015 owner supplied business and emergency number,Build + runtime,No,Source default configured,Unknown - dashboard confirmation required
+BUSINESS_WHATSAPP_NUMBER,+821064920015 owner supplied WhatsApp number,Build + runtime,No,Source default configured,Unknown - dashboard confirmation required
+INDEXNOW_ENABLED,Preserve existing approved setting; optional,Server runtime,No,Present,Unknown - dashboard confirmation required
+INDEXNOW_KEY,Preserve existing key if enabled; optional,Server runtime,No,Not set,Unknown - dashboard confirmation required
+INDEXNOW_SUBMISSION_APPROVED,Enable only for owner-approved submissions; optional,Server runtime,No,Present,Unknown - dashboard confirmation required
+CMS_PRODUCTION_BUILD,Compiled automatically true only for a Netlify production build; do not set manually,Build-generated constant,No,Not a local setting,Automatic; no dashboard variable required
+SITE_INDEXING_BUILD_APPROVED,Compiled automatically from approved build context/origin/search gates; do not set manually,Build-generated constant,No,Not a local setting,Automatic; no dashboard variable required
+CONTACT_PRODUCTION_BUILD,Existing compiled production-build flag; do not set manually,Build-generated constant,No,Not a local setting,Automatic; no dashboard variable required

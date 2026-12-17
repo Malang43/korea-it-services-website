@@ -17,7 +17,7 @@ export function englishMetadata(slug: EnglishSlug): Metadata {
   const title = `${override && "title" in override ? override.title : englishContent[slug].title} | ${siteConfig.name}`;
   const description = englishDescription(slug);
   const path = `/${slug}/`;
-  const image = { url:`/page-share-image/${slug.replaceAll("/","--")}/`,width:1200,height:630,alt:title };
+  const image = { url:`/page-share-image/en--${slug.replaceAll("/","--")}/`,width:1200,height:630,alt:title };
   return { metadataBase:new URL(siteConfig.origin),title,description,icons:brandIcons(),robots:indexingRobots,
     alternates:{canonical:path,languages:{en:path,ko:`/ko${path}`,"x-default":path}},
     openGraph:{title,description,url:path,type:"website",siteName:siteConfig.name,locale:"en_US",alternateLocale:"ko_KR",images:[image]},

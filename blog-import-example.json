@@ -1,0 +1,158 @@
+{
+  "articles": [
+    {
+      "slug": "replace-with-a-new-unique-slug",
+      "category": "Desktop and EUC",
+      "author": "Onsite IT Desk Editorial",
+      "image": "/images/compact/desktop.webp",
+      "en": {
+        "title": "Intune and Windows Autopilot: Preparing Onsite Deployment",
+        "description": "Separate tenant preparation from hands-on setup, then test network access, enrollment, policy delivery and user readiness.",
+        "seoTitle": "Intune and Windows Autopilot: Preparing Onsite Deployment",
+        "metaDescription": "Separate tenant preparation from hands-on setup, then test network access, enrollment, policy delivery and user readiness.",
+        "primaryKeyword": "Intune Autopilot onsite deployment",
+        "secondaryKeywords": [
+          "Windows enrollment",
+          "Entra ID",
+          "endpoint staging",
+          "Autopilot pilot"
+        ],
+        "imageAlt": "Illustrative workstation with a laptop, monitor and network test equipment",
+        "sections": [
+          {
+            "heading": "Separate tenant readiness from physical deployment",
+            "paragraphs": [
+              "Microsoft Intune and Windows Autopilot can reduce repetitive setup, but a local engineer cannot compensate for an unprepared tenant simply by opening more boxes. The customer must choose the intended deployment approach and confirm its current software, network, licensing and configuration requirements. Microsoft's requirements documentation is the starting point; an old checklist may describe a different deployment mode or an outdated enrollment path.",
+              "Define what the onsite assignment includes. Receiving equipment, recording identifiers, connecting approved networks and observing enrollment are physical tasks. Designing policies, granting application access, resolving identity exceptions and selecting security settings belong to the customer's authorized administration team unless explicitly included in a separate scope. A desktop-support profile is not proof of Intune certification or authority to redesign a tenant."
+            ]
+          },
+          {
+            "heading": "Give each device a known destination",
+            "paragraphs": [
+              "Prepare an asset list showing which device belongs to which user, site or deployment group. Reconcile the delivered identifier with the expected record before setup. Similar laptop models can conceal different hardware or registration status, and a device intended for another team should not be casually reassigned to keep the rollout moving.",
+              "Agree how the required device registration and group assignment are handled for the selected Autopilot workflow. An OEM, customer administrator or another authorized party may own that preparation. Do not assume every device has been registered because it was purchased through an enterprise channel. If the expected deployment profile does not appear, record the identifiers and stop at the agreed diagnostic point rather than bypassing enrollment with a convenient unmanaged account."
+            ]
+          },
+          {
+            "heading": "Test the network before the deployment wave",
+            "paragraphs": [
+              "Use a representative device on the actual deployment network. A workstation that can browse one website has not necessarily proven access to identity, enrollment, application and update dependencies. The network and endpoint administrators should define which tests apply and resolve proxy, certificate, DNS or firewall issues through their approved process. Do not broadly relax network security to make a pilot pass.",
+              "Check practical site constraints as well. Is there enough approved network access and power for the planned staging volume? Can several devices download required content without disrupting business traffic? Are wireless credentials or wired ports available through an approved method? Time spent finding sockets or waiting for a network exception is deployment work that a tenant policy cannot automate away."
+            ]
+          },
+          {
+            "heading": "Run a pilot that resembles the real user journey",
+            "paragraphs": [
+              "The pilot should cover more than reaching a desktop. Confirm the expected identity join and management enrollment, required policy delivery, essential applications and access to a representative business resource. Identify which results the field engineer can observe and which need an administrator's backend confirmation. Record both rather than assuming one screen proves the entire management state.",
+              "Test the expected sign-in and handover process with an approved representative account or user. Do not ask the engineer to collect employees' passwords. Where the organization uses additional identity or compliance checks, let the authorized owner direct the process. A successful pilot is permission to consider the next wave, not a reason to ignore a different failure on the tenth device."
+            ]
+          },
+          {
+            "heading": "Keep exceptions out of the successful-device count",
+            "paragraphs": [
+              "Use separate statuses such as received, prepared, enrollment observed, application checks complete and handed over. A device awaiting a tenant fix should not be counted as ready merely because it is physically on the desk. Record the error stage, device identifier, permitted evidence and assigned owner without placing tokens, passwords or personal screens in the report.",
+              "Agree what happens to failed devices. The customer may choose secure staging, an approved reset procedure or a later remediation session. Do not repeatedly reset equipment without an authorized reason and a check for user data. Devices already in service need a distinct migration and data-protection plan; they are not interchangeable with sealed new hardware."
+            ]
+          },
+          {
+            "heading": "Scope the visit around handover, not box count",
+            "paragraphs": [
+              "For a practical quote, state the device count, deployment mode, user locations, readiness status and acceptance criteria. Ask about the assigned engineer's relevant experience and the availability of a tenant administrator during the window. Include accessories, packaging, asset labels and the customer's data-transfer expectations where they apply.",
+              "Use [Desktop and EUC Support](/services/desktop-euc-support/) for the hands-on scope and [request a quotation](/get-quotation/) once the pilot dependencies are known. A useful completion record ties each device to its management and user-readiness evidence, lists unresolved exceptions and identifies who takes ownership next. It does not promise that every license, application or customer security policy can be fixed during a single onsite visit."
+            ]
+          },
+          {
+            "heading": "Set a pilot exit decision",
+            "paragraphs": [
+              "Before approving a larger wave, review failed as well as successful devices. If several stop at the same stage, the customer administrator should investigate the shared dependency before more endpoints enter that state. Keep the pilot evidence tied to the deployment mode and policy version used. A later policy change may justify a new targeted pilot without repeating unrelated hardware receiving checks."
+            ]
+          }
+        ]
+      },
+      "ko": {
+        "title": "Intune·Windows Autopilot 현장 배포 준비 가이드",
+        "description": "테넌트 준비와 현장 설정을 구분하고 네트워크, 등록, 정책 적용과 사용자 업무 가능 상태를 검증합니다.",
+        "seoTitle": "Intune·Windows Autopilot 현장 배포 준비 가이드",
+        "metaDescription": "테넌트 준비와 현장 설정을 구분하고 네트워크, 등록, 정책 적용과 사용자 업무 가능 상태를 검증합니다.",
+        "primaryKeyword": "Intune Autopilot 현장 배포",
+        "secondaryKeywords": [
+          "Windows 등록",
+          "Entra ID",
+          "단말 사전 준비",
+          "Autopilot 파일럿"
+        ],
+        "imageAlt": "노트북, 모니터와 네트워크 시험 장비가 놓인 업무용 책상의 설명용 이미지",
+        "sections": [
+          {
+            "heading": "테넌트 준비와 현장 배포 구분하기",
+            "paragraphs": [
+              "Microsoft Intune과 Windows Autopilot은 반복 설정을 줄일 수 있지만 테넌트가 준비되지 않은 문제를 현장에서 장비를 더 개봉하는 것으로 해결할 수는 없습니다. 고객이 사용할 배포 방식을 선택하고 최신 소프트웨어, 네트워크, 라이선스와 구성 요건을 확인해야 합니다. 과거 점검표가 다른 배포 모드나 오래된 등록 경로를 설명할 수 있으므로 Microsoft 공식 요구 사항에서 시작하세요.",
+              "현장 범위를 구체화합니다. 입고, 식별 정보 기록, 승인 네트워크 연결과 등록 과정 관찰은 물리 업무입니다. 정책 설계, 앱 접근 부여, ID 예외와 보안 설정 결정은 별도 범위로 합의하지 않았다면 고객 관리팀의 책임입니다. 데스크톱 지원 프로필을 Intune 자격이나 테넌트 재설계 권한의 증거로 해석하지 않습니다."
+            ]
+          },
+          {
+            "heading": "장비별 사용 대상을 확정하기",
+            "paragraphs": [
+              "장비, 사용자, 사업장과 배포 그룹의 연결 관계를 정리하고 입고 식별자를 예정 목록과 대조합니다. 같은 노트북 모델도 하드웨어나 등록 상태가 다를 수 있습니다. 일정 때문에 다른 팀 장비를 임의 배정해서는 안 됩니다.",
+              "선택한 Autopilot 방식에 필요한 장비 등록과 그룹 지정의 담당자를 정하세요. OEM, 고객 관리자 또는 승인된 다른 담당자가 맡을 수 있습니다. 기업 구매 경로를 이용했다고 모든 장비가 등록되었다고 가정하지 않습니다. 예상 프로필이 나타나지 않으면 식별 정보를 기록하고 합의한 진단 범위에서 멈춰야 하며 편의상 비관리 계정으로 우회해서는 안 됩니다."
+            ]
+          },
+          {
+            "heading": "배포 차수 전에 실제 네트워크 시험하기",
+            "paragraphs": [
+              "실제 사용할 네트워크에서 대표 장비를 시험합니다. 웹사이트 하나가 열린다고 ID, 등록, 앱과 업데이트에 필요한 접속이 모두 검증된 것은 아닙니다. 적용할 테스트는 네트워크·단말 관리자가 정하고 프록시, 인증서, DNS와 방화벽 문제는 승인 절차로 해결합니다. 파일럿 통과를 위해 보안 통제를 광범위하게 해제하지 마세요.",
+              "현장 전원과 승인된 포트, 스테이징 공간도 확인합니다. 여러 장비가 필요한 콘텐츠를 내려받을 때 업무 트래픽에 영향을 주는지 검토하고 무선 인증이나 유선 접속을 안전한 방식으로 준비합니다. 전원 콘센트를 찾거나 네트워크 예외 승인을 기다리는 시간은 테넌트 정책으로 없어지지 않는 실제 배포 의존성입니다."
+            ]
+          },
+          {
+            "heading": "실제 사용자 흐름에 가까운 파일럿 수행하기",
+            "paragraphs": [
+              "바탕화면 도달만으로 파일럿을 끝내지 않습니다. 예정된 ID 조인과 관리 등록, 필수 정책, 업무 앱과 대표 자원 접근을 확인합니다. 현장 관찰로 확인할 항목과 관리자가 백엔드에서 확인할 항목을 나누어 기록하세요. 화면 하나로 전체 관리 상태가 증명된다고 보지 않습니다.",
+              "승인된 대표 사용자나 계정으로 로그인과 인수인계를 검증하고 직원 비밀번호를 수집하지 않습니다. 추가 ID·준수 검사가 있다면 권한 있는 담당자의 지시를 따릅니다. 첫 장비 성공이 열 번째 장비에서 발생한 다른 오류를 무시할 이유가 되지는 않습니다."
+            ]
+          },
+          {
+            "heading": "예외 장비를 성공 수량에 포함하지 않기",
+            "paragraphs": [
+              "입고, 준비, 등록 관찰, 앱 검증 완료와 사용자 인계를 상태로 구분합니다. 테넌트 수정을 기다리는 장비는 책상에 놓였다는 이유로 준비 완료가 아닙니다. 오류 단계, 식별자, 허용 증빙과 담당자를 기록하되 토큰, 비밀번호와 개인정보 화면은 보고서에 남기지 않습니다.",
+              "실패 장비를 안전한 장소에 보관할지, 승인된 초기화나 후속 조치를 할지 정합니다. 사용자 데이터와 승인 사유를 확인하지 않고 초기화를 반복하지 마세요. 이미 사용 중인 단말은 데이터 보호와 이전 계획이 별도로 필요하며 밀봉된 신규 장비와 같은 방식으로 처리할 수 없습니다."
+            ]
+          },
+          {
+            "heading": "박스 수보다 인수인계 결과를 기준으로 요청하기",
+            "paragraphs": [
+              "견적에는 장비 수, 배포 모드, 사용자 위치, 준비 상태와 검수 기준을 적습니다. 배정 인력의 관련 경험과 작업 시간 중 테넌트 관리자 참여 가능 여부를 확인하세요. 부속품, 포장재, 라벨과 데이터 이전이 포함된다면 범위를 명시합니다.",
+              "물리 업무는 [데스크톱·EUC 지원](/ko/services/desktop-euc-support/)을 검토하고 파일럿 의존성이 확인되면 [견적 요청](/ko/get-quotation/)을 제출하세요. 완료 기록은 장비별 관리·업무 준비 증빙, 남은 예외와 다음 소유자를 연결해야 합니다. 한 번의 방문으로 모든 라이선스, 앱과 고객 보안 정책을 해결한다고 약속해서는 안 됩니다."
+            ]
+          },
+          {
+            "heading": "파일럿 종료 판단 정하기",
+            "paragraphs": [
+              "확대 전에 성공·실패 장비를 함께 검토합니다. 같은 단계에서 여러 대가 멈추면 더 배포하기 전에 관리자가 공통 의존성을 조사해야 합니다. 증빙을 배포 모드와 정책 버전에 연결하세요. 이후 정책이 바뀌면 관련 파일럿을 다시 할 수 있지만 무관한 입고 점검까지 반복할 필요는 없습니다."
+            ]
+          }
+        ]
+      },
+      "services": [
+        "desktop-euc-support"
+      ],
+      "engineers": [
+        "oit-b246fafb5a55",
+        "oit-c66df8b36557"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft: Windows Autopilot requirements",
+          "url": "https://learn.microsoft.com/en-us/autopilot/requirements"
+        },
+        {
+          "title": "Microsoft: Intune endpoint-management overview",
+          "url": "https://learn.microsoft.com/en-us/intune/fundamentals/what-is-intune"
+        }
+      ],
+      "status": "draft",
+      "publishAt": "",
+      "updatedAt": "2026-12-15T14:21:18.789Z"
+    }
+  ]
+}

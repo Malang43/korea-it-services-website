@@ -5,6 +5,9 @@ export const pricing = {
   // Approved by the owner in the compact homepage review, 11 December 2026.
   engineerHourly: { L1: 39, L2: 59, L3: 79 },
   travelMaximumPerSiteVisit: 79,
+  // Proposal for nonbinding estimates; final business approval is still pending.
+  packageHours: { halfDay: 4, fullDay: 8 },
+  packageHoursApproved: false,
   onsite: { hourly: null, halfDay: null, fullDay: null, additionalHour: null },
   remote: { hourly: null, halfDay: null, fullDay: null, additionalHour: null },
   weekend: null,
@@ -13,6 +16,8 @@ export const pricing = {
   currency: string;
   engineerHourly: Record<EngineerLevel, number>;
   travelMaximumPerSiteVisit: number;
+  packageHours: { halfDay: number; fullDay: number };
+  packageHoursApproved: boolean;
   onsite: RateSet;
   remote: RateSet;
   weekend: number | null;
@@ -24,6 +29,14 @@ export const engineerLevels: readonly EngineerLevel[] = ["L1", "L2", "L3"];
 export function isEngineerLevel(value: string): value is EngineerLevel {
   return engineerLevels.includes(value as EngineerLevel);
 }
+function labourCost(rate: number, hours: number, engineers: number, days = 1) {
+  return Math.round(rate * hours * engineers * days * 100) / 100;
+}
+function approvedHourlyRate(level?: string, preferredEngineer?: string, standardRates: Record<EngineerLevel,number> | null = pricing.engineerHourly) {
+  const selected = publishedEngineers.find(e=>e.id===preferredEngineer&&e.level===level);
+  if (selected?.individualRateApproved && selected.rates.hourly !== null && Number.isFinite(selected.rates.hourly) && selected.rates.hourly >= 0) return selected.rates.hourly;
+  return level && isEngineerLevel(level) && standardRates ? standardRates[level] : null;
+}
 export function requestPricing(
   input: {
     level?: string;
@@ -34,20 +47,7 @@ export function requestPricing(
   locale: "en" | "ko",
 ) {
   const ko = locale === "ko";
-  const selected = publishedEngineers.find(
-    (e) => e.id === input.preferredEngineer && e.level === input.level,
-  );
-  const standardRate =
-    input.level && isEngineerLevel(input.level)
-      ? pricing.engineerHourly[input.level]
-      : null;
-  const rate =
-    selected?.individualRateApproved &&
-    selected.rates.hourly !== null &&
-    Number.isFinite(selected.rates.hourly) &&
-    selected.rates.hourly >= 0
-      ? selected.rates.hourly
-      : standardRate;
+  const rate = approvedHourlyRate(input.level, input.preferredEngineer);
   const hours = Number(input.duration),
     quantity = Number(input.engineers);
   const valid =
@@ -57,7 +57,7 @@ export function requestPricing(
     Number.isInteger(quantity) &&
     quantity >= 1 &&
     quantity <= 50;
-  const labour = rate !== null && valid ? rate * hours * quantity : null;
+  const labour = rate !== null && valid ? labourCost(rate, hours, quantity) : null;
   const format = (amount: number) =>
     new Intl.NumberFormat(ko ? "ko-KR" : "en-US", {
       style: "currency",
@@ -100,6 +100,7 @@ export type EstimateInput = {
   days: number;
   hours: number;
   additionalHours: number;
+  preferredEngineer?: string;
   weekend: boolean;
   travel: boolean;
 };
@@ -111,6 +112,7 @@ export function calculateEstimate(
     weekend: number | null;
     travel: number | null;
     engineerHourly?: Record<EngineerLevel, number>;
+    packageHours?: { halfDay: number; fullDay: number };
   } = pricing,
 ) {
   const valid =
@@ -121,35 +123,31 @@ export function calculateEstimate(
     input.hours <= 24 &&
     Number.isInteger(input.additionalHours) &&
     input.additionalHours >= 0 &&
-    input.additionalHours <= 24 &&
-    (input.engagement !== "hourly" ||
-      input.hours + input.additionalHours <= 24) &&
+    input.additionalHours <= 720 &&
     ["onsite", "remote"].includes(input.mode) &&
     ["hourly", "halfDay", "fullDay"].includes(input.engagement) &&
     (input.level === undefined || isEngineerLevel(input.level));
   if (!valid)
-    return { valid: false, base: null, additional: null, total: null };
+    return { valid: false, base: null, additional: null, labourSubtotal: null, billableHours: null, total: null };
   const rates = config[input.mode];
-  const rate =
-    input.engagement === "hourly" && input.level && config.engineerHourly
-      ? config.engineerHourly[input.level]
-      : rates[input.engagement];
+  const hourlyRate = approvedHourlyRate(input.level,input.preferredEngineer,config.engineerHourly ?? null);
+  const packageHours = input.engagement === "hourly" ? input.hours : config.packageHours?.[input.engagement];
+  const useHourly = hourlyRate !== null && packageHours !== undefined;
+  const rate = useHourly ? hourlyRate : rates[input.engagement];
+  const hoursPerDay = packageHours ?? (input.engagement === "hourly" ? input.hours : 1);
+  if (!Number.isInteger(hoursPerDay) || hoursPerDay < 1 || hoursPerDay > 24 || hoursPerDay * input.days + input.additionalHours > 24 * input.days)
+    return { valid: false, base: null, additional: null, labourSubtotal: null, billableHours: null, total: null };
   const safe = (n: number | null) => n !== null && Number.isFinite(n) && n >= 0;
   const base = safe(rate)
-    ? rate! *
-      input.engineers *
-      input.days *
-      (input.engagement === "hourly" ? input.hours : 1)
+    ? labourCost(rate!, useHourly || input.engagement === "hourly" ? hoursPerDay : 1, input.engineers, input.days)
     : null;
   const additional =
     input.additionalHours === 0
       ? 0
-      : safe(rates.additionalHour)
-        ? rates.additionalHour! *
-          input.additionalHours *
-          input.days *
-          input.engineers
+      : safe(useHourly ? hourlyRate : rates.additionalHour)
+        ? labourCost(useHourly ? hourlyRate! : rates.additionalHour!, input.additionalHours, input.engineers)
         : null;
+  const labourSubtotal = base === null || additional === null ? null : Math.round((base + additional) * 100) / 100;
   // A travel ceiling is not an actual fee. Do not add it, infer visit counts,
   // or invent weekend/overtime charges when producing a total.
   const total =
@@ -159,5 +157,5 @@ export function calculateEstimate(
     (input.mode === "onsite" && input.travel)
       ? null
       : Math.round((base + additional) * 100) / 100;
-  return { valid: true, base, additional, total };
+  return { valid: true, base, additional, labourSubtotal, billableHours: hoursPerDay * input.days + input.additionalHours, total };
 }

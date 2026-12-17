@@ -47,9 +47,10 @@ export interface Engineer {
 }
 /** Add only real profiles with documented publication consent. No production samples. */
 export const engineers: readonly Engineer[] = publishedRecords as Engineer[];
+export const featuredEngineerId = 'oit-188e7c63f710';
 export const publishedEngineers = engineers.filter(
   (e) => e.publicationApproved && e.profileApprovalStatus === "approved" &&
     e.photoPublicationApproved && e.photoConsentStatus === "approved" &&
     e.profileDataApproved && e.locationConfirmed && e.languagesConfirmed &&
     !!e.photo && ["L1", "L2", "L3"].includes(e.level),
-);
+).sort((a,b)=>Number(b.id===featuredEngineerId)-Number(a.id===featuredEngineerId));

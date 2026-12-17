@@ -27,3 +27,9 @@ International connections remain explicitly illustrative: no office, verified cl
 [Natural Earth terms](https://www.naturalearthdata.com/about/terms-of-use/) place its vector and raster data in the public domain. Wikidata structured data is CC0. Attribution and source URLs are included in `public/licenses/natural-earth.txt` and `ASSET_LICENSES.md`.
 
 `scripts/refine-geography.py` reproduces both assets using pyshp, shapely and pyproj. Downloaded archives and shape files remain in ignored `verification/netlify-final-refinement/`; the existing world source is under ignored `verification/stage-5/`. These are offline development dependencies, not browser/server runtime dependencies. The small Korean font subset includes the added location names and UI copy.
+
+## Final hosted geography verification
+
+Commit 655fd7f is now served by Netlify. Both live SVGs return 200, are Brotli encoded, and match the verified release bytes: korea-coast.svg SHA-256 94abca45d0ef4342d56746fad3650797b4de93b7ca3f33f72fb8edff0029ebd2; world-equal-earth.svg SHA-256 872a375b3f1620d8aa3e5d58eceba6183213d4888e9ab7293ca75cace0a0b23d. All ten live city anchors match the coordinate dataset. An independent EPSG:32652 forward-projection check confirms one uniform scale and placement residual below 0.05 SVG units, allowing coordinate rounding.
+
+Actual rendered English/Korean label bounds were checked at 1440, 1366, 768, 390 and 360px: no overlaps. All ten city dots respond to pointer selection in both languages, and keyboard/button alternatives pass. Mainland and Jeju shapes, marker placement and global map were inspected in live screenshots. The viewport and generalized-boundary limitations above still apply. No map source was edited and no deployment was triggered during final verification.

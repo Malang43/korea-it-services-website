@@ -1,3 +1,6 @@
+import { RelatedArticles } from "./related-articles";
+import {CustomerQuestions} from './customer-questions';
+import { CommercialScope } from "./commercial-scope";
 import "@/app/koreatech.css";
 import "@/app/refinement.css";
 import "@/app/premium.css";
@@ -47,6 +50,7 @@ import { localizedPath as path, getPage } from "@/lib/routes";
 import { pageGraph } from "@/lib/structured-data";
 import { Gallery } from "./gallery";
 import { fieldGuides } from "@/content/field-guides";
+import { EngineerLanding } from "./engineer-landing";
 import { regions } from "@/lib/coverage";
 import { teamPreparation } from "@/content/search";
 
@@ -199,11 +203,7 @@ function CTA({ locale }: { locale: Locale }) {
     <section className="kt-cta">
       <div className="kt-container kt-cta-inner">
         <div>
-          <span className="kt-eyebrow">
-            {locale === "ko"
-              ? "다음 프로젝트를 함께 준비하세요"
-              : "LET’S BUILD YOUR NEXT CONNECTION"}
-          </span>
+
           <h2>
             {locale === "ko"
               ? "한국 현장의 믿을 수 있는 IT 기술 지원이 필요하신가요?"
@@ -332,8 +332,8 @@ function Home({ locale }: { locale: Locale }) {
         <div className="kt-container kt-hero-bottom">
           <span>
             {ko
-              ? "정확한 범위. 명확한 기록. 원활한 협업."
-              : "DEFINED SCOPE. CLEAR DOCUMENTATION. CONNECTED TEAMS."}
+              ? "한국 현장 IT 서비스"
+              : "IT field services in South Korea"}
           </span>
           <a href="#capabilities">
             {ko ? "서비스 역량 살펴보기" : "Discover our capabilities"}
@@ -647,8 +647,8 @@ function InteriorHero({ locale, slug }: { locale: Locale; slug: string }) {
                 label={
                   service?.short[locale] ||
                   (locale === "ko"
-                    ? "정확한 범위 · 명확한 협업"
-                    : "DEFINED SCOPE · CONNECTED TEAMS")
+                    ? "한국 현장 IT 지원"
+                    : "IT engineering in South Korea")
                 }
               />
             )}
@@ -1352,6 +1352,13 @@ function Interior({ locale, slug }: { locale: Locale; slug: string }) {
       <>
         <section className="kt-section">
           <div className="kt-container">
+            <h2 className="sr-only">{ko ? "서비스 역량" : "Service capabilities"}</h2>
+            {slug === "capability-statement" && <nav className="ep-related-services" aria-label={ko ? "기업 기술 자료" : "Business capabilities"}>
+              <a href={path(locale,"industries")}>{ko ? "지원 대상" : "Industries and delivery teams"}</a>
+              <a href={path(locale,"projects")}>{ko ? "엔지니어링 경력" : "Professional engineering experience"}</a>
+              <a href={path(locale,"technology-expertise")}>{ko ? "기술 역량" : "Technology expertise"}</a>
+              <a href={path(locale,"service-areas")}>{ko ? "서비스 지역" : "Service areas"}</a>
+            </nav>}
             <ServiceCards locale={locale} />
             <p className="kt-caption">
               {ko
@@ -1362,6 +1369,7 @@ function Interior({ locale, slug }: { locale: Locale; slug: string }) {
         </section>
         <section className="kt-section kt-soft">
           <div className="kt-container">
+            <h2 className="sr-only">{ko ? "서비스 진행 절차" : "Service delivery process"}</h2>
             <Process locale={locale} />
           </div>
         </section>
@@ -1371,6 +1379,7 @@ function Interior({ locale, slug }: { locale: Locale; slug: string }) {
     return (
       <section className="kt-section">
         <div className="kt-container">
+          <h2 className="sr-only">{ko ? "지원 대상" : "Teams we support"}</h2>
           <IndustryCards locale={locale} />
         </div>
       </section>
@@ -1446,11 +1455,16 @@ export function KoreatechPage({
           <Home locale={locale} />
         ) : (
           <>
-            <InteriorHero locale={locale} slug={slug} />
-            <Interior locale={locale} slug={slug} />
+            {slug.startsWith("engineers/") ? <section className="kt-section pro-profile-heading"><div className="kt-container"><h1>{getPage(slug)?.title[locale]}</h1></div></section> : <InteriorHero locale={locale} slug={slug} />}
+            <CommercialScope slug={slug} locale={locale}/>
+            {slug.startsWith("services/")&&<RelatedArticles locale={locale} service={slug.slice(9)}/>}
+            {slug === "engineers" || slug.startsWith("engineers/")
+              ? <EngineerLanding locale={locale} id={slug.split("/")[1]} />
+              : <Interior locale={locale} slug={slug} />}
           </>
         )}
-        {slug !== "contact" && slug !== "privacy" && <CTA locale={locale} />}
+        {!["contact","privacy","engineers"].includes(slug) && !slug.startsWith("engineers/") && <CTA locale={locale} />}
+        <CustomerQuestions slug={slug} locale={locale}/>
       </main>
       <Footer locale={locale} /><SupportConsole locale={locale}/>
     </div>

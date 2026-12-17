@@ -1,0 +1,13 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';import {loadTypeScript as load} from './test-loader.mjs';
+const {articleDigest}=load('src/lib/article-model.ts'),{getArticles}=load('src/lib/article-provider.ts'),{blogFeed}=load('src/lib/blog-feed.ts'),drafts=JSON.parse(fs.readFileSync('content/articles.json','utf8'));
+process.env.CMS_PROVIDER='supabase';process.env.SUPABASE_URL='https://reservedtest.supabase.co';process.env.SUPABASE_SECRET_KEY='synthetic-not-a-real-key';process.env.BLOG_PUBLICATION_APPROVED='true';
+const approve=(a,date)=>{const x={...structuredClone(a),status:'approved',publicationState:'scheduled',publishAt:date,approvedAt:'2000-01-01T00:00:00Z',approvedBy:'SYNTHETIC TEST ONLY'};x.approvalDigest=articleDigest(x);return x;};
+const first=approve(drafts[0],'2000-01-04T00:00:00Z'),second=approve(drafts[1],'2000-01-07T00:00:00Z'),future=approve(drafts[2],'2099-01-01T00:00:00Z'),original=globalThis.fetch;let reads=0;
+try{globalThis.fetch=async(url,options)=>{reads++;assert.equal(String(url),'https://reservedtest.supabase.co/rest/v1/rpc/read_public_blog_store');assert.equal(options.cache,'no-store');assert(!options.next);return Response.json([first,second,future,drafts[3]]);};
+ assert.equal((await getArticles()).length,2);
+ for(const locale of ['en','ko']){const response=await blogFeed(locale),xml=await response.text();assert.equal(response.headers.get('cache-control'),'no-store');assert.equal((xml.match(/<item>/g)||[]).length,2);assert(xml.includes(first[locale].title));assert(!xml.includes(future[locale].title));assert(!xml.includes(drafts[3][locale].title));assert(xml.includes((locale==='ko'?'/ko':'')+'/blog/'+first.slug+'/'));}
+ process.env.BLOG_PUBLICATION_APPROVED='false';const before=reads;assert.deepEqual(await getArticles(),[]);assert.equal(reads,before);process.env.BLOG_PUBLICATION_APPROVED='true';
+ globalThis.fetch=async()=>new Response(null,{status:503});await assert.rejects(getArticles(),/CMS read failed/);
+ globalThis.fetch=async()=>Response.json({invalid:true});await assert.rejects(getArticles(),/invalid article collection/);
+}finally{globalThis.fetch=original;}
+fs.writeFileSync('verification/blog-refinement/provider-tests.json',JSON.stringify({passed:true,syntheticRequests:reads,realNetworkRequests:0,realCmsWrites:0,checks:['Supabase no-store reads','due approvals visible in paired languages','future and unapproved drafts excluded','English/Korean RSS feed item identity','release gate prevents reads','provider outage fails closed']},null,2));console.log('PASS mock Supabase provider and bilingual RSS publication gates/cache/error tests; zero real network requests.');

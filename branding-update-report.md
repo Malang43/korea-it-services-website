@@ -1,3 +1,5 @@
+16 December2026 addendum: the owner has now supplied the original logo. Favicon, Apple icon, Organization schema and social-card branding are implemented locally; see official-logo-favicon-release-report.md. Earlier missing-source statements below are historical. Active header/footer and email logo references have now also been corrected; the final visible-mark runtime and email-layout checks passed; no rebuild remains pending. Uniform photography is unchanged.
+
 # Branded engineer hero and official-logo review — 12 December 2026
 
 The new branded illustrative hero is implemented locally. Official-logo replacement is pending the original approved asset; it has not been approximated. Nothing committed, pushed or deployed.

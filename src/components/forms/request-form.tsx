@@ -1,4 +1,5 @@
 "use client";
+import {engineerClassification} from '@/lib/engineer-classification';
 import type { CountryCode } from "libphonenumber-js";
 import { InternationalPhone } from "./international-phone";
 import { useEffect, useRef, useState } from "react";
@@ -8,6 +9,7 @@ import {
   validateRequest,
 } from "@/lib/request-validation";
 import type { Engineer } from "@/lib/engineers";
+import {EngineerLanguage} from '@/components/koreatech/engineer-cv-sections';
 import { roleTemplates, bookingServiceFor, localizedSkill } from "@/lib/platform-catalog";
 import Image from "next/image";
 import type { Locale } from "@/types/site";
@@ -128,6 +130,7 @@ export function RequestForm({
           "time",
           "duration",
           "engineers",
+          "notes",
         ]) {
           const value = q.get(key);
           if (value) next[key] = value;
@@ -640,10 +643,11 @@ export function RequestForm({
                       {ko ? e.titleKo || e.title : e.title} · {e.level}
                       {e.experienceVerified && e.yearsExperience > 0 && <> · {e.yearsExperience} {t("years experience", "년 경력")}</>}
                     </p>
+                    <p className="pro-classification">{engineerClassification(e.level,locale)}</p><p>{e.regions.join(", ")}</p>
+                    <EngineerLanguage engineer={e} locale={locale} compact/>
                     <p>{e.skills.map(s=>localizedSkill(s,locale)).join(", ")}</p>
                     <p>
-                      {e.credentialsVerified ? e.certifications.join(", ") : ""} · {e.languages.join(", ")} ·{" "}
-                      {e.regions.join(", ")}
+                      {e.credentialsVerified ? e.certifications.join(", ") : ""}
                     </p>
                     <p>
                       {t(

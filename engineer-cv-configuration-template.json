@@ -1,0 +1,15 @@
+{
+  "engineerId": "REPLACE_WITH_EXISTING_APPROVED_ENGINEER_ID",
+  "cv": {
+    "proficiency": {
+      "English": {"verified": false, "publicationApproved": false, "value": "professional"},
+      "Korean": {"verified": false, "publicationApproved": false, "value": "basic"}
+    },
+    "languageQualifications": [{"verified": false, "publicationApproved": false, "value": {"en": "", "ko": ""}}],
+    "technologies": [{"verified": false, "publicationApproved": false, "value": ""}],
+    "skillGroups": [{"verified": false, "publicationApproved": false, "value": {"heading": {"en": "", "ko": ""}, "skills": [{"en": "", "ko": ""}]}}],
+    "experience": [{"verified": false, "publicationApproved": false, "value": {"title": {"en": "", "ko": ""}, "period": {"en": "", "ko": ""}, "environment": {"en": "", "ko": ""}, "responsibilities": [{"en": "", "ko": ""}], "technologies": [], "achievements": []}}],
+    "projects": [{"verified": false, "publicationApproved": false, "value": {"title": {"en": "", "ko": ""}, "industry": {"en": "", "ko": ""}, "location": {"en": "", "ko": ""}, "scope": {"en": "", "ko": ""}, "responsibilities": [{"en": "", "ko": ""}], "technologies": [], "keywords": [{"en": "", "ko": ""}], "deliverables": [{"en": "", "ko": ""}], "outcomes": [], "photographs": []}}],
+    "qualifications": [{"verified": false, "publicationApproved": false, "value": {"en": "", "ko": ""}}]
+  }
+}

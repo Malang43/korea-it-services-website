@@ -1,30 +1,11 @@
 import type { MetadataRoute } from "next";
-import { publicIndexing, searchEligible } from "@/lib/indexing";
-import { pages, localizedPath } from "@/lib/routes";
-import { siteConfig } from "@/lib/site-config";
-import { fieldGuides } from "@/content/field-guides";
+import { publicIndexing } from "@/lib/indexing";
+import { getArticles } from "@/lib/article-provider";
+import { sitemapEntries } from "@/lib/sitemap-entries";
+import { connection } from "next/server";
 
-export default function sitemap(): MetadataRoute.Sitemap {
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  await connection();
   if (!publicIndexing) return [];
-  return pages
-    .filter((page) => searchEligible(page.slug))
-    .flatMap((page) =>
-      (["en", "ko"] as const).map((locale) => ({
-        url: new URL(localizedPath(locale, page.slug), siteConfig.origin).href,
-        // Only these newly authored guides have a known editorial publication date.
-        ...(fieldGuides.some((guide) => page.slug === `insights/${guide.slug}`)
-          ? { lastModified: "2026-12-07" }
-          : {}),
-        alternates: {
-          languages: {
-            en: new URL(localizedPath("en", page.slug), siteConfig.origin).href,
-            ko: new URL(localizedPath("ko", page.slug), siteConfig.origin).href,
-            "x-default": new URL(
-              localizedPath("en", page.slug),
-              siteConfig.origin,
-            ).href,
-          },
-        },
-      })),
-    );
+  return sitemapEntries(true, process.env.BLOG_PUBLICATION_APPROVED === "true", await getArticles());
 }

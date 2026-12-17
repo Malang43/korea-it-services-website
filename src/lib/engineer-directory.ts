@@ -1,4 +1,5 @@
 import { localizedSkill, type ServiceProfile } from "./platform-catalog";
+import {featuredEngineerId} from './engineers';
 
 export interface EngineerFilters {
   region: string; level: string; category: string; query: string;
@@ -21,6 +22,6 @@ export function filterAndSortEngineers(profiles: readonly ServiceProfile[], f: E
     if(f.sort==="rating")order=(b.review?.average??-1)-(a.review?.average??-1);
     if(f.sort==="orders")order=(b.completedAssignments??-1)-(a.completedAssignments??-1);
     if(f.sort==="specialization")order=relevance(b)-relevance(a);
-    return order||(a.displayName||"").localeCompare(b.displayName||"");
+    return order||(f.sort==='specialization'?Number(b.id===featuredEngineerId)-Number(a.id===featuredEngineerId):0)||(a.displayName||"").localeCompare(b.displayName||"");
   });
 }

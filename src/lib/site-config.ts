@@ -1,6 +1,8 @@
 import "server-only";
 import { buildBusinessConfig } from "@/lib/business-config";
 import type { Locale } from "@/types/site";
+import { companyProfileUrls } from "@/lib/external-authority";
+import { approvedAssets } from '@/content/approved-assets';
 export const siteConfig = buildBusinessConfig(process.env);
 export function phoneHref(phone: string) {
   return `tel:${phone.replace(/[^+\d]/g, "")}`;
@@ -36,10 +38,8 @@ export function organizationData() {
     ...(siteConfig.email ? { email: siteConfig.email } : {}),
     ...(siteConfig.phone ? { telephone: siteConfig.phone } : {}),
     ...(siteConfig.address.en ? { address: siteConfig.address.en } : {}),
-    ...(siteConfig.logoPath
-      ? { logo: new URL(siteConfig.logoPath, siteConfig.origin).href }
-      : {}),
-    ...((siteConfig.linkedinUrl || siteConfig.facebookUrl) ? { sameAs: [siteConfig.linkedinUrl, siteConfig.facebookUrl].filter(Boolean) } : {}),
+    logo: {'@type':'ImageObject',url:new URL(approvedAssets.logo,siteConfig.origin).href,contentUrl:new URL(approvedAssets.logo,siteConfig.origin).href,width:512,height:512,caption:siteConfig.name},
+    sameAs: [siteConfig.linkedinUrl, siteConfig.facebookUrl, ...companyProfileUrls()].filter(Boolean),
     description: siteConfig.descriptions.en,
   };
 }

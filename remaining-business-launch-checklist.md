@@ -15,6 +15,12 @@
 
 The final report and live evidence are presented for approval after the authorized technical release. No additional business service should be activated as a consequence of that approval unless explicitly requested.
 
+## Technical release status
+
+The Netlify deployment blocker is resolved. Commit 655fd7f66c7ea0e792413de3f502c8e4a056582e is live and its final 70-route verification passed. No technical release blocker remains from this review. Noindex and disabled enquiry delivery were independently confirmed on the public deployment. The business/domain/contact/pricing/privacy approvals listed above remain outstanding and were not activated. The completed local reports are ready for review; no further push or deployment was made.
+
+A noncritical technical follow-up remains: review homepage main-thread/rendering costs under simulated mobile throttling. See final-performance-report.md for actual hosted and repeat measurements. No optimization change or deployment is authorized or performed by this verification-only run.
+
 
 ## Onsite IT Support release ? 7 December 2026
 

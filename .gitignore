@@ -83,3 +83,9 @@ chrome-profile*/
 
 # Local Netlify adapter state.
 .netlify/
+
+# Unapproved editorial bodies and source drafts remain private in the CMS/local workspace.
+/30-bilingual-articles.json
+/content/articles.json
+/content/monthly-blog/
+/content/editorial/

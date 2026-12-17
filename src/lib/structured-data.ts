@@ -2,6 +2,7 @@ import { siteConfig, organizationData } from "@/lib/site-config";
 import type { Locale } from "@/types/site";
 import { getPage } from "@/lib/routes";
 import { fieldGuides } from "@/content/field-guides";
+import { publishedEngineers } from "@/lib/engineers";
 
 export function websiteData() {
   const root = `${siteConfig.origin}/`;
@@ -27,6 +28,9 @@ export function pageGraph(
   const parentSlug = slug.includes("/") ? slug.split("/")[0] : "";
   const parent = parentSlug ? getPage(parentSlug) : undefined;
   const article = slug.startsWith("insights/");
+  const engineer = slug.startsWith("engineers/")
+    ? publishedEngineers.find(e => slug === `engineers/${e.id}`)
+    : undefined;
   const newGuide = fieldGuides.some(
     (guide) => slug === `insights/${guide.slug}`,
   );
@@ -37,11 +41,11 @@ export function pageGraph(
       websiteData(),
       {
         "@type":
-          slug === "about"
+          engineer ? "ProfilePage" : slug === "about"
             ? "AboutPage"
             : ["contact", "get-quotation"].includes(slug)
               ? "ContactPage"
-              : ["services", "industries", "projects", "insights"].includes(
+              : ["services", "industries", "projects", "insights", "engineers"].includes(
                     slug,
                   )
                 ? "CollectionPage"
@@ -55,6 +59,7 @@ export function pageGraph(
         about: { "@id": `${root}#organization` },
         breadcrumb: { "@id": `${url}#breadcrumbs` },
         ...(service ? { mainEntity: { "@id": `${url}#service` } } : {}),
+        ...(engineer ? { mainEntity: { "@id": `${root}engineers/${engineer.id}/#person` } } : {}),
       },
       {
         "@type": "BreadcrumbList",
@@ -88,6 +93,17 @@ export function pageGraph(
             : []),
         ],
       },
+      ...(engineer ? [{
+        "@type": "Person",
+        "@id": `${root}engineers/${engineer.id}/#person`,
+        name: engineer.displayName,
+        url,
+        ...(engineer.photo ? { image: new URL(engineer.photo, root).href } : {}),
+        jobTitle: locale === "ko" ? engineer.titleKo || engineer.title : engineer.title,
+        knowsAbout: engineer.skills,
+        knowsLanguage: engineer.languages,
+        ...(engineer.credentialsVerified && engineer.certifications.length ? { hasCredential: engineer.certifications.map(name => ({ "@type": "EducationalOccupationalCredential", name })) } : {}),
+      }] : []),
       ...(article
         ? [
             {

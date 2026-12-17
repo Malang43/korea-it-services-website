@@ -19,7 +19,8 @@ export default [
       "Firewall support"
     ],
     "languages": [
-      "English"
+      "English",
+      "Korean"
     ],
     "regions": [
       "Seoul"
@@ -282,9 +283,7 @@ export default [
       "Structured cabling",
       "Network support"
     ],
-    "languages": [
-      "English"
-    ],
+    "languages": ["Korean", "English"],
     "regions": [
       "Busan"
     ],

@@ -1,4 +1,5 @@
 import type { PlatformContacts } from "./platform-ui";
+import {WhatsAppIcon} from './emergency-support';
 export const Linkedin = ({ size = 21 }: {
     size?: number;
 }) => (<svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -13,4 +14,4 @@ export const Facebook = ({ size = 21 }: {
   </svg>);
 export function SocialLinks({ contacts }: {
     contacts: PlatformContacts;
-}) { return <div className="ep-socials">{contacts.linkedinUrl && <a href={contacts.linkedinUrl} aria-label="Onsite IT Desk on LinkedIn"><Linkedin />LinkedIn</a>}{contacts.facebookUrl && <a href={contacts.facebookUrl} aria-label="Onsite IT Desk on Facebook"><Facebook />Facebook</a>}</div>; }
+}) { return <div className="ep-socials">{contacts.linkedinUrl && <a href={contacts.linkedinUrl} aria-label="Onsite IT Desk on LinkedIn"><Linkedin />LinkedIn</a>}{contacts.facebookUrl && <a href={contacts.facebookUrl} aria-label="Onsite IT Desk on Facebook"><Facebook />Facebook</a>}<a href="https://wa.me/821064920015" aria-label="Onsite IT Desk on WhatsApp"><WhatsAppIcon/>WhatsApp</a></div>; }

@@ -30,4 +30,8 @@ No numeric price was introduced. Hourly, half-day, full-day, remote, additional 
 
 ## Evidence
 
-Representative before/local/final-live screenshots, map close-ups, mega-menu images and exported estimates are saved under ignored `verification/netlify-final-refinement/`. The `before/` set captures the original public Netlify site; `local/` captures the verified production build; `live/` is reserved for the deployed commit. Final deployed results are recorded in the handoff and local live evidence, since that evidence is collected after this source commit.
+Representative before/local/final-live screenshots, map close-ups, mega-menu images and exported estimates are saved under ignored `verification/netlify-final-refinement/`. The `before/` set captures the original public Netlify site; `local/` captures the verified production build; `live/` now contains the verified deployed commit 655fd7f, including final English/Korean desktop, laptop and mobile screenshots. All 70 live routes passed five viewport checks each.
+
+## Final live graphical review
+
+The deployed Korea map, global map, calculator, Korean map and representative service/project/contact screenshots were visually inspected. Both geography SVGs match the release bytes; all nine distinct service diagrams are present. City labels do not overlap at the five requested widths. Normal-motion hover checks verified service-card elevation/shadow, photo zoom, process feedback, marker highlight and engagement selection in both languages; reduced-motion removes route animation. Compact/laptop navigation and gallery/FAQ interactions pass. No critical graphical defect was identified and no application change was made during this resumed verification. Final evidence is local-only under verification/netlify-final-refinement/live/.

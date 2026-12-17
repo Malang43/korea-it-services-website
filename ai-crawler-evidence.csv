@@ -1,0 +1,9 @@
+Agent/control,Robots permission,HTTP observation,Genuine crawler logs,Remaining evidence
+OAI-SearchBot,General allow; API/verification/admin excluded,Simulated UA homepage 200 on 2026-12-15T09:54:35.444Z; not verified crawler identity,Unavailable,Owner Netlify logs; verify source IP and request timestamp
+Claude-SearchBot,General allow; API/verification/admin excluded,Simulated UA homepage 200 on 2026-12-15T09:54:35.444Z; not verified crawler identity,Unavailable,Owner Netlify logs; verify source IP and request timestamp
+Googlebot,General allow; API/verification/admin excluded,Simulated UA homepage 200 on 2026-12-15T09:54:35.444Z; not verified crawler identity,Unavailable,Owner Netlify logs; verify source IP and request timestamp
+Bingbot,General allow; API/verification/admin excluded,Simulated UA homepage 200 on 2026-12-15T09:54:35.444Z; not verified crawler identity,Unavailable,Owner Netlify logs; verify source IP and request timestamp
+PerplexityBot,General allow; API/verification/admin excluded,Simulated UA homepage 200 on 2026-12-15T09:54:35.444Z; not verified crawler identity,Unavailable,Owner Netlify logs; verify source IP and request timestamp
+Google-Extended,No specific exclusion added; existing effective general policy preserved,Not a separate crawler HTTP user agent,Unavailable,Distinguish Gemini training/grounding controls from Google Search inclusion
+GPTBot,Disallow / preserved,Not retested; no training permission granted,Unavailable,Keep approved restriction
+Brave Search,General allow,Official submission form HTTP200; no receipt,Unavailable,Owner completes official JS submission form

@@ -3,6 +3,7 @@ import Image from "next/image";
 import { ArrowRight, ArrowUpRight, BadgeCheck } from "lucide-react";
 import { platformServices } from "@/lib/platform-catalog";
 import { services } from "@/content/koreatech";
+import {serviceCommercialDetail} from '@/content/service-commercial-detail';
 import type { Locale } from "@/types/site";
 import { PlatformDialog, epPath } from "./platform-ui";
 export default function ServicePanel({
@@ -26,7 +27,7 @@ export default function ServicePanel({
       <Image
         className="ep-detail-photo"
         src={`/images/compact/${service.image}.webp`}
-        alt=""
+        alt={`${service.title[locale]} — ${locale==='ko'?'한국 현장 IT 지원':'onsite IT support in South Korea'}`}
         width={640}
         height={426}
       />
@@ -42,6 +43,7 @@ export default function ServicePanel({
           ),
         )}
       </ul>
+      {serviceCommercialDetail[service.id]&&<div className="ep-service-popup-detail">{serviceCommercialDetail[service.id].sections.slice(0,2).map(section=><section key={section.heading.en}><h3>{section.heading[locale]}</h3><p>{section.body[locale]}</p></section>)}<h3>{t('Before You Request a Service','서비스 요청 전 준비')}</h3><ul>{serviceCommercialDetail[service.id].preparation.map(p=><li key={p.en}>{p[locale]}</li>)}</ul>{serviceCommercialDetail[service.id].faq.map(f=><details key={f.q.en}><summary>{f.q[locale]}</summary><p>{f.a[locale]}</p></details>)}</div>}
       <p>
         {t(
           "Scope, region, access and scheduling require confirmation. Imagery is illustrative.",

@@ -6,10 +6,12 @@ const median = values => { const a = values.filter(Number.isFinite).sort((a,b) =
 for (const name of fs.readdirSync(directory).filter(n => /-(mobile|desktop)-[123]\.json$/.test(n))) {
   const lhr = JSON.parse(fs.readFileSync(path.join(directory, name), 'utf8'));
   if (lhr.runtimeError) throw new Error(`${name}: ${lhr.runtimeError.message}`);
+  const expectedProfile = /-desktop-[123]\.json$/.test(name) ? 'desktop' : 'mobile';
+  if (lhr.configSettings.formFactor !== expectedProfile) throw new Error(`${name}: expected ${expectedProfile}, measured ${lhr.configSettings.formFactor}; do not mislabel this sample`);
   const { audits: a } = lhr;
   const item = {
     file: name, url: lhr.finalDisplayedUrl, fetchedAt: lhr.fetchTime, version: lhr.lighthouseVersion,
-    settings: lhr.configSettings, benchmarkIndex: lhr.environment.benchmarkIndex,
+    settings: lhr.configSettings, benchmarkIndex: lhr.environment.benchmarkIndex, runWarnings: lhr.runWarnings,
     performance: lhr.categories.performance.score * 100,
     accessibility: lhr.categories.accessibility.score * 100,
     bestPractices: lhr.categories['best-practices'].score * 100,

@@ -1,0 +1,9 @@
+{
+  "projects": [
+    {
+      "name": "korea-it-website-dev",
+      "hostname": "hpihdygvsjomdfwiuesl.supabase.co",
+      "purpose": "Owner-approved initial production CMS; development mutation tests prohibited"
+    }
+  ]
+}

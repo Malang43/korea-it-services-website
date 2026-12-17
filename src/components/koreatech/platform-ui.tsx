@@ -18,6 +18,7 @@ import {
   Cable,
 } from "lucide-react";
 import { BrandMark } from "./brand-mark";
+import {WhatsAppIcon} from './emergency-support';
 import { platformServices } from "@/lib/platform-catalog";
 import type { Locale } from "@/types/site";
 export const epPath = (locale: Locale, slug = "") =>
@@ -122,8 +123,9 @@ export function PlatformHeader({
           <a href={`${epPath(locale)}#engineers`}>
             {t("Engineers", "엔지니어")}
           </a>
-          <a href={`${epPath(locale)}#engineers`}>{t("Pricing", "요금")}</a>
+          <a href={epPath(locale, "pricing")}>{t("Pricing", "요금")}</a>
           <a href={epPath(locale, "about")}>{t("About", "소개")}</a>
+          <a href={epPath(locale, "blog")}>{t("Resources", "자료")}</a>
           <a className="ep-button ep-mobile-partner-action" href={epPath(locale, "become-a-partner")}>
             {t("Become a Partner", "파트너 신청")}<ArrowUpRight size={16}/>
           </a>
@@ -282,6 +284,9 @@ export function SupportConsole({ locale }: { locale: Locale }) {
             )}
           </p>
           <nav aria-label={t("Support quick actions", "지원 바로가기")}>
+            <a className="whatsapp-button" href="https://wa.me/821064920015"><WhatsAppIcon/>{t('24/7 · WhatsApp support','24시간 · WhatsApp 문의')}</a>
+            <a href="tel:+821064920015">+82 10-6492-0015</a>
+            <a href="mailto:info@onsiteitdesk.com">info@onsiteitdesk.com</a>
             {items.map(([s, en, kr]) => (
               <a
                 key={en}
@@ -299,6 +304,7 @@ export function SupportConsole({ locale }: { locale: Locale }) {
               </a>
             ))}
           </nav>
+          <p>{t('Requests accepted 24/7. Dispatch and response times are subject to confirmation.','요청은 24시간 접수합니다. 출동 및 응답 시간은 별도 확인 후 안내합니다.')}</p>
         </div>
       )}
       <button

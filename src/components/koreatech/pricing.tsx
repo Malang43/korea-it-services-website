@@ -39,13 +39,15 @@ export function PricingPage({
   const [notice, setNotice] = useState("");
   const result = calculateEstimate(input);
   const policy = requestPricing({}, locale);
-  const requestHours = input.hours * input.days;
+  const requestHours = result.billableHours ?? 0;
   const quotationPath = `${ko ? "/ko" : ""}/get-quotation/`;
-  // Only approved, valid hourly scope can be carried into an hourly request.
-  // Daily arrangements and longer engagements need a fresh manual quotation.
+  // Carry total labour hours; the server recomputes the estimate from trusted rates.
+  // Scheduling detail stays in notes rather than being inferred from a client total.
+  const requested = (value: boolean) => value ? t("Requested", "요청") : t("Not requested", "미요청");
+  const scopeNotes = `${engagementLabel(input.engagement, ko)}; ${input.days} ${ko ? "일" : "day(s)"}; ${input.additionalHours} ${ko ? "총 추가 시간/명" : "total additional hours/engineer"}; ${ko ? "주말/공휴일" : "weekend/holiday"}: ${requested(input.weekend)}; ${ko ? "출장" : "travel"}: ${requested(input.travel)}. ${input.engagement !== "hourly" && !pricing.packageHoursApproved ? (ko ? "반일 4시간/종일 8시간 기준은 승인 전 제안입니다." : "Four/eight-hour package durations are proposals pending approval.") : ""}`;
   const quotationHref =
-    input.engagement === "hourly" && result.valid && requestHours <= 720
-      ? `${quotationPath}?level=${input.level}&engineers=${input.engineers}&duration=${requestHours}&city=${encodeURIComponent(region)}`
+    result.valid && requestHours >= 1 && requestHours <= 720
+      ? `${quotationPath}?${new URLSearchParams({level:input.level!,engineers:String(input.engineers),duration:String(requestHours),city:region,notes:scopeNotes})}`
       : quotationPath;
   const quote = t("Quotation required", "견적 확인 필요");
   const money = (n: number | null) =>
@@ -71,11 +73,12 @@ export function PricingPage({
     `${input.level}: $${pricing.engineerHourly[input.level!]}${t("/hour per engineer", "/시간 · 1명 기준")}`,
     policy.travelLabel,
     `${engagements[input.engagement]} · ${input.engineers} ${t("engineer(s)", "명")} × ${input.days} ${t("day(s)", "일")}${input.engagement === "hourly" ? ` × ${input.hours} ${t("hours/day", "시간/일")}` : ""}`,
-    `${t("Additional hours per engineer per day", "엔지니어 1명당 일일 추가 시간")}: ${input.additionalHours}`,
+    `${t("Total additional hours per engineer", "엔지니어 1명당 총 추가 시간")}: ${input.additionalHours}`,
     `${t("Weekend / holiday", "주말 / 공휴일")}: ${input.weekend ? t("Requested", "요청") : t("Not requested", "요청 없음")}`,
     `${t("Travel", "출장")}: ${input.mode === "remote" ? t("Not applicable", "해당 없음") : input.travel ? t("Requested", "요청") : t("Confirm with project", "프로젝트별 확인")}`,
     `${t("Base cost", "기본 비용")}: ${money(result.base)}`,
     `${t("Additional hours cost", "추가 시간 비용")}: ${money(result.additional)}`,
+    `${t("Estimated labour subtotal", "예상 인건비 소계")}: ${money(result.labourSubtotal)}`,
     `${t("Estimated total (USD)", "예상 합계 (USD)")}: ${result.valid ? money(result.total) : t("Check inputs", "입력 확인")}`,
     t(
       "Rates, duration, taxes, travel, inclusions and exclusions require a written quotation. No booking or email is sent.",
@@ -199,8 +202,8 @@ export function PricingPage({
             <ul>
               <li>
                 {t(
-                  "Hourly labour uses the selected engineer category. Half-day, full-day, overtime and special arrangements require a quotation.",
-                  "시간제 인건비에는 선택한 엔지니어 등급 요금이 적용됩니다. 반일, 종일, 초과 근무 및 별도 조건은 견적 확인이 필요합니다.",
+                  "Labour uses the selected engineer hourly rate. Proposed half-day and full-day estimates use four and eight billable hours, subject to final business approval. Additional hours use the same hourly rate; special surcharges require confirmation.",
+                  "선택한 엔지니어 시간당 요금으로 인건비를 계산합니다. 반일 4시간 및 종일 8시간 기준은 최종 사업자 승인 전 제안입니다. 추가 시간에는 동일한 시간당 요금을 적용하며 별도 할증은 확인이 필요합니다.",
                 )}
               </li>
               <li>
@@ -337,11 +340,11 @@ export function PricingPage({
               {numeric(
                 "additionalHours",
                 t(
-                  "Additional hours per engineer per day",
-                  "엔지니어 1명당 일일 추가 시간",
+                  "Total additional hours per engineer",
+                  "엔지니어 1명당 총 추가 시간",
                 ),
                 0,
-                24,
+                720,
               )}
               <label className="kt-check">
                 <input
@@ -393,8 +396,8 @@ export function PricingPage({
                 {!result.valid && (
                   <p role="alert">
                     {t(
-                      "Enter whole numbers: engineers 1–50, days 1–365, base hours 1–24, additional hours 0–24. Hourly base plus additional hours cannot exceed 24 per day.",
-                      "정수로 입력하세요: 엔지니어 1–50명, 작업 1–365일, 기본 시간 1–24, 추가 시간 0–24. 시간제의 기본 및 추가 시간 합계는 하루 24시간 이하여야 합니다.",
+                      "Enter whole numbers: engineers 1–50, days 1–365, base hours 1–24 per day, total additional hours 0–720. Total billable hours cannot exceed 24 × service days.",
+                      "정수로 입력하세요: 엔지니어 1–50명, 작업 1–365일, 기본 시간은 일일 1–24시간, 총 추가 시간은 0–720시간입니다. 총 청구 시간은 작업 일수 × 24시간 이하여야 합니다.",
                     )}
                   </p>
                 )}
@@ -420,6 +423,8 @@ export function PricingPage({
                       ? ` × ${Number.isFinite(input.hours) ? input.hours : "—"} ${t("hours/day", "시간/일")}`
                       : ""}
                   </dd>
+                  <dt>{t("Billable hours per engineer", "엔지니어 1명당 청구 시간")}</dt>
+                  <dd>{result.billableHours ?? "—"}</dd>
                   <dt>{t("Additional hours cost", "추가 시간 비용")}</dt>
                   <dd>{money(result.additional)}</dd>
                   <dt>
@@ -434,10 +439,12 @@ export function PricingPage({
                       ? t("Not applicable", "해당 없음")
                       : policy.travelLabel}
                   </dd>
-                  <dt>{t("Estimated total (USD)", "예상 합계 (USD)")}</dt>
+                  <dt>{t("Estimated labour subtotal (USD)", "예상 인건비 소계 (USD)")}</dt>
                   <dd className="kt-estimate-total">
-                    {result.valid ? money(result.total) : "—"}
+                    {result.valid ? money(result.labourSubtotal) : "—"}
                   </dd>
+                  <dt>{t("Estimated total excluding taxes and equipment", "세금 및 장비 제외 예상 합계")}</dt>
+                  <dd>{result.total === null ? t("Labour shown above; travel or surcharges pending confirmation", "위 인건비는 계산되었으며 출장비 또는 할증 확인이 필요합니다") : money(result.total)}</dd>
                 </dl>
               </div>
               <p>
@@ -491,4 +498,8 @@ export function PricingPage({
       <KoreaCoverage locale={locale} />
     </>
   );
+}
+
+function engagementLabel(value: EstimateInput["engagement"], ko: boolean) {
+  return ({hourly:ko?"시간제":"Hourly",halfDay:ko?"반일":"Half-day",fullDay:ko?"종일":"Full-day"})[value];
 }

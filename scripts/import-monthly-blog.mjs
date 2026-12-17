@@ -1,0 +1,38 @@
+import {assertDevelopmentMutationAllowed} from './cms-target-guard.mjs';
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import {parseEnv} from 'node:util';
+import {isDeepStrictEqual} from 'node:util';
+import {loadTypeScript} from './test-loader.mjs';
+const env=parseEnv(fs.readFileSync('.env.local','utf8'));
+assertDevelopmentMutationAllowed(env);
+for(const name of ['CMS_PROVIDER','CMS_ENVIRONMENT','CMS_TEST_PROJECT_REF','SUPABASE_URL','SUPABASE_SECRET_KEY','SUPABASE_SERVICE_ROLE_KEY'])if(env[name]!==undefined)process.env[name]=env[name];
+const target=new URL(env.SUPABASE_URL);
+assert.equal(env.CMS_ENVIRONMENT,'development');assert.equal(target.hostname.split('.')[0],env.CMS_TEST_PROJECT_REF);assert.equal(env.CMS_PROVIDER,'supabase');
+const statePath='verification/blog-monthly/work-state.json',state=JSON.parse(fs.readFileSync(statePath,'utf8'));
+assert(!state.imported,'This guarded migration ran already; use normal editor changes, never blind reimport');
+const backup=JSON.parse(fs.readFileSync(state.backup,'utf8'));
+const {articles}=JSON.parse(fs.readFileSync('30-bilingual-articles.json','utf8'));
+assert.equal(articles.length,30);assert.equal(backup.payload.articles.length,8);
+const {readEditorialStore,writeEditorialStore,supabaseConfig}=loadTypeScript('src/lib/editorial-store.ts');
+const {saveDraft,importDrafts}=loadTypeScript('src/lib/editorial-workflow.ts');
+const {articleIssues,publicArticles}=loadTypeScript('src/lib/article-model.ts');
+const {getPage}=loadTypeScript('src/lib/routes.ts');
+const {publishedEngineers}=loadTypeScript('src/lib/engineers.ts');
+const current=await readEditorialStore();
+assert.equal(current.revision,backup.revision,'Concurrent change: stop; preserve owner edits');assert(isDeepStrictEqual(current.payload,backup.payload),'Baseline changed: do not overwrite');
+assert(backup.payload.articles.every(a=>a.status==='draft'&&!a.approvalDigest));
+for(const a of articles){assert.deepEqual(articleIssues(a),[]);assert.equal(a.status,'draft');assert.equal(a.publishAt,'');assert(!a.approvedBy&&!a.approvalDigest&&!a.publicationState);assert(fs.existsSync('public'+a.image));assert(a.services.every(s=>getPage(`services/${s}`)));assert(a.engineers.every(id=>publishedEngineers.some(e=>e.id===id)));}
+const originalIds=new Set(backup.payload.articles.map(a=>a.slug));assert.equal(articles.filter(a=>originalIds.has(a.slug)).length,8);
+let payload=current.payload;
+for(const a of articles.filter(a=>originalIds.has(a.slug)))payload=saveDraft({revision:current.revision,payload},a,a.slug,a.updatedAt);
+payload=importDrafts({revision:current.revision,payload},articles.filter(a=>!originalIds.has(a.slug)),articles[0].updatedAt);
+assert.equal(payload.articles.length,30);assert.equal(new Set(payload.articles.map(a=>a.slug)).size,30);assert.equal(publicArticles(payload.articles).length,0);
+// A single compare-and-swap updates the eight preserved identities and inserts22 new drafts atomically.
+await writeEditorialStore(current.revision,payload);
+state.imported=true;state.importedAt=new Date().toISOString();state.expectedRevision=current.revision+1;
+fs.writeFileSync(statePath,JSON.stringify(state,null,2)+'\n');
+const verified=await readEditorialStore();assert(isDeepStrictEqual(verified.payload,payload),'Read-back must match every EN/KO field');
+const {url,headers}=supabaseConfig();const response=await fetch(`${url}/rest/v1/rpc/read_public_blog_store`,{headers,cache:'no-store',signal:AbortSignal.timeout(15000)});assert.equal(response.status,200);const projection=await response.json();assert.deepEqual(projection,[]);
+const result={checkedAt:new Date().toISOString(),status:'passed',project:'Owner-designated separate development project; exact local reference guard passed',backup:state.backup,revisionBefore:current.revision,revisionAfter:verified.revision,englishArticles:30,koreanArticles:30,improvedExistingRecords:8,newRecords:22,totalDraftRecords:30,approved:0,scheduled:0,published:0,publicProjectionCount:projection.length,originalIdentifiersPreserved:8,allFieldsMatchedOnReadBack:true,method:'Existing application saveDraft/importDrafts plus one revision-guarded Data API RPC; no SQL/schema/permission/key change',localPublicationFlagStillDisabled:env.BLOG_PUBLICATION_APPROVED!=='true'};
+fs.writeFileSync('verification/blog-monthly/import-acceptance.json',JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result,null,2));

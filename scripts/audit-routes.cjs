@@ -5,6 +5,8 @@ const ts = require('typescript');
 const cache = new Map();
 function load(file) {
   file = path.resolve(file);
+  if(file.endsWith(".json.ts"))file=file.slice(0,-3);
+  if(file.endsWith(".json"))return JSON.parse(fs.readFileSync(file,"utf8"));
   if (cache.has(file)) return cache.get(file);
   const mod = { exports: {} };
   cache.set(file, mod.exports);
