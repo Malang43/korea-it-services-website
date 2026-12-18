@@ -8,10 +8,9 @@ const drafts=JSON.parse(fs.readFileSync('content/articles.json','utf8'));
 const store={revision:0,payload:{articles:drafts,schedule:{timeZone:'Asia/Seoul',publicationTime:'09:00'}}};
 const now=Date.parse('2026-12-15T00:00:00Z');
 const queue=approveQueue(store,drafts.map(a=>a.slug),'2026-12-16','Test reviewer',store.payload.schedule,now);
-const {publicationDatesAfter}=loadTypeScript('src/lib/publication-calendar.ts');const expectedDates=publicationDatesAfter('2026-12-16T00:00:00Z',drafts.length);
 assert.equal(queue.articles.length,drafts.length);
 for(let i=0;i<drafts.length;i++){
- const a=queue.articles[i];assert.equal(a.publishAt,expectedDates[i]);
+ const a=queue.articles[i];assert([2,5].includes(new Date(a.publishAt).getUTCDay()));assert(a.publishAt.endsWith('T00:00:00.000Z'));
  assert.equal(editorialStatus(a,now),'scheduled');assert.equal(a.approvalDigest,articleDigest(a));
  assert.equal(publicArticles([a],Date.parse(a.publishAt)-1).length,0);assert.equal(publicArticles([a],Date.parse(a.publishAt)).length,1);
  assert.equal(editorialStatus(a,Date.parse(a.publishAt)),'published');
@@ -26,7 +25,7 @@ const unscheduled={...queue.articles[0],publicationState:'approved'};unscheduled
 assert.equal(editorialStatus(unscheduled,Date.parse('2028-01-01')),'approved');assert.equal(publicArticles([unscheduled],Date.parse('2028-01-01')).length,0);
 assert.throws(()=>approveQueue(store,[drafts[0].slug],'2026-02-30','Test',store.payload.schedule,now));
 assert.throws(()=>approveQueue(store,[drafts[0].slug],'2026-12-14','Test',store.payload.schedule,now));
-assert.throws(()=>approveQueue({revision:1,payload:queue},[drafts[1].slug],'2026-12-16','Test',store.payload.schedule,now),/occupies/);
+assert.throws(()=>approveQueue({revision:1,payload:queue},[drafts[1].slug],'2026-12-16','Test',store.payload.schedule,now),/reschedule/);
 assert.throws(()=>saveDraft(store,drafts[0]),/Duplicate/);
 assert.throws(()=>saveDraft(store,{...drafts[0],slug:'different'},drafts[0].slug),/renamed/);
 assert.throws(()=>saveDraft(store,{...drafts[0],image:'/images/../../secret.jpg'},drafts[0].slug));

@@ -11,7 +11,7 @@ export function ArticleParagraph({text,availableArticleSlugs}:{text:string;avail
     return <div className="blog-table" tabIndex={0} role="region" aria-label={cells(lines[0]).join(' / ')}><table><thead><tr>{cells(lines[0]).map((cell,i)=><th scope="col" key={i}>{cell}</th>)}</tr></thead><tbody>{lines.slice(2).map((line,i)=><tr key={i}>{cells(line).map((cell,j)=><td key={j}>{cell}</td>)}</tr>)}</tbody></table></div>;
   }
   const image=text.match(/^!\[([^\]\n]+)\]\((\/images\/[a-zA-Z0-9/_-]+\.(?:webp|png|jpg))\)\n([\s\S]+)$/);
-  if(image)return <figure className="blog-inline-image"><Image src={image[2]} alt={image[1]} width={1200} height={675} sizes="(max-width: 760px) 100vw, 820px"/><figcaption>{image[3]}</figcaption></figure>;
+  if(image)return <figure className="blog-inline-image"><Image src={image[2]} alt={image[1]} title={image[1]} width={1200} height={675} sizes="(max-width: 760px) 100vw, 820px"/><figcaption>{image[3]}</figcaption></figure>;
   if(text.startsWith('### ')){
     const [heading,...body]=text.slice(4).split('\n');
     return <><h3>{heading}</h3>{body.length>0&&<ArticleParagraph text={body.join('\n')} availableArticleSlugs={availableArticleSlugs}/>}</>;

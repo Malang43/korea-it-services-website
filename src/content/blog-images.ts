@@ -1,4 +1,5 @@
-/** Photo provenance: blog-image-source-and-license-inventory.csv. */
+import {infrastructurePhotographs,photographSrc} from './infrastructure-photographs';
+/** Photo provenance: blog-image-source-and-license-inventory.csv and the reviewed infrastructure manifest. */
 export const blogImageInfo:Record<string,{caption:[string,string];credit:string;sourceUrl:string;alt:[string,string]}>= {
   "/images/blog/server-1200.webp": {
     "caption": [
@@ -121,3 +122,6 @@ export const blogImageInfo:Record<string,{caption:[string,string];credit:string;
     ]
   }
 };
+
+// Reuse the existing safe derivatives; selecting a new article image still invalidates its approval.
+for(const photo of Object.values(infrastructurePhotographs))blogImageInfo[photographSrc(photo)]={caption:[photo.caption.en,photo.caption.ko],credit:'Onsite IT Desk — owner-supplied equipment photograph',sourceUrl:'',alt:[photo.alt.en,photo.alt.ko]};

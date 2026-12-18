@@ -1,5 +1,10 @@
 import { ServiceCommercialSections } from "./service-commercial-sections";
 import {CustomerQuestions} from './customer-questions';
+import {EngineeringGuidance} from './engineering-guidance';
+import {ServicePhotographs} from './service-photographs';
+import {InfrastructurePicture} from './infrastructure-picture';
+import {infrastructurePhotographs,servicePhotographIds} from '@/content/infrastructure-photographs';
+import '@/app/infrastructure-photographs.css';
 import {serviceCommercialDetail} from '@/content/service-commercial-detail';
 import { RelatedArticles } from "./related-articles";
 import { CommercialScope } from "./commercial-scope";
@@ -236,7 +241,7 @@ export function PlatformPage({
                     )}
                   </p>
                 </div>
-                <Image
+                {service&&servicePhotographIds[service.id]?<InfrastructurePicture photo={infrastructurePhotographs[servicePhotographIds[service.id]]} locale={locale}/>:<Image
                   src={`/images/compact/${service?.image}.webp`}
                   width={640}
                   height={426}
@@ -245,7 +250,7 @@ export function PlatformPage({
                     "Illustrative service photograph; not evidence of a company project",
                     "회사 프로젝트 증빙이 아닌 서비스 설명용 이미지",
                   )}
-                />
+                />}
               </div>
               <div className="ep-information-grid">
                 <section
@@ -361,6 +366,8 @@ export function PlatformPage({
         </div>
         {service&&<ServiceCommercialSections slug={service.slug} locale={locale} part="planning"/>}
         <CommercialScope slug={slug} locale={locale}/>{slug.startsWith("services/")&&<RelatedArticles locale={locale} service={slug.slice(9)}/>}
+        <ServicePhotographs slug={slug} locale={locale}/>
+        <EngineeringGuidance slug={slug} locale={locale}/>
         <CustomerQuestions slug={slug} locale={locale}/>
       </main>
       <PlatformFooter locale={locale} contacts={contacts} />

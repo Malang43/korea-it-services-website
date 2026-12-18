@@ -1,3 +1,5 @@
+> Historical workflow: current scheduling and activation instructions are in [the daily launch strategy](final-blog-publishing-strategy.md) and [the 30-day review calendar](daily-30-day-editorial-calendar.md). Older release authorizations and queue instructions below do not authorize deployment or activation of this candidate.
+
 # Final local release handoff — 12 December 2026
 
 Status: final visual approval and sufficient current Netlify credits confirmed by the user. One consolidated commit, one push to main and one production deployment are authorized. The readiness and verification results below describe the approved local release; production observations will be recorded separately after deployment.

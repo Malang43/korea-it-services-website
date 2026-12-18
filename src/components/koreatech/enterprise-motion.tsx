@@ -2,6 +2,7 @@
 import { createContext, useContext, useState, type ReactNode } from "react";
 import type { Locale } from "@/types/site";
 const MotionContext = createContext({ paused: false, toggle: () => {} });
+export function useEnterpriseMotion(){return useContext(MotionContext);}
 export function EnterpriseMotion({ children }: { children: ReactNode }) {
   const [paused, setPaused] = useState(false);
   return (

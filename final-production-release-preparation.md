@@ -1,3 +1,5 @@
+> Superseded for current scheduling/release authorization by [the daily launch strategy](final-blog-publishing-strategy.md) and [the owner-review calendar](daily-30-day-editorial-calendar.md). This file is retained as historical evidence. No deployment or activation is authorized by this older document.
+
 # Consolidated production release — stopped before push
 
 The owner has approved korea-it-website-dev as the initial production CMS, reports Netlify credits available, and explicitly maintains a push hold. Earlier conditional release authorization does not lift this latest hold. No release commit, push, deployment or publication has occurred. This document supersedes earlier readiness claims for the currently pending source revision.

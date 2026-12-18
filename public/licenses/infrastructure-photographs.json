@@ -1,0 +1,286 @@
+{
+  "reviewed": "2026-12-17",
+  "purpose": "Equipment illustrations; no customer, engineer assignment, capture location or completed project is asserted.",
+  "assets": [
+    {
+      "id": "ram-components",
+      "credit": "Owner-supplied equipment photograph",
+      "privacy": "Visually reviewed; identifying labels cropped or opaquely redacted where required; embedded metadata removed.",
+      "watermark": {
+        "text": "Onsite IT Desk",
+        "font": "Arial",
+        "opacity": 0.68,
+        "corner": "right",
+        "appliedOnce": true
+      },
+      "variants": [
+        {
+          "path": "/images/infrastructure/ram-module-memory-chips-contacts-360.webp",
+          "width": 360,
+          "height": 298,
+          "bytes": 16910,
+          "sha256": "b635bbb5c95332e5da158db2fe3dbec17c2ad0658e0b10ad3215b3e9c6064c61"
+        },
+        {
+          "path": "/images/infrastructure/ram-module-memory-chips-contacts-480.webp",
+          "width": 480,
+          "height": 397,
+          "bytes": 23886,
+          "sha256": "ecf588355cbca7d13dd77d9f7963280d9e9d129911bf092ca5c76d43f9321bfe"
+        },
+        {
+          "path": "/images/infrastructure/ram-module-memory-chips-contacts-580.webp",
+          "width": 580,
+          "height": 480,
+          "bytes": 30414,
+          "sha256": "055293bdf9ef378b9957c33bab5111a04f0e9e93fc1df98e109535b8aa578a0d"
+        }
+      ]
+    },
+    {
+      "id": "device-inventory",
+      "credit": "Owner-supplied equipment photograph",
+      "privacy": "Visually reviewed; identifying labels cropped or opaquely redacted where required; embedded metadata removed.",
+      "watermark": {
+        "text": "Onsite IT Desk",
+        "font": "Arial",
+        "opacity": 0.68,
+        "corner": "right",
+        "appliedOnce": true
+      },
+      "variants": [
+        {
+          "path": "/images/infrastructure/business-laptops-storage-shelves-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 22180,
+          "sha256": "ef7b302287eb8b7cfa70504b866f2ebc1e885fca121679a8ddb206c3a89baf5f"
+        },
+        {
+          "path": "/images/infrastructure/business-laptops-storage-shelves-800.webp",
+          "width": 800,
+          "height": 450,
+          "bytes": 51082,
+          "sha256": "bf0516305be78cce4a54a7a3c45195b327882d715a6f55f693cba9bf53fc2c0c"
+        },
+        {
+          "path": "/images/infrastructure/business-laptops-storage-shelves-1200.webp",
+          "width": 1200,
+          "height": 675,
+          "bytes": 98290,
+          "sha256": "3efa88bf4b34ec1baada6619ca4d05c0d52525dcd52e54a2ef6040eb9f02239c"
+        }
+      ]
+    },
+    {
+      "id": "network-switches",
+      "credit": "Owner-supplied equipment photograph",
+      "privacy": "Visually reviewed; identifying labels cropped or opaquely redacted where required; embedded metadata removed.",
+      "watermark": {
+        "text": "Onsite IT Desk",
+        "font": "Arial",
+        "opacity": 0.68,
+        "corner": "right",
+        "appliedOnce": true
+      },
+      "variants": [
+        {
+          "path": "/images/infrastructure/ethernet-switches-equipment-shelf-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 23080,
+          "sha256": "0c5cc9e9747409249acd9d3cd76f3ec5a81365187fd95a0a20fc07d7e0eff3e6"
+        },
+        {
+          "path": "/images/infrastructure/ethernet-switches-equipment-shelf-800.webp",
+          "width": 800,
+          "height": 450,
+          "bytes": 50988,
+          "sha256": "d4a8d4f1fe96efe00e27fd77fb3546ad5e957b776f479f756dae9a244a4397d3"
+        },
+        {
+          "path": "/images/infrastructure/ethernet-switches-equipment-shelf-1200.webp",
+          "width": 1200,
+          "height": 675,
+          "bytes": 94844,
+          "sha256": "338d9a5adb5d6608923660701072775d88c40f59f1424f04d2a6bb0f35808087"
+        }
+      ]
+    },
+    {
+      "id": "device-transport",
+      "credit": "Owner-supplied equipment photograph",
+      "privacy": "Visually reviewed; identifying labels cropped or opaquely redacted where required; embedded metadata removed.",
+      "watermark": {
+        "text": "Onsite IT Desk",
+        "font": "Arial",
+        "opacity": 0.68,
+        "corner": "right",
+        "appliedOnce": true
+      },
+      "variants": [
+        {
+          "path": "/images/infrastructure/laptops-protective-equipment-case-480.webp",
+          "width": 480,
+          "height": 640,
+          "bytes": 39038,
+          "sha256": "4ef369d0ed33c5cf50ac2dcf67d68778bf2c5097cf3eb6e6efee57e19adc84c8"
+        },
+        {
+          "path": "/images/infrastructure/laptops-protective-equipment-case-800.webp",
+          "width": 800,
+          "height": 1067,
+          "bytes": 85244,
+          "sha256": "ad58709752c302743f386a638608bd478ac5fb81a1a90e1356efd9ea866aeb19"
+        },
+        {
+          "path": "/images/infrastructure/laptops-protective-equipment-case-1200.webp",
+          "width": 1200,
+          "height": 1600,
+          "bytes": 152100,
+          "sha256": "aa1f11ff3ee99dd1ae48d8b05d6fedfc3379f9a2602cb9e756e55b632f9b454a"
+        }
+      ]
+    },
+    {
+      "id": "laptop-hardware",
+      "credit": "Owner-supplied equipment photograph",
+      "privacy": "Visually reviewed; identifying labels cropped or opaquely redacted where required; embedded metadata removed.",
+      "watermark": {
+        "text": "Onsite IT Desk",
+        "font": "Arial",
+        "opacity": 0.68,
+        "corner": "left",
+        "appliedOnce": true
+      },
+      "variants": [
+        {
+          "path": "/images/infrastructure/laptop-interior-motherboard-battery-fan-480.webp",
+          "width": 480,
+          "height": 640,
+          "bytes": 72262,
+          "sha256": "38013800e5ee2c166657b7b130f0f7f2eff97f0fe935cb4b34074cd908577e41"
+        },
+        {
+          "path": "/images/infrastructure/laptop-interior-motherboard-battery-fan-800.webp",
+          "width": 800,
+          "height": 1067,
+          "bytes": 173876,
+          "sha256": "1056c1d79d6b6736bdab9f9d7f1789ee7cbaedd48f502644e9865e42ec020e98"
+        },
+        {
+          "path": "/images/infrastructure/laptop-interior-motherboard-battery-fan-1200.webp",
+          "width": 1200,
+          "height": 1600,
+          "bytes": 311798,
+          "sha256": "bdd510fe8d6dc8ea9db5a16d6fc4dc122f2afcd84de5ffbb7eb502b9b77277db"
+        }
+      ]
+    },
+    {
+      "id": "rack-switching",
+      "credit": "Owner-supplied equipment photograph",
+      "privacy": "Visually reviewed; identifying labels cropped or opaquely redacted where required; embedded metadata removed.",
+      "watermark": {
+        "text": "Onsite IT Desk",
+        "font": "Arial",
+        "opacity": 0.68,
+        "corner": "right",
+        "appliedOnce": true
+      },
+      "variants": [
+        {
+          "path": "/images/infrastructure/network-rack-green-ethernet-cabling-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 45172,
+          "sha256": "8738ed150e5d0129f161aa2b3737c7b2bc98fe372111ab0038ff73088a173d03"
+        },
+        {
+          "path": "/images/infrastructure/network-rack-green-ethernet-cabling-800.webp",
+          "width": 800,
+          "height": 600,
+          "bytes": 99512,
+          "sha256": "cf9ca64b8013ac433ec6fb93ca1f3360b54c9068143cf5021b4981bdfd1092bd"
+        },
+        {
+          "path": "/images/infrastructure/network-rack-green-ethernet-cabling-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 175684,
+          "sha256": "33b1f6ce29b630496e7ece92c471ff94226aeada3cb5aade18b07289f623ab60"
+        }
+      ]
+    },
+    {
+      "id": "laptop-workstation",
+      "credit": "Owner-supplied equipment photograph",
+      "privacy": "Visually reviewed; identifying labels cropped or opaquely redacted where required; embedded metadata removed.",
+      "watermark": {
+        "text": "Onsite IT Desk",
+        "font": "Arial",
+        "opacity": 0.68,
+        "corner": "right",
+        "appliedOnce": true
+      },
+      "variants": [
+        {
+          "path": "/images/infrastructure/laptop-workstation-device-support-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 18212,
+          "sha256": "32cade8604ee0c74940e2d5edb0faa37ca45ac46067721a48a48b43af5cef6bf"
+        },
+        {
+          "path": "/images/infrastructure/laptop-workstation-device-support-800.webp",
+          "width": 800,
+          "height": 450,
+          "bytes": 41286,
+          "sha256": "c9612620c83a39e896ce6ad0aa1cab498af6533b2e260c4c387dc091b2257256"
+        },
+        {
+          "path": "/images/infrastructure/laptop-workstation-device-support-1200.webp",
+          "width": 1200,
+          "height": 675,
+          "bytes": 77522,
+          "sha256": "43b42f645e89955a6eb339e3b2be8318106d969c9c99c9f600af4e3e0e9f4dbf"
+        }
+      ]
+    },
+    {
+      "id": "server-interior",
+      "credit": "Owner-supplied equipment photograph",
+      "privacy": "Visually reviewed; identifying labels cropped or opaquely redacted where required; embedded metadata removed.",
+      "watermark": {
+        "text": "Onsite IT Desk",
+        "font": "Arial",
+        "opacity": 0.68,
+        "corner": "right",
+        "appliedOnce": true
+      },
+      "variants": [
+        {
+          "path": "/images/infrastructure/server-interior-memory-slots-cooling-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 49820,
+          "sha256": "2a8f850a21bd7527f74ca85a8745f623dba260f011e9eada1ef617543fdddf9a"
+        },
+        {
+          "path": "/images/infrastructure/server-interior-memory-slots-cooling-800.webp",
+          "width": 800,
+          "height": 600,
+          "bytes": 130140,
+          "sha256": "5bd4ba5bd59be3c0b7bf8d5eca72ce528d5d8e2fa66a271646805496d63583ab"
+        },
+        {
+          "path": "/images/infrastructure/server-interior-memory-slots-cooling-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 284860,
+          "sha256": "c92bee95649a71d0910c9f49c0446d18679a3a0cd37143dfe6e417301d3e8933"
+        }
+      ]
+    }
+  ]
+}

@@ -10,7 +10,7 @@ for(const locale of ['en','ko'])for(const width of [1920,1366,768,390])for(const
 for(const locale of ['en','ko']){
  await page.goto(`http://127.0.0.1:3103/${locale==='ko'?'ko/':''}`,{waitUntil:'load'});
  const cards=page.locator('#engineers [data-profile-id]');await cards.first().scrollIntoViewIfNeeded();assert((await cards.nth(0).textContent()).includes('Lee'));assert((await cards.nth(1).textContent()).includes('Deep'));
- assert((await cards.nth(0).textContent()).includes(locale==='ko'?'고급':'Advanced'));assert(await page.locator('.emergency-support a[href="https://wa.me/821064920015"]').count());
+ assert((await cards.nth(0).textContent()).includes(locale==='ko'?'전문가':'Expert'));assert(await page.locator('.emergency-support a[href="https://wa.me/821064920015"]').count());
  await page.locator('.ep-support-toggle').click();await page.locator('.ep-support-panel').waitFor();assert(await page.locator('.ep-support-panel a[href="https://wa.me/821064920015"]').isVisible());assert(await page.locator('.ep-support-panel a[href="mailto:info@onsiteitdesk.com"]').isVisible());await page.keyboard.press('Escape');assert.equal(await page.locator('.ep-support-panel').count(),0);
  await page.locator('.ep-menu').click();assert.equal(await page.locator('.ep-menu').getAttribute('aria-expanded'),'true');await page.keyboard.press('Escape');assert.equal(await page.locator('.ep-menu').getAttribute('aria-expanded'),'false');
  results.actions.push({locale,leeFirst:true,deepSecond:true,advancedBadge:true,emergencyContact:true,supportWidget:true,mobileMenu:true});

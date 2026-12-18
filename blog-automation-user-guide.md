@@ -1,3 +1,5 @@
+> Historical workflow: current scheduling and activation instructions are in [the daily launch strategy](final-blog-publishing-strategy.md) and [the 30-day review calendar](daily-30-day-editorial-calendar.md). Older release authorizations and queue instructions below do not authorize deployment or activation of this candidate.
+
 # Private bilingual blog operations
 
 The current development project is connected and all14 real database/provider/anonymous-permission tests passed. Eight original drafts remain unapproved. Follow `cms-administrator-acceptance-guide.md` for the current real-development interface steps and `initial-eight-proposed-publication-schedule.csv` for the proposed editorial dates. The mock and initial provisioning sections below are reference; do not recreate the working project, keys or schema. HTTP/hydration/editor-session/framework-cache acceptance is recorded separately.

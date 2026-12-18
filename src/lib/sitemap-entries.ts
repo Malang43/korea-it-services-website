@@ -4,6 +4,10 @@ import { searchEligible } from "./indexing";
 import { siteConfig } from "./site-config";
 import { fieldGuides } from "@/content/field-guides";
 import { publicArticles } from "./article-model";
+import { publishedEngineers } from './engineers';
+import { engineerContentModified } from './engineer-profile-content';
+import { engineeringGuidance,engineeringGuidanceModified } from '@/content/engineering-guidance';
+import { pagePhotographs,photographSrc,photographContentModified } from '@/content/infrastructure-photographs';
 
 export function sitemapEntries(enabled: boolean, blogEnabled: boolean, values: unknown[]): MetadataRoute.Sitemap {
   if (!enabled) return [];
@@ -11,6 +15,9 @@ export function sitemapEntries(enabled: boolean, blogEnabled: boolean, values: u
   // Only material page changes get a date; presentation-only changes do not
   // manufacture a fresh lastmod for every URL.
   const materialUpdates: Record<string, string> = {
+    ...Object.fromEntries(pages.filter(page=>pagePhotographs(page.slug).length).map(page=>[page.slug,photographContentModified])),
+    ...Object.fromEntries(publishedEngineers.map(e=>[`engineers/${e.id}`,engineerContentModified])),
+    ...Object.fromEntries(Object.keys(engineeringGuidance).map(slug=>[`services/${slug}`,engineeringGuidanceModified])),
     '': '2026-12-17', contact: '2026-12-17',
     'insights/onsite-project-checklist': '2026-12-17',
     'insights/rack-and-stack-readiness': '2026-12-17',
@@ -22,6 +29,7 @@ export function sitemapEntries(enabled: boolean, blogEnabled: boolean, values: u
   return entries.flatMap(entry=>(["en","ko"] as const).map(locale=>({
     url:new URL(localizedPath(locale,entry.slug),siteConfig.origin).href,
     ...(entry.lastModified?{lastModified:entry.lastModified}:{}),
+    ...(pagePhotographs(entry.slug).length?{images:pagePhotographs(entry.slug).map(photo=>new URL(photographSrc(photo),siteConfig.origin).href)}:{}),
     alternates:{languages:{en:new URL(localizedPath("en",entry.slug),siteConfig.origin).href,ko:new URL(localizedPath("ko",entry.slug),siteConfig.origin).href,"x-default":new URL(localizedPath("en",entry.slug),siteConfig.origin).href}},
   })));
 }

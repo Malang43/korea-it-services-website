@@ -15,6 +15,8 @@ import {localizedPath,getPage} from "@/lib/routes";
 import {publicIndexing} from "@/lib/indexing";
 import {organizationData,siteConfig} from "@/lib/site-config";
 import {publishedEngineers} from "@/lib/engineers";
+import {infrastructurePhotographs,photographSrc} from '@/content/infrastructure-photographs';
+import {InfrastructurePicture} from './infrastructure-picture';
 import {PlatformHeader,SupportConsole} from "./platform-ui";
 import {PlatformFooter} from "./platform-footer";
 import {ArticleParagraph} from "@/components/editorial/article-paragraph";
@@ -33,7 +35,9 @@ function BlogShell({locale,slug,children,previewBase}:{locale:Locale;slug:string
 }
 function articleHref(locale:Locale,slug:string,previewBase?:string){return previewBase?previewBase+"/"+slug+"/?locale="+locale:localizedPath(locale,"blog/"+slug);}
 function Photo({article,locale,featured=false}:{article:Article;locale:Locale;featured?:boolean}){
- return <Image src={article.image} alt={article[locale].imageAlt||article[locale].title} width={1200} height={675} sizes={featured?"(max-width:760px) 100vw, 1120px":"(max-width:760px) 100vw, (max-width:1100px) 50vw, 33vw"} loading={featured?"eager":"lazy"} className="blog-photo"/>;
+ const equipment=Object.values(infrastructurePhotographs).find(photo=>photographSrc(photo)===article.image),sizes=featured?"(max-width:760px) 100vw, 1120px":"(max-width:760px) 100vw, (max-width:1100px) 50vw, 33vw";
+ if(equipment)return <InfrastructurePicture photo={equipment} locale={locale} sizes={sizes} priority={featured} className="blog-photo"/>;
+ return <Image src={article.image} alt={article[locale].imageAlt||article[locale].title} title={blogImageInfo[article.image]?.alt[locale==='ko'?1:0]||article[locale].imageAlt||article[locale].title} width={1200} height={675} sizes={sizes} loading={featured?"eager":"lazy"} className="blog-photo"/>;
 }
 function Card({article,locale,previewBase}:{article:Article;locale:Locale;previewBase?:string}){
  const t=article[locale],href=articleHref(locale,article.slug,previewBase);

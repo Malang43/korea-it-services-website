@@ -1,3 +1,5 @@
+> Historical workflow: current scheduling and activation instructions are in [the daily launch strategy](final-blog-publishing-strategy.md) and [the 30-day review calendar](daily-30-day-editorial-calendar.md). Older release authorizations and queue instructions below do not authorize deployment or activation of this candidate.
+
 ## Final current status,16 December2026
 
 **Local acceptance complete; awaiting owner review and explicit production deployment approval.** Final owner-started buildaOhGhEVOCZXb1z-sB7cSN is running at http://127.0.0.1:3103/. The final homepage keyboard-focus/scroll fix passed all4 localized desktop/mobile rechecks; all36 tested accessibility combinations are now clear. Favicon/logo crawler-agent responses passed12/12 and the final secret scan found0 exposed files. No further rebuild is pending.

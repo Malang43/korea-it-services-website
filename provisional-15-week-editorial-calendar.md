@@ -1,3 +1,5 @@
+> Superseded for current scheduling/release authorization by [the daily launch strategy](final-blog-publishing-strategy.md) and [the owner-review calendar](daily-30-day-editorial-calendar.md). This file is retained as historical evidence. No deployment or activation is authorized by this older document.
+
 # Provisional dated 15-week editorial calendar
 
 Planning dates, not an approved launch date or CMS schedule. Assumes deployment succeeds after 17 December 2026 at 09:00 KST and before 18 December at 09:00 KST. Recalculate from the actual successful deployment instant. All slots are 09:00 Asia/Seoul (05:00 Asia/Karachi), with English and Korean together.

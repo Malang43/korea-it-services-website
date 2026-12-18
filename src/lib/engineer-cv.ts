@@ -19,10 +19,11 @@ export const proficiencyLabels: Record<Proficiency, Bilingual> = {
  'full-professional':{en:'Full Professional Proficiency',ko:'완전한 전문 업무 능력'},
  'professional-working':{en:'Professional Working Proficiency',ko:'전문 업무 수행 능력'},
  advanced:{en:'Advanced Professional',ko:'고급 업무 수준'},
- native:{en:'Native',ko:'모국어'},expert:{en:'Advanced Professional',ko:'고급 업무 수준'},intermediate:{en:'Intermediate',ko:'중급'},conversational:{en:'Conversational',ko:'일상 회화 가능'},basic:{en:'Basic',ko:'기초'}
+ native:{en:'Native',ko:'모국어'},expert:{en:'Expert',ko:'전문가 수준'},intermediate:{en:'Intermediate',ko:'중급'},conversational:{en:'Conversational',ko:'일상 회화 가능'},basic:{en:'Basic',ko:'기초'}
 };
 /** Public configuration only. Never put unapproved personal records in this module. */
 export const engineerCv: Readonly<Record<string, EngineerCv>> = {
- 'oit-f8b2a288be87':{proficiency:{English:{verified:true,publicationApproved:true,value:'native'},Korean:{verified:true,publicationApproved:true,value:'advanced'}}},
- 'oit-188e7c63f710':{proficiency:{Korean:{verified:true,publicationApproved:true,value:'native'},English:{verified:true,publicationApproved:true,value:'advanced'}}}
+ // Owner-confirmed in the Phase 2 source-update brief, 17 December 2026.
+ 'oit-f8b2a288be87':{proficiency:{English:{verified:true,publicationApproved:true,value:'native'},Korean:{verified:true,publicationApproved:true,value:'expert'}}},
+ 'oit-188e7c63f710':{proficiency:{Korean:{verified:true,publicationApproved:true,value:'native'},English:{verified:true,publicationApproved:true,value:'expert'}}}
 };

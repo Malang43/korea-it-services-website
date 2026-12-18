@@ -5,6 +5,8 @@ import { platformServices } from "@/lib/platform-catalog";
 import { services } from "@/content/koreatech";
 import {serviceCommercialDetail} from '@/content/service-commercial-detail';
 import type { Locale } from "@/types/site";
+import {infrastructurePhotographs,servicePhotographIds} from '@/content/infrastructure-photographs';
+import {InfrastructurePicture} from './infrastructure-picture';
 import { PlatformDialog, epPath } from "./platform-ui";
 export default function ServicePanel({
   service,
@@ -24,13 +26,13 @@ export default function ServicePanel({
       locale={locale}
       onClose={onClose}
     >
-      <Image
+      {servicePhotographIds[service.id]?<InfrastructurePicture className="ep-detail-photo" photo={infrastructurePhotographs[servicePhotographIds[service.id]]} locale={locale}/>:<Image
         className="ep-detail-photo"
         src={`/images/compact/${service.image}.webp`}
         alt={`${service.title[locale]} — ${locale==='ko'?'한국 현장 IT 지원':'onsite IT support in South Korea'}`}
         width={640}
         height={426}
-      />
+      />}
       <p>{service.description[locale]}</p>
       <h3>{t("Technical capabilities", "지원 기술 범위")}</h3>
       <ul className="ep-detail-skills">

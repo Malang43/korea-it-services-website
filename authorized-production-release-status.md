@@ -1,3 +1,5 @@
+> Superseded for current scheduling/release authorization by [the daily launch strategy](final-blog-publishing-strategy.md) and [the owner-review calendar](daily-30-day-editorial-calendar.md). This file is retained as historical evidence. No deployment or activation is authorized by this older document.
+
 ﻿# Authorized consolidated production release
 
 Owner approval covers the completed website, all thirty revised bilingual articles, editorial approval, production configuration and one Git commit/push/deployment. No further general approval is required.

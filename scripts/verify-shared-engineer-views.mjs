@@ -11,7 +11,7 @@ for(const profile of profiles)for(const locale of ['en','ko']){
  for(const paragraph of profile.presentation.summary[locale])assert(popup.includes(render(React.createElement('p',null,paragraph))),'Popup uses the full shared professional summary');
  assert(popup.includes(`data-engineer-cv="${profile.id}"`));assert(popup.includes(`preferredEngineer=${profile.id}`));assert(popup.includes(`engineers/${profile.id}/`));
  assert(!card.includes('Level not yet confirmed'));assert(!card.includes(' years verified experience'));
- if(profile.id==='oit-188e7c63f710'&&locale==='en'){assert(card.includes('Native'));assert(card.includes('Advanced'));}
+ if(profile.id==='oit-188e7c63f710'&&locale==='en'){assert(card.includes('Native'));assert(card.includes('Expert'));}
 
 }
 const p=profiles[0],id=p.id,entry={proficiency:{English:{verified:false,publicationApproved:true,value:'advanced'}},projects:[{verified:false,publicationApproved:true,value:{confidential:'PRIVATE PROJECT MUST NOT LEAK'}}]};

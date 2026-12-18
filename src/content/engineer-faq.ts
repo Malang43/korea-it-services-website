@@ -1,17 +1,21 @@
 import type {Engineer} from '@/lib/engineers';
 import type {Locale} from '@/types/site';
-import {engineerCv,approvedValue,proficiencyLabels} from '@/lib/engineer-cv';
+import {engineerProjectScope} from './engineer-project-scope';
+import {engineerLanguages,engineerRegion} from '@/lib/engineer-profile-content';
+
 export function engineerFaq(e:Engineer,locale:Locale){
  const t=(en:string,ko:string)=>locale==='ko'?ko:en;
- const languages=e.languages.map(l=>{const p=approvedValue(engineerCv[e.id]?.proficiency?.[l as 'English'|'Korean']);return (locale==='ko'?({English:'영어',Korean:'한국어'}[l]||l):l)+(p?` — ${proficiencyLabels[p][locale]}`:'');}).join(', ');
+ const scope=engineerProjectScope[e.id];
+ if(!scope)return [];
+ const name=e.displayName,area=engineerRegion(e,locale);
  return [
- {q:t(`Can I book ${e.displayName} for English-speaking IT support in ${e.regions[0]}?`,`${e.regions[0]}에서 ${e.displayName}의 영어 IT 지원을 요청할 수 있나요?`),a:t(`Yes. ${e.displayName} lists English as a working language. Select this engineer in your request so the team can confirm the task and schedule.`,`네. ${e.displayName}의 업무 언어에 영어가 포함됩니다. 요청에서 엔지니어를 선택하면 담당자가 업무와 일정을 확인합니다.`)},
- {q:t(`What technical work is relevant to ${e.displayName}'s ${e.level} role?`,`${e.displayName}의 ${e.level} 역할에는 어떤 기술 업무가 적합한가요?`),a:t(`${e.skills.join(', ')} are the core skill areas. Discuss the equipment and project objective to match this specialization to your assignment.`,`주요 기술 분야는 프로필의 분류별 기술에서 확인할 수 있습니다. 장비와 프로젝트 목표에 맞는 역할을 협의하세요.`)},
- {q:t(`How can I request ${e.displayName} for a project?`,`${e.displayName} 엔지니어는 어떻게 요청하나요?`),a:t(`Choose Book This Engineer to include ${e.displayName} as your preference. Our team confirms the task, schedule and quotation.`,`이 엔지니어 예약을 선택하면 ${e.displayName} 선호 정보가 전달됩니다. 담당자가 업무, 일정과 견적을 확인합니다.`)},
- {q:t(`What does ${e.displayName} specialize in?`,`${e.displayName}의 전문 분야는 무엇인가요?`),a:t(`${e.displayName}'s role is ${e.title}. The technical skill categories above describe the profile's focus.`,`${e.displayName}의 역할은 ${e.titleKo||e.title}입니다. 위 기술 분류에서 주요 분야를 확인할 수 있습니다.`)},
- {q:t(`Which languages does ${e.displayName} use?`,`${e.displayName}은 어떤 언어를 사용하나요?`),a:languages},
- {q:t(`Where is ${e.displayName}'s primary service location?`,`${e.displayName}의 주요 서비스 지역은 어디인가요?`),a:t(`${e.regions.join(', ')}. Other site requests are reviewed for travel and availability.`,`${e.regions.join(', ')}입니다. 다른 현장은 이동 조건과 일정에 따라 검토합니다.`)},
- {q:t(`Can an international MSP request ${e.displayName}?`,`해외 MSP도 ${e.displayName}을 요청할 수 있나요?`),a:t('Yes. Include your remote technical contact and the local task so we can coordinate the assignment.','네. 원격 기술 담당자와 현장 업무를 알려 주시면 배정을 조율합니다.')},
- {q:t(`What should I include in a request for ${e.displayName}?`,`${e.displayName} 요청 시 어떤 정보가 필요한가요?`),a:t('Share equipment models, the site address, project objectives and preferred window. The booking section shows the rate basis.','장비 모델, 주소, 프로젝트 목표와 희망 시간을 알려 주세요. 요금 기준은 예약 안내에서 확인할 수 있습니다.')}
+  {q:t(`Which assignments suit ${name}'s technical scope?`,`${name} 엔지니어에게 어떤 프로젝트가 적합한가요?`),a:scope.suitability[locale]},
+  {q:t(`What onsite responsibilities can I discuss with ${name}?`,`${name} 엔지니어와 어떤 현장 업무를 협의할 수 있나요?`),a:scope.responsibilities.map(item=>item[locale]).join(' ')},
+  {q:t(`Which equipment is relevant to ${name}'s technical scope?`,`${name} 엔지니어의 업무 범위와 관련된 장비는 무엇인가요?`),a:scope.equipment.map(item=>item[locale]).join('; ')+t('. Confirm the actual models and required actions before booking.','. 예약 전에 실제 모델과 필요한 작업을 확인하세요.')},
+  {q:t(`What technical brief should I prepare for ${name}?`,`${name} 엔지니어와 업무를 진행하려면 어떤 작업 정보를 준비해야 하나요?`),a:scope.preparation[locale]},
+  {q:t(`Which working languages does ${name} use?`,`${name} 엔지니어의 업무 언어는 무엇인가요?`),a:engineerLanguages(e,locale)},
+  {q:t(`Can I request ${name} for a site in ${area}?`,`${area} 현장에 ${name} 엔지니어를 요청할 수 있나요?`),a:t(`${area} is the listed primary service area. Include the site address and preferred window; attendance, travel and any additional coverage require confirmation.`,`등록된 주요 서비스 지역은 ${area}입니다. 현장 주소와 희망 시간을 알려 주세요. 방문 가능 여부, 출장 조건과 추가 지역 지원은 별도 확인이 필요합니다.`)},
+  {q:t(`How can an international MSP coordinate work with ${name}?`,`해외 MSP는 ${name} 엔지니어와 어떻게 업무를 조율할 수 있나요?`),a:t(`Provide a remote technical contact, the customer-approved task sequence and acceptance checks. Match the local work to the technical scope above; the remote system owner retains change authority.`,`원격 기술 담당자, 고객이 승인한 작업 순서와 완료 확인 기준을 제공하세요. 위에 안내된 기술 범위에 맞춰 현장 업무를 정하고 시스템 변경 권한은 원격 시스템 담당자가 관리합니다.`)},
+  {q:t(`How do I book ${name} and confirm the price?`,`${name} 엔지니어 예약과 요금은 어떻게 확인하나요?`),a:t(`Select Book This Engineer to include ${name} as your preference. The displayed rate is per engineer; the team confirms scope, availability, travel and the final quotation before the visit.`,`이 엔지니어 예약 버튼을 눌러 ${name} 엔지니어를 희망 담당자로 선택해 주세요. 표시 요금은 엔지니어 1명 기준이며 방문 전에 담당자가 업무 범위, 가능 일정, 출장 조건과 최종 견적을 확인합니다.`)},
  ];
 }

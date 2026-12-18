@@ -1,7 +1,8 @@
 import { revalidateTag } from 'next/cache';
 import { sessionFrom,sameOrigin,smallJson } from '@/lib/editorial-auth';
 import { readEditorialStore,writeEditorialStore } from '@/lib/editorial-store';
-import { approveQueue,saveDraft,importDrafts,replaceDrafts,validateSchedule,type EditorialSchedule } from '@/lib/editorial-workflow';
+import { activateLaunchQueue,recordEditorialChange,approveQueue,saveDraft,importDrafts,replaceDrafts,validateSchedule,type EditorialSchedule,type LaunchReview } from '@/lib/editorial-workflow';
+import {publicationDatesAfter,publicationSchedule} from '@/lib/publication-calendar';
 import {articleDigest,articleIssues,type Article} from '@/lib/article-model';
 import { publishedEngineers } from '@/lib/engineers';
 import { getPage } from '@/lib/routes';
@@ -41,13 +42,21 @@ export async function POST(request:Request){
         const approved={...a,status:'approved' as const,publicationState:'approved' as const,updatedAt:new Date().toISOString(),approvedAt:new Date().toISOString(),approvedBy:process.env.BLOG_ADMIN_NAME||'Website administrator'};
         if(articleIssues(approved).length)throw new Error('Incomplete article');approved.approvalDigest=articleDigest(approved);return approved;
       })};
+    }else if(body.action==='activateLaunch'){
+      if(!Array.isArray(body.slugs)||body.slugs.some(s=>typeof s!=='string')||typeof body.releaseAt!=='string'||typeof body.activationNotBefore!=='string')throw new Error('Supply confirmed release and approved activation instants');
+      if(body.firstPublishAt!==publicationDatesAfter(body.releaseAt,30,body.activationNotBefore)[0])throw new Error('Review the recalculated calendar before activation');
+      payload=activateLaunchQueue(store,body.slugs as string[],body.releaseAt,body.activationNotBefore,process.env.BLOG_ADMIN_NAME||'Website administrator',body.review as LaunchReview);
+      if(payload===store.payload)return Response.json(store,{headers});
+      await Promise.all(payload.articles.filter(a=>(body.slugs as string[]).includes(a.slug)).map(validateReferences));
     }else if(body.action==='approve'){
+      if(!store.payload.schedule.launch)throw new Error('Activate the reviewed thirty-day launch first');
       if(!Array.isArray(body.slugs)||body.slugs.some(s=>typeof s!=='string')||typeof body.firstDate!=='string')throw new Error('Invalid schedule');
       const schedule=(body.schedule||store.payload.schedule) as EditorialSchedule;
       payload=approveQueue(store,body.slugs,body.firstDate,process.env.BLOG_ADMIN_NAME||'Website administrator',schedule);
     }else if(body.action==='schedule'){
-      const schedule=body.schedule as EditorialSchedule;validateSchedule(schedule);payload={...payload,schedule};
+      const schedule=body.schedule as EditorialSchedule;validateSchedule(schedule);payload={...payload,schedule:{...publicationSchedule,...(store.payload.schedule.launch?{launch:store.payload.schedule.launch}:{})}};
     }else throw new Error('Unknown action');
+    payload=recordEditorialChange(store,payload,String(body.action),process.env.BLOG_ADMIN_NAME||'Website administrator');
     await writeEditorialStore(store.revision,payload);
     // Blocking expiration also withdraws edited/returned-to-draft articles on the next public request.
     revalidateTag('articles',{expire:0});

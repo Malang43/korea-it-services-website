@@ -31,7 +31,7 @@ try {
     await dialog.locator('.mc-directory-filters input').first().fill('Lee');
     assert.equal(await dialog.locator('[data-profile-id]').count(), 1);
     assert((await dialog.locator('[data-profile-id]').innerText()).includes('Lee'));
-    assert((await dialog.locator('[data-profile-id]').innerText()).includes(locale === 'ko' ? '고급 업무 수준' : 'Advanced Professional'));
+    assert((await dialog.locator('[data-profile-id]').innerText()).includes(locale === 'ko' ? '전문가 수준' : 'Expert'));
     await page.keyboard.press('Escape');
     await page.goto(base + root + '/service-areas/', { waitUntil: 'networkidle' });
     assert.equal(await page.locator('.coverage-engineer-links li a').count(), 10);

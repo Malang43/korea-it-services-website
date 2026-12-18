@@ -5,6 +5,9 @@ import dynamic from "next/dynamic";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { platformServices } from "@/lib/platform-catalog";
 import type { Locale } from "@/types/site";
+import {infrastructurePhotographs,servicePhotographIds} from '@/content/infrastructure-photographs';
+import {InfrastructurePicture} from './infrastructure-picture';
+import '@/app/infrastructure-photographs.css';
 import { epPath, serviceIcons } from "./platform-ui";
 const ServicePanel = dynamic(() => import("./enterprise-service-panel"));
 // Existing licensed/owner-approved publication photographs; see asset inventory.
@@ -53,12 +56,12 @@ export function ServiceSection({ locale, directory=false }: { locale: Locale; di
                   )}
                   onClick={() => setService(s)}
                 >
-                  <Image
+                  {servicePhotographIds[s.id]?<InfrastructurePicture photo={infrastructurePhotographs[servicePhotographIds[s.id]]} locale={locale} sizes="(max-width:760px) 46vw, 24vw"/>:<Image
                     src={`/images/blog/${servicePhotographs[s.id] || 'server'}-1200.webp`}
                     alt=""
                     fill
                     sizes="(max-width: 760px) 46vw, 24vw"
-                  />
+                  />}
                   <span className="ep-service-icon">
                     <Icon size={21} />
                   </span>

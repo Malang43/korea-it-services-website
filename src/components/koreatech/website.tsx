@@ -1,5 +1,7 @@
 import { RelatedArticles } from "./related-articles";
 import {CustomerQuestions} from './customer-questions';
+import {EngineeringGuidance} from './engineering-guidance';
+import {ServicePhotographs} from './service-photographs';
 import { CommercialScope } from "./commercial-scope";
 import "@/app/koreatech.css";
 import "@/app/refinement.css";
@@ -1470,6 +1472,8 @@ export function KoreatechPage({
           </>
         )}
         {!["contact","privacy","engineers"].includes(slug) && !slug.startsWith("engineers/") && <CTA locale={locale} />}
+        <ServicePhotographs slug={slug} locale={locale}/>
+        <EngineeringGuidance slug={slug} locale={locale}/>
         <CustomerQuestions slug={slug} locale={locale}/>
       </main>
       <Footer locale={locale} /><SupportConsole locale={locale}/>

@@ -1,3 +1,5 @@
+> Superseded for current scheduling/release authorization by [the daily launch strategy](final-blog-publishing-strategy.md) and [the owner-review calendar](daily-30-day-editorial-calendar.md). This file is retained as historical evidence. No deployment or activation is authorized by this older document.
+
 # One consolidated owner action batch
 
 Do not send keys or passwords in chat. No push/deployment will occur until these prerequisites are satisfied.

@@ -1,7 +1,8 @@
 import { EnterpriseMotion, MotionToggle } from "./enterprise-motion";
 import { CommercialScope } from "./commercial-scope";
 import {EmergencySupport} from './emergency-support';
-import Image from "next/image";
+import {HeroPhotographCarousel} from './hero-photograph-carousel';
+import '@/app/infrastructure-photographs.css';
 import {
   ArrowUpRight,
   ShieldCheck,
@@ -56,16 +57,7 @@ export function EnterpriseHome({
       <main id="main" tabIndex={-1}>
         <section className="ep-hero ep-branded-hero">
           <div className="ep-hero-art">
-            <Image
-              className="ep-branded-engineer"
-              src="/images/blog/server-1200.webp"
-              alt={t("Server and network equipment in a data center; stock photograph", "데이터센터의 서버와 네트워크 장비. 스톡 사진")}
-              fill
-              sizes="(max-width: 760px) 100vw, (max-width: 1100px) 70vw, 50vw"
-              loading="eager"
-              fetchPriority="high"
-            />
-            <div className="ep-hero-grid" />
+            <HeroPhotographCarousel locale={locale}/>
           </div>
           <div className="ep-hero-content">
             <span className="ep-kicker">
@@ -114,11 +106,6 @@ export function EnterpriseHome({
                 {t("Nationwide requests", "전국 프로젝트 문의")}
               </span>
             </div>
-          </div>
-          <div className="ep-hero-caption">
-            <small>
-              {t("Sergei Starostin / Pexels · Stock photograph", "Sergei Starostin / Pexels · 스톡 사진")}
-            </small>
           </div>
         </section>
         <div className="ep-content">

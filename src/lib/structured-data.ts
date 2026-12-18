@@ -3,6 +3,10 @@ import type { Locale } from "@/types/site";
 import { getPage } from "@/lib/routes";
 import { fieldGuides } from "@/content/field-guides";
 import { publishedEngineers } from "@/lib/engineers";
+import { engineerPresentation } from './engineer-presentation';
+import { engineerContentModified } from './engineer-profile-content';
+import { engineerProjectScope } from '@/content/engineer-project-scope';
+import {pagePhotographs,photographSrc,serviceGalleryIds} from '@/content/infrastructure-photographs';
 
 export function websiteData() {
   const root = `${siteConfig.origin}/`;
@@ -28,6 +32,7 @@ export function pageGraph(
   const parentSlug = slug.includes("/") ? slug.split("/")[0] : "";
   const parent = parentSlug ? getPage(parentSlug) : undefined;
   const article = slug.startsWith("insights/");
+  const photographs=pagePhotographs(slug);
   const engineer = slug.startsWith("engineers/")
     ? publishedEngineers.find(e => slug === `engineers/${e.id}`)
     : undefined;
@@ -58,8 +63,15 @@ export function pageGraph(
         isPartOf: { "@id": `${root}#website` },
         about: { "@id": `${root}#organization` },
         breadcrumb: { "@id": `${url}#breadcrumbs` },
+        ...(photographs.length?{image:photographs.map(photo=>({'@id':`${new URL(photographSrc(photo),root).href}#image`}))}:{}),
         ...(service ? { mainEntity: { "@id": `${url}#service` } } : {}),
-        ...(engineer ? { mainEntity: { "@id": `${root}engineers/${engineer.id}/#person` } } : {}),
+        ...(engineer ? {
+          mainEntity: { "@id": `${root}engineers/${engineer.id}/#person` },
+          about: { "@id": `${root}engineers/${engineer.id}/#person` },
+          publisher: { "@id": `${root}#organization` },
+          dateModified: engineerContentModified,
+          relatedLink: (engineerProjectScope[engineer.id]?.services || []).map(service=>`${home}services/${service}/`),
+        } : {}),
       },
       {
         "@type": "BreadcrumbList",
@@ -93,11 +105,23 @@ export function pageGraph(
             : []),
         ],
       },
+      ...photographs.map(photo=>({
+        '@type':'ImageObject',
+        '@id':`${new URL(photographSrc(photo),root).href}#image`,
+        contentUrl:new URL(photographSrc(photo),root).href,
+          name:photo.title[locale],description:photo.alt[locale],
+          ...(slug===''?{caption:photo.title[locale]}:serviceGalleryIds[slug.replace(/^services\//,'')]?.includes(photo.id)?{caption:photo.caption[locale]}:{}),
+        width:photo.width,height:photo.height,encodingFormat:'image/webp',inLanguage:locale,
+        creditText:'Owner-supplied equipment photograph',
+      })),
       ...(engineer ? [{
         "@type": "Person",
         "@id": `${root}engineers/${engineer.id}/#person`,
         name: engineer.displayName,
+        description: engineerPresentation(engineer).summary[locale].join(' '),
         url,
+        mainEntityOfPage: { "@id": `${url}#webpage` },
+        subjectOf: ["", "ko/"].map(prefix=>({"@id":`${root}${prefix}engineers/${engineer.id}/#webpage`})),
         ...(engineer.photo ? { image: new URL(engineer.photo, root).href } : {}),
         jobTitle: locale === "ko" ? engineer.titleKo || engineer.title : engineer.title,
         knowsAbout: engineer.skills,

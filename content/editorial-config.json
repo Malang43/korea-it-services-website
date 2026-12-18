@@ -1,6 +1,11 @@
 {
   "timeZone": "Asia/Seoul",
   "publicationTime": "09:00",
+  "strategy": "daily-30-then-tue-fri",
+  "initialDays": 30,
+  "weekdaysAfterInitialDays": [2, 5],
+  "requestedActivationNotBefore": "2026-12-18T09:00:00+09:00",
+  "activationStatus": "pending-owner-calendar-review-and-actual-release",
   "humanApprovalRequired": true,
   "paidAiGenerationEnabled": false
 }

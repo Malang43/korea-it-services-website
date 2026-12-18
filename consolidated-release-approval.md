@@ -1,3 +1,5 @@
+> Historical workflow: current scheduling and activation instructions are in [the daily launch strategy](final-blog-publishing-strategy.md) and [the 30-day review calendar](daily-30-day-editorial-calendar.md). Older release authorizations and queue instructions below do not authorize deployment or activation of this candidate.
+
 ## Current review status, 17 December 2026
 
 **Latest owner authorization:** All completed development, design, revised bilingual articles, production configuration, import, editorial approval, scheduling, one consolidated Git commit/push and one production deployment are approved. The final cadence is **Tuesday and Friday, 09:00 Asia/Seoul**, superseding the earlier Monday/Thursday request. No additional general approval is needed. [Current execution status](authorized-production-release-status.md). Netlify authentication and credit/configuration verification remain the prerequisite to the authorized release.

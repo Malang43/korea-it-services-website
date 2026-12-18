@@ -1,5 +1,5 @@
 {
-  "authorization": "Owner approved consolidated production release and all 30 paired articles on 17 December 2026",
+  "authorization": "Historical release settings proposal; the daily launch calendar and activation require separate final owner review. Do not execute deployment or CMS writes now.",
   "productionOrigin": "https://onsiteitdesk.com",
   "environmentUpdates": {
     "CMS_PROVIDER": "supabase",
@@ -14,10 +14,38 @@
     "SEARCH_INDEXING_APPROVED": "true",
     "CONTENT_PUBLICATION_APPROVED": "true"
   },
-  "serverOnlySecrets": ["SUPABASE_URL", "SUPABASE_SECRET_KEY", "BLOG_ADMIN_SECRET"],
-  "buildDerivedDoNotSetManually": ["SITE_INDEXING_BUILD_APPROVED", "CMS_PRODUCTION_BUILD", "CONTACT_PRODUCTION_BUILD"],
-  "schedule": {"timeZone":"Asia/Seoul","publicationTime":"09:00","weekdays":[2,5],"articles":30,"versions":60,"editorialWeeks":15,"firstArticle":"enterprise-onsite-it-support-south-korea-guide"},
-  "preserve": ["domain and aliases", "DNS", "email settings and delivery approvals", "business verification settings", "all unrelated existing Netlify environment variables"],
+  "serverOnlySecrets": [
+    "SUPABASE_URL",
+    "SUPABASE_SECRET_KEY",
+    "BLOG_ADMIN_SECRET"
+  ],
+  "buildDerivedDoNotSetManually": [
+    "SITE_INDEXING_BUILD_APPROVED",
+    "CMS_PRODUCTION_BUILD",
+    "CONTACT_PRODUCTION_BUILD"
+  ],
+  "schedule": {
+    "timeZone": "Asia/Seoul",
+    "publicationTime": "09:00",
+    "strategy": "daily-30-then-tue-fri",
+    "initialDays": 30,
+    "weekdaysAfterInitialDays": [
+      2,
+      5
+    ],
+    "articles": 30,
+    "versions": 60,
+    "requestedActivationNotBefore": "2026-12-18T09:00:00+09:00",
+    "ownerCalendarApproved": false,
+    "actualProductionReleaseAt": null
+  },
+  "preserve": [
+    "domain and aliases",
+    "DNS",
+    "email settings and delivery approvals",
+    "business verification settings",
+    "all unrelated existing Netlify environment variables"
+  ],
   "creditPurchasesAuthorized": false,
   "additionalSubscriptionsAuthorized": false,
   "appliedToProduction": false
