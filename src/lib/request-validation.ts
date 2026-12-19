@@ -41,6 +41,7 @@ export const limits = {
   notes: 1500,
 } as const;
 export type RequestData = Record<keyof typeof limits, string> & {
+  requestMode?: "assisted-booking";
   enquiryType?: "partner" | "equipment" | "decommission";
   enquiryFields?: Record<string, string>;
   locale: "en" | "ko";
@@ -62,6 +63,8 @@ export function validateRequest(
 ) {
   const data = {} as RequestData;
   const errors: string[] = [];
+  const shortBooking = raw.kind === "booking" && raw.requestMode === "assisted-booking";
+  if (raw.requestMode !== undefined && !shortBooking) errors.push("requestMode");
   for (const [key, max] of Object.entries(limits)) {
     const value = raw[key];
     const text = typeof value === "string" ? value.trim().normalize("NFC") : "";
@@ -84,7 +87,7 @@ export function validateRequest(
     "city",
     "message",
   ] as const)
-    if (!data[key]) errors.push(key);
+    if (!data[key] && !(shortBooking && ["company", "city"].includes(key))) errors.push(key);
   if (!/^[^\s<>@]+@[^\s<>@]+\.[^\s<>@]+$/.test(data.email))
     errors.push("email");
   for (const key of ["phone", "whatsapp"] as const) {
@@ -116,21 +119,21 @@ export function validateRequest(
     )
       errors.push("date");
   }
-  if (raw.kind === "booking" && (!data.date || !data.time || !data.address))
+  if (raw.kind === "booking" && (!data.address || (!shortBooking && (!data.date || !data.time))))
     errors.push("schedule");
   if (data.time && !/^([01]\d|2[0-3]):[0-5]\d$/.test(data.time))
     errors.push("time");
   if (data.timezone !== "Asia/Seoul") errors.push("timezone");
   if (
-    !/^\d+$/.test(data.duration) ||
+    !(shortBooking && !data.duration) && (!/^\d+$/.test(data.duration) ||
     +data.duration < 1 ||
-    +data.duration > 720
+    +data.duration > 720)
   )
     errors.push("duration");
   if (
-    !/^\d+$/.test(data.engineers) ||
+    !(shortBooking && !data.engineers) && (!/^\d+$/.test(data.engineers) ||
     +data.engineers < 1 ||
-    +data.engineers > 50
+    +data.engineers > 50)
   )
     errors.push("engineers");
   // Legacy requests remain valid; no numeric rate is inferred for legacy levels.
@@ -167,6 +170,7 @@ export function validateRequest(
       service: raw.service,
       consent: true,
       whatsappConsent: raw.whatsappConsent === true,
+      ...(shortBooking ? {requestMode: "assisted-booking" as const} : {}),
     } as RequestData,
     errors: [...new Set(errors)],
   };

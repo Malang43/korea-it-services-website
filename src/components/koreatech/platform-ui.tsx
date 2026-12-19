@@ -284,7 +284,7 @@ export function SupportConsole({ locale }: { locale: Locale }) {
             )}
           </p>
           <nav aria-label={t("Support quick actions", "지원 바로가기")}>
-            <a className="whatsapp-button" href="https://wa.me/821064920015"><WhatsAppIcon/>{t('24/7 · WhatsApp support','24시간 · WhatsApp 문의')}</a>
+            <a className="whatsapp-button" href="https://wa.me/821064920015"><WhatsAppIcon/>{t('24/7 · WhatsApp request intake','24시간 · WhatsApp 문의')}</a>
             <a href="tel:+821064920015">+82 10-6492-0015</a>
             <a href="mailto:info@onsiteitdesk.com">info@onsiteitdesk.com</a>
             {items.map(([s, en, kr]) => (

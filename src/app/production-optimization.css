@@ -1,0 +1,60 @@
+/* Shared desktop rhythm; mobile retains the existing compact gutters. */
+@media(min-width:1024px){
+ html body .ep-header-inner,html body .ep-content{box-sizing:border-box;width:100%;max-width:1920px;padding-inline:clamp(24px,2.5vw,48px);margin-inline:auto}
+ html body .ep-hero{max-width:1920px;margin-inline:auto}
+ html body .ep-hero-content{padding-inline:clamp(24px,2.5vw,48px)}
+}
+.ep-content .kt-coverage-section{padding-inline:0;background:transparent}
+.ep-content .kt-coverage-section>.kt-container{width:100%;max-width:none;padding-inline:0}
+.ep-site .kt-coverage-section{padding-block:36px}
+.ep-site .kt-coverage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(24px,4vw,64px)}
+.ep-site .kt-coverage h2{font-size:clamp(24px,2.4vw,36px);line-height:1.2;margin:12px 0 18px}
+.ep-site .kt-coverage p{font-size:15px;line-height:1.75;color:#41566a;margin-block:14px}
+.ep-site .kt-map-caption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;font-size:11px;letter-spacing:.05em;color:#35536a}
+.ep-site .kt-region-list{display:flex;flex-wrap:wrap;gap:8px;margin-block:20px}
+.ep-site .kt-region-list button{font:inherit;font-size:13px;color:#294a65;background:white;border:1px solid #b8cbd9;border-radius:5px;min-height:40px;padding:8px 12px}
+.ep-site .kt-region-list button[aria-pressed=true]{background:#175783;border-color:#175783;color:white}
+.ep-site .kt-region-detail{padding:20px;border:1px solid #d6e1e9;border-radius:8px;background:#f7fafc}
+.ep-site .kt-region-detail h3{margin-block:8px;font-size:22px;color:#183c57}
+.ep-site .kt-eyebrow{font-size:11px;font-weight:650;letter-spacing:.06em;color:#375e79}
+.ep-site .kt-coverage .kt-coverage-caveat{font-size:12px}
+.ep-site .kt-korea-map{background:linear-gradient(150deg,#f7fafc,#e9f0f5);border:1px solid #d6e1e9;border-radius:12px;padding:20px;min-width:0}
+.kt-korea-map svg{display:block;width:100%;max-width:520px;max-height:570px;height:auto;margin-inline:auto}
+.kt-korea-map .kt-city text{font-size:16px;fill:#18364c;font-weight:600}
+.kt-korea-map .kt-city path{stroke:#7c94a7;stroke-width:.8;fill:none}
+.kt-korea-map .kt-city-target{fill:transparent}
+.kt-korea-map .kt-city-halo{fill:#2071a2;opacity:.12}
+.kt-korea-map .kt-city .kt-city-dot{fill:#fff;stroke:#637d91;stroke-width:2}
+.kt-korea-map .has-confirmed-profile .kt-city-dot{fill:#1262a0;stroke:#1262a0}
+.kt-korea-map .kt-city.is-selected .kt-city-dot{stroke:#9e772f;stroke-width:3}
+.coverage-legend{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:12px;color:#244a68;margin-block:8px}
+.coverage-status{border-left:3px solid #1c6d9f;padding-left:12px}
+.ep-site .kt-coverage .coverage-legend{font-size:12px;display:flex;flex-direction:column;gap:2px;line-height:1.5}
+.ep-site .kt-coverage .kt-map-source{font-size:11px}
+.kt-map-source a{color:#28577a;text-decoration:underline}
+/* Controls stay available to keyboard and pointer users without dominating artwork. */
+.discreet-motion-control{position:absolute!important;width:1px!important;height:1px!important;min-width:0!important;min-height:0!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip-path:inset(50%);white-space:nowrap}
+.discreet-motion-control:focus-visible,.hero-photo-carousel:hover .discreet-motion-control,.ep-tech-heading:hover .discreet-motion-control{position:relative!important;width:auto!important;height:36px!important;min-width:36px!important;padding:6px 10px!important;margin:0!important;clip-path:none;overflow:visible!important}
+.ep-tech-heading{position:relative}
+.ep-site .ep-tech-window{overflow:hidden;scrollbar-width:none;mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent)}
+.ep-site .ep-tech-window::-webkit-scrollbar{display:none}
+.ep-site .ep-tech-track{animation:ep-marquee 45s linear infinite;transform:translateX(0);width:max-content}
+.ep-site .ep-tech-track>div[aria-hidden=true]{display:flex}
+.ep-site .ep-tech-window:hover .ep-tech-track,.ep-site .ep-tech-window:focus-within .ep-tech-track,.ep-site.is-paused .ep-tech-track{animation-play-state:paused}
+.ep-site .ep-tech-window:focus{overflow-x:auto}
+.hero-photo-slide[data-photograph=laptop-workstation] img{object-position:65% bottom;filter:brightness(1.04) contrast(1.03)}
+.hero-photo-slide[data-photograph=server-interior] img{object-position:right bottom;filter:brightness(1.06)}
+.hero-photo-slide[data-photograph=ram-components] img{object-fit:contain;background:#1b2833;filter:contrast(1.03)}
+.hero-photo-slide[data-photograph=device-transport] img{object-position:center bottom;filter:brightness(1.03)}
+.oit-short-booking{max-width:960px;margin-inline:auto}
+.oit-short-booking .oit-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.oit-short-booking .booking-wide{grid-column:1/-1}
+.oit-short-booking label,.oit-short-booking .oit-form-grid>div{min-width:0}
+.oit-short-booking input,.oit-short-booking select,.oit-short-booking textarea{box-sizing:border-box;width:100%;max-width:100%}
+.oit-short-booking .oit-check{display:flex;align-items:flex-start;gap:10px;margin-block:20px}
+.oit-short-booking .oit-check input{width:20px;min-width:20px;margin-top:3px}
+.oit-short-booking p{line-height:1.7}
+.booking-rate{font-weight:600;color:#214d70}
+@media(max-width:600px){.oit-short-booking .oit-form-grid{grid-template-columns:minmax(0,1fr)}.kt-korea-map{padding:8px!important}.kt-korea-map .kt-city text{font-size:18px}}
+@media(max-width:900px){.ep-site .kt-coverage{grid-template-columns:minmax(0,1fr)}.ep-site .kt-korea-map{max-width:600px;width:100%;box-sizing:border-box;margin-inline:auto}}
+@media(prefers-reduced-motion:reduce){.ep-site .ep-tech-track{animation:none;transform:none}.ep-site .ep-tech-track>div[aria-hidden=true]{display:none}.ep-site .ep-tech-window{overflow-x:auto;mask-image:none}}

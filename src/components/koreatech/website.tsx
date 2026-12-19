@@ -15,6 +15,7 @@ import { PlatformHeader, SupportConsole } from "./platform-ui";
 import { platformServices } from "@/lib/platform-catalog";
 import "@/app/compact-home.css";
 import "@/app/platform.css";
+import "@/app/production-optimization.css";
 import { publishedEngineers } from "@/lib/engineers";
 import { siteConfig } from "@/lib/site-config";
 import { RequestPrivacy } from "@/components/forms/request-privacy";

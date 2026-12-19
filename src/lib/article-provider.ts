@@ -39,7 +39,7 @@ async function readArticles(): Promise<Article[]> {
   } else if (process.env.CMS_PROVIDER === "sanity") {
     const { SANITY_PROJECT_ID: project, SANITY_DATASET: dataset, SANITY_READ_TOKEN: token } = process.env;
     if (!/^[a-z0-9]+$/.test(project || "") || !/^[a-z0-9_-]+$/.test(dataset || "") || !token) throw new Error("Private Sanity dataset configuration is incomplete");
-    const query = '*[_type == "article" && !(_id in path("drafts.**")) && status == "approved"]{slug,category,author,image,en,ko,services,engineers,sources,status,publishAt,updatedAt,approvedAt,approvedBy,approvalDigest}';
+    const query = '*[_type == "article" && !(_id in path("drafts.**")) && status == "approved"]{slug,category,author,image,en,ko,services,engineers,sources,status,publishAt,updatedAt,publicModifiedAt,approvedAt,approvedBy,approvalDigest}';
     // Cached private read; raw HTML and draft records are never forwarded to clients.
     const response = await fetch(`https://${project}.api.sanity.io/v2025-02-19/data/query/${dataset}?${new URLSearchParams({ query, perspective: "published" })}`, {
       headers: { Authorization: `Bearer ${token}` },

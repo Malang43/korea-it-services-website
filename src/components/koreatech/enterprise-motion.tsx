@@ -38,7 +38,7 @@ export function MotionToggle({
   return (
     <button
       type="button"
-      className={hero ? "ep-hero-motion" : undefined}
+      className={hero ? "ep-hero-motion" : "discreet-motion-control"}
       aria-pressed={paused}
       onClick={toggle}
     >

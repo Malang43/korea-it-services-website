@@ -1,4 +1,5 @@
 import "@/app/platform.css";
+import "@/app/production-optimization.css";
 import type { Locale } from "@/types/site";
 import { pageGraph } from "@/lib/structured-data";
 import { getPage } from "@/lib/routes";

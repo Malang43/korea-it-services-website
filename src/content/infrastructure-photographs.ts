@@ -36,7 +36,7 @@ export const infrastructurePhotographs:Record<string,InfrastructurePhotograph>={
   alt:{en:'Several closed laptops standing inside a blue protective equipment case',ko:'파란색 장비 보호 케이스 안에 세워 놓은 여러 대의 닫힌 노트북'},
   caption:{en:'Laptop equipment in a protective case. This illustrates handling and inventory scope, without asserting data sanitization or certified disposal.',ko:'보호 케이스에 담긴 노트북입니다. 취급과 장비 목록 관리 범위를 설명하는 사진이며 데이터 삭제나 인증된 폐기를 증명하지 않습니다.'}},
 };
-export const heroPhotographIds=['rack-switching','device-inventory','network-switches','server-interior','laptop-workstation'] as const;
+export const heroPhotographIds=['rack-switching','laptop-workstation','server-interior','ram-components','device-transport'] as const;
 export const servicePhotographIds:Record<string,string>={rack:'rack-switching',network:'network-switches',datacenter:'server-interior',desktop:'laptop-workstation',retirement:'device-transport',supply:'network-switches'};
 export const serviceGalleryIds:Record<string,string[]>={
  'server-data-center':['server-interior'],

@@ -51,74 +51,74 @@ export const blogImageInfo:Record<string,{caption:[string,string];credit:string;
   },
   "/images/blog/company-1200.webp": {
     "caption": [
-      "Owner-supplied engineering photograph, with existing privacy redactions retained. It illustrates equipment and does not identify a customer or the assignment described here.",
-      "기존 개인정보 가림 처리를 유지한 소유자 제공 엔지니어링 사진입니다. 장비 설명용이며 고객이나 본문의 특정 작업을 식별하지 않습니다."
+      "IT equipment and infrastructure; identifying labels are obscured.",
+      "기존 개인정보 가림 처리를 유지한 현장 엔지니어링 사진입니다. 장비 설명용이며 고객이나 본문의 특정 작업을 식별하지 않습니다."
     ],
-    "credit": "Onsite IT Desk owner-supplied photograph",
+    "credit": "Onsite IT Desk",
     "sourceUrl": "",
     "alt": [
-      "Network equipment and cabling in an owner-supplied engineering photograph",
-      "소유자가 제공한 엔지니어링 사진의 네트워크 장비와 배선"
+      "Network equipment and cabling in an equipment photograph",
+      "네트워크 장비와 배선"
     ]
   },
   "/images/blog/console-1200.webp": {
     "caption": [
-      "Owner-supplied engineering photograph, with existing privacy redactions retained. It illustrates equipment and does not identify a customer or the assignment described here.",
-      "기존 개인정보 가림 처리를 유지한 소유자 제공 엔지니어링 사진입니다. 장비 설명용이며 고객이나 본문의 특정 작업을 식별하지 않습니다."
+      "IT equipment and infrastructure; identifying labels are obscured.",
+      "기존 개인정보 가림 처리를 유지한 현장 엔지니어링 사진입니다. 장비 설명용이며 고객이나 본문의 특정 작업을 식별하지 않습니다."
     ],
-    "credit": "Onsite IT Desk owner-supplied photograph",
+    "credit": "Onsite IT Desk",
     "sourceUrl": "",
     "alt": [
-      "Network equipment and cabling in an owner-supplied engineering photograph",
-      "소유자가 제공한 엔지니어링 사진의 네트워크 장비와 배선"
+      "Network equipment and cabling in an equipment photograph",
+      "네트워크 장비와 배선"
     ]
   },
   "/images/blog/network-1200.webp": {
     "caption": [
-      "Owner-supplied engineering photograph, with existing privacy redactions retained. It illustrates equipment and does not identify a customer or the assignment described here.",
-      "기존 개인정보 가림 처리를 유지한 소유자 제공 엔지니어링 사진입니다. 장비 설명용이며 고객이나 본문의 특정 작업을 식별하지 않습니다."
+      "IT equipment and infrastructure; identifying labels are obscured.",
+      "기존 개인정보 가림 처리를 유지한 현장 엔지니어링 사진입니다. 장비 설명용이며 고객이나 본문의 특정 작업을 식별하지 않습니다."
     ],
-    "credit": "Onsite IT Desk owner-supplied photograph",
+    "credit": "Onsite IT Desk",
     "sourceUrl": "",
     "alt": [
-      "Network equipment and cabling in an owner-supplied engineering photograph",
-      "소유자가 제공한 엔지니어링 사진의 네트워크 장비와 배선"
+      "Network equipment and cabling in an equipment photograph",
+      "네트워크 장비와 배선"
     ]
   },
   "/images/blog/rack-1200.webp": {
     "caption": [
-      "Owner-supplied engineering photograph, with existing privacy redactions retained. It illustrates equipment and does not identify a customer or the assignment described here.",
-      "기존 개인정보 가림 처리를 유지한 소유자 제공 엔지니어링 사진입니다. 장비 설명용이며 고객이나 본문의 특정 작업을 식별하지 않습니다."
+      "IT equipment and infrastructure; identifying labels are obscured.",
+      "기존 개인정보 가림 처리를 유지한 현장 엔지니어링 사진입니다. 장비 설명용이며 고객이나 본문의 특정 작업을 식별하지 않습니다."
     ],
-    "credit": "Onsite IT Desk owner-supplied photograph",
+    "credit": "Onsite IT Desk",
     "sourceUrl": "",
     "alt": [
-      "Network equipment and cabling in an owner-supplied engineering photograph",
-      "소유자가 제공한 엔지니어링 사진의 네트워크 장비와 배선"
+      "Network equipment and cabling in an equipment photograph",
+      "네트워크 장비와 배선"
     ]
   },
   "/images/blog/fiber-1200.webp": {
     "caption": [
-      "Owner-supplied engineering photograph, with existing privacy redactions retained. It illustrates equipment and does not identify a customer or the assignment described here.",
-      "기존 개인정보 가림 처리를 유지한 소유자 제공 엔지니어링 사진입니다. 장비 설명용이며 고객이나 본문의 특정 작업을 식별하지 않습니다."
+      "IT equipment and infrastructure; identifying labels are obscured.",
+      "기존 개인정보 가림 처리를 유지한 현장 엔지니어링 사진입니다. 장비 설명용이며 고객이나 본문의 특정 작업을 식별하지 않습니다."
     ],
-    "credit": "Onsite IT Desk owner-supplied photograph",
+    "credit": "Onsite IT Desk",
     "sourceUrl": "",
     "alt": [
-      "Network equipment and cabling in an owner-supplied engineering photograph",
-      "소유자가 제공한 엔지니어링 사진의 네트워크 장비와 배선"
+      "Network equipment and cabling in an equipment photograph",
+      "네트워크 장비와 배선"
     ]
   },
   "/images/blog/switch-1200.webp": {
     "caption": [
-      "Owner-supplied engineering photograph, with existing privacy redactions retained. It illustrates equipment and does not identify a customer or the assignment described here.",
-      "기존 개인정보 가림 처리를 유지한 소유자 제공 엔지니어링 사진입니다. 장비 설명용이며 고객이나 본문의 특정 작업을 식별하지 않습니다."
+      "IT equipment and infrastructure; identifying labels are obscured.",
+      "기존 개인정보 가림 처리를 유지한 현장 엔지니어링 사진입니다. 장비 설명용이며 고객이나 본문의 특정 작업을 식별하지 않습니다."
     ],
-    "credit": "Onsite IT Desk owner-supplied photograph",
+    "credit": "Onsite IT Desk",
     "sourceUrl": "",
     "alt": [
-      "Network equipment and cabling in an owner-supplied engineering photograph",
-      "소유자가 제공한 엔지니어링 사진의 네트워크 장비와 배선"
+      "Network equipment and cabling in an equipment photograph",
+      "네트워크 장비와 배선"
     ]
   }
 };

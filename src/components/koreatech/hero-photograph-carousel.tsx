@@ -25,15 +25,15 @@ export function HeroPhotographCarousel({locale}:{locale:Locale}){
  return <div ref={root} className="hero-photo-carousel" role="region" aria-roledescription={t('carousel','캐러셀')} aria-label={t('IT infrastructure photographs','IT 인프라 사진')} data-active-slide={active} data-rotation={running?'running':'paused'} data-interval={intervalMs}
   onMouseEnter={()=>setHovered(true)} onMouseLeave={()=>setHovered(false)} onFocusCapture={()=>setFocused(true)} onBlurCapture={event=>{if(!event.currentTarget.contains(event.relatedTarget))setFocused(false);}}
   onKeyDown={event=>{if(event.key==='ArrowLeft'||event.key==='ArrowRight'){event.preventDefault();select(active+(event.key==='ArrowRight'?1:-1));}}}>
-  {heroPhotographIds.map((id,index)=>{const photo=infrastructurePhotographs[id];return <div key={id} className={`hero-photo-slide${displayed===index?' is-current':''}`} role="group" aria-roledescription={t('slide','슬라이드')} aria-label={`${index+1} / 5 — ${photo.title[locale]}`} aria-hidden={displayed!==index}>
+  {heroPhotographIds.map((id,index)=>{const photo=infrastructurePhotographs[id];return <div key={id} data-photograph={id} className={`hero-photo-slide${displayed===index?' is-current':''}`} role="group" aria-roledescription={t('slide','슬라이드')} aria-label={`${index+1} / 5 — ${photo.title[locale]}`} aria-hidden={displayed!==index}>
    {visited.includes(index)&&<InfrastructurePicture photo={photo} locale={locale} priority={index===0} sizes="(max-width:760px) 100vw, 55vw" onLoad={()=>setLoaded(values=>values.includes(index)?values:[...values,index])} onError={()=>{setUserPaused(true);setActive(previous);}}/>}
   </div>;})}
-  <div className="hero-photo-caption"><span>{infrastructurePhotographs[heroPhotographIds[displayed]].title[locale]}</span><small>{t('Owner-supplied equipment photograph','소유자 제공 장비 사진')}</small></div>
+  <div className="hero-photo-caption"><span>{infrastructurePhotographs[heroPhotographIds[displayed]].title[locale]}</span><small>{t('Field equipment & infrastructure','현장 장비 및 IT 인프라')}</small></div>
   <div className="hero-photo-controls">
    <button type="button" onClick={()=>select(active-1)} aria-label={t('Previous photograph','이전 사진')}><ChevronLeft size={18}/></button>
    <div className="hero-photo-indicators">{heroPhotographIds.map((id,index)=><button key={id} type="button" aria-label={t(`Show photograph ${index+1}: ${infrastructurePhotographs[id].title.en}`,`사진 ${index+1} 보기: ${infrastructurePhotographs[id].title.ko}`)} aria-current={displayed===index?'true':undefined} onClick={()=>select(index)}><span/></button>)}</div>
    <button type="button" onClick={()=>select(active+1)} aria-label={t('Next photograph','다음 사진')}><ChevronRight size={18}/></button>
-   <button type="button" disabled={reduced} aria-pressed={userPaused||reduced} onClick={()=>setUserPaused(value=>!value)} aria-label={reduced?t('Autoplay disabled for reduced motion','동작 줄이기 설정으로 자동 재생 꺼짐'):userPaused?t('Play slideshow','슬라이드쇼 재생'):t('Pause slideshow','슬라이드쇼 일시 정지')}>{userPaused||reduced?<Play size={16}/>:<Pause size={16}/>}</button>
+   <button className="discreet-motion-control" type="button" disabled={reduced} aria-pressed={userPaused||reduced} onClick={()=>setUserPaused(value=>!value)} aria-label={reduced?t('Autoplay disabled for reduced motion','동작 줄이기 설정으로 자동 재생 꺼짐'):userPaused?t('Play slideshow','슬라이드쇼 재생'):t('Pause slideshow','슬라이드쇼 일시 정지')}>{userPaused||reduced?<Play size={16}/>:<Pause size={16}/>}</button>
   </div>
   <p className="sr-only" aria-live={running?'off':'polite'} aria-atomic="true">{t(`Photograph ${displayed+1} of 5: ${infrastructurePhotographs[heroPhotographIds[displayed]].title.en}`,`사진 ${displayed+1} / 5: ${infrastructurePhotographs[heroPhotographIds[displayed]].title.ko}`)}</p>
  </div>;

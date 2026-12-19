@@ -74,12 +74,12 @@ export function RequestForm({
     [data, setData] = useState<Record<string, string>>({
       country: "South Korea",
       timezone: "Asia/Seoul",
-      duration: "4",
-      engineers: "1",
+      duration: kind === "booking" ? "" : "4",
+      engineers: kind === "booking" ? "" : "1",
       level: "recommend",
       preferredEngineer: "",
       communication: "email",
-      service: requestServices[0],
+      service: kind === "booking" ? "Other Enterprise IT Services" : requestServices[0],
     }),
     [consent, setConsent] = useState(false),
     [whatsappConsent, setWhatsappConsent] = useState(false),
@@ -117,8 +117,8 @@ export function RequestForm({
         if (person) {
           next.preferredEngineer = person.id;
           next.level = person.level;
-          next.city = person.regions[0] || next.city;
-          next.technical = person.skills.join(", ");
+          if(kind === "quotation")next.city = person.regions[0] || next.city;
+          if(kind === "quotation")next.technical = person.skills.join(", ");
           next.service = bookingServiceFor(person.services[0] || "hands");
           next.requestedRole = "";
         }
@@ -156,7 +156,7 @@ export function RequestForm({
         );
       });
     requestId.current = crypto.randomUUID();
-  }, [approvedEngineers]);
+  }, [approvedEngineers,kind]);
   useEffect(() => {
     if (stage > 0) heading.current?.focus();
   }, [stage]);
@@ -194,10 +194,10 @@ export function RequestForm({
             requestedRole: "",
             ...(approvedEngineers.find((e) => e.id === value)
               ? { level: approvedEngineers.find((e) => e.id === value)!.level,
-                  city: approvedEngineers.find((e) => e.id === value)!.regions[0] || d.city,
-                  technical: approvedEngineers.find((e) => e.id === value)!.skills.join(", "),
+                  city: kind === "quotation" ? approvedEngineers.find((e) => e.id === value)!.regions[0] || d.city : d.city,
+                  technical: kind === "quotation" ? approvedEngineers.find((e) => e.id === value)!.skills.join(", ") : d.technical,
                   service: bookingServiceFor(approvedEngineers.find((e) => e.id === value)!.services[0] || "hands") }
-              : {}),
+              : {level:"recommend",technical:""}),
           }
         : {}),
       ...(key === "phone" && sameWhatsapp ? { whatsapp: value } : {}),
@@ -265,6 +265,7 @@ export function RequestForm({
       ...data,
       locale,
       kind,
+      ...(kind === "booking" ? {requestMode: "assisted-booking"} : {}),
       consent,
       whatsappConsent,
       submittedAt: submittedAt.current,
@@ -369,6 +370,31 @@ export function RequestForm({
         )}
       </section>
     );
+  if (kind === "booking") return <section className="oit-request oit-short-booking">
+    <h2>{t("Request an Engineer", "엔지니어 요청")}</h2>
+    <p>{t("Tell us what you need. We confirm the engineer, scope, schedule and price before any booking.", "필요한 지원 내용을 알려 주세요. 엔지니어, 작업 범위, 일정과 비용은 예약 확정 전에 안내합니다.")}</p>
+    <form onSubmit={event=>{event.preventDefault();void submit();}}>
+      <div className="oit-form-grid">
+        <label className="booking-wide">{t("Selected engineer", "희망 엔지니어")}
+          <select name="preferredEngineer" value={data.preferredEngineer||""} onChange={event=>update("preferredEngineer",event.target.value)}>
+            <option value="">{t("Help me choose an engineer", "적합한 엔지니어 추천 요청")}</option>
+            {approvedEngineers.map(engineer=><option key={engineer.id} value={engineer.id}>{engineer.displayName} · {engineer.level} · ${pricing.engineerHourly[engineer.level as keyof typeof pricing.engineerHourly]}{t("/hour", "/시간")}</option>)}
+          </select>
+        </label>
+        {field("name",true)}{field("email",true,"email")}
+        {field("phone",true,"tel")}{field("company")}
+        {field("address",true)}{field("date",false,"date")}
+        <div className="booking-wide">{field("message",true)}</div>
+      </div>
+      <p className="booking-rate">{data.preferredEngineer?costs.rateLabel:t("Hourly rates: L1 $39 · L2 $59 · L3 $79. We will help you choose the appropriate level.", "시간당 요금: L1 $39 · L2 $59 · L3 $79. 작업에 적합한 등급을 안내합니다.")}</p>
+      <p>{t("Hours, travel and final availability are confirmed after review. Your phone number can also be your WhatsApp contact; we will not send WhatsApp messages without your consent.", "작업 시간, 출장비와 최종 가능 일정은 검토 후 확인합니다. WhatsApp 연락처와 같은 전화번호를 입력할 수 있으며, 동의 없이 WhatsApp 메시지를 보내지 않습니다.")}</p>
+      <label className="oit-check"><input type="checkbox" required checked={consent} onChange={event=>setConsent(event.target.checked)}/><span>{t("I agree to processing my information for this request.", "이 요청 처리를 위한 개인정보 이용에 동의합니다.")} <a href={`${ko?"/ko":""}/privacy/`}>{t("Privacy notice", "개인정보 처리방침")}</a></span></label>
+      <div className="oit-honey" aria-hidden="true"><label>Website<input tabIndex={-1} autoComplete="off" value={data.website||""} onChange={event=>update("website",event.target.value)}/></label></div>
+      {error&&<p role="alert" className="oit-notice">{error}</p>}
+      {enabled===false&&<p role="status">{t("Online delivery is currently unavailable. Please email info@onsiteitdesk.com.", "현재 온라인 접수를 이용할 수 없습니다. info@onsiteitdesk.com으로 문의해 주세요.")}</p>}
+      <button className="kt-button" disabled={busy||enabled!==true}>{busy?t("Submitting…", "전송 중…"):t("Request an Engineer", "엔지니어 요청")}</button>
+    </form>
+  </section>;
   const stages = [
     t("Requirements", "요구 사항"),
     t("Engineer options", "엔지니어 옵션"),
@@ -523,9 +549,9 @@ export function RequestForm({
               </label>
               {field("country", true)}
               {field("city", true)}
-              {field("address", kind === "booking")}
-              {field("date", kind === "booking", "date")}
-              {field("time", kind === "booking", "time")}
+              {field("address")}
+              {field("date", false, "date")}
+              {field("time", false, "time")}
               <label>
                 {t("Time zone", "시간대")}
                 <input readOnly value="Asia/Seoul (UTC+09:00)" />
@@ -853,9 +879,7 @@ export function RequestForm({
             {busy
               ? t("Submitting…", "전송 중…")
               : stage === 3
-                ? kind === "booking"
-                  ? t("Submit Booking Request", "예약 요청 제출")
-                  : t("Submit Quotation Request", "견적 요청 제출")
+                ? t("Submit Quotation Request", "견적 요청 제출")
                 : t("Next", "다음")}
           </button>
         </div>

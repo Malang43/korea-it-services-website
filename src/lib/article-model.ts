@@ -16,6 +16,8 @@ export interface Article {
   publicationState?: "approved" | "scheduled";
   publishAt: string;
   updatedAt: string;
+  /** Substantive revision to an article already public; not an editorial save/schedule time. */
+  publicModifiedAt?: string;
   approvedAt?: string;
   approvedBy?: string;
   approvalDigest?: string;
@@ -43,13 +45,14 @@ export function articleIssues(value: unknown): string[] {
   const unscheduled=(a.status==='draft'||a.publicationState==='approved')&&a.publishAt==='';
   if (!unscheduled&&(!safeText(a.publishAt,80) || !Number.isFinite(Date.parse(a.publishAt)) || !/(?:[Zz]|[+-]\d{2}:\d{2})$/.test(a.publishAt))) issues.push("publishAt with explicit time zone");
   if (!safeText(a.updatedAt,80) || !Number.isFinite(Date.parse(a.updatedAt))) issues.push("updatedAt");
+  if (a.publicModifiedAt !== undefined && (!safeText(a.publicModifiedAt,80) || !Number.isFinite(Date.parse(a.publicModifiedAt)))) issues.push("publicModifiedAt");
   return issues;
 }
 export function articleDigest(article: Article) {
   // Every editorial/scheduling change invalidates prior approval.
-  const { slug, category, author, image, en, ko, services, engineers, sources, publishAt, updatedAt, publicationState } = article;
+  const { slug, category, author, image, en, ko, services, engineers, sources, publishAt, updatedAt, publicationState, publicModifiedAt } = article;
   const canonical = (value: unknown): unknown => Array.isArray(value) ? value.map(canonical) : value && typeof value === "object" ? Object.fromEntries(Object.entries(value).sort(([a],[b])=>a<b?-1:a>b?1:0).map(([key,item])=>[key,canonical(item)])) : value;
-  return createHash("sha256").update(JSON.stringify(canonical({ slug, category, author, image, en, ko, services, engineers, sources, publishAt, updatedAt, publicationState }))).digest("hex");
+  return createHash("sha256").update(JSON.stringify(canonical({ slug, category, author, image, en, ko, services, engineers, sources, publishAt, updatedAt, publicationState, ...(publicModifiedAt?{publicModifiedAt}:{}) }))).digest("hex");
 }
 export function approvedArticle(article: Article) {
   return articleIssues(article).length === 0 && article.status === "approved" && safeText(article.approvedBy,160) && safeText(article.approvedAt,80) && Number.isFinite(Date.parse(article.approvedAt)) && article.approvalDigest === articleDigest(article);

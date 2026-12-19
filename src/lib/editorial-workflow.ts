@@ -44,6 +44,12 @@ export function activateLaunchQueue(store:EditorialStore,slugs:string[],releaseA
 }
 export function saveDraft(store:EditorialStore,value:Article,originalSlug?:string,now=new Date().toISOString()):EditorialPayload {
   const a:Article={...value,status:'draft',updatedAt:now};
+  const previous=store.payload.articles.find(article=>article.slug===(originalSlug||value.slug));
+  // Never accept a client-written public revision date or manufacture one for scheduling.
+  delete a.publicModifiedAt;
+  if(previous?.publicModifiedAt)a.publicModifiedAt=previous.publicModifiedAt;
+  const substantive=(article:Article)=>JSON.stringify([article.en,article.ko,article.image,article.author,article.sources,article.category,article.services,article.engineers]);
+  if(previous&&previouslyPublished(store,previous.slug,Date.parse(now))&&substantive(previous)!==substantive(a))a.publicModifiedAt=now;
   delete a.approvedAt;delete a.approvedBy;delete a.approvalDigest;
   delete a.publicationState;
   // Incomplete translations can be saved privately; full validation is required at approval.

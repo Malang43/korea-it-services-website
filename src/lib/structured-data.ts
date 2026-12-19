@@ -112,7 +112,7 @@ export function pageGraph(
           name:photo.title[locale],description:photo.alt[locale],
           ...(slug===''?{caption:photo.title[locale]}:serviceGalleryIds[slug.replace(/^services\//,'')]?.includes(photo.id)?{caption:photo.caption[locale]}:{}),
         width:photo.width,height:photo.height,encodingFormat:'image/webp',inLanguage:locale,
-        creditText:'Owner-supplied equipment photograph',
+        creditText:'Onsite IT Desk',
       })),
       ...(engineer ? [{
         "@type": "Person",

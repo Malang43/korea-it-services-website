@@ -4,6 +4,7 @@ import { searchEligible } from "./indexing";
 import { siteConfig } from "./site-config";
 import { fieldGuides } from "@/content/field-guides";
 import { publicArticles } from "./article-model";
+import {articleModificationDate} from './blog-presentation';
 import { publishedEngineers } from './engineers';
 import { engineerContentModified } from './engineer-profile-content';
 import { engineeringGuidance,engineeringGuidanceModified } from '@/content/engineering-guidance';
@@ -24,7 +25,7 @@ export function sitemapEntries(enabled: boolean, blogEnabled: boolean, values: u
   };
   const entries = [
     ...pages.filter(p=>searchEligible(p.slug)).map(p=>({slug:p.slug,lastModified:materialUpdates[p.slug] ?? (fieldGuides.some(g=>p.slug===`insights/${g.slug}`)?"2026-12-07":undefined)})),
-    ...(articles.length ? [{slug:"blog",lastModified:undefined},...articles.map(a=>({slug:`blog/${a.slug}`,lastModified:a.updatedAt}))] : []),
+    ...(articles.length ? [{slug:"blog",lastModified:undefined},...articles.map(a=>({slug:`blog/${a.slug}`,lastModified:articleModificationDate(a)||a.publishAt}))] : []),
   ];
   return entries.flatMap(entry=>(["en","ko"] as const).map(locale=>({
     url:new URL(localizedPath(locale,entry.slug),siteConfig.origin).href,
