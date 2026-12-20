@@ -5,7 +5,7 @@ import { regions } from './coverage';
 import { approvedValue, engineerCv, proficiencyLabels } from './engineer-cv';
 import { engineerSeoDescriptions } from '@/content/engineer-seo';
 
-/** Actual source-content revision, not a claimed publication or deployment date. */
+/** Day-level source revision for sitemap lastmod; not a verified ProfilePage DateTime. */
 export const engineerContentModified = '2026-12-17';
 export function engineerRegion(engineer: Engineer, locale: Locale) {
   return engineer.regions.map(region => regions.find(r => r[0] === region)?.[locale === 'ko' ? 1 : 0] || region).join(', ');

@@ -4,7 +4,7 @@ import { getPage } from "@/lib/routes";
 import { fieldGuides } from "@/content/field-guides";
 import { publishedEngineers } from "@/lib/engineers";
 import { engineerPresentation } from './engineer-presentation';
-import { engineerContentModified } from './engineer-profile-content';
+import { engineerProfileDates } from './profile-dates';
 import { engineerProjectScope } from '@/content/engineer-project-scope';
 import {pagePhotographs,photographSrc,serviceGalleryIds} from '@/content/infrastructure-photographs';
 
@@ -69,7 +69,7 @@ export function pageGraph(
           mainEntity: { "@id": `${root}engineers/${engineer.id}/#person` },
           about: { "@id": `${root}engineers/${engineer.id}/#person` },
           publisher: { "@id": `${root}#organization` },
-          dateModified: engineerContentModified,
+          ...engineerProfileDates(engineer.id),
           relatedLink: (engineerProjectScope[engineer.id]?.services || []).map(service=>`${home}services/${service}/`),
         } : {}),
       },
