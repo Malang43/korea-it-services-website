@@ -1,0 +1,3300 @@
+{
+  "domain": "coraise.kr",
+  "checkedAt": "2026-12-21T20:21:19.688Z",
+  "pages": [
+    {
+      "status": 200,
+      "finalUrl": "https://coraise.kr/",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 9813,
+      "bytes": 290656,
+      "url": "https://coraise.kr/",
+      "title": "코레이즈(CORAISE) | 기업 IT 컨설팅·네트워크 보안·SASE 구축 전문",
+      "description": "서울 성수동 소재 IT 컨설팅 기업 코레이즈. 포티넷 Specialized·Okta 공식 파트너로 SMB와 게임업계에 네트워크 구축, SASE/Zero Trust 보안, CRN 네트워크 구독서비스를 제공합니다.",
+      "canonical": "https://coraise.kr/",
+      "robots": "max-image-preview:large",
+      "h1": [
+        "CORAISE INC. — 기업 IT 컨설팅·네트워크 보안·SASE 구축 전문 코레이즈"
+      ],
+      "h2": [
+        "",
+        "고객 사례",
+        "고객 사례",
+        "Recent Posts / View All Posts",
+        "기업 보안을 어떻게 해야할지 고민하고 계신가요?",
+        "자주 묻는 질문"
+      ],
+      "hreflang": [
+        {
+          "rel": "alternate",
+          "hreflang": "ko",
+          "href": "https://coraise.kr/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "https://coraise.kr/en/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "x-default",
+          "href": "https://coraise.kr/"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://coraise.kr/#ajax-content-wrap",
+          "anchor": "Skip to main content"
+        },
+        {
+          "url": "https://www.facebook.com/%EC%BD%94%EB%A0%88%EC%9D%B4%EC%A6%88-469873903123964/",
+          "anchor": "facebook"
+        },
+        {
+          "url": "https://www.linkedin.com/company/coraise/?viewAsMember=true",
+          "anchor": "linkedin"
+        },
+        {
+          "url": "https://www.instagram.com/coraisecorp/",
+          "anchor": "instagram"
+        },
+        {
+          "url": "mailto:sales@coraise.co.kr",
+          "anchor": "email"
+        },
+        {
+          "url": "http://www.coraiseholdings.com/",
+          "anchor": "CORAISE HOLDINGS"
+        },
+        {
+          "url": "https://www.coraise.kr/",
+          "anchor": "CORAISE KOREA"
+        },
+        {
+          "url": "https://coraise.kr/en/",
+          "anchor": "CORAISE (ENGLISH)"
+        },
+        {
+          "url": "https://coraise.kr/",
+          "anchor": ""
+        },
+        {
+          "url": "https://coraise.kr/",
+          "anchor": "0"
+        },
+        {
+          "url": "https://coraise.kr/#slide-out-widget-area",
+          "anchor": "Menu"
+        },
+        {
+          "url": "https://coraise.kr/",
+          "anchor": "Main"
+        },
+        {
+          "url": "https://coraise.kr/main/about/",
+          "anchor": "About"
+        },
+        {
+          "url": "https://coraise.kr/esg/",
+          "anchor": "ESG(윤리경영)"
+        },
+        {
+          "url": "https://coraise.kr/main/recruit/",
+          "anchor": "Recruit(채용)"
+        },
+        {
+          "url": "https://coraise.kr/portfolio/client/",
+          "anchor": "Clients"
+        },
+        {
+          "url": "https://coraise.kr/portfolio/partners/",
+          "anchor": "Partners"
+        },
+        {
+          "url": "https://coraise.kr/main/interview/",
+          "anchor": "BLOG"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "N e t w o r k"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "Network UTM, Switch, Wireless 까지 네트워크 &#038; 보안에 관련된 All-in-One Support 가능합니다."
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "Fortinet Champion #1"
+        },
+        {
+          "url": "https://coraise.kr/network/fortinet/",
+          "anchor": "FortiGate (UTM)"
+        },
+        {
+          "url": "https://coraise.kr/network/fortinet/fortilanedge/",
+          "anchor": "Fortinet LAN-EDGE"
+        },
+        {
+          "url": "https://coraise.kr/network/fortinet/fortisase/",
+          "anchor": "FortiSASE"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/ztna-forticlient/",
+          "anchor": "FortiEndpoint (ZTNA·EDR)"
+        },
+        {
+          "url": "https://coraise.kr/solution/forticasb/",
+          "anchor": "FortiCASB"
+        },
+        {
+          "url": "https://coraise.kr/network/axgate/",
+          "anchor": "AXGATE"
+        },
+        {
+          "url": "https://coraise.kr/network/axgate/",
+          "anchor": "CC인증 국산 UTM"
+        },
+        {
+          "url": "https://coraise.kr/network/netgear/",
+          "anchor": "NETGEAR"
+        },
+        {
+          "url": "https://coraise.kr/network/cisco/",
+          "anchor": "CISCO Partner"
+        },
+        {
+          "url": "https://coraise.kr/network/cisco/",
+          "anchor": "Catalyst · Meraki 스위치"
+        },
+        {
+          "url": "https://coraise.kr/network/aruba-networks-hpe/",
+          "anchor": "ARUBA"
+        },
+        {
+          "url": "https://coraise.kr/network/aruba-networks-hpe/",
+          "anchor": "글로벌 무선 1위"
+        },
+        {
+          "url": "https://coraise.kr/network/ruckus-network/",
+          "anchor": "Ruckus Best AP"
+        },
+        {
+          "url": "https://coraise.kr/network/ruckus-network/",
+          "anchor": "안정적인 무선AP"
+        },
+        {
+          "url": "https://coraise.kr/network/zyxel/",
+          "anchor": "ZyXEL"
+        },
+        {
+          "url": "https://coraise.kr/network/zyxel/zyxel-utm/",
+          "anchor": "UTM"
+        },
+        {
+          "url": "https://coraise.kr/network/zyxel/zyxel-wireless/",
+          "anchor": "Wireless"
+        },
+        {
+          "url": "https://coraise.kr/network/cloud-networking-nebula/",
+          "anchor": "Cloud (NEBULA)"
+        },
+        {
+          "url": "https://coraise.kr/network/zyxel/zyxel-download/",
+          "anchor": "Download"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "유지보수 Service Level"
+        },
+        {
+          "url": "https://www.notion.so/coraise/Level-SLA-ff3920859f334fb780cade145fd4410a",
+          "anchor": "네트워크 유지보수(SLA)"
+        },
+        {
+          "url": "https://www.notion.so/coraise/4b7401ba3edf405eb5377b7bc992530b",
+          "anchor": "비유지보수 지원(Network)"
+        },
+        {
+          "url": "https://coraise.kr/network/crn/",
+          "anchor": "CRN 서비스 네트워크 구독서비스 가장 인기 많은 네트워크 구독서비스!"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "I T I n f r a"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "IT Infra 코레이즈 자사 솔루션으로 Active Direcotory(AD)와의 활용성을 높여보세요. 많은 대기업들 AD 환경에서 만족하면서 사용중입니다."
+        },
+        {
+          "url": "https://adpac.coraise.co.kr/",
+          "anchor": "ADPaC 자사솔루션 4가지 기능을 모두 포함한 GS인증1등급 AD관리 솔루션"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/ad-exchange/sync-manager/",
+          "anchor": "* SyncManager 싱크매니저 AD와 인사DB간의 Integration 연동 솔루션"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/ad-exchange/ad-password-changer/",
+          "anchor": "* PassChanger 패쓰체인저 AD패스워드 변경솔루션"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/teams_org/",
+          "anchor": "* MSTeams 조직도 팀즈 조직도 MS 팀즈 조직도 / Organization Chart (C.조직도)"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/ad-exchange/ad-manager/",
+          "anchor": "* ADManager AD매니저 AD Web 관리형 Tool"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/idpac/",
+          "anchor": "ID PaC 자사솔루션 M365, Google 클라우드 인사연동 솔루션"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/infra-c-org/",
+          "anchor": "C.조직도 자사솔루션 GWS, M365, Chome 브라우저 연동가능한 조직도"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/ad-exchange/",
+          "anchor": "ActiveDirectory AD 구축 및 운영(유지보수)"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/cloudad/",
+          "anchor": "CloudAD AD 구독서비스 코레이즈가 책임지고 운영하는 AD 구독서비스"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/m365_maintenance/",
+          "anchor": "M365 유지보수(EMS) M365 BP, E3, E5 MS전문가의 Intune &#038; MIP (구축 &#038; 유지보수)"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/mdm/",
+          "anchor": "MDM 솔루션 Jamf, Intune 전문가 설계(구축/운영)"
+        },
+        {
+          "url": "https://coraise.kr/solution/ai-security/",
+          "anchor": "AI보안 NEW"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "S A S E ( 보 안 / 새 시 )"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "SASE Network와 Security 모두 통합한 Zero Trust 보안을 구축하세요."
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "SASE 통합 보안 솔루션"
+        },
+        {
+          "url": "https://coraise.kr/network/fortinet/fortisase/",
+          "anchor": "FortiSASE"
+        },
+        {
+          "url": "https://coraise.kr/network/cloudflare/",
+          "anchor": "Cloudflare"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "IAM 계정 및 인증"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/okta/",
+          "anchor": "OKTA (옥타)"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/ad-exchange/",
+          "anchor": "ActiveDirectory"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "ZTNA/CASB 제로트러스트"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/ztna-forticlient/",
+          "anchor": "FortiEndpoint"
+        },
+        {
+          "url": "https://coraise.kr/solution/forticasb/",
+          "anchor": "FortiCASB"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "EDR/XDR AI기반의 보안솔루션"
+        },
+        {
+          "url": "https://coraise.kr/solution/sentinelone/",
+          "anchor": "SentinelOne"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "DLP 자료 유출방지"
+        },
+        {
+          "url": "https://coraise.kr/solution/endpoint-protector/",
+          "anchor": "Netwrix Endpoint Protector"
+        },
+        {
+          "url": "https://coraise.kr/fortidlp/",
+          "anchor": "FortiDLP(GWS,M365)"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "eMAIL 이메일보안 솔루션"
+        },
+        {
+          "url": "https://coraise.kr/solution/emailprotection/",
+          "anchor": "FortiMail"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "NAC 네트워크엑세스제어"
+        },
+        {
+          "url": "https://coraise.kr/solution/geniannac/",
+          "anchor": "Genian"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "Software(Cloud)"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "Cloud Software 기업에 필요한 소프트웨어를 제공하고 있습니다. 강력한 파트너십과 기술지원까지 모두 함께 제공해 드립니다. 코레이즈는 Audit(감사/단속) 대응 컨설팅도 가능합니다."
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "SaaS"
+        },
+        {
+          "url": "https://coraise.kr/software/google-2/",
+          "anchor": "Google Workspace (GWS)"
+        },
+        {
+          "url": "https://coraise.kr/software/office365/",
+          "anchor": "Microsoft 365 (Office365)"
+        },
+        {
+          "url": "https://www.coraise.club/",
+          "anchor": "GotSales (CRM) 자사솔루션"
+        },
+        {
+          "url": "https://coraise.kr/software/coworkday/",
+          "anchor": "Cowork.day (그룹웨어) 자사솔루션"
+        },
+        {
+          "url": "https://coraise.kr/software/adobe-2/",
+          "anchor": "Adobe (CC/CCT)"
+        },
+        {
+          "url": "https://coraise.kr/software/dropbox/",
+          "anchor": "Dropbox Business (드롭박스)"
+        },
+        {
+          "url": "https://coraise.kr/software/teamviewer-3/",
+          "anchor": "TeamViewer (팀뷰어)"
+        },
+        {
+          "url": "https://coraise.kr/solution/jamf/",
+          "anchor": "jamf (Apple MDM)"
+        },
+        {
+          "url": "https://coraise.kr/solution/iru/",
+          "anchor": "Iru (통합 MDM · UEM)"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "IaaS"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/amazon-web-service-aws/",
+          "anchor": "Amazon Web Service (AWS)"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "Etc"
+        },
+        {
+          "url": "https://coraise.kr/acronis/",
+          "anchor": "Acronis Cyber Protect (백업)"
+        },
+        {
+          "url": "https://coraise.kr/solution/eset/",
+          "anchor": "ESET(EPP 백신)"
+        },
+        {
+          "url": "https://coraise.kr/software/acdsee/",
+          "anchor": "ACDSee"
+        },
+        {
+          "url": "https://coraise.kr/software/jetbrains/",
+          "anchor": "JetBrains"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "AutoDesk"
+        },
+        {
+          "url": "https://coraise.kr/software/houdini/",
+          "anchor": "Houdini (후디니)"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "한글(HNC)"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "Hardware"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "Hardware 서버, 데스크탑, 노트북, 모니터, 복합기등 기업운영에 필요한 하드웨어에 대한 강력한 유통 파트너십을 보유하고 있습니다."
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "Hardware"
+        },
+        {
+          "url": "https://coraise.kr/hardware/apple/",
+          "anchor": "Apple (애플)"
+        },
+        {
+          "url": "https://coraise.kr/solution/video-conference-solution/",
+          "anchor": "Video Conference (화상회의)"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "컴퓨터/노트북 (Desktop/Laptop)"
+        },
+        {
+          "url": "https://coraise.kr/hardware/logitech/",
+          "anchor": "Logitech"
+        },
+        {
+          "url": "https://coraise.kr/hardware/lg/",
+          "anchor": "LG전자"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "SAMSUNG"
+        },
+        {
+          "url": "https://coraise.kr/hardware/lenovo/",
+          "anchor": "Lenovo"
+        },
+        {
+          "url": "https://coraise.kr/hardware/wacom/",
+          "anchor": "wacom"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "Server"
+        },
+        {
+          "url": "https://coraise.kr/hardware/synology/",
+          "anchor": "Synology (NAS)"
+        },
+        {
+          "url": "https://coraise.kr/hardware/dell/",
+          "anchor": "Dell"
+        },
+        {
+          "url": "https://coraise.kr/hardware/hp/",
+          "anchor": "HP"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "Intel"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "Etc"
+        },
+        {
+          "url": "https://coraise.kr/hardware/axis-cctv/",
+          "anchor": "AXIS (CCTV)"
+        },
+        {
+          "url": "https://coraise.kr/hardware/fujifilm/",
+          "anchor": "FUJIFILM (복합기)"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/apc-ups/",
+          "anchor": "APC (UPS)"
+        },
+        {
+          "url": "https://coraise.kr/hardware/defog/",
+          "anchor": "DEFOG (Rack)"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/cloudad/",
+          "anchor": "AD 구독서비스 (CloudAD)"
+        },
+        {
+          "url": "https://coraise.kr/network/crn/",
+          "anchor": "네트워크 구독서비스(CRN)"
+        },
+        {
+          "url": "https://coraise.kr/network/comon/",
+          "anchor": "COMON 코몬 (NMS)"
+        },
+        {
+          "url": "https://coraise.kr/solution/mailmigration_codetwo/",
+          "anchor": "MAIL 마이그레이션(M365)"
+        },
+        {
+          "url": "https://coraise.kr/forensics/",
+          "anchor": "디지털포렌식 서비스"
+        },
+        {
+          "url": "https://coraise.kr/advisory/",
+          "anchor": "기업IT 자문서비스"
+        },
+        {
+          "url": "https://coraise.kr/local-ai/",
+          "anchor": "Local AI LLM (Mac Studio)"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://coraise.kr/portfolio/contact/",
+          "anchor": "Sales Contact 영업/견적문의"
+        },
+        {
+          "url": "https://coraise.kr/support/",
+          "anchor": "Remote Support 원격지원"
+        },
+        {
+          "url": "https://coraise.kr/en/",
+          "anchor": "EN"
+        },
+        {
+          "url": "https://coraise.kr/",
+          "anchor": "0"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "Close Search"
+        },
+        {
+          "url": "https://blog.naver.com/coraise",
+          "anchor": "CORAISE 공식 BLOG 방문하기"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/",
+          "anchor": "LVE코리아"
+        },
+        {
+          "url": "https://coraise.kr/category/interview/",
+          "anchor": "Interview"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/",
+          "anchor": "LVE코리아"
+        },
+        {
+          "url": "https://coraise.kr/author/coraise/",
+          "anchor": ""
+        },
+        {
+          "url": "https://coraise.kr/author/coraise/",
+          "anchor": "코레이즈 기술팀"
+        },
+        {
+          "url": "https://coraise.kr/digicap/",
+          "anchor": "디지캡"
+        },
+        {
+          "url": "https://coraise.kr/category/interview/",
+          "anchor": "Interview"
+        },
+        {
+          "url": "https://coraise.kr/digicap/",
+          "anchor": "디지캡"
+        },
+        {
+          "url": "https://coraise.kr/author/coraise/",
+          "anchor": ""
+        },
+        {
+          "url": "https://coraise.kr/author/coraise/",
+          "anchor": "코레이즈 기술팀"
+        },
+        {
+          "url": "https://coraise.kr/antstudio/",
+          "anchor": "앤트스튜디오"
+        },
+        {
+          "url": "https://coraise.kr/category/interview/",
+          "anchor": "Interview"
+        },
+        {
+          "url": "https://coraise.kr/antstudio/",
+          "anchor": "앤트스튜디오"
+        },
+        {
+          "url": "https://coraise.kr/author/coraise/",
+          "anchor": ""
+        },
+        {
+          "url": "https://coraise.kr/author/coraise/",
+          "anchor": "코레이즈 기술팀"
+        },
+        {
+          "url": "https://coraise.kr/dsrv/",
+          "anchor": "DSRV"
+        },
+        {
+          "url": "https://coraise.kr/category/interview/",
+          "anchor": "Interview"
+        },
+        {
+          "url": "https://coraise.kr/dsrv/",
+          "anchor": "DSRV"
+        },
+        {
+          "url": "https://coraise.kr/author/coraise/",
+          "anchor": ""
+        },
+        {
+          "url": "https://coraise.kr/author/coraise/",
+          "anchor": "코레이즈 기술팀"
+        },
+        {
+          "url": "https://coraise.kr/neoimmunetech/",
+          "anchor": "네오이뮨텍"
+        },
+        {
+          "url": "https://coraise.kr/category/interview/",
+          "anchor": "Interview"
+        },
+        {
+          "url": "https://coraise.kr/neoimmunetech/",
+          "anchor": "네오이뮨텍"
+        },
+        {
+          "url": "https://coraise.kr/author/coraise/",
+          "anchor": ""
+        },
+        {
+          "url": "https://coraise.kr/author/coraise/",
+          "anchor": "코레이즈 기술팀"
+        },
+        {
+          "url": "https://coraise.kr/bagelcode/",
+          "anchor": "베이글코드"
+        },
+        {
+          "url": "https://coraise.kr/category/interview/",
+          "anchor": "Interview"
+        },
+        {
+          "url": "https://coraise.kr/bagelcode/",
+          "anchor": "베이글코드"
+        },
+        {
+          "url": "https://coraise.kr/author/coraise/",
+          "anchor": ""
+        },
+        {
+          "url": "https://coraise.kr/author/coraise/",
+          "anchor": "코레이즈 기술팀"
+        },
+        {
+          "url": "http://main/",
+          "anchor": "/ View All Posts"
+        },
+        {
+          "url": "https://coraise.kr/akis-coraise-mou-2026/",
+          "anchor": ""
+        },
+        {
+          "url": "https://coraise.kr/akis-coraise-mou-2026/",
+          "anchor": "AK아이에스-코레이즈홀딩스, IT 인프라·보안 사업 확대 위한 업무협약 체결"
+        },
+        {
+          "url": "https://coraise.kr/author/coraise/",
+          "anchor": "코레이즈 기술팀"
+        },
+        {
+          "url": "https://coraise.kr/category/notice/",
+          "anchor": "Notice"
+        },
+        {
+          "url": "https://coraise.kr/category/reference/",
+          "anchor": "Reference"
+        },
+        {
+          "url": "https://coraise.kr/akis-coraise-mou-2026/#respond",
+          "anchor": "No Comments"
+        },
+        {
+          "url": "https://coraise.kr/ops-automation-seminar-2026/",
+          "anchor": ""
+        },
+        {
+          "url": "https://coraise.kr/ops-automation-seminar-2026/",
+          "anchor": "코레이즈 운영 자동화 세미나 — 입사부터 퇴사까지, IT는 자동으로"
+        },
+        {
+          "url": "https://coraise.kr/author/coraise/",
+          "anchor": "코레이즈 기술팀"
+        },
+        {
+          "url": "https://coraise.kr/category/notice/",
+          "anchor": "Notice"
+        },
+        {
+          "url": "https://coraise.kr/category/reference/",
+          "anchor": "Reference"
+        },
+        {
+          "url": "https://coraise.kr/ops-automation-seminar-2026/#respond",
+          "anchor": "No Comments"
+        },
+        {
+          "url": "https://coraise.kr/wireless-troubleshooting/",
+          "anchor": ""
+        },
+        {
+          "url": "https://coraise.kr/wireless-troubleshooting/",
+          "anchor": "Wi-Fi 무선 장애 해결 (대규모 환경 끊김현상)"
+        },
+        {
+          "url": "https://coraise.kr/author/coraise/",
+          "anchor": "코레이즈 기술팀"
+        },
+        {
+          "url": "https://coraise.kr/category/network/",
+          "anchor": "Network"
+        },
+        {
+          "url": "https://coraise.kr/category/reference/",
+          "anchor": "Reference"
+        },
+        {
+          "url": "https://coraise.kr/wireless-troubleshooting/#respond",
+          "anchor": "No Comments"
+        },
+        {
+          "url": "https://coraise.kr/ismsp-solution/",
+          "anchor": ""
+        },
+        {
+          "url": "https://coraise.kr/ismsp-solution/",
+          "anchor": "ISMS 정보보호 관리체계 인증 &#8211; 보안 솔루션 구축(망분리)"
+        },
+        {
+          "url": "https://coraise.kr/author/coraise/",
+          "anchor": "코레이즈 기술팀"
+        },
+        {
+          "url": "https://coraise.kr/category/reference/",
+          "anchor": "Reference"
+        },
+        {
+          "url": "https://coraise.kr/ismsp-solution/#respond",
+          "anchor": "No Comments"
+        },
+        {
+          "url": "https://coraise.kr/sase-consulting/",
+          "anchor": ""
+        },
+        {
+          "url": "https://coraise.kr/sase-consulting/",
+          "anchor": "SASE 보안인프라 컨설팅"
+        },
+        {
+          "url": "https://coraise.kr/author/coraise/",
+          "anchor": "코레이즈 기술팀"
+        },
+        {
+          "url": "https://coraise.kr/category/okta/",
+          "anchor": "Okta"
+        },
+        {
+          "url": "https://coraise.kr/category/reference/",
+          "anchor": "Reference"
+        },
+        {
+          "url": "https://coraise.kr/sase-consulting/#respond",
+          "anchor": "No Comments"
+        },
+        {
+          "url": "https://coraise.kr/costory-reference/",
+          "anchor": ""
+        },
+        {
+          "url": "https://coraise.kr/costory-reference/",
+          "anchor": "Google G Suite &#038; Active Directory Integration"
+        },
+        {
+          "url": "https://coraise.kr/author/coraise/",
+          "anchor": "코레이즈 기술팀"
+        },
+        {
+          "url": "https://coraise.kr/category/active-directory/",
+          "anchor": "Active Directory"
+        },
+        {
+          "url": "https://coraise.kr/category/reference/",
+          "anchor": "Reference"
+        },
+        {
+          "url": "https://coraise.kr/costory-reference/#respond",
+          "anchor": "No Comments"
+        },
+        {
+          "url": "https://coraise.kr/portfolio/why-coraise/",
+          "anchor": "Why CORAISE"
+        },
+        {
+          "url": "https://coraise.kr/portfolio/partners/",
+          "anchor": "PARTNERS"
+        },
+        {
+          "url": "https://coraise.kr/portfolio/client/",
+          "anchor": "CLIENT"
+        },
+        {
+          "url": "https://coraise.kr/portfolio/work/",
+          "anchor": "WORK"
+        },
+        {
+          "url": "https://coraise.kr/portfolio/contact/",
+          "anchor": "CONTACT"
+        },
+        {
+          "url": "https://coraise.kr/sase-consulting/",
+          "anchor": "SASE 보안 컨설팅 보기"
+        },
+        {
+          "url": "https://coraise.kr/main/about/",
+          "anchor": "회사소개"
+        },
+        {
+          "url": "https://coraise.kr/main/about/",
+          "anchor": "About"
+        },
+        {
+          "url": "https://coraise.kr/esg/",
+          "anchor": "ESG 윤리경영"
+        },
+        {
+          "url": "https://coraise.kr/main/recruit/",
+          "anchor": "채용"
+        },
+        {
+          "url": "https://coraise.kr/portfolio/client/",
+          "anchor": "고객사"
+        },
+        {
+          "url": "https://coraise.kr/portfolio/partners/",
+          "anchor": "파트너스"
+        },
+        {
+          "url": "https://coraise.kr/main/interview/",
+          "anchor": "블로그"
+        },
+        {
+          "url": "https://coraise.kr/network/fortinet/",
+          "anchor": "Network"
+        },
+        {
+          "url": "https://coraise.kr/network/fortinet/",
+          "anchor": "FortiGate (UTM)"
+        },
+        {
+          "url": "https://coraise.kr/network/fortinet/fortisase/",
+          "anchor": "FortiSASE"
+        },
+        {
+          "url": "https://coraise.kr/network/fortinet/fortinetsase/",
+          "anchor": "Fortinet LAN-EDGE"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/ztna-forticlient/",
+          "anchor": "FortiClient (ZTNA)"
+        },
+        {
+          "url": "https://coraise.kr/network/axgate/",
+          "anchor": "AXGATE"
+        },
+        {
+          "url": "https://coraise.kr/network/aruba-networks-hpe/",
+          "anchor": "ARUBA"
+        },
+        {
+          "url": "https://coraise.kr/network/zyxel/",
+          "anchor": "ZyXEL"
+        },
+        {
+          "url": "https://coraise.kr/network/ruckus-network/",
+          "anchor": "Ruckus 무선AP"
+        },
+        {
+          "url": "https://coraise.kr/network/axgate/",
+          "anchor": "국산 UTM (CC인증)"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/ztna-forticlient/",
+          "anchor": "IT Infra · 자사솔루션"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/idpac/",
+          "anchor": "ADPaC"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/cloudad/",
+          "anchor": "CloudAD"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/ad-exchange/sync-manager/",
+          "anchor": "SyncManager"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/ad-exchange/ad-password-changer/",
+          "anchor": "PassChanger"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/ad-exchange/ad-manager/",
+          "anchor": "ADManager"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/teams_org/",
+          "anchor": "MSTeams 조직도"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/ad-exchange/",
+          "anchor": "Active Directory"
+        },
+        {
+          "url": "https://coraise.kr/network/fortinet/fortinetsase/",
+          "anchor": "SASE · 보안"
+        },
+        {
+          "url": "https://coraise.kr/solution/ai-security/",
+          "anchor": "AI보안 (생성형 AI 유출 방지)"
+        },
+        {
+          "url": "https://coraise.kr/network/fortinet/fortisase/",
+          "anchor": "FortiSASE"
+        },
+        {
+          "url": "https://coraise.kr/network/cloudflare/",
+          "anchor": "Cloudflare"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/okta/",
+          "anchor": "Okta"
+        },
+        {
+          "url": "https://coraise.kr/solution/sentinelone/",
+          "anchor": "SentinelOne"
+        },
+        {
+          "url": "https://coraise.kr/solution/endpoint-protector/",
+          "anchor": "NETWRIX"
+        },
+        {
+          "url": "https://coraise.kr/solution/emailprotection/",
+          "anchor": "FortiMail"
+        },
+        {
+          "url": "https://coraise.kr/solution/forticasb/",
+          "anchor": "FortiCASB"
+        },
+        {
+          "url": "https://coraise.kr/software/google-2/",
+          "anchor": "Software (Cloud)"
+        },
+        {
+          "url": "https://coraise.kr/software/google-2/",
+          "anchor": "Google Workspace"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/ad-exchange/sync-manager/",
+          "anchor": "Microsoft 365"
+        },
+        {
+          "url": "https://coraise.kr/software/adobe-2/",
+          "anchor": "Adobe"
+        },
+        {
+          "url": "https://coraise.kr/software/dropbox/",
+          "anchor": "Dropbox"
+        },
+        {
+          "url": "https://coraise.kr/solution/jamf/",
+          "anchor": "Jamf"
+        },
+        {
+          "url": "https://coraise.kr/acronis/",
+          "anchor": "Acronis"
+        },
+        {
+          "url": "https://coraise.kr/software/unity/",
+          "anchor": "Unity"
+        },
+        {
+          "url": "https://coraise.kr/hardware/apple/",
+          "anchor": "Hardware"
+        },
+        {
+          "url": "https://coraise.kr/hardware/apple/",
+          "anchor": "Apple"
+        },
+        {
+          "url": "https://coraise.kr/hardware/lg/",
+          "anchor": "LG전자"
+        },
+        {
+          "url": "https://coraise.kr/hardware/lenovo/",
+          "anchor": "Lenovo"
+        },
+        {
+          "url": "https://coraise.kr/hardware/dell/",
+          "anchor": "Dell"
+        },
+        {
+          "url": "https://coraise.kr/hardware/synology/",
+          "anchor": "Synology"
+        },
+        {
+          "url": "https://coraise.kr/hardware/axis-cctv/",
+          "anchor": "AXIS CCTV"
+        },
+        {
+          "url": "https://coraise.kr/hardware/fujifilm/",
+          "anchor": "FUJIFILM"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/apc-ups/",
+          "anchor": "APC (UPS)"
+        },
+        {
+          "url": "https://coraise.kr/advisory/",
+          "anchor": "IT 자문서비스"
+        },
+        {
+          "url": "https://coraise.kr/solution/mailmigration_codetwo/",
+          "anchor": "메일 마이그레이션"
+        },
+        {
+          "url": "https://coraise.kr/forensics/",
+          "anchor": "디지털 포렌식"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/ad-exchange/",
+          "anchor": "유지보수"
+        },
+        {
+          "url": "https://coraise.kr/portfolio/contact/",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://coraise.kr/portfolio/contact/",
+          "anchor": "견적 · 문의"
+        },
+        {
+          "url": "tel:1833-5805",
+          "anchor": "대표번호 1833-5805"
+        },
+        {
+          "url": "mailto:sales@coraise.co.kr",
+          "anchor": "sales@coraise.co.kr"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "Close Menu"
+        },
+        {
+          "url": "https://coraise.kr/",
+          "anchor": "Main"
+        },
+        {
+          "url": "https://coraise.kr/main/about/",
+          "anchor": "About"
+        },
+        {
+          "url": "https://coraise.kr/esg/",
+          "anchor": "ESG(윤리경영)"
+        },
+        {
+          "url": "https://coraise.kr/main/recruit/",
+          "anchor": "Recruit(채용)"
+        },
+        {
+          "url": "https://coraise.kr/portfolio/client/",
+          "anchor": "Clients"
+        },
+        {
+          "url": "https://coraise.kr/portfolio/partners/",
+          "anchor": "Partners"
+        },
+        {
+          "url": "https://coraise.kr/main/interview/",
+          "anchor": "BLOG"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "Network"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "Network UTM, Switch, Wireless 까지 네트워크 &#038; 보안에 관련된 All-in-One Support 가능합니다."
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "Fortinet Champion #1"
+        },
+        {
+          "url": "https://coraise.kr/network/fortinet/",
+          "anchor": "FortiGate (UTM)"
+        },
+        {
+          "url": "https://coraise.kr/network/fortinet/fortilanedge/",
+          "anchor": "Fortinet LAN-EDGE"
+        },
+        {
+          "url": "https://coraise.kr/network/fortinet/fortisase/",
+          "anchor": "FortiSASE"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/ztna-forticlient/",
+          "anchor": "FortiEndpoint (ZTNA·EDR)"
+        },
+        {
+          "url": "https://coraise.kr/solution/forticasb/",
+          "anchor": "FortiCASB"
+        },
+        {
+          "url": "https://coraise.kr/network/axgate/",
+          "anchor": "AXGATE"
+        },
+        {
+          "url": "https://coraise.kr/network/axgate/",
+          "anchor": "CC인증 국산 UTM"
+        },
+        {
+          "url": "https://coraise.kr/network/netgear/",
+          "anchor": "NETGEAR"
+        },
+        {
+          "url": "https://coraise.kr/network/cisco/",
+          "anchor": "CISCO Partner"
+        },
+        {
+          "url": "https://coraise.kr/network/cisco/",
+          "anchor": "Catalyst · Meraki 스위치"
+        },
+        {
+          "url": "https://coraise.kr/network/aruba-networks-hpe/",
+          "anchor": "ARUBA"
+        },
+        {
+          "url": "https://coraise.kr/network/aruba-networks-hpe/",
+          "anchor": "글로벌 무선 1위"
+        },
+        {
+          "url": "https://coraise.kr/network/ruckus-network/",
+          "anchor": "Ruckus Best AP"
+        },
+        {
+          "url": "https://coraise.kr/network/ruckus-network/",
+          "anchor": "안정적인 무선AP"
+        },
+        {
+          "url": "https://coraise.kr/network/zyxel/",
+          "anchor": "ZyXEL"
+        },
+        {
+          "url": "https://coraise.kr/network/zyxel/zyxel-utm/",
+          "anchor": "UTM"
+        },
+        {
+          "url": "https://coraise.kr/network/zyxel/zyxel-wireless/",
+          "anchor": "Wireless"
+        },
+        {
+          "url": "https://coraise.kr/network/cloud-networking-nebula/",
+          "anchor": "Cloud (NEBULA)"
+        },
+        {
+          "url": "https://coraise.kr/network/zyxel/zyxel-download/",
+          "anchor": "Download"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "유지보수 Service Level"
+        },
+        {
+          "url": "https://www.notion.so/coraise/Level-SLA-ff3920859f334fb780cade145fd4410a",
+          "anchor": "네트워크 유지보수(SLA)"
+        },
+        {
+          "url": "https://www.notion.so/coraise/4b7401ba3edf405eb5377b7bc992530b",
+          "anchor": "비유지보수 지원(Network)"
+        },
+        {
+          "url": "https://coraise.kr/network/crn/",
+          "anchor": "CRN 서비스 네트워크 구독서비스 가장 인기 많은 네트워크 구독서비스!"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "IT Infra"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "IT Infra 코레이즈 자사 솔루션으로 Active Direcotory(AD)와의 활용성을 높여보세요. 많은 대기업들 AD 환경에서 만족하면서 사용중입니다."
+        },
+        {
+          "url": "https://adpac.coraise.co.kr/",
+          "anchor": "ADPaC 자사솔루션 4가지 기능을 모두 포함한 GS인증1등급 AD관리 솔루션"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/ad-exchange/sync-manager/",
+          "anchor": "* SyncManager 싱크매니저 AD와 인사DB간의 Integration 연동 솔루션"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/ad-exchange/ad-password-changer/",
+          "anchor": "* PassChanger 패쓰체인저 AD패스워드 변경솔루션"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/teams_org/",
+          "anchor": "* MSTeams 조직도 팀즈 조직도 MS 팀즈 조직도 / Organization Chart (C.조직도)"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/ad-exchange/ad-manager/",
+          "anchor": "* ADManager AD매니저 AD Web 관리형 Tool"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/idpac/",
+          "anchor": "ID PaC 자사솔루션 M365, Google 클라우드 인사연동 솔루션"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/infra-c-org/",
+          "anchor": "C.조직도 자사솔루션 GWS, M365, Chome 브라우저 연동가능한 조직도"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/ad-exchange/",
+          "anchor": "ActiveDirectory AD 구축 및 운영(유지보수)"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/cloudad/",
+          "anchor": "CloudAD AD 구독서비스 코레이즈가 책임지고 운영하는 AD 구독서비스"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/m365_maintenance/",
+          "anchor": "M365 유지보수(EMS) M365 BP, E3, E5 MS전문가의 Intune &#038; MIP (구축 &#038; 유지보수)"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/mdm/",
+          "anchor": "MDM 솔루션 Jamf, Intune 전문가 설계(구축/운영)"
+        },
+        {
+          "url": "https://coraise.kr/solution/ai-security/",
+          "anchor": "AI보안 NEW"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "SASE (보안/새시)"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "SASE Network와 Security 모두 통합한 Zero Trust 보안을 구축하세요."
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "SASE 통합 보안 솔루션"
+        },
+        {
+          "url": "https://coraise.kr/network/fortinet/fortisase/",
+          "anchor": "FortiSASE"
+        },
+        {
+          "url": "https://coraise.kr/network/cloudflare/",
+          "anchor": "Cloudflare"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "IAM 계정 및 인증"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/okta/",
+          "anchor": "OKTA (옥타)"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/ad-exchange/",
+          "anchor": "ActiveDirectory"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "ZTNA/CASB 제로트러스트"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/ztna-forticlient/",
+          "anchor": "FortiEndpoint"
+        },
+        {
+          "url": "https://coraise.kr/solution/forticasb/",
+          "anchor": "FortiCASB"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "EDR/XDR AI기반의 보안솔루션"
+        },
+        {
+          "url": "https://coraise.kr/solution/sentinelone/",
+          "anchor": "SentinelOne"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "DLP 자료 유출방지"
+        },
+        {
+          "url": "https://coraise.kr/solution/endpoint-protector/",
+          "anchor": "Netwrix Endpoint Protector"
+        },
+        {
+          "url": "https://coraise.kr/fortidlp/",
+          "anchor": "FortiDLP(GWS,M365)"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "eMAIL 이메일보안 솔루션"
+        },
+        {
+          "url": "https://coraise.kr/solution/emailprotection/",
+          "anchor": "FortiMail"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "NAC 네트워크엑세스제어"
+        },
+        {
+          "url": "https://coraise.kr/solution/geniannac/",
+          "anchor": "Genian"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "Software(Cloud)"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "Cloud Software 기업에 필요한 소프트웨어를 제공하고 있습니다. 강력한 파트너십과 기술지원까지 모두 함께 제공해 드립니다. 코레이즈는 Audit(감사/단속) 대응 컨설팅도 가능합니다."
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "SaaS"
+        },
+        {
+          "url": "https://coraise.kr/software/google-2/",
+          "anchor": "Google Workspace (GWS)"
+        },
+        {
+          "url": "https://coraise.kr/software/office365/",
+          "anchor": "Microsoft 365 (Office365)"
+        },
+        {
+          "url": "https://www.coraise.club/",
+          "anchor": "GotSales (CRM) 자사솔루션"
+        },
+        {
+          "url": "https://coraise.kr/software/coworkday/",
+          "anchor": "Cowork.day (그룹웨어) 자사솔루션"
+        },
+        {
+          "url": "https://coraise.kr/software/adobe-2/",
+          "anchor": "Adobe (CC/CCT)"
+        },
+        {
+          "url": "https://coraise.kr/software/dropbox/",
+          "anchor": "Dropbox Business (드롭박스)"
+        },
+        {
+          "url": "https://coraise.kr/software/teamviewer-3/",
+          "anchor": "TeamViewer (팀뷰어)"
+        },
+        {
+          "url": "https://coraise.kr/solution/jamf/",
+          "anchor": "jamf (Apple MDM)"
+        },
+        {
+          "url": "https://coraise.kr/solution/iru/",
+          "anchor": "Iru (통합 MDM · UEM)"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "IaaS"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/amazon-web-service-aws/",
+          "anchor": "Amazon Web Service (AWS)"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "Etc"
+        },
+        {
+          "url": "https://coraise.kr/acronis/",
+          "anchor": "Acronis Cyber Protect (백업)"
+        },
+        {
+          "url": "https://coraise.kr/solution/eset/",
+          "anchor": "ESET(EPP 백신)"
+        },
+        {
+          "url": "https://coraise.kr/software/acdsee/",
+          "anchor": "ACDSee"
+        },
+        {
+          "url": "https://coraise.kr/software/jetbrains/",
+          "anchor": "JetBrains"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "AutoDesk"
+        },
+        {
+          "url": "https://coraise.kr/software/houdini/",
+          "anchor": "Houdini (후디니)"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "한글(HNC)"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "Hardware"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "Hardware 서버, 데스크탑, 노트북, 모니터, 복합기등 기업운영에 필요한 하드웨어에 대한 강력한 유통 파트너십을 보유하고 있습니다."
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "Hardware"
+        },
+        {
+          "url": "https://coraise.kr/hardware/apple/",
+          "anchor": "Apple (애플)"
+        },
+        {
+          "url": "https://coraise.kr/solution/video-conference-solution/",
+          "anchor": "Video Conference (화상회의)"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "컴퓨터/노트북 (Desktop/Laptop)"
+        },
+        {
+          "url": "https://coraise.kr/hardware/logitech/",
+          "anchor": "Logitech"
+        },
+        {
+          "url": "https://coraise.kr/hardware/lg/",
+          "anchor": "LG전자"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "SAMSUNG"
+        },
+        {
+          "url": "https://coraise.kr/hardware/lenovo/",
+          "anchor": "Lenovo"
+        },
+        {
+          "url": "https://coraise.kr/hardware/wacom/",
+          "anchor": "wacom"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "Server"
+        },
+        {
+          "url": "https://coraise.kr/hardware/synology/",
+          "anchor": "Synology (NAS)"
+        },
+        {
+          "url": "https://coraise.kr/hardware/dell/",
+          "anchor": "Dell"
+        },
+        {
+          "url": "https://coraise.kr/hardware/hp/",
+          "anchor": "HP"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "Intel"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "Etc"
+        },
+        {
+          "url": "https://coraise.kr/hardware/axis-cctv/",
+          "anchor": "AXIS (CCTV)"
+        },
+        {
+          "url": "https://coraise.kr/hardware/fujifilm/",
+          "anchor": "FUJIFILM (복합기)"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/apc-ups/",
+          "anchor": "APC (UPS)"
+        },
+        {
+          "url": "https://coraise.kr/hardware/defog/",
+          "anchor": "DEFOG (Rack)"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/cloudad/",
+          "anchor": "AD 구독서비스 (CloudAD)"
+        },
+        {
+          "url": "https://coraise.kr/network/crn/",
+          "anchor": "네트워크 구독서비스(CRN)"
+        },
+        {
+          "url": "https://coraise.kr/network/comon/",
+          "anchor": "COMON 코몬 (NMS)"
+        },
+        {
+          "url": "https://coraise.kr/solution/mailmigration_codetwo/",
+          "anchor": "MAIL 마이그레이션(M365)"
+        },
+        {
+          "url": "https://coraise.kr/forensics/",
+          "anchor": "디지털포렌식 서비스"
+        },
+        {
+          "url": "https://coraise.kr/advisory/",
+          "anchor": "기업IT 자문서비스"
+        },
+        {
+          "url": "https://coraise.kr/local-ai/",
+          "anchor": "Local AI LLM (Mac Studio)"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://coraise.kr/portfolio/contact/",
+          "anchor": "Sales Contact 영업/견적문의"
+        },
+        {
+          "url": "https://coraise.kr/support/",
+          "anchor": "Remote Support 원격지원"
+        },
+        {
+          "url": "https://coraise.kr/en/",
+          "anchor": "EN"
+        },
+        {
+          "url": "https://www.facebook.com/%EC%BD%94%EB%A0%88%EC%9D%B4%EC%A6%88-469873903123964/",
+          "anchor": "facebook"
+        },
+        {
+          "url": "https://www.linkedin.com/company/coraise/?viewAsMember=true",
+          "anchor": "linkedin"
+        },
+        {
+          "url": "https://www.instagram.com/coraisecorp/",
+          "anchor": "instagram"
+        },
+        {
+          "url": "mailto:sales@coraise.co.kr",
+          "anchor": "email"
+        },
+        {
+          "url": "https://coraise.kr/#",
+          "anchor": ""
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://coraise.kr/#breadcrumblist",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "@id": "https://coraise.kr/#listItem",
+                  "position": 1,
+                  "name": "홈"
+                }
+              ]
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://coraise.kr/#organization",
+              "name": "코레이즈",
+              "description": "코레이즈는 서울 성수동 소재 기업 IT 토탈 컨설팅 기업으로, 네트워크 구축, SASE/Zero Trust 보안, Active Directory 인프라, 클라우드 소프트웨어, 하드웨어 유통을 직접 구축하고 기술지원합니다. 포티넷 Specialized 파트너, Okta 공식 파트너이며 Fortinet Best SASE Sales 2024를 수상했습니다.",
+              "url": "https://coraise.kr/",
+              "email": "sales@coraise.co.kr",
+              "telephone": "+8218335805",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://coraise.kr/wp-content/uploads/2018/11/cropped-Logo_Only_투명-1-270x270.png",
+                "@id": "https://coraise.kr/#organizationLogo"
+              },
+              "image": {
+                "@id": "https://coraise.kr/#organizationLogo"
+              },
+              "sameAs": [
+                "https://www.facebook.com/CORAISECORP/",
+                "https://www.instagram.com/coraisecorp/",
+                "https://www.youtube.com/channel/UCCQMFtvreh-JSomy3s-VP9g",
+                "https://www.linkedin.com/company/13657169/"
+              ]
+            },
+            {
+              "@type": "WebPage",
+              "@id": "https://coraise.kr/#webpage",
+              "url": "https://coraise.kr/",
+              "name": "코레이즈(CORAISE) | 기업 IT 컨설팅·네트워크 보안·SASE 구축 전문",
+              "description": "서울 성수동 소재 IT 컨설팅 기업 코레이즈. 포티넷 Specialized·Okta 공식 파트너로 SMB와 게임업계에 네트워크 구축, SASE/Zero Trust 보안, CRN 네트워크 구독서비스를 제공합니다.",
+              "inLanguage": "ko-KR",
+              "isPartOf": {
+                "@id": "https://coraise.kr/#website"
+              },
+              "breadcrumb": {
+                "@id": "https://coraise.kr/#breadcrumblist"
+              },
+              "image": {
+                "@type": "ImageObject",
+                "url": "https://coraise.kr/wp-content/uploads/2018/11/coraisess.jpg",
+                "@id": "https://coraise.kr/#mainImage",
+                "width": 4032,
+                "height": 3024
+              },
+              "primaryImageOfPage": {
+                "@id": "https://coraise.kr/#mainImage"
+              },
+              "datePublished": "2018-11-26T12:02:17+09:00",
+              "dateModified": "2026-12-21T13:29:38+09:00"
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://coraise.kr/#website",
+              "url": "https://coraise.kr/",
+              "name": "CORAISE Corporation",
+              "alternateName": "코레이즈",
+              "description": "주식회사 코레이즈홀딩스",
+              "inLanguage": "ko-KR",
+              "publisher": {
+                "@id": "https://coraise.kr/#organization"
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "@id": "https://coraise.kr/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "코레이즈는 어떤 회사인가요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "코레이즈(운영사: 주식회사 코레이즈홀딩스)는 서울 성수동에 위치한 기업 IT 토탈 컨설팅 기업입니다. 네트워크 구축, SASE·Zero Trust 보안, Active Directory 인프라, 클라우드·소프트웨어, 하드웨어 유통까지 기업 IT 전반을 직접 구축하고 기술지원합니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "어떤 IT 서비스를 제공하나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "네트워크(UTM·스위치·무선)와 SD-WAN 설계·구축, SASE/Zero Trust·IAM·DLP·NAC·EDR·ZTNA 보안 컨설팅, Active Directory·Okta 계정 인프라, Microsoft 365·Google Workspace 등 클라우드 소프트웨어 유통, 서버·NAS·CCTV 등 하드웨어 공급과 유지보수를 제공합니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "어떤 벤더 파트너십과 인증을 보유하고 있나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "포티넷(Fortinet) Specialized 파트너이자 Okta 공식 파트너이며, Fortinet Best SASE Sales 2024를 수상했습니다. 자사 Active Directory 관리 솔루션 ADPaC는 GS인증 1등급을 획득했습니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "SASE와 Zero Trust 보안도 구축해 주나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "네. FortiSASE·Cloudflare 기반으로 네트워크와 보안을 통합한 Zero Trust 아키텍처를 설계·구축합니다. IAM 계정관리, EDR/XDR(SentinelOne), 이메일 보안(FortiMail) 등 기업 보안 전반을 함께 지원합니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "주로 어떤 규모·업종의 고객과 일하나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "중소·중견기업(SMB)과 게임업계를 중심으로, 스타트업부터 바이오·제약까지 다양한 산업의 고객사를 지원합니다. 베이글코드, DSRV, 네오이뮨텍, 디지캡 등 실제 구축 사례를 홈페이지 고객 사례에서 확인하실 수 있습니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "ADPaC는 어떤 솔루션인가요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "ADPaC는 코레이즈가 자체 개발한 Active Directory 계정·자산 관리 솔루션으로 GS인증 1등급을 받았습니다. 클라우드형 CloudAD(구독형)로도 제공하며, 계정 동기화·비밀번호 관리 등 AD 운영을 자동화합니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "견적이나 상담은 어떻게 요청하나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "대표번호 1833-5805 또는 영업 문의 메일 sales@coraise.co.kr로 연락하시거나, 홈페이지 문의 페이지(coraise.kr/portfolio/contact/)를 통해 견적·상담을 요청하실 수 있습니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "사무실은 어디에 있나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "서울 성수동에 위치해 있습니다. 원격지원(Remote Support)도 제공하여 현장 방문이 어려운 경우에도 신속하게 기술지원을 받으실 수 있습니다."
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": [
+            "LocalBusiness",
+            "ProfessionalService"
+          ],
+          "@id": "https://coraise.kr/#localbusiness",
+          "name": "코레이즈",
+          "legalName": "주식회사 코레이즈홀딩스",
+          "alternateName": [
+            "CORAISE",
+            "코레이즈홀딩스",
+            "CORAISE Holdings"
+          ],
+          "description": "서울 성수동 소재 기업 IT 토탈 컨설팅 기업. 네트워크 구축, SASE/Zero Trust 보안, Active Directory 인프라, 클라우드 소프트웨어, 하드웨어 유통을 직접 구축·기술지원합니다.",
+          "url": "https://coraise.kr/",
+          "logo": "https://coraise.kr/wp-content/uploads/2018/11/cropped-Logo_Only_투명-1-270x270.png",
+          "image": "https://coraise.kr/wp-content/uploads/2026/08/coraise-og-1200x630-1.jpg",
+          "telephone": "+82-1833-5805",
+          "faxNumber": "+82-2-6930-5605",
+          "email": "sales@coraise.co.kr",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "성수일로 39-34, 서울숲 더스페이스 501~507호",
+            "addressLocality": "성동구",
+            "addressRegion": "서울특별시",
+            "postalCode": "04779",
+            "addressCountry": "KR"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "KR"
+          },
+          "knowsAbout": [
+            "기업 네트워크 구축",
+            "SASE",
+            "Zero Trust",
+            "Active Directory",
+            "MDM",
+            "Fortinet FortiGate",
+            "Okta SSO·MFA",
+            "Microsoft 365",
+            "Google Workspace",
+            "로컬 LLM 구축"
+          ],
+          "award": "Fortinet Best SASE Sales 2024",
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "sales",
+            "telephone": "+82-1833-5805",
+            "email": "sales@coraise.co.kr",
+            "availableLanguage": [
+              "ko",
+              "en"
+            ],
+            "url": "https://coraise.kr/portfolio/contact/"
+          },
+          "sameAs": [
+            "https://www.facebook.com/CORAISECORP/",
+            "https://www.instagram.com/coraisecorp/",
+            "https://www.youtube.com/channel/UCCQMFtvreh-JSomy3s-VP9g",
+            "https://www.linkedin.com/company/13657169/",
+            "https://www.coraiseholdings.com/"
+          ]
+        }
+      ],
+      "textLength": 10186,
+      "korean": true,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "rack",
+        "English"
+      ]
+    },
+    {
+      "status": 200,
+      "finalUrl": "https://coraise.kr/lvekorea/",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 2110,
+      "bytes": 243677,
+      "url": "https://coraise.kr/lvekorea/",
+      "title": "LVE코리아 서나함 대표 인터뷰 — 코레이즈 고객 사례",
+      "description": "스마트 무역 환경을 이끄는 LVE코리아 서나함 대표가 코레이즈 IT 서비스를 도입한 배경과 이용 후기를 직접 이야기합니다. 비슷한 규모의 기업이 참고할 수 있는 고객 인터뷰입니다.",
+      "canonical": "https://coraise.kr/lvekorea/",
+      "robots": "max-image-preview:large",
+      "h1": [
+        "LVE코리아"
+      ],
+      "h2": [
+        "Live, Love, Life, 진정한 가치를 전하다"
+      ],
+      "hreflang": [],
+      "links": [
+        {
+          "url": "https://coraise.kr/lvekorea/#ajax-content-wrap",
+          "anchor": "Skip to main content"
+        },
+        {
+          "url": "https://www.facebook.com/%EC%BD%94%EB%A0%88%EC%9D%B4%EC%A6%88-469873903123964/",
+          "anchor": "facebook"
+        },
+        {
+          "url": "https://www.linkedin.com/company/coraise/?viewAsMember=true",
+          "anchor": "linkedin"
+        },
+        {
+          "url": "https://www.instagram.com/coraisecorp/",
+          "anchor": "instagram"
+        },
+        {
+          "url": "mailto:sales@coraise.co.kr",
+          "anchor": "email"
+        },
+        {
+          "url": "http://www.coraiseholdings.com/",
+          "anchor": "CORAISE HOLDINGS"
+        },
+        {
+          "url": "https://www.coraise.kr/",
+          "anchor": "CORAISE KOREA"
+        },
+        {
+          "url": "https://coraise.kr/en/",
+          "anchor": "CORAISE (ENGLISH)"
+        },
+        {
+          "url": "https://coraise.kr/",
+          "anchor": ""
+        },
+        {
+          "url": "https://coraise.kr/",
+          "anchor": "0"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#slide-out-widget-area",
+          "anchor": "Menu"
+        },
+        {
+          "url": "https://coraise.kr/",
+          "anchor": "Main"
+        },
+        {
+          "url": "https://coraise.kr/main/about/",
+          "anchor": "About"
+        },
+        {
+          "url": "https://coraise.kr/esg/",
+          "anchor": "ESG(윤리경영)"
+        },
+        {
+          "url": "https://coraise.kr/main/recruit/",
+          "anchor": "Recruit(채용)"
+        },
+        {
+          "url": "https://coraise.kr/portfolio/client/",
+          "anchor": "Clients"
+        },
+        {
+          "url": "https://coraise.kr/portfolio/partners/",
+          "anchor": "Partners"
+        },
+        {
+          "url": "https://coraise.kr/main/interview/",
+          "anchor": "BLOG"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "N e t w o r k"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "Network UTM, Switch, Wireless 까지 네트워크 &#038; 보안에 관련된 All-in-One Support 가능합니다."
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "Fortinet Champion #1"
+        },
+        {
+          "url": "https://coraise.kr/network/fortinet/",
+          "anchor": "FortiGate (UTM)"
+        },
+        {
+          "url": "https://coraise.kr/network/fortinet/fortilanedge/",
+          "anchor": "Fortinet LAN-EDGE"
+        },
+        {
+          "url": "https://coraise.kr/network/fortinet/fortisase/",
+          "anchor": "FortiSASE"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/ztna-forticlient/",
+          "anchor": "FortiEndpoint (ZTNA·EDR)"
+        },
+        {
+          "url": "https://coraise.kr/solution/forticasb/",
+          "anchor": "FortiCASB"
+        },
+        {
+          "url": "https://coraise.kr/network/axgate/",
+          "anchor": "AXGATE"
+        },
+        {
+          "url": "https://coraise.kr/network/axgate/",
+          "anchor": "CC인증 국산 UTM"
+        },
+        {
+          "url": "https://coraise.kr/network/netgear/",
+          "anchor": "NETGEAR"
+        },
+        {
+          "url": "https://coraise.kr/network/cisco/",
+          "anchor": "CISCO Partner"
+        },
+        {
+          "url": "https://coraise.kr/network/cisco/",
+          "anchor": "Catalyst · Meraki 스위치"
+        },
+        {
+          "url": "https://coraise.kr/network/aruba-networks-hpe/",
+          "anchor": "ARUBA"
+        },
+        {
+          "url": "https://coraise.kr/network/aruba-networks-hpe/",
+          "anchor": "글로벌 무선 1위"
+        },
+        {
+          "url": "https://coraise.kr/network/ruckus-network/",
+          "anchor": "Ruckus Best AP"
+        },
+        {
+          "url": "https://coraise.kr/network/ruckus-network/",
+          "anchor": "안정적인 무선AP"
+        },
+        {
+          "url": "https://coraise.kr/network/zyxel/",
+          "anchor": "ZyXEL"
+        },
+        {
+          "url": "https://coraise.kr/network/zyxel/zyxel-utm/",
+          "anchor": "UTM"
+        },
+        {
+          "url": "https://coraise.kr/network/zyxel/zyxel-wireless/",
+          "anchor": "Wireless"
+        },
+        {
+          "url": "https://coraise.kr/network/cloud-networking-nebula/",
+          "anchor": "Cloud (NEBULA)"
+        },
+        {
+          "url": "https://coraise.kr/network/zyxel/zyxel-download/",
+          "anchor": "Download"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "유지보수 Service Level"
+        },
+        {
+          "url": "https://www.notion.so/coraise/Level-SLA-ff3920859f334fb780cade145fd4410a",
+          "anchor": "네트워크 유지보수(SLA)"
+        },
+        {
+          "url": "https://www.notion.so/coraise/4b7401ba3edf405eb5377b7bc992530b",
+          "anchor": "비유지보수 지원(Network)"
+        },
+        {
+          "url": "https://coraise.kr/network/crn/",
+          "anchor": "CRN 서비스 네트워크 구독서비스 가장 인기 많은 네트워크 구독서비스!"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "I T I n f r a"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "IT Infra 코레이즈 자사 솔루션으로 Active Direcotory(AD)와의 활용성을 높여보세요. 많은 대기업들 AD 환경에서 만족하면서 사용중입니다."
+        },
+        {
+          "url": "https://adpac.coraise.co.kr/",
+          "anchor": "ADPaC 자사솔루션 4가지 기능을 모두 포함한 GS인증1등급 AD관리 솔루션"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/ad-exchange/sync-manager/",
+          "anchor": "* SyncManager 싱크매니저 AD와 인사DB간의 Integration 연동 솔루션"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/ad-exchange/ad-password-changer/",
+          "anchor": "* PassChanger 패쓰체인저 AD패스워드 변경솔루션"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/teams_org/",
+          "anchor": "* MSTeams 조직도 팀즈 조직도 MS 팀즈 조직도 / Organization Chart (C.조직도)"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/ad-exchange/ad-manager/",
+          "anchor": "* ADManager AD매니저 AD Web 관리형 Tool"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/idpac/",
+          "anchor": "ID PaC 자사솔루션 M365, Google 클라우드 인사연동 솔루션"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/infra-c-org/",
+          "anchor": "C.조직도 자사솔루션 GWS, M365, Chome 브라우저 연동가능한 조직도"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/ad-exchange/",
+          "anchor": "ActiveDirectory AD 구축 및 운영(유지보수)"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/cloudad/",
+          "anchor": "CloudAD AD 구독서비스 코레이즈가 책임지고 운영하는 AD 구독서비스"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/m365_maintenance/",
+          "anchor": "M365 유지보수(EMS) M365 BP, E3, E5 MS전문가의 Intune &#038; MIP (구축 &#038; 유지보수)"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/mdm/",
+          "anchor": "MDM 솔루션 Jamf, Intune 전문가 설계(구축/운영)"
+        },
+        {
+          "url": "https://coraise.kr/solution/ai-security/",
+          "anchor": "AI보안 NEW"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "S A S E ( 보 안 / 새 시 )"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "SASE Network와 Security 모두 통합한 Zero Trust 보안을 구축하세요."
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "SASE 통합 보안 솔루션"
+        },
+        {
+          "url": "https://coraise.kr/network/fortinet/fortisase/",
+          "anchor": "FortiSASE"
+        },
+        {
+          "url": "https://coraise.kr/network/cloudflare/",
+          "anchor": "Cloudflare"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "IAM 계정 및 인증"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/okta/",
+          "anchor": "OKTA (옥타)"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/ad-exchange/",
+          "anchor": "ActiveDirectory"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "ZTNA/CASB 제로트러스트"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/ztna-forticlient/",
+          "anchor": "FortiEndpoint"
+        },
+        {
+          "url": "https://coraise.kr/solution/forticasb/",
+          "anchor": "FortiCASB"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "EDR/XDR AI기반의 보안솔루션"
+        },
+        {
+          "url": "https://coraise.kr/solution/sentinelone/",
+          "anchor": "SentinelOne"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "DLP 자료 유출방지"
+        },
+        {
+          "url": "https://coraise.kr/solution/endpoint-protector/",
+          "anchor": "Netwrix Endpoint Protector"
+        },
+        {
+          "url": "https://coraise.kr/fortidlp/",
+          "anchor": "FortiDLP(GWS,M365)"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "eMAIL 이메일보안 솔루션"
+        },
+        {
+          "url": "https://coraise.kr/solution/emailprotection/",
+          "anchor": "FortiMail"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "NAC 네트워크엑세스제어"
+        },
+        {
+          "url": "https://coraise.kr/solution/geniannac/",
+          "anchor": "Genian"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "Software(Cloud)"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "Cloud Software 기업에 필요한 소프트웨어를 제공하고 있습니다. 강력한 파트너십과 기술지원까지 모두 함께 제공해 드립니다. 코레이즈는 Audit(감사/단속) 대응 컨설팅도 가능합니다."
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "SaaS"
+        },
+        {
+          "url": "https://coraise.kr/software/google-2/",
+          "anchor": "Google Workspace (GWS)"
+        },
+        {
+          "url": "https://coraise.kr/software/office365/",
+          "anchor": "Microsoft 365 (Office365)"
+        },
+        {
+          "url": "https://www.coraise.club/",
+          "anchor": "GotSales (CRM) 자사솔루션"
+        },
+        {
+          "url": "https://coraise.kr/software/coworkday/",
+          "anchor": "Cowork.day (그룹웨어) 자사솔루션"
+        },
+        {
+          "url": "https://coraise.kr/software/adobe-2/",
+          "anchor": "Adobe (CC/CCT)"
+        },
+        {
+          "url": "https://coraise.kr/software/dropbox/",
+          "anchor": "Dropbox Business (드롭박스)"
+        },
+        {
+          "url": "https://coraise.kr/software/teamviewer-3/",
+          "anchor": "TeamViewer (팀뷰어)"
+        },
+        {
+          "url": "https://coraise.kr/solution/jamf/",
+          "anchor": "jamf (Apple MDM)"
+        },
+        {
+          "url": "https://coraise.kr/solution/iru/",
+          "anchor": "Iru (통합 MDM · UEM)"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "IaaS"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/amazon-web-service-aws/",
+          "anchor": "Amazon Web Service (AWS)"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "Etc"
+        },
+        {
+          "url": "https://coraise.kr/acronis/",
+          "anchor": "Acronis Cyber Protect (백업)"
+        },
+        {
+          "url": "https://coraise.kr/solution/eset/",
+          "anchor": "ESET(EPP 백신)"
+        },
+        {
+          "url": "https://coraise.kr/software/acdsee/",
+          "anchor": "ACDSee"
+        },
+        {
+          "url": "https://coraise.kr/software/jetbrains/",
+          "anchor": "JetBrains"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "AutoDesk"
+        },
+        {
+          "url": "https://coraise.kr/software/houdini/",
+          "anchor": "Houdini (후디니)"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "한글(HNC)"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "Hardware"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "Hardware 서버, 데스크탑, 노트북, 모니터, 복합기등 기업운영에 필요한 하드웨어에 대한 강력한 유통 파트너십을 보유하고 있습니다."
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "Hardware"
+        },
+        {
+          "url": "https://coraise.kr/hardware/apple/",
+          "anchor": "Apple (애플)"
+        },
+        {
+          "url": "https://coraise.kr/solution/video-conference-solution/",
+          "anchor": "Video Conference (화상회의)"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "컴퓨터/노트북 (Desktop/Laptop)"
+        },
+        {
+          "url": "https://coraise.kr/hardware/logitech/",
+          "anchor": "Logitech"
+        },
+        {
+          "url": "https://coraise.kr/hardware/lg/",
+          "anchor": "LG전자"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "SAMSUNG"
+        },
+        {
+          "url": "https://coraise.kr/hardware/lenovo/",
+          "anchor": "Lenovo"
+        },
+        {
+          "url": "https://coraise.kr/hardware/wacom/",
+          "anchor": "wacom"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "Server"
+        },
+        {
+          "url": "https://coraise.kr/hardware/synology/",
+          "anchor": "Synology (NAS)"
+        },
+        {
+          "url": "https://coraise.kr/hardware/dell/",
+          "anchor": "Dell"
+        },
+        {
+          "url": "https://coraise.kr/hardware/hp/",
+          "anchor": "HP"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "Intel"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "Etc"
+        },
+        {
+          "url": "https://coraise.kr/hardware/axis-cctv/",
+          "anchor": "AXIS (CCTV)"
+        },
+        {
+          "url": "https://coraise.kr/hardware/fujifilm/",
+          "anchor": "FUJIFILM (복합기)"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/apc-ups/",
+          "anchor": "APC (UPS)"
+        },
+        {
+          "url": "https://coraise.kr/hardware/defog/",
+          "anchor": "DEFOG (Rack)"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/cloudad/",
+          "anchor": "AD 구독서비스 (CloudAD)"
+        },
+        {
+          "url": "https://coraise.kr/network/crn/",
+          "anchor": "네트워크 구독서비스(CRN)"
+        },
+        {
+          "url": "https://coraise.kr/network/comon/",
+          "anchor": "COMON 코몬 (NMS)"
+        },
+        {
+          "url": "https://coraise.kr/solution/mailmigration_codetwo/",
+          "anchor": "MAIL 마이그레이션(M365)"
+        },
+        {
+          "url": "https://coraise.kr/forensics/",
+          "anchor": "디지털포렌식 서비스"
+        },
+        {
+          "url": "https://coraise.kr/advisory/",
+          "anchor": "기업IT 자문서비스"
+        },
+        {
+          "url": "https://coraise.kr/local-ai/",
+          "anchor": "Local AI LLM (Mac Studio)"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://coraise.kr/portfolio/contact/",
+          "anchor": "Sales Contact 영업/견적문의"
+        },
+        {
+          "url": "https://coraise.kr/support/",
+          "anchor": "Remote Support 원격지원"
+        },
+        {
+          "url": "https://coraise.kr/en/",
+          "anchor": "EN"
+        },
+        {
+          "url": "https://coraise.kr/",
+          "anchor": "0"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "Close Search"
+        },
+        {
+          "url": "https://coraise.kr/category/interview/",
+          "anchor": "Interview"
+        },
+        {
+          "url": "https://coraise.kr/author/coraise/",
+          "anchor": "코레이즈 기술팀"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#respond",
+          "anchor": "No Comments"
+        },
+        {
+          "url": "https://coraise.kr/main/about/",
+          "anchor": "코레이즈 기술팀"
+        },
+        {
+          "url": "https://coraise.kr/digicap/",
+          "anchor": "디지캡"
+        },
+        {
+          "url": "https://coraise.kr/antstudio/",
+          "anchor": "앤트스튜디오"
+        },
+        {
+          "url": "https://coraise.kr/dsrv/",
+          "anchor": "DSRV"
+        },
+        {
+          "url": "tel:18335805",
+          "anchor": "1833-5805"
+        },
+        {
+          "url": "https://coraise.kr/portfolio/contact/",
+          "anchor": "온라인 문의하기"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "Share"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "Share"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "Share"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "Share"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "Pin"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "Close Menu"
+        },
+        {
+          "url": "https://coraise.kr/",
+          "anchor": "Main"
+        },
+        {
+          "url": "https://coraise.kr/main/about/",
+          "anchor": "About"
+        },
+        {
+          "url": "https://coraise.kr/esg/",
+          "anchor": "ESG(윤리경영)"
+        },
+        {
+          "url": "https://coraise.kr/main/recruit/",
+          "anchor": "Recruit(채용)"
+        },
+        {
+          "url": "https://coraise.kr/portfolio/client/",
+          "anchor": "Clients"
+        },
+        {
+          "url": "https://coraise.kr/portfolio/partners/",
+          "anchor": "Partners"
+        },
+        {
+          "url": "https://coraise.kr/main/interview/",
+          "anchor": "BLOG"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "Network"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "Network UTM, Switch, Wireless 까지 네트워크 &#038; 보안에 관련된 All-in-One Support 가능합니다."
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "Fortinet Champion #1"
+        },
+        {
+          "url": "https://coraise.kr/network/fortinet/",
+          "anchor": "FortiGate (UTM)"
+        },
+        {
+          "url": "https://coraise.kr/network/fortinet/fortilanedge/",
+          "anchor": "Fortinet LAN-EDGE"
+        },
+        {
+          "url": "https://coraise.kr/network/fortinet/fortisase/",
+          "anchor": "FortiSASE"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/ztna-forticlient/",
+          "anchor": "FortiEndpoint (ZTNA·EDR)"
+        },
+        {
+          "url": "https://coraise.kr/solution/forticasb/",
+          "anchor": "FortiCASB"
+        },
+        {
+          "url": "https://coraise.kr/network/axgate/",
+          "anchor": "AXGATE"
+        },
+        {
+          "url": "https://coraise.kr/network/axgate/",
+          "anchor": "CC인증 국산 UTM"
+        },
+        {
+          "url": "https://coraise.kr/network/netgear/",
+          "anchor": "NETGEAR"
+        },
+        {
+          "url": "https://coraise.kr/network/cisco/",
+          "anchor": "CISCO Partner"
+        },
+        {
+          "url": "https://coraise.kr/network/cisco/",
+          "anchor": "Catalyst · Meraki 스위치"
+        },
+        {
+          "url": "https://coraise.kr/network/aruba-networks-hpe/",
+          "anchor": "ARUBA"
+        },
+        {
+          "url": "https://coraise.kr/network/aruba-networks-hpe/",
+          "anchor": "글로벌 무선 1위"
+        },
+        {
+          "url": "https://coraise.kr/network/ruckus-network/",
+          "anchor": "Ruckus Best AP"
+        },
+        {
+          "url": "https://coraise.kr/network/ruckus-network/",
+          "anchor": "안정적인 무선AP"
+        },
+        {
+          "url": "https://coraise.kr/network/zyxel/",
+          "anchor": "ZyXEL"
+        },
+        {
+          "url": "https://coraise.kr/network/zyxel/zyxel-utm/",
+          "anchor": "UTM"
+        },
+        {
+          "url": "https://coraise.kr/network/zyxel/zyxel-wireless/",
+          "anchor": "Wireless"
+        },
+        {
+          "url": "https://coraise.kr/network/cloud-networking-nebula/",
+          "anchor": "Cloud (NEBULA)"
+        },
+        {
+          "url": "https://coraise.kr/network/zyxel/zyxel-download/",
+          "anchor": "Download"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "유지보수 Service Level"
+        },
+        {
+          "url": "https://www.notion.so/coraise/Level-SLA-ff3920859f334fb780cade145fd4410a",
+          "anchor": "네트워크 유지보수(SLA)"
+        },
+        {
+          "url": "https://www.notion.so/coraise/4b7401ba3edf405eb5377b7bc992530b",
+          "anchor": "비유지보수 지원(Network)"
+        },
+        {
+          "url": "https://coraise.kr/network/crn/",
+          "anchor": "CRN 서비스 네트워크 구독서비스 가장 인기 많은 네트워크 구독서비스!"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "IT Infra"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "IT Infra 코레이즈 자사 솔루션으로 Active Direcotory(AD)와의 활용성을 높여보세요. 많은 대기업들 AD 환경에서 만족하면서 사용중입니다."
+        },
+        {
+          "url": "https://adpac.coraise.co.kr/",
+          "anchor": "ADPaC 자사솔루션 4가지 기능을 모두 포함한 GS인증1등급 AD관리 솔루션"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/ad-exchange/sync-manager/",
+          "anchor": "* SyncManager 싱크매니저 AD와 인사DB간의 Integration 연동 솔루션"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/ad-exchange/ad-password-changer/",
+          "anchor": "* PassChanger 패쓰체인저 AD패스워드 변경솔루션"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/teams_org/",
+          "anchor": "* MSTeams 조직도 팀즈 조직도 MS 팀즈 조직도 / Organization Chart (C.조직도)"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/ad-exchange/ad-manager/",
+          "anchor": "* ADManager AD매니저 AD Web 관리형 Tool"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/idpac/",
+          "anchor": "ID PaC 자사솔루션 M365, Google 클라우드 인사연동 솔루션"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/infra-c-org/",
+          "anchor": "C.조직도 자사솔루션 GWS, M365, Chome 브라우저 연동가능한 조직도"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/ad-exchange/",
+          "anchor": "ActiveDirectory AD 구축 및 운영(유지보수)"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/cloudad/",
+          "anchor": "CloudAD AD 구독서비스 코레이즈가 책임지고 운영하는 AD 구독서비스"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/m365_maintenance/",
+          "anchor": "M365 유지보수(EMS) M365 BP, E3, E5 MS전문가의 Intune &#038; MIP (구축 &#038; 유지보수)"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/mdm/",
+          "anchor": "MDM 솔루션 Jamf, Intune 전문가 설계(구축/운영)"
+        },
+        {
+          "url": "https://coraise.kr/solution/ai-security/",
+          "anchor": "AI보안 NEW"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "SASE (보안/새시)"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "SASE Network와 Security 모두 통합한 Zero Trust 보안을 구축하세요."
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "SASE 통합 보안 솔루션"
+        },
+        {
+          "url": "https://coraise.kr/network/fortinet/fortisase/",
+          "anchor": "FortiSASE"
+        },
+        {
+          "url": "https://coraise.kr/network/cloudflare/",
+          "anchor": "Cloudflare"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "IAM 계정 및 인증"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/okta/",
+          "anchor": "OKTA (옥타)"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/microsoft-solution/ad-exchange/",
+          "anchor": "ActiveDirectory"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "ZTNA/CASB 제로트러스트"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/ztna-forticlient/",
+          "anchor": "FortiEndpoint"
+        },
+        {
+          "url": "https://coraise.kr/solution/forticasb/",
+          "anchor": "FortiCASB"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "EDR/XDR AI기반의 보안솔루션"
+        },
+        {
+          "url": "https://coraise.kr/solution/sentinelone/",
+          "anchor": "SentinelOne"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "DLP 자료 유출방지"
+        },
+        {
+          "url": "https://coraise.kr/solution/endpoint-protector/",
+          "anchor": "Netwrix Endpoint Protector"
+        },
+        {
+          "url": "https://coraise.kr/fortidlp/",
+          "anchor": "FortiDLP(GWS,M365)"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "eMAIL 이메일보안 솔루션"
+        },
+        {
+          "url": "https://coraise.kr/solution/emailprotection/",
+          "anchor": "FortiMail"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "NAC 네트워크엑세스제어"
+        },
+        {
+          "url": "https://coraise.kr/solution/geniannac/",
+          "anchor": "Genian"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "Software(Cloud)"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "Cloud Software 기업에 필요한 소프트웨어를 제공하고 있습니다. 강력한 파트너십과 기술지원까지 모두 함께 제공해 드립니다. 코레이즈는 Audit(감사/단속) 대응 컨설팅도 가능합니다."
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "SaaS"
+        },
+        {
+          "url": "https://coraise.kr/software/google-2/",
+          "anchor": "Google Workspace (GWS)"
+        },
+        {
+          "url": "https://coraise.kr/software/office365/",
+          "anchor": "Microsoft 365 (Office365)"
+        },
+        {
+          "url": "https://www.coraise.club/",
+          "anchor": "GotSales (CRM) 자사솔루션"
+        },
+        {
+          "url": "https://coraise.kr/software/coworkday/",
+          "anchor": "Cowork.day (그룹웨어) 자사솔루션"
+        },
+        {
+          "url": "https://coraise.kr/software/adobe-2/",
+          "anchor": "Adobe (CC/CCT)"
+        },
+        {
+          "url": "https://coraise.kr/software/dropbox/",
+          "anchor": "Dropbox Business (드롭박스)"
+        },
+        {
+          "url": "https://coraise.kr/software/teamviewer-3/",
+          "anchor": "TeamViewer (팀뷰어)"
+        },
+        {
+          "url": "https://coraise.kr/solution/jamf/",
+          "anchor": "jamf (Apple MDM)"
+        },
+        {
+          "url": "https://coraise.kr/solution/iru/",
+          "anchor": "Iru (통합 MDM · UEM)"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "IaaS"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/amazon-web-service-aws/",
+          "anchor": "Amazon Web Service (AWS)"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "Etc"
+        },
+        {
+          "url": "https://coraise.kr/acronis/",
+          "anchor": "Acronis Cyber Protect (백업)"
+        },
+        {
+          "url": "https://coraise.kr/solution/eset/",
+          "anchor": "ESET(EPP 백신)"
+        },
+        {
+          "url": "https://coraise.kr/software/acdsee/",
+          "anchor": "ACDSee"
+        },
+        {
+          "url": "https://coraise.kr/software/jetbrains/",
+          "anchor": "JetBrains"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "AutoDesk"
+        },
+        {
+          "url": "https://coraise.kr/software/houdini/",
+          "anchor": "Houdini (후디니)"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "한글(HNC)"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "Hardware"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "Hardware 서버, 데스크탑, 노트북, 모니터, 복합기등 기업운영에 필요한 하드웨어에 대한 강력한 유통 파트너십을 보유하고 있습니다."
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "Hardware"
+        },
+        {
+          "url": "https://coraise.kr/hardware/apple/",
+          "anchor": "Apple (애플)"
+        },
+        {
+          "url": "https://coraise.kr/solution/video-conference-solution/",
+          "anchor": "Video Conference (화상회의)"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "컴퓨터/노트북 (Desktop/Laptop)"
+        },
+        {
+          "url": "https://coraise.kr/hardware/logitech/",
+          "anchor": "Logitech"
+        },
+        {
+          "url": "https://coraise.kr/hardware/lg/",
+          "anchor": "LG전자"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "SAMSUNG"
+        },
+        {
+          "url": "https://coraise.kr/hardware/lenovo/",
+          "anchor": "Lenovo"
+        },
+        {
+          "url": "https://coraise.kr/hardware/wacom/",
+          "anchor": "wacom"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "Server"
+        },
+        {
+          "url": "https://coraise.kr/hardware/synology/",
+          "anchor": "Synology (NAS)"
+        },
+        {
+          "url": "https://coraise.kr/hardware/dell/",
+          "anchor": "Dell"
+        },
+        {
+          "url": "https://coraise.kr/hardware/hp/",
+          "anchor": "HP"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "Intel"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "Etc"
+        },
+        {
+          "url": "https://coraise.kr/hardware/axis-cctv/",
+          "anchor": "AXIS (CCTV)"
+        },
+        {
+          "url": "https://coraise.kr/hardware/fujifilm/",
+          "anchor": "FUJIFILM (복합기)"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/apc-ups/",
+          "anchor": "APC (UPS)"
+        },
+        {
+          "url": "https://coraise.kr/hardware/defog/",
+          "anchor": "DEFOG (Rack)"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://coraise.kr/itinfra/cloudad/",
+          "anchor": "AD 구독서비스 (CloudAD)"
+        },
+        {
+          "url": "https://coraise.kr/network/crn/",
+          "anchor": "네트워크 구독서비스(CRN)"
+        },
+        {
+          "url": "https://coraise.kr/network/comon/",
+          "anchor": "COMON 코몬 (NMS)"
+        },
+        {
+          "url": "https://coraise.kr/solution/mailmigration_codetwo/",
+          "anchor": "MAIL 마이그레이션(M365)"
+        },
+        {
+          "url": "https://coraise.kr/forensics/",
+          "anchor": "디지털포렌식 서비스"
+        },
+        {
+          "url": "https://coraise.kr/advisory/",
+          "anchor": "기업IT 자문서비스"
+        },
+        {
+          "url": "https://coraise.kr/local-ai/",
+          "anchor": "Local AI LLM (Mac Studio)"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://coraise.kr/portfolio/contact/",
+          "anchor": "Sales Contact 영업/견적문의"
+        },
+        {
+          "url": "https://coraise.kr/support/",
+          "anchor": "Remote Support 원격지원"
+        },
+        {
+          "url": "https://coraise.kr/en/",
+          "anchor": "EN"
+        },
+        {
+          "url": "https://www.facebook.com/%EC%BD%94%EB%A0%88%EC%9D%B4%EC%A6%88-469873903123964/",
+          "anchor": "facebook"
+        },
+        {
+          "url": "https://www.linkedin.com/company/coraise/?viewAsMember=true",
+          "anchor": "linkedin"
+        },
+        {
+          "url": "https://www.instagram.com/coraisecorp/",
+          "anchor": "instagram"
+        },
+        {
+          "url": "mailto:sales@coraise.co.kr",
+          "anchor": "email"
+        },
+        {
+          "url": "https://coraise.kr/lvekorea/#",
+          "anchor": ""
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Article",
+              "@id": "https://coraise.kr/lvekorea/#article",
+              "name": "LVE코리아 서나함 대표 인터뷰 — 코레이즈 고객 사례",
+              "headline": "LVE코리아",
+              "author": {
+                "@id": "https://coraise.kr/author/coraise/#author"
+              },
+              "publisher": {
+                "@id": "https://coraise.kr/#organization"
+              },
+              "image": {
+                "@type": "ImageObject",
+                "url": "https://coraise.kr/wp-content/uploads/2026/01/LVE코리아_인터뷰_썸네일.png",
+                "width": 6300,
+                "height": 3648,
+                "caption": "LVE코리아 고객 인터뷰 – 코레이즈 IT 구축 사례"
+              },
+              "datePublished": "2026-01-28T11:15:26+09:00",
+              "dateModified": "2026-12-21T13:46:44+09:00",
+              "inLanguage": "ko-KR",
+              "mainEntityOfPage": {
+                "@id": "https://coraise.kr/lvekorea/#webpage"
+              },
+              "isPartOf": {
+                "@id": "https://coraise.kr/lvekorea/#webpage"
+              },
+              "articleSection": "Interview, #네트워크, #보안, #코레이즈, LVE코리아, 고객인터뷰, 네트워크끊김, 네트워크임대"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://coraise.kr/lvekorea/#breadcrumblist",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "@id": "https://coraise.kr/#listItem",
+                  "position": 1,
+                  "name": "홈",
+                  "item": "https://coraise.kr/",
+                  "nextItem": {
+                    "@type": "ListItem",
+                    "@id": "https://coraise.kr/category/interview/#listItem",
+                    "name": "Interview"
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "@id": "https://coraise.kr/category/interview/#listItem",
+                  "position": 2,
+                  "name": "Interview",
+                  "item": "https://coraise.kr/category/interview/",
+                  "nextItem": {
+                    "@type": "ListItem",
+                    "@id": "https://coraise.kr/lvekorea/#listItem",
+                    "name": "LVE코리아"
+                  },
+                  "previousItem": {
+                    "@type": "ListItem",
+                    "@id": "https://coraise.kr/#listItem",
+                    "name": "홈"
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "@id": "https://coraise.kr/lvekorea/#listItem",
+                  "position": 3,
+                  "name": "LVE코리아",
+                  "previousItem": {
+                    "@type": "ListItem",
+                    "@id": "https://coraise.kr/category/interview/#listItem",
+                    "name": "Interview"
+                  }
+                }
+              ]
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://coraise.kr/#organization",
+              "name": "코레이즈",
+              "description": "코레이즈는 서울 성수동 소재 기업 IT 토탈 컨설팅 기업으로, 네트워크 구축, SASE/Zero Trust 보안, Active Directory 인프라, 클라우드 소프트웨어, 하드웨어 유통을 직접 구축하고 기술지원합니다. 포티넷 Specialized 파트너, Okta 공식 파트너이며 Fortinet Best SASE Sales 2024를 수상했습니다.",
+              "url": "https://coraise.kr/",
+              "email": "sales@coraise.co.kr",
+              "telephone": "+8218335805",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://coraise.kr/wp-content/uploads/2018/11/cropped-Logo_Only_투명-1-270x270.png",
+                "@id": "https://coraise.kr/lvekorea/#organizationLogo"
+              },
+              "image": {
+                "@id": "https://coraise.kr/lvekorea/#organizationLogo"
+              },
+              "sameAs": [
+                "https://www.facebook.com/CORAISECORP/",
+                "https://www.instagram.com/coraisecorp/",
+                "https://www.youtube.com/channel/UCCQMFtvreh-JSomy3s-VP9g",
+                "https://www.linkedin.com/company/13657169/"
+              ]
+            },
+            {
+              "@type": "Person",
+              "@id": "https://coraise.kr/author/coraise/#author",
+              "url": "https://coraise.kr/author/coraise/",
+              "name": "코레이즈 기술팀",
+              "image": {
+                "@type": "ImageObject",
+                "@id": "https://coraise.kr/lvekorea/#authorImage",
+                "url": "https://secure.gravatar.com/avatar/310c215a678d1b9dc9d4d4342abd86e49a30a8f66b2a99d49c703a745160ec7d?s=96&d=mm&r=g",
+                "width": 96,
+                "height": 96,
+                "caption": "코레이즈 기술팀"
+              }
+            },
+            {
+              "@type": "WebPage",
+              "@id": "https://coraise.kr/lvekorea/#webpage",
+              "url": "https://coraise.kr/lvekorea/",
+              "name": "LVE코리아 서나함 대표 인터뷰 — 코레이즈 고객 사례",
+              "description": "스마트 무역 환경을 이끄는 LVE코리아 서나함 대표가 코레이즈 IT 서비스를 도입한 배경과 이용 후기를 직접 이야기합니다. 비슷한 규모의 기업이 참고할 수 있는 고객 인터뷰입니다.",
+              "inLanguage": "ko-KR",
+              "isPartOf": {
+                "@id": "https://coraise.kr/#website"
+              },
+              "breadcrumb": {
+                "@id": "https://coraise.kr/lvekorea/#breadcrumblist"
+              },
+              "author": {
+                "@id": "https://coraise.kr/author/coraise/#author"
+              },
+              "creator": {
+                "@id": "https://coraise.kr/author/coraise/#author"
+              },
+              "image": {
+                "@type": "ImageObject",
+                "url": "https://coraise.kr/wp-content/uploads/2026/01/LVE코리아_인터뷰_썸네일.png",
+                "@id": "https://coraise.kr/lvekorea/#mainImage",
+                "width": 6300,
+                "height": 3648,
+                "caption": "LVE코리아 고객 인터뷰 – 코레이즈 IT 구축 사례"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://coraise.kr/lvekorea/#mainImage"
+              },
+              "datePublished": "2026-01-28T11:15:26+09:00",
+              "dateModified": "2026-12-21T13:46:44+09:00"
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://coraise.kr/#website",
+              "url": "https://coraise.kr/",
+              "name": "CORAISE Corporation",
+              "alternateName": "코레이즈",
+              "description": "주식회사 코레이즈홀딩스",
+              "inLanguage": "ko-KR",
+              "publisher": {
+                "@id": "https://coraise.kr/#organization"
+              }
+            }
+          ]
+        }
+      ],
+      "textLength": 8097,
+      "korean": true,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "rack",
+        "English"
+      ]
+    }
+  ],
+  "discoveredPublicUrls": [
+    "https://coraise.kr/#ajax-content-wrap",
+    "https://coraise.kr/en/",
+    "https://coraise.kr/",
+    "https://coraise.kr/#slide-out-widget-area",
+    "https://coraise.kr/main/about/",
+    "https://coraise.kr/esg/",
+    "https://coraise.kr/main/recruit/",
+    "https://coraise.kr/portfolio/client/",
+    "https://coraise.kr/portfolio/partners/",
+    "https://coraise.kr/main/interview/",
+    "https://coraise.kr/#",
+    "https://coraise.kr/network/fortinet/",
+    "https://coraise.kr/network/fortinet/fortilanedge/",
+    "https://coraise.kr/network/fortinet/fortisase/",
+    "https://coraise.kr/itinfra/ztna-forticlient/",
+    "https://coraise.kr/solution/forticasb/",
+    "https://coraise.kr/network/axgate/",
+    "https://coraise.kr/network/netgear/",
+    "https://coraise.kr/network/cisco/",
+    "https://coraise.kr/network/aruba-networks-hpe/",
+    "https://coraise.kr/network/ruckus-network/",
+    "https://coraise.kr/network/zyxel/",
+    "https://coraise.kr/network/zyxel/zyxel-utm/",
+    "https://coraise.kr/network/zyxel/zyxel-wireless/",
+    "https://coraise.kr/network/cloud-networking-nebula/",
+    "https://coraise.kr/network/zyxel/zyxel-download/",
+    "https://coraise.kr/network/crn/",
+    "https://coraise.kr/itinfra/microsoft-solution/ad-exchange/sync-manager/",
+    "https://coraise.kr/itinfra/microsoft-solution/ad-exchange/ad-password-changer/",
+    "https://coraise.kr/itinfra/microsoft-solution/teams_org/",
+    "https://coraise.kr/itinfra/microsoft-solution/ad-exchange/ad-manager/",
+    "https://coraise.kr/itinfra/idpac/",
+    "https://coraise.kr/itinfra/infra-c-org/",
+    "https://coraise.kr/itinfra/microsoft-solution/ad-exchange/",
+    "https://coraise.kr/itinfra/cloudad/",
+    "https://coraise.kr/itinfra/microsoft-solution/m365_maintenance/",
+    "https://coraise.kr/itinfra/mdm/",
+    "https://coraise.kr/solution/ai-security/",
+    "https://coraise.kr/network/cloudflare/",
+    "https://coraise.kr/itinfra/okta/",
+    "https://coraise.kr/solution/sentinelone/",
+    "https://coraise.kr/solution/endpoint-protector/",
+    "https://coraise.kr/fortidlp/",
+    "https://coraise.kr/solution/emailprotection/",
+    "https://coraise.kr/solution/geniannac/",
+    "https://coraise.kr/software/google-2/",
+    "https://coraise.kr/software/office365/",
+    "https://coraise.kr/software/coworkday/",
+    "https://coraise.kr/software/adobe-2/",
+    "https://coraise.kr/software/dropbox/",
+    "https://coraise.kr/software/teamviewer-3/",
+    "https://coraise.kr/solution/jamf/",
+    "https://coraise.kr/solution/iru/",
+    "https://coraise.kr/itinfra/amazon-web-service-aws/",
+    "https://coraise.kr/acronis/",
+    "https://coraise.kr/solution/eset/",
+    "https://coraise.kr/software/acdsee/",
+    "https://coraise.kr/software/jetbrains/",
+    "https://coraise.kr/software/houdini/",
+    "https://coraise.kr/hardware/apple/",
+    "https://coraise.kr/solution/video-conference-solution/",
+    "https://coraise.kr/hardware/logitech/",
+    "https://coraise.kr/hardware/lg/",
+    "https://coraise.kr/hardware/lenovo/",
+    "https://coraise.kr/hardware/wacom/",
+    "https://coraise.kr/hardware/synology/",
+    "https://coraise.kr/hardware/dell/",
+    "https://coraise.kr/hardware/hp/",
+    "https://coraise.kr/hardware/axis-cctv/",
+    "https://coraise.kr/hardware/fujifilm/",
+    "https://coraise.kr/itinfra/apc-ups/",
+    "https://coraise.kr/hardware/defog/",
+    "https://coraise.kr/network/comon/",
+    "https://coraise.kr/solution/mailmigration_codetwo/",
+    "https://coraise.kr/forensics/",
+    "https://coraise.kr/advisory/",
+    "https://coraise.kr/local-ai/",
+    "https://coraise.kr/portfolio/contact/",
+    "https://coraise.kr/support/",
+    "https://coraise.kr/lvekorea/",
+    "https://coraise.kr/category/interview/",
+    "https://coraise.kr/author/coraise/",
+    "https://coraise.kr/digicap/",
+    "https://coraise.kr/antstudio/",
+    "https://coraise.kr/dsrv/",
+    "https://coraise.kr/neoimmunetech/",
+    "https://coraise.kr/bagelcode/",
+    "https://coraise.kr/akis-coraise-mou-2026/",
+    "https://coraise.kr/category/notice/",
+    "https://coraise.kr/category/reference/",
+    "https://coraise.kr/akis-coraise-mou-2026/#respond",
+    "https://coraise.kr/ops-automation-seminar-2026/",
+    "https://coraise.kr/ops-automation-seminar-2026/#respond",
+    "https://coraise.kr/wireless-troubleshooting/",
+    "https://coraise.kr/category/network/",
+    "https://coraise.kr/wireless-troubleshooting/#respond",
+    "https://coraise.kr/ismsp-solution/",
+    "https://coraise.kr/ismsp-solution/#respond",
+    "https://coraise.kr/sase-consulting/",
+    "https://coraise.kr/category/okta/",
+    "https://coraise.kr/sase-consulting/#respond",
+    "https://coraise.kr/costory-reference/",
+    "https://coraise.kr/category/active-directory/",
+    "https://coraise.kr/costory-reference/#respond",
+    "https://coraise.kr/portfolio/why-coraise/",
+    "https://coraise.kr/portfolio/work/",
+    "https://coraise.kr/network/fortinet/fortinetsase/",
+    "https://coraise.kr/software/unity/",
+    "<![CDATA[https://coraise.kr/post-sitemap.xml]]>",
+    "<![CDATA[https://coraise.kr/page-sitemap.xml]]>",
+    "<![CDATA[https://coraise.kr/portfolio-sitemap.xml]]>",
+    "<![CDATA[https://coraise.kr/product_cat-sitemap.xml]]>",
+    "<![CDATA[https://coraise.kr/product_brand-sitemap.xml]]>"
+  ],
+  "inventoryLimit": "Homepage links and top-level sitemap only; not a complete site census. Nested sitemap indexes not expanded.",
+  "resources": {
+    "/robots.txt": {
+      "status": 200,
+      "finalUrl": "https://coraise.kr/robots.txt",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/plain; charset=utf-8",
+      "elapsedMs": 2003,
+      "bytes": 360,
+      "body": "User-agent: *\r\nDisallow: /wp-content/uploads/wc-logs/\r\nDisallow: /wp-content/uploads/woocommerce_transient_files/\r\nDisallow: /wp-content/uploads/woocommerce_uploads/\r\nDisallow: /*?add-to-cart=\r\nDisallow: /*?*add-to-cart=\r\nDisallow: /wp-admin/\r\nAllow: /wp-admin/admin-ajax.php\r\n\r\nSitemap: https://coraise.kr/sitemap.xml\r\nSitemap: https://coraise.kr/sitemap.rss\n"
+    },
+    "/sitemap.xml": {
+      "status": 200,
+      "finalUrl": "https://coraise.kr/sitemap.xml",
+      "redirected": false,
+      "xRobots": "noindex, follow",
+      "contentType": "text/xml; charset=UTF-8",
+      "elapsedMs": 2514,
+      "bytes": 1145,
+      "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<!-- 이 사이트맵은 All in One SEO v5.0.2(워드프레스용 오리지널 SEO 플러그인)에 의해 2026년 12월 22일에서 5:21 오전에 생성된 역동적으로입니다. -->\r\n\r\n<?xml-stylesheet type=\"text/xsl\" href=\"https://coraise.kr/default-sitemap.xsl?sitemap=root\"?>\r\n<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n\t<sitemap>\n\t\t<loc><![CDATA[https://coraise.kr/post-sitemap.xml]]></loc>\n\t\t<lastmod><![CDATA[2026-12-21T04:49:36+00:00]]></lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc><![CDATA[https://coraise.kr/page-sitemap.xml]]></loc>\n\t\t<lastmod><![CDATA[2026-12-21T04:49:55+00:00]]></lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc><![CDATA[https://coraise.kr/portfolio-sitemap.xml]]></loc>\n\t\t<lastmod><![CDATA[2026-11-05T06:53:27+00:00]]></lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc><![CDATA[https://coraise.kr/product_cat-sitemap.xml]]></loc>\n\t\t<lastmod><![CDATA[2026-09-04T09:41:48+00:00]]></lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc><![CDATA[https://coraise.kr/product_brand-sitemap.xml]]></loc>\n\t\t<lastmod><![CDATA[2025-03-24T07:05:36+00:00]]></lastmod>\n\t</sitemap>\n</sitemapindex>\n"
+    }
+  },
+  "unavailable": [
+    "Authenticated rankings",
+    "AI product recommendations",
+    "Backlink totals",
+    "Field CWV",
+    "Private registration verification"
+  ]
+}

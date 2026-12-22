@@ -1,0 +1,76 @@
+{
+  "query": "On-demand IT support companies in Seoul",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "Rsupport Co., Ltd. - Company Profile",
+        "url": "https://rsupport.en.ec21.com/company_info.jsp"
+      },
+      {
+        "title": "Korea On-site IT Support & Smart Hands | SNS KOREA",
+        "url": "https://snskoreatech.com/"
+      },
+      {
+        "title": "MegaTech Live IT Services End User Support Engineer — 서울 | LinkedIn 채용공고",
+        "url": "https://kr.linkedin.com/jobs/view/end-user-support-engineer-at-megatech-live-it-services-4450136672"
+      },
+      {
+        "title": "Azurreo Local IT Support Assistant (Freelance / On-Demand) — 서울, 대한민국 | LinkedIn 채용공고",
+        "url": "https://kr.linkedin.com/jobs/view/local-it-support-assistant-freelance-on-demand-at-azurreo-4437197630"
+      },
+      {
+        "title": "IT and AV Services & Solutions in South Korea | systemsGo",
+        "url": "https://systemsgo.asia/seoul/"
+      },
+      {
+        "title": "Managed IT Field Engineering in Korea | Kdatacenter",
+        "url": "https://www.kdatacenter.com/managed-hosting"
+      },
+      {
+        "title": "SignalBlue - IT Solutions & Security: About Us",
+        "url": "https://www.signalblue-korea.com/en/about-us"
+      },
+      {
+        "title": "IT Support and Managed IT Services in Korea | IT-Concept",
+        "url": "https://www.it-concept.kr/"
+      },
+      {
+        "title": "About Us | YourIT - Your IT Partner for 11 Years",
+        "url": "https://yourit.co.kr/en/about"
+      },
+      {
+        "title": "Korea On-site IT Support & Smart Hands | SNS KOREA",
+        "url": "https://www.snskoreatech.com/"
+      },
+      {
+        "title": "IT Helpdesk On-Demand – Beyondnet VN",
+        "url": "https://beyondnetglobal.com/it-helpdesk-on-demand-kr/"
+      },
+      {
+        "title": "Start-Ups Offer Handymen on Demand",
+        "url": "https://time.com/4057291/start-ups-offer-handymen-on-demand/"
+      },
+      {
+        "title": "The Orb Will See You Now",
+        "url": "https://qa.time.com/7288387/sam-altman-orb-tools-for-humanity/"
+      },
+      {
+        "title": "A South Korean startup captures workers' techniques to develop AI brains for robots",
+        "url": "https://apnews.com/article/c3e00f5264e109b8b767559e9e09c3dc"
+      },
+      {
+        "title": "OpenAI announces partnerships with South Korean chip giants over Stargate project",
+        "url": "https://apnews.com/article/a65fd1a21a8587c991cc30b94b1dfe89"
+      },
+      {
+        "title": "SolDesk Alumni Interview | Hybrid Multi-cloud DevOps Based on AWS and Azure - YouTube",
+        "url": "https://www.youtube.com/watch?v=vuc9EZ6u0iU"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

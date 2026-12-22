@@ -1,0 +1,52 @@
+{
+  "query": "서울 리모트 핸즈",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "KINX - 데이터센터",
+        "url": "https://www.kinx.net/infrastructure/dc/"
+      },
+      {
+        "title": "가온 아이티 - 서초 센터",
+        "url": "https://gaon.it/page4"
+      },
+      {
+        "title": "REMOTE",
+        "url": "https://www.studio-remote.kr/"
+      },
+      {
+        "title": "리미니 프로토콜 | GS아트센터",
+        "url": "https://www.gsartscenter.com/program/detail/549"
+      },
+      {
+        "title": "REMOTE",
+        "url": "https://www.studio-remote.kr/old-home-2"
+      },
+      {
+        "title": "Studio Remote - HIGH FIVE",
+        "url": "https://www.studio-remote.kr/projects/high-five-2"
+      },
+      {
+        "title": "가리모쿠 한국 공식 파트너 리모드",
+        "url": "https://www.remod.co.kr/category/3%EC%9D%B8-%EC%86%8C%ED%8C%8C/357/?cate_no=357&sort_method=3"
+      },
+      {
+        "title": "\"도시는 흥미로운 무대, 사람들은 훌륭한 배우\"…'리모트 서울'",
+        "url": "https://nwww.newsis.com/view/NISX20260404_0003577954"
+      },
+      {
+        "title": "가리모쿠 한국 공식 파트너 리모드",
+        "url": "https://www.remod.co.kr/product/%EA%B0%80%EB%A6%AC%EB%AA%A8%EC%BF%A0-cd40-armless-chair/5756/category/354/display/1/"
+      },
+      {
+        "title": "\"도시는 흥미로운 무대, 사람들은 훌륭한 배우\"…'리모트 서울'",
+        "url": "https://www.fnnews.com/news/202604042012279176"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

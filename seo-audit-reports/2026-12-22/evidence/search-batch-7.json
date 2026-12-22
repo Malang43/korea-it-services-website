@@ -1,0 +1,115 @@
+{
+  "queries": [
+    "Remote Hands service providers in South Korea",
+    "Data center support companies in Korea",
+    "Where can I hire an English-speaking IT engineer in Seoul?",
+    "IT engineer dispatch companies in South Korea"
+  ],
+  "testDate": "2026-12-22",
+  "platform": "web search tool; underlying engine and egress undisclosed; not a Google or AI product rank test",
+  "result": {
+    "urls": [
+      {
+        "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
+        "url": "https://apnews.com/article/890be6683b01f580bd3e483c4ff93b82"
+      },
+      {
+        "title": "BlueIT | IT Helpdesk, IT Manager & IT Outsourcing · Data Center Support in Korea",
+        "url": "https://blueit.kr/"
+      },
+      {
+        "title": "Data center companies in South Korea: 22 operators",
+        "url": "https://datacentersintel.com/country/south-korea/companies/"
+      },
+      {
+        "title": "Retailers | IT Remotehands Service",
+        "url": "https://retailersinternational.co.kr/"
+      },
+      {
+        "title": "Reboot Monkey",
+        "url": "https://www.rebootmonkey.com/de/remote-hands/seoul"
+      },
+      {
+        "title": "Korean nuclear, power equipment and data center companies · one line from generation to the data center | Banseog Search Power · Infrastructure",
+        "url": "https://banseog.co.kr/en/power"
+      },
+      {
+        "title": "It's IT Inc. | Korea Data Center & IT Infrastructure Partner",
+        "url": "https://itisitinc.com/"
+      },
+      {
+        "title": "엣지웍스 EDGEWORKS — 데이터센터 인프라 원스톱 솔루션 | Data Center Infrastructure",
+        "url": "https://www.edgeworks.kr/"
+      },
+      {
+        "title": "IDC - Colocation, Hosting, On-Premise | CONB",
+        "url": "https://www.conb.co.kr/en/services/IDC.html"
+      },
+      {
+        "title": "End-to-end Data Center Infrastructure Solutions - GIGABYTE Korea",
+        "url": "https://www.gigabyte.com/kr/topics/data-center"
+      },
+      {
+        "title": "TAGMA · Nationwide IT Services — Infrastructure, Security & Delivery",
+        "url": "https://tagma.co.kr/"
+      },
+      {
+        "title": "Vgate",
+        "url": "https://vgate.co.kr/en/service/itbuild.php"
+      },
+      {
+        "title": "Korea Data Communications (KDT IDC) - 3 Neutral Data Centers in Seoul | Colocation · Server Hosting · AI Solutions",
+        "url": "https://aidc.co.kr/en"
+      },
+      {
+        "title": "Samsung SDS",
+        "url": "https://image.samsungsds.com/us/resources/__icsFiles/afieldfile/2017/03/31/Infra_biz_brief_EN.pdf?queryString=20231121110921#page=18"
+      },
+      {
+        "title": "PowerPoint 프레젠테이션",
+        "url": "https://www.ktcloud.com/static/pdf/common/ktcloud_Corp_Brochure_Eng_202408.pdf#page=11"
+      },
+      {
+        "title": "Hankook & Company",
+        "url": "https://www.hankooktire.com/content/dam/hankooktire/local/pdf/why-hankook/2025_hankook_company_ar_eng.pdf#page=33"
+      },
+      {
+        "title": "NCC-NHN Cloud Center - YouTube",
+        "url": "https://www.youtube.com/watch?v=icydb-W9jQo"
+      },
+      {
+        "title": "Samsung SDS Co., Ltd. - STAR 740271",
+        "url": "https://cloud.samsungsds.com/serviceportal/assets/pdf/ko/certificates_CSA_STAR_Gold.pdf#page=2"
+      },
+      {
+        "title": "Samsung Electronics to acquire data center cooling tech company Modexus for $14.5B",
+        "url": "https://apnews.com/article/6f897850e8d41fbd6f91d18fe3371768"
+      },
+      {
+        "title": "OpenAI announces partnerships with South Korean chip giants over Stargate project",
+        "url": "https://apnews.com/article/a65fd1a21a8587c991cc30b94b1dfe89"
+      },
+      {
+        "title": "NHN Cloud hit with malware through a vulnerability in Nvidia GPU software, but Korean cloud provider says no data stolen",
+        "url": "https://www.techradar.com/pro/security/nhn-cloud-hit-with-malware-through-a-vulnerability-in-nvidia-gpu-software-but-korean-cloud-provider-says-no-data-stolen"
+      },
+      {
+        "title": "OpenAI signs series of AI data center deals with Samsung",
+        "url": "https://www.itpro.com/technology/artificial-intelligence/openai-signs-series-of-ai-data-center-deals-with-samsung"
+      },
+      {
+        "title": "Samsung and SK Hynix employees are reportedly abandoning overseas training programs to nab up to $400,000 performance bonuses - online dating grades rise as female members 'seeking out SK hynix employees'",
+        "url": "https://www.tomshardware.com/tech-industry/big-tech/samsung-and-sk-hynix-employees-are-reportedly-abandoning-overseas-training-programs-to-nab-up-to-usd400-000-performance-bonuses-online-dating-grades-rise-as-female-members-seeking-out-sk-hynix-employees"
+      },
+      {
+        "title": "'Imagine an automated torture chamber': I visited Samsung's South Korea factory to see how its Galaxy foldables are tested - and these robots don't miss a beat",
+        "url": "https://www.techradar.com/phones/samsung-galaxy-phones/imagine-an-automated-torture-chamber-i-visited-samsungs-south-korea-factory-to-see-how-its-galaxy-foldables-are-tested-and-these-robots-dont-miss-a-beat"
+      },
+      {
+        "title": "[CNS News] LG CNS builds ‘liquid cooling infrastructure,’ the core of AI factories💧 - YouTube",
+        "url": "https://www.youtube.com/watch?v=bWFVerRKEl0"
+      }
+    ],
+    "limitation": "Merged batch results cannot establish per-query appearances."
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "query": "Bilingual IT support companies in Korea",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "systemsGo Expands Footprint with Dedicated Seoul Office to Empower Multinational Enterprises in South Korea - systemsGo",
+        "url": "https://systemsgo.asia/companynews/systemsgo-expands-footprint-with-dedicated-seoul-office-to-empower-multinational-enterprises-in-south-korea/"
+      },
+      {
+        "title": "Woongjin, Inc System Admin & Service Desk_ Bilingual (English/ Korean) | SmartRecruiters",
+        "url": "https://jobs.smartrecruiters.com/WJCompany/744000153048349-system-admin-service-desk-bilingual-english-korean-"
+      },
+      {
+        "title": "IT Support and Managed IT Services in Korea | IT-Concept",
+        "url": "https://www.it-concept.kr/"
+      },
+      {
+        "title": "It's IT Inc. | Korea Data Center & IT Infrastructure Partner",
+        "url": "https://itisitinc.com/"
+      },
+      {
+        "title": "Korea IT Desk: IT retainer for foreign offices in Seoul · Kuro Tech",
+        "url": "https://kurotech.io/korea-it-desk/"
+      },
+      {
+        "title": "# OUR EXPERTISE",
+        "url": "https://www.it-concept.kr/ITC_Presentation_2024.pdf#page=3"
+      },
+      {
+        "title": "Retailers | IT Remotehands Service",
+        "url": "https://retailersinternational.co.kr/"
+      },
+      {
+        "title": "IT-Concept | LinkedIn",
+        "url": "https://ng.linkedin.com/company/itconcept"
+      },
+      {
+        "title": "JS Network Operations IT Field Engineer (Busan) — 부산, 대한민국 | LinkedIn 채용공고",
+        "url": "https://kr.linkedin.com/jobs/view/it-field-engineer-busan-at-js-network-operations-4301119430"
+      },
+      {
+        "title": "Kuro Tech — Your engineer on the ground in Korea",
+        "url": "https://kurotech.io/"
+      },
+      {
+        "title": "IT-Concept IT Help Desk Technician(서울, 대한민국) 채용중 | LinkedIn",
+        "url": "https://kr.linkedin.com/jobs/view/it-help-desk-technician-at-it-concept-3935141212"
+      },
+      {
+        "title": "IT-Concept",
+        "url": "https://it-concept.kr/"
+      },
+      {
+        "title": "BRILLIANT COMPUTERS CITADEL AND INFORMATION TECHNOLOGY IT Desktop and Network Support Dispatch South Korea — 서울 인천 지역 | LinkedIn 채용공고",
+        "url": "https://kr.linkedin.com/jobs/view/it-desktop-and-network-support-dispatch-south-korea-at-brilliant-computers-citadel-and-information-technology-4253721582"
+      },
+      {
+        "title": "Dalet Flex Helps Streamer KOCOWA Deliver Korean Content to the World",
+        "url": "https://www.tvtechnology.com/equipment/dalet-flex-helps-streamer-kocowa-deliver-korean-content-to-the-world"
+      },
+      {
+        "title": "South Korea stresses need for fair treatment for Line chat app operator Naver",
+        "url": "https://apnews.com/article/8b78b9de97e7aa3b1a9318d0f9dd3174"
+      },
+      {
+        "title": "OpenAI announces partnerships with South Korean chip giants over Stargate project",
+        "url": "https://apnews.com/article/a65fd1a21a8587c991cc30b94b1dfe89"
+      },
+      {
+        "title": "Nvidia partners with South Korean government, companies to boost AI development",
+        "url": "https://apnews.com/article/ab6b67c6546223c67735693e684b0a17"
+      },
+      {
+        "title": "Why Are 200 Korean Companies Using SAP, Oracle, and VMware Third-Party Maintenance Services? [Sem... - YouTube",
+        "url": "https://www.youtube.com/watch?v=wb0EELWluwo"
+      },
+      {
+        "title": "IT Service Specialist Saltware_Visiting a Small Giant Hidden Champion - YouTube",
+        "url": "https://www.youtube.com/watch?v=nBfelVqMIIw"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

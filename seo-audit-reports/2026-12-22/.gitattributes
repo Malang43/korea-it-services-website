@@ -1,0 +1,2 @@
+# Unified diffs contain single-space context lines for empty source lines.
+19-consolidated-source.patch whitespace=-blank-at-eol

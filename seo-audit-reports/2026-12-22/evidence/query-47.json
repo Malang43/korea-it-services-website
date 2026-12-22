@@ -1,0 +1,80 @@
+{
+  "query": "데이터센터 랙 설치",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "데이터센터 | 지우테크",
+        "url": "https://jiwootech.net/business/datacenter.php"
+      },
+      {
+        "title": "PowerPoint 프레젠테이션",
+        "url": "https://www.defog.co.kr/pdf/029.pdf#page=1"
+      },
+      {
+        "title": "RACK (데이터센터 랙 시스템) | HNiC DC Infra",
+        "url": "https://www.hnicorp.co.kr/dc-infra/rack"
+      },
+      {
+        "title": "두비컴퓨팅 | 쿨링랙·항온항습랙 제조",
+        "url": "https://www.coolingrack.net/"
+      },
+      {
+        "title": "데이터센터 | (주)장광",
+        "url": "https://www.jknet.co.kr/business/datacenter/"
+      },
+      {
+        "title": "HOSTWAY IDC 고객 이용자 수칙 안내",
+        "url": "https://www.hostway.co.kr/support/announcement/?mod=document&pageid=21&uid=1332"
+      },
+      {
+        "title": "HOSTWAY IDC 고객 이용자 수칙 안내",
+        "url": "https://www.hostway.co.kr/support/announcement/?mod=document&uid=1332"
+      },
+      {
+        "title": "랙에 서버를 설치하는 방법 | 가비아 라이브러리",
+        "url": "https://library.gabia.com/contents/infrahosting/2201/"
+      },
+      {
+        "title": "데이터센터 인프라 | 랙 및 경로 | 후이주 그룹(HJ 그룹)",
+        "url": "https://ko.hj-ess.com/products/communications-products/datacenter/"
+      },
+      {
+        "title": "데이터센터 공정 | 지우테크 | 시흥 판금가공 · 데이터센터 랙 제작",
+        "url": "https://jiwootech.net/process/datacenter.php"
+      },
+      {
+        "title": "한국데이터통신 | 데이터센터·IDC 코로케이션·서버호스팅",
+        "url": "https://aidc.co.kr/"
+      },
+      {
+        "title": "데이터 센터 랙 PowerEdge 14세대 랙에 설치하는 방법 | Dell 대한민국",
+        "url": "https://www.dell.com/support/contents/ko-kr/videos/videoplayer/%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%84%BC%ED%84%B0-%EB%9E%99-poweredge-14%EC%84%B8%EB%8C%80-%EB%9E%99%EC%97%90-%EC%84%A4%EC%B9%98%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95/6079787862001"
+      },
+      {
+        "title": "PowerPoint 프레젠테이션",
+        "url": "https://www.defog.co.kr/kor/datasheet/DATA%20Center%20Solution_EPS_RACK.pdf#page=2"
+      },
+      {
+        "title": "서버 랙이란 무엇인가? 크기(U) 및 유형에 대한 완벽 가이드(2026)",
+        "url": "https://www.wolontek.com/ko/what-is-a-server-rack-guide/"
+      },
+      {
+        "title": "DATA CENTER SOLUTION",
+        "url": "https://www.defog.co.kr/kor/images/support/download/CATALOGUE9.pdf#page=61"
+      },
+      {
+        "title": "AI 데이터센터용 광프레임 'XFrame' 설치 방법 - YouTube",
+        "url": "https://www.youtube.com/watch?v=1Q-bpeoRqvs"
+      },
+      {
+        "title": "데이터센터 시스템랙 지진방지 면진테이블, 블랭크 판넬 시공영상 - YouTube",
+        "url": "https://www.youtube.com/watch?v=69MXj2NKyNY"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "query": "Enterprise hardware maintenance providers in Korea",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "Einsis Inc - Total IT Service Provider",
+        "url": "https://www.einsis.com/en/services-and-solutions/maintenance"
+      },
+      {
+        "title": "Maintenance Services | Kdatacenter",
+        "url": "https://www.kdatacenter.com/maintenance-in-korea"
+      },
+      {
+        "title": "Enterprise Hardware & Apple B2B in Korea | CORAISE",
+        "url": "https://coraise.kr/en/hardware/"
+      },
+      {
+        "title": "SUNGJU COMTECH",
+        "url": "https://en.sungju.com/enterprise"
+      },
+      {
+        "title": "지메이트 – 통합 IT 유지보수",
+        "url": "https://www.gmate.co.kr/service/integrated_it"
+      },
+      {
+        "title": "Retailers | IT Remotehands Service",
+        "url": "https://retailersinternational.co.kr/"
+      },
+      {
+        "title": "ETS",
+        "url": "https://enterprisets.com/user/services"
+      },
+      {
+        "title": "인텔서버,조립서버,HP,IBM서버,스토리지 전문컨설팅 - (주)TERA TEC",
+        "url": "https://www.teratec.co.kr/html/eng/teratec_service_eng.html"
+      },
+      {
+        "title": "TGS",
+        "url": "https://www.tgsvc.co.kr/sub/business01.do?language=en"
+      },
+      {
+        "title": "Infrastructure and operations | ONGYEOL",
+        "url": "https://www.ongyeol.com/en/infrastructure"
+      },
+      {
+        "title": "TPM – TERiX",
+        "url": "https://terix.com/partners/strategic-partner/tpm/"
+      },
+      {
+        "title": "Channel focus: All you need to know about HP's partner program",
+        "url": "https://www.itpro.com/business/business-strategy/channel-focus-all-you-need-to-know-about-hps-partner-program"
+      },
+      {
+        "title": "What is a managed IT service?",
+        "url": "https://www.itpro.com/business-operations/31711/what-is-a-managed-it-service"
+      },
+      {
+        "title": "What is a reseller?",
+        "url": "https://www.itpro.com/business/business-strategy/what-is-a-reseller"
+      },
+      {
+        "title": "What is an MSSP?",
+        "url": "https://www.itpro.com/security/28879/what-is-an-mssp"
+      },
+      {
+        "title": "Why Are 200 Korean Companies Using SAP, Oracle, and VMware Third-Party Maintenance Services? [Sem... - YouTube",
+        "url": "https://www.youtube.com/watch?v=wb0EELWluwo"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

@@ -8,11 +8,11 @@ const summaries: Record<
 > = {
   "": {
     title: bi(
-      "Onsite IT Desk Korea | Smart Hands & IT Engineers",
+      "Onsite IT Support & Smart Hands in South Korea | Onsite IT Desk",
       "한국 현장 IT 지원 · 스마트 핸즈 | Onsite IT Desk",
     ),
     description: bi(
-      "Onsite IT support, smart hands, network installation and field engineering in South Korea for international businesses, MSPs and enterprise IT teams.",
+      "Book local IT engineers in South Korea for Smart Hands, Remote Hands, data center support, rack and stack and network deployment. Availability confirmed manually.",
       "해외 기업, MSP, 기업 IT팀을 위한 한국 현장 IT 지원, 스마트 핸즈, 네트워크 설치 및 엔지니어 파견 요청. 범위와 일정은 담당자 확인 후 확정합니다.",
     ),
   },

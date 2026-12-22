@@ -1,0 +1,56 @@
+{
+  "query": "Smart Hands technician Korea",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "[쿠시먼앤드웨이크필드] Smart Hands Technician 채용 | 엔지니어링_연구_RND",
+        "url": "https://zighang.com/recruitment/ca7cbf35-5b5c-498a-8c0f-40c08a012b9c"
+      },
+      {
+        "title": "SmartHands.Asia - Home",
+        "url": "https://www.smarthands.asia/"
+      },
+      {
+        "title": "에스엔에스코리아 | 현장 IT 지원·Smart Hands·네트워크 유지보수",
+        "url": "https://snskoreatech.com/ko/"
+      },
+      {
+        "title": "SmartHands.Asia - About",
+        "url": "https://www.smarthands.asia/about"
+      },
+      {
+        "title": "IT Support Malaysia | Network Solutions | Servcom Solutions",
+        "url": "https://www.servcom.my/?trk=organization_guest_main-feed-card-text"
+      },
+      {
+        "title": "What is a Smart Hands Engineer?",
+        "url": "https://www.extnoc.com/learn/help-desk/smart-hands-engineer/"
+      },
+      {
+        "title": "Smart Hands vs Remote Hands vs Field Services: A Glossary for IT Leaders - Techmate",
+        "url": "https://techmate.com/blog/smart-hands-vs-remote-hands-vs-field-services/"
+      },
+      {
+        "title": "Reboot Monkey",
+        "url": "https://www.rebootmonkey.com/de/remote-hands/seoul"
+      },
+      {
+        "title": "Smart Hands Philippines | Professional On-Site IT Support Across 11 Cities",
+        "url": "https://www.servcom.my/smart-hands-philippines/"
+      },
+      {
+        "title": "Remote Hands South Korea | 24/7 Datacenter Support Seoul",
+        "url": "https://www.rebootmonkey.com/en/south-korea/remote-hands"
+      },
+      {
+        "title": "Reboot Monkey Data Center Technician - South Korea - Incheon - On-site — 서울 인천 지역 | LinkedIn 채용공고",
+        "url": "https://kr.linkedin.com/jobs/view/data-center-technician-south-korea-incheon-on-site-at-reboot-monkey-4486185334"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

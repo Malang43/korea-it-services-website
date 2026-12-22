@@ -1,0 +1,753 @@
+{
+  "domain": "digitalrealty.com",
+  "checkedAt": "2026-12-21T20:21:43.001Z",
+  "pages": [
+    {
+      "status": 200,
+      "finalUrl": "https://www.digitalrealty.com/",
+      "redirected": true,
+      "xRobots": null,
+      "contentType": "text/html; charset=utf-8",
+      "elapsedMs": 3313,
+      "bytes": 337364,
+      "url": "https://www.digitalrealty.com/",
+      "title": "Digital Realty | Data Center Services &amp; Colocation",
+      "description": "With Digital Realty, you can leverage our full interconnection capabilities across our global ecosystem including data centers, connectivity and cloud services.\r\n",
+      "canonical": "https://www.digitalrealty.com",
+      "h1": [
+        "Global colocation Seamless interconnection Proven results"
+      ],
+      "h2": [
+        "Own the economics of AI",
+        "Everything depends on the right infrastructure."
+      ],
+      "hreflang": [
+        {
+          "href": "https://www.digitalrealty.com",
+          "rel": "alternate",
+          "hreflang": "x-default"
+        },
+        {
+          "href": "https://www.digitalrealty.com",
+          "rel": "alternate",
+          "hreflang": "en"
+        },
+        {
+          "href": "https://www.digitalrealty.com/fr",
+          "rel": "alternate",
+          "hreflang": "fr"
+        },
+        {
+          "href": "https://www.digitalrealty.com/es",
+          "rel": "alternate",
+          "hreflang": "es"
+        },
+        {
+          "href": "https://www.digitalrealty.com/de",
+          "rel": "alternate",
+          "hreflang": "de"
+        },
+        {
+          "href": "https://www.digitalrealty.com/ko",
+          "rel": "alternate",
+          "hreflang": "ko"
+        },
+        {
+          "href": "https://www.digitalrealty.com/zh",
+          "rel": "alternate",
+          "hreflang": "zh-hans"
+        },
+        {
+          "href": "https://www.digitalrealty.com/it",
+          "rel": "alternate",
+          "hreflang": "it"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://www.digitalrealty.com/data-centers",
+          "anchor": "Data Centers"
+        },
+        {
+          "url": "https://www.digitalrealty.com/data-centers",
+          "anchor": "Locations"
+        },
+        {
+          "url": "https://www.digitalrealty.com/data-centers/americas",
+          "anchor": "Americas"
+        },
+        {
+          "url": "https://www.digitalrealty.com/data-centers/emea",
+          "anchor": "EMEA"
+        },
+        {
+          "url": "https://www.digitalrealty.com/data-centers/asia-pacific",
+          "anchor": "APAC"
+        },
+        {
+          "url": "https://www.digitalrealty.com/data-centers/design",
+          "anchor": "Data Center Design"
+        },
+        {
+          "url": "https://www.digitalrealty.com/data-centers/design/certifications-compliance",
+          "anchor": "Security &amp; Compliance"
+        },
+        {
+          "url": "https://www.digitalrealty.com/data-centers/design/green-data-centers",
+          "anchor": "Sustainable Data Centers"
+        },
+        {
+          "url": "https://www.digitalrealty.com/platform-digital",
+          "anchor": "PlatformDIGITAL®"
+        },
+        {
+          "url": "https://www.digitalrealty.com/platform-digital/colocation",
+          "anchor": "Colocation"
+        },
+        {
+          "url": "https://www.digitalrealty.com/platform-digital/colocation/services",
+          "anchor": "Data Center Services"
+        },
+        {
+          "url": "https://www.digitalrealty.com/platform-digital/colocation/powered-base-buildings",
+          "anchor": "Powered Base Buildings®"
+        },
+        {
+          "url": "https://www.digitalrealty.com/platform-digital/colocation/data-center-suites",
+          "anchor": "Data Center Suites"
+        },
+        {
+          "url": "https://www.digitalrealty.com/platform-digital/colocation/build-to-suit",
+          "anchor": "Build-to-Suit"
+        },
+        {
+          "url": "https://www.digitalrealty.com/platform-digital/colocation/high-density-colocation",
+          "anchor": "High-Density Colocation"
+        },
+        {
+          "url": "https://www.digitalrealty.com/platform-digital/connectivity",
+          "anchor": "Connectivity"
+        },
+        {
+          "url": "https://www.digitalrealty.com/platform-digital/connectivity/service-fabric",
+          "anchor": "ServiceFabric®"
+        },
+        {
+          "url": "https://www.digitalrealty.com/platform-digital/connectivity/interconnection/campus-connect",
+          "anchor": "Campus Connect"
+        },
+        {
+          "url": "https://www.digitalrealty.com/platform-digital/connectivity/interconnection/cross-connect",
+          "anchor": "Cross Connect"
+        },
+        {
+          "url": "https://www.digitalrealty.com/platform-digital/connectivity/interconnection/internet-exchange",
+          "anchor": "Internet Exchange"
+        },
+        {
+          "url": "https://www.digitalrealty.com/platform-digital/connectivity/interconnection/ip-bandwidth",
+          "anchor": "IP Bandwidth"
+        },
+        {
+          "url": "https://www.digitalrealty.com/platform-digital/connectivity/interconnection/metro-connect",
+          "anchor": "Metro Connect"
+        },
+        {
+          "url": "https://www.digitalrealty.com/partners",
+          "anchor": "Partners"
+        },
+        {
+          "url": "https://www.digitalrealty.com/partners",
+          "anchor": "Find a Partner"
+        },
+        {
+          "url": "https://www.digitalrealty.com/partners/aws",
+          "anchor": "AWS"
+        },
+        {
+          "url": "https://www.digitalrealty.com/partners/google",
+          "anchor": "Google Cloud"
+        },
+        {
+          "url": "https://www.digitalrealty.com/partners/ibm",
+          "anchor": "IBM Cloud"
+        },
+        {
+          "url": "https://www.digitalrealty.com/partners/oracle",
+          "anchor": "Oracle Cloud"
+        },
+        {
+          "url": "https://www.digitalrealty.com/partners/nvidia",
+          "anchor": "NVIDIA"
+        },
+        {
+          "url": "https://www.digitalrealty.com/partners/hpe",
+          "anchor": "HPE Greenlake"
+        },
+        {
+          "url": "https://www.digitalrealty.com/partners/microsoft-azure",
+          "anchor": "Microsoft Azure"
+        },
+        {
+          "url": "https://www.digitalrealty.com/partners/dell",
+          "anchor": "Dell"
+        },
+        {
+          "url": "https://www.digitalrealty.com/partners/partner-directory",
+          "anchor": "Partner &amp; Provider Directory"
+        },
+        {
+          "url": "https://www.digitalrealty.com/partners/partner-directory",
+          "anchor": "Find a partner"
+        },
+        {
+          "url": "https://www.digitalrealty.com/partners/partner-program",
+          "anchor": "Become a Partner"
+        },
+        {
+          "url": "https://www.digitalrealty.com/partners/partner-program",
+          "anchor": "Partner Program"
+        },
+        {
+          "url": "https://www.digitalrealty.com/expertise",
+          "anchor": "Expertise &amp; Resources"
+        },
+        {
+          "url": "https://www.digitalrealty.com/expertise",
+          "anchor": "Expertise"
+        },
+        {
+          "url": "https://www.digitalrealty.com/expertise/data-insights",
+          "anchor": "Data Insights Hub"
+        },
+        {
+          "url": "https://www.digitalrealty.com/expertise/solutions",
+          "anchor": "PlatformDIGITAL Solutions"
+        },
+        {
+          "url": "https://www.digitalrealty.com/expertise/expert-teams",
+          "anchor": "Expert Teams"
+        },
+        {
+          "url": "https://www.digitalrealty.com/expertise/digital-realty-innovation-lab",
+          "anchor": "DRIL"
+        },
+        {
+          "url": "https://www.digitalrealty.com/expertise/solutions/ai",
+          "anchor": "AI"
+        },
+        {
+          "url": "https://www.digitalrealty.com/expertise/solutions/data",
+          "anchor": "Data"
+        },
+        {
+          "url": "https://www.digitalrealty.com/expertise/solutions/cloud",
+          "anchor": "Cloud"
+        },
+        {
+          "url": "https://www.digitalrealty.com/expertise/solutions/network",
+          "anchor": "Network"
+        },
+        {
+          "url": "https://www.digitalrealty.com/expertise/solutions/automotive",
+          "anchor": "Automotive"
+        },
+        {
+          "url": "https://www.digitalrealty.com/expertise/solutions/professional-services",
+          "anchor": "Professional Services"
+        },
+        {
+          "url": "https://www.digitalrealty.com/expertise/solutions/financial-services",
+          "anchor": "Financial Services"
+        },
+        {
+          "url": "https://www.digitalrealty.com/expertise/solutions/public-sector",
+          "anchor": "Public Sector"
+        },
+        {
+          "url": "https://www.digitalrealty.com/expertise/solutions/healthcare",
+          "anchor": "Healthcare"
+        },
+        {
+          "url": "https://www.digitalrealty.com/expertise/solutions/retail",
+          "anchor": "Retail"
+        },
+        {
+          "url": "https://www.digitalrealty.com/expertise/solutions/insurance",
+          "anchor": "Insurance"
+        },
+        {
+          "url": "https://www.digitalrealty.com/expertise/solutions/service-provider",
+          "anchor": "Service Providers"
+        },
+        {
+          "url": "https://www.digitalrealty.com/expertise/solutions/manufacturing",
+          "anchor": "Manufacturing"
+        },
+        {
+          "url": "https://www.digitalrealty.com/expertise/solutions/transportation",
+          "anchor": "Transportation"
+        },
+        {
+          "url": "https://www.digitalrealty.com/expertise/solutions/media-entertainment",
+          "anchor": "Media &amp; Entertainment"
+        },
+        {
+          "url": "https://www.digitalrealty.com/expertise/solutions/utilities",
+          "anchor": "Utilities"
+        },
+        {
+          "url": "https://www.digitalrealty.com/resources",
+          "anchor": "Resources"
+        },
+        {
+          "url": "https://www.digitalrealty.com/resources/blog",
+          "anchor": "Digital Realty Blog"
+        },
+        {
+          "url": "https://www.digitalrealty.com/resources/blog",
+          "anchor": "The Fabric"
+        },
+        {
+          "url": "https://www.digitalrealty.com/resources",
+          "anchor": "Blueprints"
+        },
+        {
+          "url": "https://www.digitalrealty.com/resources",
+          "anchor": "Design Guide"
+        },
+        {
+          "url": "https://www.digitalrealty.com/resources",
+          "anchor": "Solution Briefs"
+        },
+        {
+          "url": "https://www.digitalrealty.com/resources",
+          "anchor": "Case Studies"
+        },
+        {
+          "url": "https://www.digitalrealty.com/resources",
+          "anchor": "White Papers"
+        },
+        {
+          "url": "https://www.digitalrealty.com/resources",
+          "anchor": "Analyst Reports"
+        },
+        {
+          "url": "https://www.digitalrealty.com/resources",
+          "anchor": "Webinars"
+        },
+        {
+          "url": "https://www.digitalrealty.com/resources",
+          "anchor": "Reports"
+        },
+        {
+          "url": "https://www.digitalrealty.com/resources",
+          "anchor": "Videos"
+        },
+        {
+          "url": "https://www.digitalrealty.com/resources/blog",
+          "anchor": "Blog"
+        },
+        {
+          "url": "https://www.digitalrealty.com/about",
+          "anchor": "About"
+        },
+        {
+          "url": "https://www.digitalrealty.com/about",
+          "anchor": "Our Company"
+        },
+        {
+          "url": "https://www.digitalrealty.com/about/sustainability",
+          "anchor": "Impact"
+        },
+        {
+          "url": "https://www.digitalrealty.com/about/leadership",
+          "anchor": "Leadership"
+        },
+        {
+          "url": "https://www.digitalrealty.com/about/newsroom",
+          "anchor": "Newsroom"
+        },
+        {
+          "url": "https://investor.digitalrealty.com/overview/default.aspx",
+          "anchor": "Investor Relations"
+        },
+        {
+          "url": "https://careers.digitalrealty.com/",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://portal.digitalrealty.com/Home/Login/?ReturnUrl=%2FHome%2FPortalHome",
+          "anchor": "Customer Support"
+        },
+        {
+          "url": "https://www.digitalrealty.com/about/projects",
+          "anchor": "Projects"
+        },
+        {
+          "url": "https://www.digitalrealty.com/contact",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://www.digitalrealty.com/contact",
+          "anchor": "Contact"
+        },
+        {
+          "url": "mailto:customercare@digitalrealty.com",
+          "anchor": "Customer Care"
+        },
+        {
+          "url": "mailto:globalpr@digitalrealty.com",
+          "anchor": "Media Inquiries"
+        },
+        {
+          "url": "https://www.digitalrealty.com/data-centers",
+          "anchor": "Data Centers"
+        },
+        {
+          "url": "https://www.digitalrealty.com/platform-digital",
+          "anchor": "PlatformDIGITAL®"
+        },
+        {
+          "url": "https://www.digitalrealty.com/partners",
+          "anchor": "Partners"
+        },
+        {
+          "url": "https://www.digitalrealty.com/expertise",
+          "anchor": "Expertise &amp; Resources"
+        },
+        {
+          "url": "https://www.digitalrealty.com/about",
+          "anchor": "About"
+        },
+        {
+          "url": "https://www.digitalrealty.com/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://www.digitalrealty.com/home",
+          "anchor": "home"
+        },
+        {
+          "url": "https://www.digitalrealty.com/partners/microsoft-azure",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.digitalrealty.com/partners/aws",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.digitalrealty.com/partners/hpe",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.digitalrealty.com/partners/nvidia",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.digitalrealty.com/partners/google",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.digitalrealty.com/partners/ibm",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.digitalrealty.com/partners/oracle",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.digitalrealty.com/expertise/solutions/ai",
+          "anchor": "Explore our AI solutions"
+        },
+        {
+          "url": "https://www.digitalrealty.com/platform-digital",
+          "anchor": "Start scaling smarter"
+        },
+        {
+          "url": "https://www.digitalrealty.com/expertise/solutions/cloud",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.digitalrealty.com/expertise/solutions/ai",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.digitalrealty.com/expertise/solutions/data",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.digitalrealty.com/expertise/solutions/work",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.digitalrealty.com/data-centers",
+          "anchor": "Global reach, local expertise. Secure, compliant, and sustainable. Deploy with confidence, anywhere."
+        },
+        {
+          "url": "https://www.digitalrealty.com/resources",
+          "anchor": "View all"
+        },
+        {
+          "url": "https://www.digitalrealty.com/resources/reports/global-data-insights-survey",
+          "anchor": "Read the report"
+        },
+        {
+          "url": "https://www.digitalrealty.com/contact",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.digitalrealty.com/resources/analyst-reports/idc-vendor-profile",
+          "anchor": "Analyst Reports Colocation AI Infrastructure High-Density Colocation"
+        },
+        {
+          "url": "https://www.digitalrealty.com/resources/blog/building-ai-inference-infrastructure",
+          "anchor": "Blog AI Infrastructure Network"
+        },
+        {
+          "url": "https://www.digitalrealty.com/resources/blog/servicefabric-mcp",
+          "anchor": "Blog ServiceFabric® Private AI Connectivity"
+        },
+        {
+          "url": "https://www.digitalrealty.com/resources/videos/digital-realty-innovation-lab-in-london",
+          "anchor": "The Digital Realty Innovation Lab in London: From concept to confidence Videos AI Infrastructure EMEA Locations"
+        },
+        {
+          "url": "https://www.digitalrealty.com/data-centers/americas",
+          "anchor": "Americas"
+        },
+        {
+          "url": "https://www.digitalrealty.com/data-centers/emea",
+          "anchor": "EMEA"
+        },
+        {
+          "url": "https://www.digitalrealty.com/data-centers/asia-pacific",
+          "anchor": "APAC"
+        },
+        {
+          "url": "https://www.digitalrealty.com/data-centers",
+          "anchor": "View Metros"
+        },
+        {
+          "url": "https://www.digitalrealty.com/about",
+          "anchor": "About Us"
+        },
+        {
+          "url": "https://www.digitalrealty.com/about/sustainability",
+          "anchor": "Impact"
+        },
+        {
+          "url": "https://investor.digitalrealty.com/overview/default.aspx",
+          "anchor": "Investors"
+        },
+        {
+          "url": "https://www.digitalrealty.com/about/careers",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://www.digitalrealty.com/platform-digital/colocation",
+          "anchor": "Colocation"
+        },
+        {
+          "url": "https://www.digitalrealty.com/platform-digital/connectivity",
+          "anchor": "Connectivity"
+        },
+        {
+          "url": "https://www.digitalrealty.com/expertise/data-insights",
+          "anchor": "Data Insights Hub"
+        },
+        {
+          "url": "https://www.digitalrealty.com/expertise/solutions",
+          "anchor": "Pervasive Datacenter Architecture"
+        },
+        {
+          "url": "tel:+1 877 378 3282",
+          "anchor": "+1 877 378 3282"
+        },
+        {
+          "url": "mailto:sales@digitalrealty.com",
+          "anchor": "sales@digitalrealty.com"
+        },
+        {
+          "url": "mailto:customercare@digitalrealty.com",
+          "anchor": "customercare@digitalrealty.com"
+        },
+        {
+          "url": "https://portal.digitalrealty.com/Home/Login/?ReturnUrl=%2FHome%2FPortalHome",
+          "anchor": "Portal Login"
+        },
+        {
+          "url": "https://www.digitalrealty.com/about/legal",
+          "anchor": "Legal"
+        },
+        {
+          "url": "https://www.digitalrealty.com/about/legal/privacy",
+          "anchor": "Privacy"
+        },
+        {
+          "url": "https://www.digitalrealty.com/about/legal/terms",
+          "anchor": "Terms"
+        },
+        {
+          "url": "https://www.digitalrealty.com/about/legal/privacy/cookies",
+          "anchor": "Cookies"
+        },
+        {
+          "url": "https://www.digitalrealty.com/about/legal/policies/acceptable-use",
+          "anchor": "Acceptable Use"
+        },
+        {
+          "url": "https://www.digitalrealty.com/about/legal/terms/suppliers",
+          "anchor": "Suppliers"
+        },
+        {
+          "url": "https://www.linkedin.com/company/digitalrealty",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.linkedin.com/company/digitalrealty",
+          "anchor": ""
+        },
+        {
+          "url": "https://twitter.com/digitalrealty",
+          "anchor": ""
+        },
+        {
+          "url": "https://twitter.com/digitalrealty",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.facebook.com/digitalrealty",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.facebook.com/digitalrealty",
+          "anchor": ""
+        }
+      ],
+      "schemas": [],
+      "textLength": 4516,
+      "korean": false,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "rack",
+        "English"
+      ]
+    }
+  ],
+  "discoveredPublicUrls": [
+    "https://www.digitalrealty.com/data-centers",
+    "https://www.digitalrealty.com/data-centers/americas",
+    "https://www.digitalrealty.com/data-centers/emea",
+    "https://www.digitalrealty.com/data-centers/asia-pacific",
+    "https://www.digitalrealty.com/data-centers/design",
+    "https://www.digitalrealty.com/data-centers/design/certifications-compliance",
+    "https://www.digitalrealty.com/data-centers/design/green-data-centers",
+    "https://www.digitalrealty.com/platform-digital",
+    "https://www.digitalrealty.com/platform-digital/colocation",
+    "https://www.digitalrealty.com/platform-digital/colocation/services",
+    "https://www.digitalrealty.com/platform-digital/colocation/powered-base-buildings",
+    "https://www.digitalrealty.com/platform-digital/colocation/data-center-suites",
+    "https://www.digitalrealty.com/platform-digital/colocation/build-to-suit",
+    "https://www.digitalrealty.com/platform-digital/colocation/high-density-colocation",
+    "https://www.digitalrealty.com/platform-digital/connectivity",
+    "https://www.digitalrealty.com/platform-digital/connectivity/service-fabric",
+    "https://www.digitalrealty.com/platform-digital/connectivity/interconnection/campus-connect",
+    "https://www.digitalrealty.com/platform-digital/connectivity/interconnection/cross-connect",
+    "https://www.digitalrealty.com/platform-digital/connectivity/interconnection/internet-exchange",
+    "https://www.digitalrealty.com/platform-digital/connectivity/interconnection/ip-bandwidth",
+    "https://www.digitalrealty.com/platform-digital/connectivity/interconnection/metro-connect",
+    "https://www.digitalrealty.com/partners",
+    "https://www.digitalrealty.com/partners/aws",
+    "https://www.digitalrealty.com/partners/google",
+    "https://www.digitalrealty.com/partners/ibm",
+    "https://www.digitalrealty.com/partners/oracle",
+    "https://www.digitalrealty.com/partners/nvidia",
+    "https://www.digitalrealty.com/partners/hpe",
+    "https://www.digitalrealty.com/partners/microsoft-azure",
+    "https://www.digitalrealty.com/partners/dell",
+    "https://www.digitalrealty.com/partners/partner-directory",
+    "https://www.digitalrealty.com/partners/partner-program",
+    "https://www.digitalrealty.com/expertise",
+    "https://www.digitalrealty.com/expertise/data-insights",
+    "https://www.digitalrealty.com/expertise/solutions",
+    "https://www.digitalrealty.com/expertise/expert-teams",
+    "https://www.digitalrealty.com/expertise/digital-realty-innovation-lab",
+    "https://www.digitalrealty.com/expertise/solutions/ai",
+    "https://www.digitalrealty.com/expertise/solutions/data",
+    "https://www.digitalrealty.com/expertise/solutions/cloud",
+    "https://www.digitalrealty.com/expertise/solutions/network",
+    "https://www.digitalrealty.com/expertise/solutions/automotive",
+    "https://www.digitalrealty.com/expertise/solutions/professional-services",
+    "https://www.digitalrealty.com/expertise/solutions/financial-services",
+    "https://www.digitalrealty.com/expertise/solutions/public-sector",
+    "https://www.digitalrealty.com/expertise/solutions/healthcare",
+    "https://www.digitalrealty.com/expertise/solutions/retail",
+    "https://www.digitalrealty.com/expertise/solutions/insurance",
+    "https://www.digitalrealty.com/expertise/solutions/service-provider",
+    "https://www.digitalrealty.com/expertise/solutions/manufacturing",
+    "https://www.digitalrealty.com/expertise/solutions/transportation",
+    "https://www.digitalrealty.com/expertise/solutions/media-entertainment",
+    "https://www.digitalrealty.com/expertise/solutions/utilities",
+    "https://www.digitalrealty.com/resources",
+    "https://www.digitalrealty.com/resources/blog",
+    "https://www.digitalrealty.com/about",
+    "https://www.digitalrealty.com/about/sustainability",
+    "https://www.digitalrealty.com/about/leadership",
+    "https://www.digitalrealty.com/about/newsroom",
+    "https://www.digitalrealty.com/about/projects",
+    "https://www.digitalrealty.com/contact",
+    "https://www.digitalrealty.com/",
+    "https://www.digitalrealty.com/home",
+    "https://www.digitalrealty.com/expertise/solutions/work",
+    "https://www.digitalrealty.com/resources/reports/global-data-insights-survey",
+    "https://www.digitalrealty.com/resources/analyst-reports/idc-vendor-profile",
+    "https://www.digitalrealty.com/resources/blog/building-ai-inference-infrastructure",
+    "https://www.digitalrealty.com/resources/blog/servicefabric-mcp",
+    "https://www.digitalrealty.com/resources/videos/digital-realty-innovation-lab-in-london",
+    "https://www.digitalrealty.com/about/careers",
+    "https://www.digitalrealty.com/about/legal",
+    "https://www.digitalrealty.com/about/legal/privacy",
+    "https://www.digitalrealty.com/about/legal/terms",
+    "https://www.digitalrealty.com/about/legal/privacy/cookies",
+    "https://www.digitalrealty.com/about/legal/policies/acceptable-use",
+    "https://www.digitalrealty.com/about/legal/terms/suppliers",
+    "https://www.digitalrealty.com/en-sitemap.xml",
+    "https://www.digitalrealty.com/de/sitemap.xml",
+    "https://www.digitalrealty.com/fr/sitemap.xml",
+    "https://www.digitalrealty.com/es/sitemap.xml",
+    "https://www.digitalrealty.com/ko/sitemap.xml",
+    "https://www.digitalrealty.com/zh/sitemap.xml",
+    "https://www.digitalrealty.com/it/sitemap.xml"
+  ],
+  "inventoryLimit": "Homepage links and top-level sitemap only; not a complete site census. Nested sitemap indexes not expanded.",
+  "resources": {
+    "/robots.txt": {
+      "status": 200,
+      "finalUrl": "https://www.digitalrealty.com/robots.txt",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/plain; charset=utf-8",
+      "elapsedMs": 334,
+      "bytes": 123,
+      "body": "User-agent: *\nSitemap: https://www.digitalrealty.com/sitemap.xml\nAllow: /sitemap.xml\nDisallow: /taxonomy/\nDisallow: /node/\n"
+    },
+    "/sitemap.xml": {
+      "status": 200,
+      "finalUrl": "https://www.digitalrealty.com/sitemap.xml",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/xml; charset=utf-8",
+      "elapsedMs": 287,
+      "bytes": 719,
+      "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  \n  <sitemap>\n    <loc>https://www.digitalrealty.com/en-sitemap.xml</loc>\n  </sitemap>\n  <sitemap>\n    <loc>https://www.digitalrealty.com/de/sitemap.xml</loc>\n  </sitemap>\n  <sitemap>\n    <loc>https://www.digitalrealty.com/fr/sitemap.xml</loc>\n  </sitemap>\n  <sitemap>\n    <loc>https://www.digitalrealty.com/es/sitemap.xml</loc>\n  </sitemap>\n  <sitemap>\n    <loc>https://www.digitalrealty.com/ko/sitemap.xml</loc>\n  </sitemap>\n  <sitemap>\n    <loc>https://www.digitalrealty.com/zh/sitemap.xml</loc>\n  </sitemap>\n  <sitemap>\n    <loc>https://www.digitalrealty.com/it/sitemap.xml</loc>\n  </sitemap>\n</sitemapindex>"
+    }
+  },
+  "unavailable": [
+    "Authenticated rankings",
+    "AI product recommendations",
+    "Backlink totals",
+    "Field CWV",
+    "Private registration verification"
+  ]
+}

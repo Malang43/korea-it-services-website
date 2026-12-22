@@ -1,0 +1,40 @@
+{
+  "query": "Smart Hands Korea",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "문의하기 | 에스엔에스코리아",
+        "url": "https://snskoreatech.com/ko/contact.php"
+      },
+      {
+        "title": "지원 경험 | 에스엔에스코리아",
+        "url": "https://snskoreatech.com/ko/clients.php"
+      },
+      {
+        "title": "Korea On-site IT Support & Smart Hands | SNS KOREA",
+        "url": "https://snskoreatech.com/"
+      },
+      {
+        "title": "Smart Hands Service in Korea | SNS KOREA",
+        "url": "https://snskoreatech.com/smart-hands.php"
+      },
+      {
+        "title": "Smart Hands & Data Center Support in Korea | BlueIT",
+        "url": "https://www.blueit.kr/services/smart-hands-data-center/"
+      },
+      {
+        "title": "Korea On-site IT Support & Smart Hands | SNS KOREA",
+        "url": "https://snskoreatech.com/?p=180"
+      },
+      {
+        "title": "A South Korean startup captures workers' techniques to develop AI brains for robots",
+        "url": "https://apnews.com/article/c3e00f5264e109b8b767559e9e09c3dc"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

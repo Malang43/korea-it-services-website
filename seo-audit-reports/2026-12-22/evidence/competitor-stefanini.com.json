@@ -1,0 +1,676 @@
+{
+  "domain": "stefanini.com",
+  "checkedAt": "2026-12-21T20:21:31.646Z",
+  "pages": [
+    {
+      "status": 200,
+      "finalUrl": "https://stefanini.com/en/",
+      "redirected": true,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 1602,
+      "bytes": 91076,
+      "url": "https://stefanini.com/en/",
+      "title": "Global Tech Consulting Company - Group Stefanini",
+      "description": "Partner with Stefanini, global tech consulting with clients in more than 100 countries. Drive ROI with our AI and automation solutions.",
+      "canonical": "https://stefanini.com/en/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "h1": [
+        "Stefanini Group: global AI-driven technology consulting"
+      ],
+      "h2": [
+        "Our services.",
+        "Get to know Stefanini through our clients."
+      ],
+      "hreflang": [
+        {
+          "rel": "alternate",
+          "href": "https://stefanini.com/pt/",
+          "hreflang": "pt"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://stefanini.com/en/",
+          "hreflang": "en"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://stefanini.com/es/",
+          "hreflang": "es"
+        },
+        {
+          "rel": "alternate",
+          "href": "https://stefanini.com/en/",
+          "hreflang": "x-default"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://stefanini.com/en/",
+          "anchor": ""
+        },
+        {
+          "url": "https://stefanini.com/en/solutions/ai-consulting-services/",
+          "anchor": "Artificial Intelligence SAI APP is an AI platform that accelerates applications and operations."
+        },
+        {
+          "url": "https://stefanini.com/en/solutions/it-consulting-services/",
+          "anchor": "Consulting Services Consulting services for organizational and technological transformation."
+        },
+        {
+          "url": "https://stefanini.com/en/#technology",
+          "anchor": "Technology"
+        },
+        {
+          "url": "https://stefanini.com/en/solutions/applications/",
+          "anchor": "Applications Development and modernization of customized applications for businesses."
+        },
+        {
+          "url": "https://stefanini.com/en/solutions/hybrid-infrastructure/",
+          "anchor": "Hybrid Infrastructure Complete cloud services, data centers, and networks to operate and optimize IT."
+        },
+        {
+          "url": "https://stefanini.com/en/solutions/cloud/",
+          "anchor": "Cloud Cloud adoption, migration, and management to ensure efficiency, security, and innovation."
+        },
+        {
+          "url": "https://stefanini.com/en/solutions/digital-workplace/",
+          "anchor": "Digital Workplace Services Integrated management, service desk, and automation with an excellent user experience."
+        },
+        {
+          "url": "https://stefanini.com/en/solutions/enterprise-platforms-services/",
+          "anchor": "Enterprise Platforms AI-powered support, consulting, and rapid implementations to ensure continuous operations."
+        },
+        {
+          "url": "https://stefanini.com/en/solutions/operation/",
+          "anchor": "Operations"
+        },
+        {
+          "url": "https://stefanini.com/en/solutions/data-analytics/",
+          "anchor": "Data &amp; Analytics"
+        },
+        {
+          "url": "https://stefanini.com/en/solutions/manufacturing/",
+          "anchor": "Manufacturing"
+        },
+        {
+          "url": "https://stefanini.com/en/solutions/marketing/",
+          "anchor": "Marketing"
+        },
+        {
+          "url": "https://stefanini.com/en/solutions/cybersecurity/",
+          "anchor": "Cybersecurity"
+        },
+        {
+          "url": "https://stefanini.com/en/#financial_tech",
+          "anchor": "Financial Tech"
+        },
+        {
+          "url": "https://stefanini.com/en/solutions/topaz-banking-platform/",
+          "anchor": "Topaz A full banking platform with integrated, secure, and agile solutions."
+        },
+        {
+          "url": "https://stefanini.com/en/industry/industrial-goods-technology/",
+          "anchor": "Industrial Goods"
+        },
+        {
+          "url": "https://stefanini.com/en/industry/consumer-goods-it-solutions/",
+          "anchor": "Consumer Goods"
+        },
+        {
+          "url": "https://stefanini.com/en/industry/consumer-services-technology/",
+          "anchor": "Consumer Services"
+        },
+        {
+          "url": "https://stefanini.com/en/industry/health-and-life-sciences/",
+          "anchor": "Health and Life Sciences"
+        },
+        {
+          "url": "https://stefanini.com/en/industry/natural-resources-technology/",
+          "anchor": "Natural Resources"
+        },
+        {
+          "url": "https://stefanini.com/en/industry/public-sector-technology/",
+          "anchor": "Public and Social Sector"
+        },
+        {
+          "url": "https://stefanini.com/en/industry/financial-services-technology/",
+          "anchor": "Financial Services"
+        },
+        {
+          "url": "https://stefanini.com/en/industry/retail-technology-solutions/",
+          "anchor": "Retail Industry"
+        },
+        {
+          "url": "https://stefanini.com/en/industry/telecom-media-technology-professional-services/",
+          "anchor": "Telecom"
+        },
+        {
+          "url": "https://stefanini.com/en/library/",
+          "anchor": "Explore Your next insight could be right here. Discover ideas, trends, and stories that open up new paths."
+        },
+        {
+          "url": "https://stefanini.com/en/cases-stefanini/",
+          "anchor": "Case Studies Discover digital transformation stories co-created with leading companies."
+        },
+        {
+          "url": "https://stefanini.com/en/newsroom/",
+          "anchor": "Newsroom Press releases, Stefanini in the media, materials, and specific points of contact."
+        },
+        {
+          "url": "https://stefanini.com/en/stefanini/",
+          "anchor": "Meet the Group Since 1987, more than 100 countries and 7 business units providing solutions to more than 2,000 clients."
+        },
+        {
+          "url": "https://stefanini.com/en/lets-make-it-happen/",
+          "anchor": "Let&#8217;s Make It Happen Find out how we turn business challenges into results."
+        },
+        {
+          "url": "https://stefanini.com/en/careers/",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://stefanini.com/en/contact/",
+          "anchor": "Contact us Contact us"
+        },
+        {
+          "url": "https://stefanini.com/pt/",
+          "anchor": "PT"
+        },
+        {
+          "url": "https://stefanini.com/en/",
+          "anchor": "EN"
+        },
+        {
+          "url": "https://stefanini.com/es/",
+          "anchor": "ES"
+        },
+        {
+          "url": "https://stefanini.com/en/lets-make-it-happen/",
+          "anchor": "Learn more : Stefanini Group"
+        },
+        {
+          "url": "https://stefanini.com/en/reports/isg-provider-lens-2026-ai-driven-adm-services-stefanini-recognized-as-a-leader-in-application-development-outsourcing-in-europe/",
+          "anchor": "Learn more : ISG Provider Lens® 2026"
+        },
+        {
+          "url": "https://stefanini.com/en/articles/data-driven-companies-arent-the-ones-with-the-most-data-theyre-the-ones-that-decide-the-fastest/",
+          "anchor": "Read more! : Data-driven companies"
+        },
+        {
+          "url": "https://stefanini.com/en/cases/how-ford-stefanini-co-created-a-digital-experience-customers-love/",
+          "anchor": "Read more! : How Ford &amp; Stefanini"
+        },
+        {
+          "url": "https://stefanini.com/en/cases/how-ford-stefanini-co-created-a-digital-experience-customers-love/",
+          "anchor": "View the results!"
+        },
+        {
+          "url": "https://stefanini.com/en/cases/monitoring-the-heartbeat-of-the-amazon-rainforest-with-ai/",
+          "anchor": "View the results!"
+        },
+        {
+          "url": "https://stefanini.com/en/cases/the-steel-industry-made-safer-and-more-efficient-with-ai/",
+          "anchor": "View the results!"
+        },
+        {
+          "url": "https://stefanini.com/en/cases/empowering-luxury-retailers-to-create-personalized-experiences-with-ai/",
+          "anchor": "View the results!"
+        },
+        {
+          "url": "https://stefanini.com/en/cases/winning-the-fight-against-financial-fraud-with-ai/",
+          "anchor": "View the results!"
+        },
+        {
+          "url": "javascript:void(0);",
+          "anchor": "Soluções"
+        },
+        {
+          "url": "https://stefanini.com/en/#",
+          "anchor": "Inteligência Artificial"
+        },
+        {
+          "url": "https://stefanini.com/en/#",
+          "anchor": "Consultoria de negócios"
+        },
+        {
+          "url": "https://stefanini.com/en/#",
+          "anchor": "Tecnologia"
+        },
+        {
+          "url": "https://stefanini.com/en/#",
+          "anchor": "Operações"
+        },
+        {
+          "url": "https://stefanini.com/en/#",
+          "anchor": "Data & Analytics"
+        },
+        {
+          "url": "https://stefanini.com/en/#",
+          "anchor": "Cybersegurança"
+        },
+        {
+          "url": "https://stefanini.com/en/#",
+          "anchor": "Manufatura"
+        },
+        {
+          "url": "https://stefanini.com/en/#",
+          "anchor": "Marketing"
+        },
+        {
+          "url": "https://stefanini.com/en/#",
+          "anchor": "Financial Tech"
+        },
+        {
+          "url": "javascript:void(0);",
+          "anchor": "Indústrias"
+        },
+        {
+          "url": "https://stefanini.com/en/#",
+          "anchor": "Bens Indústriais"
+        },
+        {
+          "url": "https://stefanini.com/en/#",
+          "anchor": "Commerce & Marketing"
+        },
+        {
+          "url": "https://stefanini.com/en/#",
+          "anchor": "Produtos de consumo"
+        },
+        {
+          "url": "https://stefanini.com/en/#",
+          "anchor": "Saúde e Ciências biológicas"
+        },
+        {
+          "url": "https://stefanini.com/en/#",
+          "anchor": "Serviços ao consumidor"
+        },
+        {
+          "url": "https://stefanini.com/en/#",
+          "anchor": "Setor público e social"
+        },
+        {
+          "url": "https://stefanini.com/en/#",
+          "anchor": "Serviços Financeiros"
+        },
+        {
+          "url": "https://stefanini.com/en/#",
+          "anchor": "Soluções de varejo"
+        },
+        {
+          "url": "https://stefanini.com/en/#",
+          "anchor": "Telecom"
+        },
+        {
+          "url": "javascript:void(0);",
+          "anchor": "Institucional"
+        },
+        {
+          "url": "https://stefanini.com/en/#",
+          "anchor": "Sobre nós"
+        },
+        {
+          "url": "https://stefanini.com/en/#",
+          "anchor": "Conteúdos"
+        },
+        {
+          "url": "https://stefanini.com/en/#",
+          "anchor": "Cases Stefanini"
+        },
+        {
+          "url": "https://stefanini.com/en/#",
+          "anchor": "Carreiras"
+        },
+        {
+          "url": "https://stefanini.com/en/#",
+          "anchor": "Contato"
+        },
+        {
+          "url": "https://stefanini.com/en/#Solutions",
+          "anchor": "Solutions"
+        },
+        {
+          "url": "https://stefanini.com/en/solutions/ai-consulting-services/",
+          "anchor": "Artificial Intelligence"
+        },
+        {
+          "url": "https://stefanini.com/en/solutions/it-consulting-services/",
+          "anchor": "Consulting Services"
+        },
+        {
+          "url": "https://stefanini.com/en/solutions/cloud/",
+          "anchor": "Cloud"
+        },
+        {
+          "url": "https://stefanini.com/en/solutions/cybersecurity/",
+          "anchor": "Cybersecurity"
+        },
+        {
+          "url": "https://stefanini.com/en/solutions/topaz-banking-platform/",
+          "anchor": "Topaz"
+        },
+        {
+          "url": "https://stefanini.com/en/solutions/marketing/",
+          "anchor": "Marketing"
+        },
+        {
+          "url": "https://stefanini.com/en/solutions/manufacturing/",
+          "anchor": "Manufacturing"
+        },
+        {
+          "url": "https://stefanini.com/en/solutions/data-analytics/",
+          "anchor": "Data &amp; Analytics"
+        },
+        {
+          "url": "https://stefanini.com/en/solutions/enterprise-platforms-services/",
+          "anchor": "Enterprise Platforms"
+        },
+        {
+          "url": "https://stefanini.com/en/solutions/digital-workplace/",
+          "anchor": "Digital Workplace Services"
+        },
+        {
+          "url": "https://stefanini.com/en/solutions/hybrid-infrastructure/",
+          "anchor": "Hybrid Infrastructure"
+        },
+        {
+          "url": "https://stefanini.com/en/solutions/applications/",
+          "anchor": "Applications"
+        },
+        {
+          "url": "https://stefanini.com/en/solutions/operation/",
+          "anchor": "Operations"
+        },
+        {
+          "url": "https://stefanini.com/en/#Industries",
+          "anchor": "Industries"
+        },
+        {
+          "url": "https://stefanini.com/en/industry/consumer-services-technology/",
+          "anchor": "Consumer Services"
+        },
+        {
+          "url": "https://stefanini.com/en/industry/telecom-media-technology-professional-services/",
+          "anchor": "Telecom"
+        },
+        {
+          "url": "https://stefanini.com/en/industry/retail-technology-solutions/",
+          "anchor": "Retail Industry"
+        },
+        {
+          "url": "https://stefanini.com/en/industry/financial-services-technology/",
+          "anchor": "Financial Services"
+        },
+        {
+          "url": "https://stefanini.com/en/industry/public-sector-technology/",
+          "anchor": "Public and Social Sector"
+        },
+        {
+          "url": "https://stefanini.com/en/industry/natural-resources-technology/",
+          "anchor": "Natural Resources"
+        },
+        {
+          "url": "https://stefanini.com/en/industry/consumer-goods-it-solutions/",
+          "anchor": "Consumer Goods"
+        },
+        {
+          "url": "https://stefanini.com/en/industry/industrial-goods-technology/",
+          "anchor": "Industrial Goods"
+        },
+        {
+          "url": "https://stefanini.com/en/industry/health-and-life-sciences/",
+          "anchor": "Health and Life Sciences"
+        },
+        {
+          "url": "https://stefanini.com/en/#Institutional",
+          "anchor": "Institutional"
+        },
+        {
+          "url": "https://stefanini.com/en/stefanini/",
+          "anchor": "Stefanini"
+        },
+        {
+          "url": "https://stefanini.com/en/library/",
+          "anchor": "Explore"
+        },
+        {
+          "url": "https://stefanini.com/en/cases-stefanini/",
+          "anchor": "Case Studies"
+        },
+        {
+          "url": "https://stefanini.com/en/contact/",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://trust.stefanini.com/en-US/security",
+          "anchor": "Information Security Policy"
+        },
+        {
+          "url": "https://trust.stefanini.com/en-US/esg",
+          "anchor": "Occupational Health &#038; Safety Policy"
+        },
+        {
+          "url": "https://trust.stefanini.com/en-US/privacy",
+          "anchor": "Privacy Policy"
+        },
+        {
+          "url": "https://www.instagram.com/stefanini_na_apac/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.linkedin.com/company/stefanini/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.youtube.com/@StefaniniGlobal",
+          "anchor": ""
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://stefanini.com/en/",
+              "url": "https://stefanini.com/en/",
+              "name": "Global Tech Consulting Company - Group Stefanini",
+              "isPartOf": {
+                "@id": "https://stefanini.com/en/#website"
+              },
+              "about": {
+                "@id": "https://stefanini.com/#organization"
+              },
+              "datePublished": "2025-10-13T20:08:08+00:00",
+              "dateModified": "2026-11-19T20:24:50+00:00",
+              "description": "Partner with Stefanini, global tech consulting with clients in more than 100 countries. Drive ROI with our AI and automation solutions.",
+              "breadcrumb": {
+                "@id": "https://stefanini.com/en/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://stefanini.com/en/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://stefanini.com/en/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://stefanini.com/en/#website",
+              "url": "https://stefanini.com/en/",
+              "name": "Stefanini Group: Global Tech Consultancy",
+              "description": "",
+              "publisher": {
+                "@id": "https://stefanini.com/#organization"
+              },
+              "alternateName": "Stefanini Group",
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://stefanini.com/en/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://stefanini.com/#organization",
+              "name": "Stefanini Group",
+              "url": "https://stefanini.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://stefanini.com/#/schema/logo/image/",
+                "url": "https://stefanini.com/wp-content/uploads/2026/06/stefanini_small_logo-b.png",
+                "contentUrl": "https://stefanini.com/wp-content/uploads/2026/06/stefanini_small_logo-b.png",
+                "width": 200,
+                "height": 200,
+                "caption": "Stefanini Group"
+              },
+              "image": {
+                "@id": "https://stefanini.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.linkedin.com/company/stefanini/",
+                "https://www.youtube.com/@StefaniniGlobal",
+                "https://www.instagram.com/stefanini/",
+                "https://en.wikipedia.org/wiki/Stefanini_IT_Solutions"
+              ],
+              "description": "The Stefanini Group is a global tech consulting company founded in 1987 in São Paulo, Brazil, with clients in more than 100 countries and more than 35,000 employees. It organizes its solutions into seven business units — Technology, Cyber, Data & Analytics, Financial Tech, Operations, Marketing and Manufacturing — to co-create end-to-end solutions, accelerated by artificial intelligence, that impact its clients' business results.",
+              "foundingDate": "1987-09-22",
+              "founder": {
+                "@type": "Person",
+                "name": "Marco Stefanini",
+                "jobTitle": "Founder and Global CEO"
+              },
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Av. Eusébio Matoso, 1385 – Pinheiros",
+                "addressLocality": "São Paulo",
+                "addressRegion": "SP",
+                "postalCode": "05423-180",
+                "addressCountry": "BR"
+              },
+              "numberOfEmployees": {
+                "@type": "QuantitativeValue",
+                "minValue": 35000,
+                "description": "more than 35,000"
+              }
+            }
+          ]
+        }
+      ],
+      "textLength": 6338,
+      "korean": false,
+      "imagesMissingAlt": 0,
+      "terms": []
+    }
+  ],
+  "discoveredPublicUrls": [
+    "https://stefanini.com/en/",
+    "https://stefanini.com/en/solutions/ai-consulting-services/",
+    "https://stefanini.com/en/solutions/it-consulting-services/",
+    "https://stefanini.com/en/#technology",
+    "https://stefanini.com/en/solutions/applications/",
+    "https://stefanini.com/en/solutions/hybrid-infrastructure/",
+    "https://stefanini.com/en/solutions/cloud/",
+    "https://stefanini.com/en/solutions/digital-workplace/",
+    "https://stefanini.com/en/solutions/enterprise-platforms-services/",
+    "https://stefanini.com/en/solutions/operation/",
+    "https://stefanini.com/en/solutions/data-analytics/",
+    "https://stefanini.com/en/solutions/manufacturing/",
+    "https://stefanini.com/en/solutions/marketing/",
+    "https://stefanini.com/en/solutions/cybersecurity/",
+    "https://stefanini.com/en/#financial_tech",
+    "https://stefanini.com/en/solutions/topaz-banking-platform/",
+    "https://stefanini.com/en/industry/industrial-goods-technology/",
+    "https://stefanini.com/en/industry/consumer-goods-it-solutions/",
+    "https://stefanini.com/en/industry/consumer-services-technology/",
+    "https://stefanini.com/en/industry/health-and-life-sciences/",
+    "https://stefanini.com/en/industry/natural-resources-technology/",
+    "https://stefanini.com/en/industry/public-sector-technology/",
+    "https://stefanini.com/en/industry/financial-services-technology/",
+    "https://stefanini.com/en/industry/retail-technology-solutions/",
+    "https://stefanini.com/en/industry/telecom-media-technology-professional-services/",
+    "https://stefanini.com/en/library/",
+    "https://stefanini.com/en/cases-stefanini/",
+    "https://stefanini.com/en/newsroom/",
+    "https://stefanini.com/en/stefanini/",
+    "https://stefanini.com/en/lets-make-it-happen/",
+    "https://stefanini.com/en/careers/",
+    "https://stefanini.com/en/contact/",
+    "https://stefanini.com/pt/",
+    "https://stefanini.com/es/",
+    "https://stefanini.com/en/reports/isg-provider-lens-2026-ai-driven-adm-services-stefanini-recognized-as-a-leader-in-application-development-outsourcing-in-europe/",
+    "https://stefanini.com/en/articles/data-driven-companies-arent-the-ones-with-the-most-data-theyre-the-ones-that-decide-the-fastest/",
+    "https://stefanini.com/en/cases/how-ford-stefanini-co-created-a-digital-experience-customers-love/",
+    "https://stefanini.com/en/cases/monitoring-the-heartbeat-of-the-amazon-rainforest-with-ai/",
+    "https://stefanini.com/en/cases/the-steel-industry-made-safer-and-more-efficient-with-ai/",
+    "https://stefanini.com/en/cases/empowering-luxury-retailers-to-create-personalized-experiences-with-ai/",
+    "https://stefanini.com/en/cases/winning-the-fight-against-financial-fraud-with-ai/",
+    "https://stefanini.com/en/#",
+    "https://stefanini.com/en/#Solutions",
+    "https://stefanini.com/en/#Industries",
+    "https://stefanini.com/en/#Institutional",
+    "https://stefanini.com/page-sitemap.xml",
+    "https://stefanini.com/solutions-sitemap.xml",
+    "https://stefanini.com/industries-sitemap.xml",
+    "https://stefanini.com/case-sitemap.xml",
+    "https://stefanini.com/report-sitemap.xml",
+    "https://stefanini.com/article-sitemap.xml",
+    "https://stefanini.com/newsroom-sitemap.xml",
+    "https://stefanini.com/campaigns-sitemap.xml"
+  ],
+  "inventoryLimit": "Homepage links and top-level sitemap only; not a complete site census. Nested sitemap indexes not expanded.",
+  "resources": {
+    "/robots.txt": {
+      "status": 200,
+      "finalUrl": "https://stefanini.com/robots.txt",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/plain",
+      "elapsedMs": 580,
+      "bytes": 76,
+      "body": "User-agent: *\r\nDisallow:\r\n\r\nSitemap: https://stefanini.com/sitemap_index.xml"
+    },
+    "/sitemap.xml": {
+      "status": 200,
+      "finalUrl": "https://stefanini.com/sitemap_index.xml",
+      "redirected": true,
+      "xRobots": "noindex, follow",
+      "contentType": "text/xml; charset=UTF-8",
+      "elapsedMs": 138,
+      "bytes": 1277,
+      "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><?xml-stylesheet type=\"text/css\" href=\"//stefanini.com/wp-content/plugins/wordpress-seo/css/main-sitemap.css\"?>\n<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n\t<sitemap>\n\t\t<loc>https://stefanini.com/page-sitemap.xml</loc>\n\t\t<lastmod>2026-12-17T21:08:40+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://stefanini.com/solutions-sitemap.xml</loc>\n\t\t<lastmod>2026-12-11T18:41:50+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://stefanini.com/industries-sitemap.xml</loc>\n\t\t<lastmod>2026-10-19T16:09:31+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://stefanini.com/case-sitemap.xml</loc>\n\t\t<lastmod>2026-12-10T15:04:40+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://stefanini.com/report-sitemap.xml</loc>\n\t\t<lastmod>2026-12-21T11:50:48+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://stefanini.com/article-sitemap.xml</loc>\n\t\t<lastmod>2026-12-16T17:34:32+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://stefanini.com/newsroom-sitemap.xml</loc>\n\t\t<lastmod>2026-11-26T21:25:02+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://stefanini.com/campaigns-sitemap.xml</loc>\n\t\t<lastmod>2026-11-13T13:33:24+00:00</lastmod>\n\t</sitemap>\n</sitemapindex>\n<!-- XML Sitemap generated by Yoast SEO -->"
+    }
+  },
+  "unavailable": [
+    "Authenticated rankings",
+    "AI product recommendations",
+    "Backlink totals",
+    "Field CWV",
+    "Private registration verification"
+  ]
+}

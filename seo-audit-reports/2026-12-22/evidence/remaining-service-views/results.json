@@ -1,0 +1,257 @@
+{
+  "rows": [
+    {
+      "slug": "network-infrastructure",
+      "locale": "en",
+      "width": 390,
+      "status": 200,
+      "h1": "Network Infrastructure"
+    },
+    {
+      "slug": "network-infrastructure",
+      "locale": "en",
+      "width": 1440,
+      "status": 200,
+      "h1": "Network Infrastructure"
+    },
+    {
+      "slug": "network-infrastructure",
+      "locale": "ko",
+      "width": 390,
+      "status": 200,
+      "h1": "네트워크 인프라"
+    },
+    {
+      "slug": "network-infrastructure",
+      "locale": "ko",
+      "width": 1440,
+      "status": 200,
+      "h1": "네트워크 인프라"
+    },
+    {
+      "slug": "server-data-center",
+      "locale": "en",
+      "width": 390,
+      "status": 200,
+      "h1": "Rack & Stack. Server & Data Center Support."
+    },
+    {
+      "slug": "server-data-center",
+      "locale": "en",
+      "width": 1440,
+      "status": 200,
+      "h1": "Rack & Stack. Server & Data Center Support."
+    },
+    {
+      "slug": "server-data-center",
+      "locale": "ko",
+      "width": 390,
+      "status": 200,
+      "h1": "랙 설치, 서버 및 데이터센터 지원."
+    },
+    {
+      "slug": "server-data-center",
+      "locale": "ko",
+      "width": 1440,
+      "status": 200,
+      "h1": "랙 설치, 서버 및 데이터센터 지원."
+    },
+    {
+      "slug": "desktop-euc-support",
+      "locale": "en",
+      "width": 390,
+      "status": 200,
+      "h1": "Desktop & EUC Support"
+    },
+    {
+      "slug": "desktop-euc-support",
+      "locale": "en",
+      "width": 1440,
+      "status": 200,
+      "h1": "Desktop & EUC Support"
+    },
+    {
+      "slug": "desktop-euc-support",
+      "locale": "ko",
+      "width": 390,
+      "status": 200,
+      "h1": "데스크톱 및 EUC 지원"
+    },
+    {
+      "slug": "desktop-euc-support",
+      "locale": "ko",
+      "width": 1440,
+      "status": 200,
+      "h1": "데스크톱 및 EUC 지원"
+    },
+    {
+      "slug": "av-workplace-technology",
+      "locale": "en",
+      "width": 390,
+      "status": 200,
+      "h1": "AV & Workplace Technology"
+    },
+    {
+      "slug": "av-workplace-technology",
+      "locale": "en",
+      "width": 1440,
+      "status": 200,
+      "h1": "AV & Workplace Technology"
+    },
+    {
+      "slug": "av-workplace-technology",
+      "locale": "ko",
+      "width": 390,
+      "status": 200,
+      "h1": "AV 및 업무 공간 기술"
+    },
+    {
+      "slug": "av-workplace-technology",
+      "locale": "ko",
+      "width": 1440,
+      "status": 200,
+      "h1": "AV 및 업무 공간 기술"
+    },
+    {
+      "slug": "it-asset-lifecycle",
+      "locale": "en",
+      "width": 390,
+      "status": 200,
+      "h1": "IT Asset Decommissioning & Disposal Coordination"
+    },
+    {
+      "slug": "it-asset-lifecycle",
+      "locale": "en",
+      "width": 1440,
+      "status": 200,
+      "h1": "IT Asset Decommissioning & Disposal Coordination"
+    },
+    {
+      "slug": "it-asset-lifecycle",
+      "locale": "ko",
+      "width": 390,
+      "status": 200,
+      "h1": "IT 자산 철거 및 폐기 협의"
+    },
+    {
+      "slug": "it-asset-lifecycle",
+      "locale": "ko",
+      "width": 1440,
+      "status": 200,
+      "h1": "IT 자산 철거 및 폐기 협의"
+    },
+    {
+      "slug": "it-equipment-supply-fiber-optics",
+      "locale": "en",
+      "width": 390,
+      "status": 200,
+      "h1": "IT Equipment Supply & Fiber Optic Enquiries"
+    },
+    {
+      "slug": "it-equipment-supply-fiber-optics",
+      "locale": "en",
+      "width": 1440,
+      "status": 200,
+      "h1": "IT Equipment Supply & Fiber Optic Enquiries"
+    },
+    {
+      "slug": "it-equipment-supply-fiber-optics",
+      "locale": "ko",
+      "width": 390,
+      "status": 200,
+      "h1": "IT 장비 공급 및 광 연결 문의"
+    },
+    {
+      "slug": "it-equipment-supply-fiber-optics",
+      "locale": "ko",
+      "width": 1440,
+      "status": 200,
+      "h1": "IT 장비 공급 및 광 연결 문의"
+    },
+    {
+      "slug": "microsoft-endpoint-support",
+      "locale": "en",
+      "width": 390,
+      "status": 200,
+      "h1": "Microsoft Enterprise & Endpoint Support"
+    },
+    {
+      "slug": "microsoft-endpoint-support",
+      "locale": "en",
+      "width": 1440,
+      "status": 200,
+      "h1": "Microsoft Enterprise & Endpoint Support"
+    },
+    {
+      "slug": "microsoft-endpoint-support",
+      "locale": "ko",
+      "width": 390,
+      "status": 200,
+      "h1": "Microsoft 기업 환경 및 엔드포인트 지원"
+    },
+    {
+      "slug": "microsoft-endpoint-support",
+      "locale": "ko",
+      "width": 1440,
+      "status": 200,
+      "h1": "Microsoft 기업 환경 및 엔드포인트 지원"
+    },
+    {
+      "slug": "structured-cabling-migration",
+      "locale": "en",
+      "width": 390,
+      "status": 200,
+      "h1": "Structured Cabling & Network Migration"
+    },
+    {
+      "slug": "structured-cabling-migration",
+      "locale": "en",
+      "width": 1440,
+      "status": 200,
+      "h1": "Structured Cabling & Network Migration"
+    },
+    {
+      "slug": "structured-cabling-migration",
+      "locale": "ko",
+      "width": 390,
+      "status": 200,
+      "h1": "구내 배선 및 네트워크 마이그레이션"
+    },
+    {
+      "slug": "structured-cabling-migration",
+      "locale": "ko",
+      "width": 1440,
+      "status": 200,
+      "h1": "구내 배선 및 네트워크 마이그레이션"
+    },
+    {
+      "slug": "onsite-it-field-engineering",
+      "locale": "en",
+      "width": 390,
+      "status": 200,
+      "h1": "Onsite IT Support and Field Engineering in South Korea"
+    },
+    {
+      "slug": "onsite-it-field-engineering",
+      "locale": "en",
+      "width": 1440,
+      "status": 200,
+      "h1": "Onsite IT Support and Field Engineering in South Korea"
+    },
+    {
+      "slug": "onsite-it-field-engineering",
+      "locale": "ko",
+      "width": 390,
+      "status": 200,
+      "h1": "한국 현장 IT 지원 및 엔지니어 파견"
+    },
+    {
+      "slug": "onsite-it-field-engineering",
+      "locale": "ko",
+      "width": 1440,
+      "status": 200,
+      "h1": "한국 현장 IT 지원 및 엔지니어 파견"
+    }
+  ],
+  "errors": []
+}

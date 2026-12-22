@@ -62,6 +62,8 @@ export function PlatformPage({
             "IT Equipment Supply & Fiber Optic Enquiries",
             "IT 장비 공급 및 광 연결 문의",
           )
+        : service?.slug === "remote-smart-hands"
+          ? t("Smart Hands and Remote Hands Support in South Korea", "한국 스마트 핸즈 및 리모트 핸즈 지원")
         : service?.slug === "server-data-center"
           ? t(
               "Rack & Stack. Server & Data Center Support.",

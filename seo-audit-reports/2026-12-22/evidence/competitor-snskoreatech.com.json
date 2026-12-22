@@ -1,0 +1,3684 @@
+{
+  "domain": "snskoreatech.com",
+  "checkedAt": "2026-12-21T20:20:49.895Z",
+  "pages": [
+    {
+      "status": 200,
+      "finalUrl": "https://snskoreatech.com/",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 2573,
+      "bytes": 35472,
+      "url": "https://snskoreatech.com/",
+      "title": "Korea On-site IT Support &amp; Smart Hands | SNS KOREA",
+      "description": "SNS KOREA provides on-site IT support, Smart Hands, server maintenance, server parts replacement, network device installation, Smart Hands, and emergency dispatch across all cities in South Korea.",
+      "canonical": "https://snskoreatech.com/",
+      "robots": "index, follow",
+      "h1": [
+        "On-site IT Support & Smart Hands in Korea"
+      ],
+      "h2": [
+        "Fast field response",
+        "Hands-on execution",
+        "Global-team friendly",
+        "Field IT work, handled end-to-end",
+        "Built for remote headquarters and local branches",
+        "Coverage across all cities in South Korea",
+        "A practical IT partner, not just a ticket queue",
+        "Choose the model that matches your operation",
+        "Tell us what needs to be checked, installed, repaired, or documented."
+      ],
+      "hreflang": [
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "https://snskoreatech.com/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ko",
+          "href": "https://snskoreatech.com/ko/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "x-default",
+          "href": "https://snskoreatech.com/"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://snskoreatech.com/#main",
+          "anchor": "Skip to main content"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "SNS KOREA IT Support Partner"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "Experience"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "About"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "English"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/",
+          "anchor": "한국어"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "Experience"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "About"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "English"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/",
+          "anchor": "한국어"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "https://wa.me/821033090843",
+          "anchor": "Message on WhatsApp"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "View services →"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Explore Smart Hands →"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php#network",
+          "anchor": "See network support →"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php#server",
+          "anchor": "View maintenance →"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request a quote →"
+        },
+        {
+          "url": "mailto:support@snskoreatech.com",
+          "anchor": "Send Email"
+        },
+        {
+          "url": "https://wa.me/821033090843",
+          "anchor": "WhatsApp"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Plan a support request"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "https://wa.me/821033090843",
+          "anchor": "WhatsApp Inquiry"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "Experience"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "About"
+        },
+        {
+          "url": "https://snskoreatech.com/privacy.php",
+          "anchor": "Privacy Policy"
+        },
+        {
+          "url": "tel:+821033090843",
+          "anchor": "+82-10-3309-0843"
+        },
+        {
+          "url": "mailto:support@snskoreatech.com",
+          "anchor": "support@snskoreatech.com"
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "LocalBusiness",
+          "name": "SNS KOREA Ltd",
+          "alternateName": "에스엔에스코리아 유한회사",
+          "url": "https://snskoreatech.com",
+          "logo": "https://snskoreatech.com/assets/img/logo.svg",
+          "image": "https://snskoreatech.com/assets/img/og-card.svg",
+          "telephone": "+82-10-3309-0843",
+          "email": "support@snskoreatech.com",
+          "priceRange": "$$",
+          "openingHours": "Mo-Su 00:00-23:59",
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "South Korea"
+            },
+            {
+              "@type": "City",
+              "name": "Seoul"
+            },
+            {
+              "@type": "City",
+              "name": "Incheon"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Gyeonggi-do"
+            },
+            {
+              "@type": "City",
+              "name": "Busan"
+            },
+            {
+              "@type": "City",
+              "name": "Daegu"
+            },
+            {
+              "@type": "City",
+              "name": "Daejeon"
+            },
+            {
+              "@type": "City",
+              "name": "Gwangju"
+            },
+            {
+              "@type": "City",
+              "name": "Ulsan"
+            }
+          ],
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "9 Gangnamseo-ro, 7F 703-J68",
+            "addressLocality": "Yongin-si",
+            "addressRegion": "Gyeonggi-do",
+            "addressCountry": "KR"
+          },
+          "description": "SNS KOREA provides on-site IT support, Smart Hands, server maintenance, server parts replacement, network device installation and replacement, and field engineer dispatch across South Korea.",
+          "knowsAbout": [
+            "On-site IT support in Korea",
+            "Smart Hands Korea",
+            "Server maintenance",
+            "Server parts replacement",
+            "Network device installation",
+            "Router firewall switch replacement",
+            "Field engineer support"
+          ],
+          "makesOffer": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "On-site IT Support in Korea",
+                "serviceType": "On-site IT Support",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Smart Hands Korea",
+                "serviceType": "Smart Hands / Remote Hands",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Server Maintenance and Parts Replacement",
+                "serviceType": "Server Maintenance",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Network Device Installation and Replacement",
+                "serviceType": "Network Installation",
+                "areaServed": "South Korea"
+              }
+            }
+          ]
+        }
+      ],
+      "textLength": 5386,
+      "korean": true,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "smart hands",
+        "smart hand",
+        "dispatch",
+        "rack",
+        "English",
+        "Korean"
+      ]
+    },
+    {
+      "status": 200,
+      "finalUrl": "https://snskoreatech.com/",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 414,
+      "bytes": 35472,
+      "url": "https://snskoreatech.com/",
+      "title": "Korea On-site IT Support &amp; Smart Hands | SNS KOREA",
+      "description": "SNS KOREA provides on-site IT support, Smart Hands, server maintenance, server parts replacement, network device installation, Smart Hands, and emergency dispatch across all cities in South Korea.",
+      "canonical": "https://snskoreatech.com/",
+      "robots": "index, follow",
+      "h1": [
+        "On-site IT Support & Smart Hands in Korea"
+      ],
+      "h2": [
+        "Fast field response",
+        "Hands-on execution",
+        "Global-team friendly",
+        "Field IT work, handled end-to-end",
+        "Built for remote headquarters and local branches",
+        "Coverage across all cities in South Korea",
+        "A practical IT partner, not just a ticket queue",
+        "Choose the model that matches your operation",
+        "Tell us what needs to be checked, installed, repaired, or documented."
+      ],
+      "hreflang": [
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "https://snskoreatech.com/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ko",
+          "href": "https://snskoreatech.com/ko/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "x-default",
+          "href": "https://snskoreatech.com/"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://snskoreatech.com/#main",
+          "anchor": "Skip to main content"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "SNS KOREA IT Support Partner"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "Experience"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "About"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "English"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/",
+          "anchor": "한국어"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "Experience"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "About"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "English"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/",
+          "anchor": "한국어"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "https://wa.me/821033090843",
+          "anchor": "Message on WhatsApp"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "View services →"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Explore Smart Hands →"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php#network",
+          "anchor": "See network support →"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php#server",
+          "anchor": "View maintenance →"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request a quote →"
+        },
+        {
+          "url": "mailto:support@snskoreatech.com",
+          "anchor": "Send Email"
+        },
+        {
+          "url": "https://wa.me/821033090843",
+          "anchor": "WhatsApp"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Plan a support request"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "https://wa.me/821033090843",
+          "anchor": "WhatsApp Inquiry"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "Experience"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "About"
+        },
+        {
+          "url": "https://snskoreatech.com/privacy.php",
+          "anchor": "Privacy Policy"
+        },
+        {
+          "url": "tel:+821033090843",
+          "anchor": "+82-10-3309-0843"
+        },
+        {
+          "url": "mailto:support@snskoreatech.com",
+          "anchor": "support@snskoreatech.com"
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "LocalBusiness",
+          "name": "SNS KOREA Ltd",
+          "alternateName": "에스엔에스코리아 유한회사",
+          "url": "https://snskoreatech.com",
+          "logo": "https://snskoreatech.com/assets/img/logo.svg",
+          "image": "https://snskoreatech.com/assets/img/og-card.svg",
+          "telephone": "+82-10-3309-0843",
+          "email": "support@snskoreatech.com",
+          "priceRange": "$$",
+          "openingHours": "Mo-Su 00:00-23:59",
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "South Korea"
+            },
+            {
+              "@type": "City",
+              "name": "Seoul"
+            },
+            {
+              "@type": "City",
+              "name": "Incheon"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Gyeonggi-do"
+            },
+            {
+              "@type": "City",
+              "name": "Busan"
+            },
+            {
+              "@type": "City",
+              "name": "Daegu"
+            },
+            {
+              "@type": "City",
+              "name": "Daejeon"
+            },
+            {
+              "@type": "City",
+              "name": "Gwangju"
+            },
+            {
+              "@type": "City",
+              "name": "Ulsan"
+            }
+          ],
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "9 Gangnamseo-ro, 7F 703-J68",
+            "addressLocality": "Yongin-si",
+            "addressRegion": "Gyeonggi-do",
+            "addressCountry": "KR"
+          },
+          "description": "SNS KOREA provides on-site IT support, Smart Hands, server maintenance, server parts replacement, network device installation and replacement, and field engineer dispatch across South Korea.",
+          "knowsAbout": [
+            "On-site IT support in Korea",
+            "Smart Hands Korea",
+            "Server maintenance",
+            "Server parts replacement",
+            "Network device installation",
+            "Router firewall switch replacement",
+            "Field engineer support"
+          ],
+          "makesOffer": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "On-site IT Support in Korea",
+                "serviceType": "On-site IT Support",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Smart Hands Korea",
+                "serviceType": "Smart Hands / Remote Hands",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Server Maintenance and Parts Replacement",
+                "serviceType": "Server Maintenance",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Network Device Installation and Replacement",
+                "serviceType": "Network Installation",
+                "areaServed": "South Korea"
+              }
+            }
+          ]
+        }
+      ],
+      "textLength": 5386,
+      "korean": true,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "smart hands",
+        "smart hand",
+        "dispatch",
+        "rack",
+        "English",
+        "Korean"
+      ]
+    },
+    {
+      "status": 200,
+      "finalUrl": "https://snskoreatech.com/",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 418,
+      "bytes": 35472,
+      "url": "https://snskoreatech.com/",
+      "title": "Korea On-site IT Support &amp; Smart Hands | SNS KOREA",
+      "description": "SNS KOREA provides on-site IT support, Smart Hands, server maintenance, server parts replacement, network device installation, Smart Hands, and emergency dispatch across all cities in South Korea.",
+      "canonical": "https://snskoreatech.com/",
+      "robots": "index, follow",
+      "h1": [
+        "On-site IT Support & Smart Hands in Korea"
+      ],
+      "h2": [
+        "Fast field response",
+        "Hands-on execution",
+        "Global-team friendly",
+        "Field IT work, handled end-to-end",
+        "Built for remote headquarters and local branches",
+        "Coverage across all cities in South Korea",
+        "A practical IT partner, not just a ticket queue",
+        "Choose the model that matches your operation",
+        "Tell us what needs to be checked, installed, repaired, or documented."
+      ],
+      "hreflang": [
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "https://snskoreatech.com/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ko",
+          "href": "https://snskoreatech.com/ko/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "x-default",
+          "href": "https://snskoreatech.com/"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://snskoreatech.com/#main",
+          "anchor": "Skip to main content"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "SNS KOREA IT Support Partner"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "Experience"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "About"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "English"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/",
+          "anchor": "한국어"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "Experience"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "About"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "English"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/",
+          "anchor": "한국어"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "https://wa.me/821033090843",
+          "anchor": "Message on WhatsApp"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "View services →"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Explore Smart Hands →"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php#network",
+          "anchor": "See network support →"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php#server",
+          "anchor": "View maintenance →"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request a quote →"
+        },
+        {
+          "url": "mailto:support@snskoreatech.com",
+          "anchor": "Send Email"
+        },
+        {
+          "url": "https://wa.me/821033090843",
+          "anchor": "WhatsApp"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Plan a support request"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "https://wa.me/821033090843",
+          "anchor": "WhatsApp Inquiry"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "Experience"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "About"
+        },
+        {
+          "url": "https://snskoreatech.com/privacy.php",
+          "anchor": "Privacy Policy"
+        },
+        {
+          "url": "tel:+821033090843",
+          "anchor": "+82-10-3309-0843"
+        },
+        {
+          "url": "mailto:support@snskoreatech.com",
+          "anchor": "support@snskoreatech.com"
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "LocalBusiness",
+          "name": "SNS KOREA Ltd",
+          "alternateName": "에스엔에스코리아 유한회사",
+          "url": "https://snskoreatech.com",
+          "logo": "https://snskoreatech.com/assets/img/logo.svg",
+          "image": "https://snskoreatech.com/assets/img/og-card.svg",
+          "telephone": "+82-10-3309-0843",
+          "email": "support@snskoreatech.com",
+          "priceRange": "$$",
+          "openingHours": "Mo-Su 00:00-23:59",
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "South Korea"
+            },
+            {
+              "@type": "City",
+              "name": "Seoul"
+            },
+            {
+              "@type": "City",
+              "name": "Incheon"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Gyeonggi-do"
+            },
+            {
+              "@type": "City",
+              "name": "Busan"
+            },
+            {
+              "@type": "City",
+              "name": "Daegu"
+            },
+            {
+              "@type": "City",
+              "name": "Daejeon"
+            },
+            {
+              "@type": "City",
+              "name": "Gwangju"
+            },
+            {
+              "@type": "City",
+              "name": "Ulsan"
+            }
+          ],
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "9 Gangnamseo-ro, 7F 703-J68",
+            "addressLocality": "Yongin-si",
+            "addressRegion": "Gyeonggi-do",
+            "addressCountry": "KR"
+          },
+          "description": "SNS KOREA provides on-site IT support, Smart Hands, server maintenance, server parts replacement, network device installation and replacement, and field engineer dispatch across South Korea.",
+          "knowsAbout": [
+            "On-site IT support in Korea",
+            "Smart Hands Korea",
+            "Server maintenance",
+            "Server parts replacement",
+            "Network device installation",
+            "Router firewall switch replacement",
+            "Field engineer support"
+          ],
+          "makesOffer": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "On-site IT Support in Korea",
+                "serviceType": "On-site IT Support",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Smart Hands Korea",
+                "serviceType": "Smart Hands / Remote Hands",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Server Maintenance and Parts Replacement",
+                "serviceType": "Server Maintenance",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Network Device Installation and Replacement",
+                "serviceType": "Network Installation",
+                "areaServed": "South Korea"
+              }
+            }
+          ]
+        }
+      ],
+      "textLength": 5386,
+      "korean": true,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "smart hands",
+        "smart hand",
+        "dispatch",
+        "rack",
+        "English",
+        "Korean"
+      ]
+    },
+    {
+      "status": 200,
+      "finalUrl": "https://snskoreatech.com/services.php",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 524,
+      "bytes": 27306,
+      "url": "https://snskoreatech.com/services.php",
+      "title": "IT Support Services in Korea | SNS KOREA",
+      "description": "On-site IT support, network installation, server maintenance, Smart Hands, hardware procurement, and emergency IT support services in Korea.",
+      "canonical": "https://snskoreatech.com/services.php",
+      "robots": "index, follow",
+      "h1": [
+        "Practical IT support services for Korea operations"
+      ],
+      "h2": [
+        "Service areas",
+        "On-site IT Support",
+        "Network Device Installation & Maintenance",
+        "Server Maintenance",
+        "IT Asset Management & Hardware Procurement",
+        "Emergency IT Support",
+        "Tell us what needs to be checked, installed, repaired, or documented."
+      ],
+      "hreflang": [
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "https://snskoreatech.com/services.php"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ko",
+          "href": "https://snskoreatech.com/ko/services.php"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "x-default",
+          "href": "https://snskoreatech.com/services.php"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://snskoreatech.com/services.php#main",
+          "anchor": "Skip to main content"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "SNS KOREA IT Support Partner"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "Experience"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "About"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "English"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/services.php",
+          "anchor": "한국어"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "Experience"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "About"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "English"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/services.php",
+          "anchor": "한국어"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request a quote"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands service"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php#onsite",
+          "anchor": "On-site IT Support"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php#network",
+          "anchor": "Network Device Installation"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php#server",
+          "anchor": "Server Maintenance"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php#assets",
+          "anchor": "IT Assets & Hardware"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php#emergency",
+          "anchor": "Emergency Support"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request emergency support"
+        },
+        {
+          "url": "tel:+821033090843",
+          "anchor": "Call +82-10-3309-0843"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "https://wa.me/821033090843",
+          "anchor": "WhatsApp Inquiry"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "Experience"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "About"
+        },
+        {
+          "url": "https://snskoreatech.com/privacy.php",
+          "anchor": "Privacy Policy"
+        },
+        {
+          "url": "tel:+821033090843",
+          "anchor": "+82-10-3309-0843"
+        },
+        {
+          "url": "mailto:support@snskoreatech.com",
+          "anchor": "support@snskoreatech.com"
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "LocalBusiness",
+          "name": "SNS KOREA Ltd",
+          "alternateName": "에스엔에스코리아 유한회사",
+          "url": "https://snskoreatech.com",
+          "logo": "https://snskoreatech.com/assets/img/logo.svg",
+          "image": "https://snskoreatech.com/assets/img/og-card.svg",
+          "telephone": "+82-10-3309-0843",
+          "email": "support@snskoreatech.com",
+          "priceRange": "$$",
+          "openingHours": "Mo-Su 00:00-23:59",
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "South Korea"
+            },
+            {
+              "@type": "City",
+              "name": "Seoul"
+            },
+            {
+              "@type": "City",
+              "name": "Incheon"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Gyeonggi-do"
+            },
+            {
+              "@type": "City",
+              "name": "Busan"
+            },
+            {
+              "@type": "City",
+              "name": "Daegu"
+            },
+            {
+              "@type": "City",
+              "name": "Daejeon"
+            },
+            {
+              "@type": "City",
+              "name": "Gwangju"
+            },
+            {
+              "@type": "City",
+              "name": "Ulsan"
+            }
+          ],
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "9 Gangnamseo-ro, 7F 703-J68",
+            "addressLocality": "Yongin-si",
+            "addressRegion": "Gyeonggi-do",
+            "addressCountry": "KR"
+          },
+          "description": "SNS KOREA provides on-site IT support, Smart Hands, server maintenance, server parts replacement, network device installation and replacement, and field engineer dispatch across South Korea.",
+          "knowsAbout": [
+            "On-site IT support in Korea",
+            "Smart Hands Korea",
+            "Server maintenance",
+            "Server parts replacement",
+            "Network device installation",
+            "Router firewall switch replacement",
+            "Field engineer support"
+          ],
+          "makesOffer": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "On-site IT Support in Korea",
+                "serviceType": "On-site IT Support",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Smart Hands Korea",
+                "serviceType": "Smart Hands / Remote Hands",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Server Maintenance and Parts Replacement",
+                "serviceType": "Server Maintenance",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Network Device Installation and Replacement",
+                "serviceType": "Network Installation",
+                "areaServed": "South Korea"
+              }
+            }
+          ]
+        }
+      ],
+      "textLength": 3713,
+      "korean": true,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "smart hands",
+        "smart hand",
+        "dispatch",
+        "English"
+      ]
+    },
+    {
+      "status": 200,
+      "finalUrl": "https://snskoreatech.com/smart-hands.php",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 440,
+      "bytes": 29032,
+      "url": "https://snskoreatech.com/smart-hands.php",
+      "title": "Smart Hands Service in Korea | SNS KOREA",
+      "description": "Smart Hands and Remote Hands service in Korea for global IT teams: device checks, cabling, rack tasks, serial checks, photo evidence when permitted, and guided field work.",
+      "canonical": "https://snskoreatech.com/smart-hands.php",
+      "robots": "index, follow",
+      "h1": [
+        "Local hands for your remote IT team"
+      ],
+      "h2": [
+        "Common Smart Hands tasks",
+        "Designed for overseas HQ requests",
+        "Best fit for",
+        "Deliverables",
+        "Smart Hands questions",
+        "Tell us what needs to be checked, installed, repaired, or documented."
+      ],
+      "hreflang": [
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "https://snskoreatech.com/smart-hands.php"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ko",
+          "href": "https://snskoreatech.com/ko/smart-hands.php"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "x-default",
+          "href": "https://snskoreatech.com/smart-hands.php"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://snskoreatech.com/smart-hands.php#main",
+          "anchor": "Skip to main content"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "SNS KOREA IT Support Partner"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "Experience"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "About"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "English"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/smart-hands.php",
+          "anchor": "한국어"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "Experience"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "About"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "English"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/smart-hands.php",
+          "anchor": "한국어"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Smart Hands"
+        },
+        {
+          "url": "https://wa.me/821033090843",
+          "anchor": "WhatsApp now"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "https://wa.me/821033090843",
+          "anchor": "WhatsApp Inquiry"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "Experience"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "About"
+        },
+        {
+          "url": "https://snskoreatech.com/privacy.php",
+          "anchor": "Privacy Policy"
+        },
+        {
+          "url": "tel:+821033090843",
+          "anchor": "+82-10-3309-0843"
+        },
+        {
+          "url": "mailto:support@snskoreatech.com",
+          "anchor": "support@snskoreatech.com"
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "LocalBusiness",
+          "name": "SNS KOREA Ltd",
+          "alternateName": "에스엔에스코리아 유한회사",
+          "url": "https://snskoreatech.com",
+          "logo": "https://snskoreatech.com/assets/img/logo.svg",
+          "image": "https://snskoreatech.com/assets/img/og-card.svg",
+          "telephone": "+82-10-3309-0843",
+          "email": "support@snskoreatech.com",
+          "priceRange": "$$",
+          "openingHours": "Mo-Su 00:00-23:59",
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "South Korea"
+            },
+            {
+              "@type": "City",
+              "name": "Seoul"
+            },
+            {
+              "@type": "City",
+              "name": "Incheon"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Gyeonggi-do"
+            },
+            {
+              "@type": "City",
+              "name": "Busan"
+            },
+            {
+              "@type": "City",
+              "name": "Daegu"
+            },
+            {
+              "@type": "City",
+              "name": "Daejeon"
+            },
+            {
+              "@type": "City",
+              "name": "Gwangju"
+            },
+            {
+              "@type": "City",
+              "name": "Ulsan"
+            }
+          ],
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "9 Gangnamseo-ro, 7F 703-J68",
+            "addressLocality": "Yongin-si",
+            "addressRegion": "Gyeonggi-do",
+            "addressCountry": "KR"
+          },
+          "description": "SNS KOREA provides on-site IT support, Smart Hands, server maintenance, server parts replacement, network device installation and replacement, and field engineer dispatch across South Korea.",
+          "knowsAbout": [
+            "On-site IT support in Korea",
+            "Smart Hands Korea",
+            "Server maintenance",
+            "Server parts replacement",
+            "Network device installation",
+            "Router firewall switch replacement",
+            "Field engineer support"
+          ],
+          "makesOffer": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "On-site IT Support in Korea",
+                "serviceType": "On-site IT Support",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Smart Hands Korea",
+                "serviceType": "Smart Hands / Remote Hands",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Server Maintenance and Parts Replacement",
+                "serviceType": "Server Maintenance",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Network Device Installation and Replacement",
+                "serviceType": "Network Installation",
+                "areaServed": "South Korea"
+              }
+            }
+          ]
+        }
+      ],
+      "textLength": 4068,
+      "korean": true,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "smart hands",
+        "smart hand",
+        "dispatch",
+        "rack",
+        "English",
+        "Korean"
+      ]
+    },
+    {
+      "status": 200,
+      "finalUrl": "https://snskoreatech.com/clients.php",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 372,
+      "bytes": 21120,
+      "url": "https://snskoreatech.com/clients.php",
+      "title": "Field Support Experience | SNS KOREA",
+      "description": "SNS KOREA supports enterprise offices, project sites, and global service workflows in Korea with on-site IT support, Smart Hands, network device work, and server maintenance.",
+      "canonical": "https://snskoreatech.com/clients.php",
+      "robots": "index, follow",
+      "h1": [
+        "Practical on-site IT execution for enterprise environments"
+      ],
+      "h2": [
+        "Enterprise Offices",
+        "Project Sites",
+        "Server Rooms",
+        "Global Service Delivery",
+        "What we typically handle",
+        "Tell us what needs to be checked, installed, repaired, or documented."
+      ],
+      "hreflang": [
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "https://snskoreatech.com/clients.php"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ko",
+          "href": "https://snskoreatech.com/ko/clients.php"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "x-default",
+          "href": "https://snskoreatech.com/clients.php"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://snskoreatech.com/clients.php#main",
+          "anchor": "Skip to main content"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "SNS KOREA IT Support Partner"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "Experience"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "About"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "English"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/clients.php",
+          "anchor": "한국어"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "Experience"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "About"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "English"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/clients.php",
+          "anchor": "한국어"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "https://wa.me/821033090843",
+          "anchor": "WhatsApp Inquiry"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "Experience"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "About"
+        },
+        {
+          "url": "https://snskoreatech.com/privacy.php",
+          "anchor": "Privacy Policy"
+        },
+        {
+          "url": "tel:+821033090843",
+          "anchor": "+82-10-3309-0843"
+        },
+        {
+          "url": "mailto:support@snskoreatech.com",
+          "anchor": "support@snskoreatech.com"
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "LocalBusiness",
+          "name": "SNS KOREA Ltd",
+          "alternateName": "에스엔에스코리아 유한회사",
+          "url": "https://snskoreatech.com",
+          "logo": "https://snskoreatech.com/assets/img/logo.svg",
+          "image": "https://snskoreatech.com/assets/img/og-card.svg",
+          "telephone": "+82-10-3309-0843",
+          "email": "support@snskoreatech.com",
+          "priceRange": "$$",
+          "openingHours": "Mo-Su 00:00-23:59",
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "South Korea"
+            },
+            {
+              "@type": "City",
+              "name": "Seoul"
+            },
+            {
+              "@type": "City",
+              "name": "Incheon"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Gyeonggi-do"
+            },
+            {
+              "@type": "City",
+              "name": "Busan"
+            },
+            {
+              "@type": "City",
+              "name": "Daegu"
+            },
+            {
+              "@type": "City",
+              "name": "Daejeon"
+            },
+            {
+              "@type": "City",
+              "name": "Gwangju"
+            },
+            {
+              "@type": "City",
+              "name": "Ulsan"
+            }
+          ],
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "9 Gangnamseo-ro, 7F 703-J68",
+            "addressLocality": "Yongin-si",
+            "addressRegion": "Gyeonggi-do",
+            "addressCountry": "KR"
+          },
+          "description": "SNS KOREA provides on-site IT support, Smart Hands, server maintenance, server parts replacement, network device installation and replacement, and field engineer dispatch across South Korea.",
+          "knowsAbout": [
+            "On-site IT support in Korea",
+            "Smart Hands Korea",
+            "Server maintenance",
+            "Server parts replacement",
+            "Network device installation",
+            "Router firewall switch replacement",
+            "Field engineer support"
+          ],
+          "makesOffer": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "On-site IT Support in Korea",
+                "serviceType": "On-site IT Support",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Smart Hands Korea",
+                "serviceType": "Smart Hands / Remote Hands",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Server Maintenance and Parts Replacement",
+                "serviceType": "Server Maintenance",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Network Device Installation and Replacement",
+                "serviceType": "Network Installation",
+                "areaServed": "South Korea"
+              }
+            }
+          ]
+        }
+      ],
+      "textLength": 2486,
+      "korean": true,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "smart hands",
+        "smart hand",
+        "rack",
+        "English",
+        "Korean"
+      ]
+    },
+    {
+      "status": 200,
+      "finalUrl": "https://snskoreatech.com/about.php",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 384,
+      "bytes": 21981,
+      "url": "https://snskoreatech.com/about.php",
+      "title": "About SNS KOREA | On-site IT Support Partner in Korea",
+      "description": "SNS KOREA is a Korea-based IT support partner providing on-site support, Smart Hands, network installation, server maintenance, and hardware support.",
+      "canonical": "https://snskoreatech.com/about.php",
+      "robots": "index, follow",
+      "h1": [
+        "A local IT support partner for teams that need Korea coverage"
+      ],
+      "h2": [
+        "Company Information",
+        "Clear execution",
+        "Responsive communication",
+        "Evidence-based support",
+        "We are built around field realities",
+        "Tell us what needs to be checked, installed, repaired, or documented."
+      ],
+      "hreflang": [
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "https://snskoreatech.com/about.php"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ko",
+          "href": "https://snskoreatech.com/ko/about.php"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "x-default",
+          "href": "https://snskoreatech.com/about.php"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://snskoreatech.com/about.php#main",
+          "anchor": "Skip to main content"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "SNS KOREA IT Support Partner"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "Experience"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "About"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "English"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/about.php",
+          "anchor": "한국어"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "Experience"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "About"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "English"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/about.php",
+          "anchor": "한국어"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "https://wa.me/821033090843",
+          "anchor": "WhatsApp Inquiry"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "Experience"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "About"
+        },
+        {
+          "url": "https://snskoreatech.com/privacy.php",
+          "anchor": "Privacy Policy"
+        },
+        {
+          "url": "tel:+821033090843",
+          "anchor": "+82-10-3309-0843"
+        },
+        {
+          "url": "mailto:support@snskoreatech.com",
+          "anchor": "support@snskoreatech.com"
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "LocalBusiness",
+          "name": "SNS KOREA Ltd",
+          "alternateName": "에스엔에스코리아 유한회사",
+          "url": "https://snskoreatech.com",
+          "logo": "https://snskoreatech.com/assets/img/logo.svg",
+          "image": "https://snskoreatech.com/assets/img/og-card.svg",
+          "telephone": "+82-10-3309-0843",
+          "email": "support@snskoreatech.com",
+          "priceRange": "$$",
+          "openingHours": "Mo-Su 00:00-23:59",
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "South Korea"
+            },
+            {
+              "@type": "City",
+              "name": "Seoul"
+            },
+            {
+              "@type": "City",
+              "name": "Incheon"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Gyeonggi-do"
+            },
+            {
+              "@type": "City",
+              "name": "Busan"
+            },
+            {
+              "@type": "City",
+              "name": "Daegu"
+            },
+            {
+              "@type": "City",
+              "name": "Daejeon"
+            },
+            {
+              "@type": "City",
+              "name": "Gwangju"
+            },
+            {
+              "@type": "City",
+              "name": "Ulsan"
+            }
+          ],
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "9 Gangnamseo-ro, 7F 703-J68",
+            "addressLocality": "Yongin-si",
+            "addressRegion": "Gyeonggi-do",
+            "addressCountry": "KR"
+          },
+          "description": "SNS KOREA provides on-site IT support, Smart Hands, server maintenance, server parts replacement, network device installation and replacement, and field engineer dispatch across South Korea.",
+          "knowsAbout": [
+            "On-site IT support in Korea",
+            "Smart Hands Korea",
+            "Server maintenance",
+            "Server parts replacement",
+            "Network device installation",
+            "Router firewall switch replacement",
+            "Field engineer support"
+          ],
+          "makesOffer": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "On-site IT Support in Korea",
+                "serviceType": "On-site IT Support",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Smart Hands Korea",
+                "serviceType": "Smart Hands / Remote Hands",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Server Maintenance and Parts Replacement",
+                "serviceType": "Server Maintenance",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Network Device Installation and Replacement",
+                "serviceType": "Network Installation",
+                "areaServed": "South Korea"
+              }
+            }
+          ]
+        }
+      ],
+      "textLength": 3245,
+      "korean": true,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "smart hands",
+        "smart hand",
+        "dispatch",
+        "English",
+        "Korean"
+      ]
+    },
+    {
+      "status": 200,
+      "finalUrl": "https://snskoreatech.com/contact.php",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 441,
+      "bytes": 23432,
+      "url": "https://snskoreatech.com/contact.php",
+      "title": "Contact SNS KOREA | Request IT Support in Korea",
+      "description": "Contact SNS KOREA for on-site IT support, Smart Hands, network installation, server maintenance, and emergency IT support in Korea.",
+      "canonical": "https://snskoreatech.com/contact.php",
+      "robots": "index, follow",
+      "h1": [
+        "Request IT support in Korea"
+      ],
+      "h2": [
+        "Helpful information for faster response",
+        "Support request form",
+        "Tell us what needs to be checked, installed, repaired, or documented."
+      ],
+      "hreflang": [
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "https://snskoreatech.com/contact.php"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ko",
+          "href": "https://snskoreatech.com/ko/contact.php"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "x-default",
+          "href": "https://snskoreatech.com/contact.php"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://snskoreatech.com/contact.php#main",
+          "anchor": "Skip to main content"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "SNS KOREA IT Support Partner"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "Experience"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "About"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "English"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/contact.php",
+          "anchor": "한국어"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "Experience"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "About"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "English"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/contact.php",
+          "anchor": "한국어"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "tel:+821033090843",
+          "anchor": "Phone +82-10-3309-0843"
+        },
+        {
+          "url": "https://wa.me/821033090843",
+          "anchor": "WhatsApp Message on WhatsApp"
+        },
+        {
+          "url": "mailto:support@snskoreatech.com",
+          "anchor": "Email support@snskoreatech.com"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "https://wa.me/821033090843",
+          "anchor": "WhatsApp Inquiry"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "Experience"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "About"
+        },
+        {
+          "url": "https://snskoreatech.com/privacy.php",
+          "anchor": "Privacy Policy"
+        },
+        {
+          "url": "tel:+821033090843",
+          "anchor": "+82-10-3309-0843"
+        },
+        {
+          "url": "mailto:support@snskoreatech.com",
+          "anchor": "support@snskoreatech.com"
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "LocalBusiness",
+          "name": "SNS KOREA Ltd",
+          "alternateName": "에스엔에스코리아 유한회사",
+          "url": "https://snskoreatech.com",
+          "logo": "https://snskoreatech.com/assets/img/logo.svg",
+          "image": "https://snskoreatech.com/assets/img/og-card.svg",
+          "telephone": "+82-10-3309-0843",
+          "email": "support@snskoreatech.com",
+          "priceRange": "$$",
+          "openingHours": "Mo-Su 00:00-23:59",
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "South Korea"
+            },
+            {
+              "@type": "City",
+              "name": "Seoul"
+            },
+            {
+              "@type": "City",
+              "name": "Incheon"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Gyeonggi-do"
+            },
+            {
+              "@type": "City",
+              "name": "Busan"
+            },
+            {
+              "@type": "City",
+              "name": "Daegu"
+            },
+            {
+              "@type": "City",
+              "name": "Daejeon"
+            },
+            {
+              "@type": "City",
+              "name": "Gwangju"
+            },
+            {
+              "@type": "City",
+              "name": "Ulsan"
+            }
+          ],
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "9 Gangnamseo-ro, 7F 703-J68",
+            "addressLocality": "Yongin-si",
+            "addressRegion": "Gyeonggi-do",
+            "addressCountry": "KR"
+          },
+          "description": "SNS KOREA provides on-site IT support, Smart Hands, server maintenance, server parts replacement, network device installation and replacement, and field engineer dispatch across South Korea.",
+          "knowsAbout": [
+            "On-site IT support in Korea",
+            "Smart Hands Korea",
+            "Server maintenance",
+            "Server parts replacement",
+            "Network device installation",
+            "Router firewall switch replacement",
+            "Field engineer support"
+          ],
+          "makesOffer": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "On-site IT Support in Korea",
+                "serviceType": "On-site IT Support",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Smart Hands Korea",
+                "serviceType": "Smart Hands / Remote Hands",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Server Maintenance and Parts Replacement",
+                "serviceType": "Server Maintenance",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Network Device Installation and Replacement",
+                "serviceType": "Network Installation",
+                "areaServed": "South Korea"
+              }
+            }
+          ]
+        }
+      ],
+      "textLength": 2538,
+      "korean": true,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "smart hands",
+        "smart hand",
+        "remote hands",
+        "rack",
+        "English"
+      ]
+    },
+    {
+      "status": 200,
+      "finalUrl": "https://snskoreatech.com/ko/",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 401,
+      "bytes": 33332,
+      "url": "https://snskoreatech.com/ko/",
+      "title": "에스엔에스코리아 | 현장 IT 지원·Smart Hands·네트워크 유지보수",
+      "description": "에스엔에스코리아는 대한민국 전 지역에서 현장 IT 지원, Smart Hands, 네트워크 구축, 서버 유지보수, 하드웨어 지원, 긴급 장애 대응 서비스를 제공합니다.",
+      "canonical": "https://snskoreatech.com/ko/",
+      "robots": "index, follow",
+      "h1": [
+        "한국 현장 IT 지원 & Smart Hands"
+      ],
+      "h2": [
+        "빠른 현장 대응",
+        "실행 중심 지원",
+        "글로벌 팀 대응",
+        "현장에서 필요한 IT 업무를 끝까지 지원합니다",
+        "해외 본사와 국내 지사를 모두 고려한 프로세스",
+        "서울·인천·경기 포함 대한민국 전지역 지원",
+        "티켓 처리만 하는 업체가 아니라, 현장에서 실행하는 IT 파트너입니다",
+        "점검, 설치, 장애 대응, 문서화가 필요한 내용을 알려주세요."
+      ],
+      "hreflang": [
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "https://snskoreatech.com/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ko",
+          "href": "https://snskoreatech.com/ko/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "x-default",
+          "href": "https://snskoreatech.com/"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://snskoreatech.com/ko/#main",
+          "anchor": "본문으로 건너뛰기"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/",
+          "anchor": "SNS KOREA IT Support Partner"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/",
+          "anchor": "홈"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/services.php",
+          "anchor": "서비스"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/clients.php",
+          "anchor": "지원 경험"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/about.php",
+          "anchor": "회사소개"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/contact.php",
+          "anchor": "문의하기"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "English"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/",
+          "anchor": "한국어"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/contact.php",
+          "anchor": "지원 요청"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/",
+          "anchor": "홈"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/services.php",
+          "anchor": "서비스"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/clients.php",
+          "anchor": "지원 경험"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/about.php",
+          "anchor": "회사소개"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/contact.php",
+          "anchor": "문의하기"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "English"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/",
+          "anchor": "한국어"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/contact.php",
+          "anchor": "지원 요청"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/contact.php",
+          "anchor": "지원 요청하기"
+        },
+        {
+          "url": "https://wa.me/821033090843",
+          "anchor": "WhatsApp 문의"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/services.php",
+          "anchor": "서비스 보기 →"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/smart-hands.php",
+          "anchor": "Smart Hands 보기 →"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/services.php#network",
+          "anchor": "네트워크 지원 보기 →"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/services.php#server",
+          "anchor": "유지보수 보기 →"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/contact.php",
+          "anchor": "견적 문의 →"
+        },
+        {
+          "url": "mailto:support@snskoreatech.com",
+          "anchor": "이메일 문의"
+        },
+        {
+          "url": "https://wa.me/821033090843",
+          "anchor": "WhatsApp 문의"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/contact.php",
+          "anchor": "지원 요청 상담"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/contact.php",
+          "anchor": "지원 요청하기"
+        },
+        {
+          "url": "https://wa.me/821033090843",
+          "anchor": "WhatsApp 문의"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/services.php",
+          "anchor": "서비스"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/clients.php",
+          "anchor": "지원 경험"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/about.php",
+          "anchor": "회사소개"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/privacy.php",
+          "anchor": "개인정보처리방침"
+        },
+        {
+          "url": "tel:+821033090843",
+          "anchor": "+82-10-3309-0843"
+        },
+        {
+          "url": "mailto:support@snskoreatech.com",
+          "anchor": "support@snskoreatech.com"
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "LocalBusiness",
+          "name": "SNS KOREA Ltd",
+          "alternateName": "에스엔에스코리아 유한회사",
+          "url": "https://snskoreatech.com",
+          "logo": "https://snskoreatech.com/assets/img/logo.svg",
+          "image": "https://snskoreatech.com/assets/img/og-card.svg",
+          "telephone": "+82-10-3309-0843",
+          "email": "support@snskoreatech.com",
+          "priceRange": "$$",
+          "openingHours": "Mo-Su 00:00-23:59",
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "South Korea"
+            },
+            {
+              "@type": "City",
+              "name": "Seoul"
+            },
+            {
+              "@type": "City",
+              "name": "Incheon"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Gyeonggi-do"
+            },
+            {
+              "@type": "City",
+              "name": "Busan"
+            },
+            {
+              "@type": "City",
+              "name": "Daegu"
+            },
+            {
+              "@type": "City",
+              "name": "Daejeon"
+            },
+            {
+              "@type": "City",
+              "name": "Gwangju"
+            },
+            {
+              "@type": "City",
+              "name": "Ulsan"
+            }
+          ],
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "9 Gangnamseo-ro, 7F 703-J68",
+            "addressLocality": "Yongin-si",
+            "addressRegion": "Gyeonggi-do",
+            "addressCountry": "KR"
+          },
+          "description": "SNS KOREA provides on-site IT support, Smart Hands, server maintenance, server parts replacement, network device installation and replacement, and field engineer dispatch across South Korea.",
+          "knowsAbout": [
+            "On-site IT support in Korea",
+            "Smart Hands Korea",
+            "Server maintenance",
+            "Server parts replacement",
+            "Network device installation",
+            "Router firewall switch replacement",
+            "Field engineer support"
+          ],
+          "makesOffer": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "On-site IT Support in Korea",
+                "serviceType": "On-site IT Support",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Smart Hands Korea",
+                "serviceType": "Smart Hands / Remote Hands",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Server Maintenance and Parts Replacement",
+                "serviceType": "Server Maintenance",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Network Device Installation and Replacement",
+                "serviceType": "Network Installation",
+                "areaServed": "South Korea"
+              }
+            }
+          ]
+        }
+      ],
+      "textLength": 2642,
+      "korean": true,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "smart hands",
+        "smart hand",
+        "English"
+      ]
+    },
+    {
+      "status": 200,
+      "finalUrl": "https://snskoreatech.com/services.php",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 538,
+      "bytes": 27306,
+      "url": "https://snskoreatech.com/services.php",
+      "title": "IT Support Services in Korea | SNS KOREA",
+      "description": "On-site IT support, network installation, server maintenance, Smart Hands, hardware procurement, and emergency IT support services in Korea.",
+      "canonical": "https://snskoreatech.com/services.php",
+      "robots": "index, follow",
+      "h1": [
+        "Practical IT support services for Korea operations"
+      ],
+      "h2": [
+        "Service areas",
+        "On-site IT Support",
+        "Network Device Installation & Maintenance",
+        "Server Maintenance",
+        "IT Asset Management & Hardware Procurement",
+        "Emergency IT Support",
+        "Tell us what needs to be checked, installed, repaired, or documented."
+      ],
+      "hreflang": [
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "https://snskoreatech.com/services.php"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ko",
+          "href": "https://snskoreatech.com/ko/services.php"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "x-default",
+          "href": "https://snskoreatech.com/services.php"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://snskoreatech.com/services.php#main",
+          "anchor": "Skip to main content"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "SNS KOREA IT Support Partner"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "Experience"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "About"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "English"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/services.php",
+          "anchor": "한국어"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "Experience"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "About"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "English"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/services.php",
+          "anchor": "한국어"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request a quote"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands service"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php#onsite",
+          "anchor": "On-site IT Support"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php#network",
+          "anchor": "Network Device Installation"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php#server",
+          "anchor": "Server Maintenance"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php#assets",
+          "anchor": "IT Assets & Hardware"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php#emergency",
+          "anchor": "Emergency Support"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request emergency support"
+        },
+        {
+          "url": "tel:+821033090843",
+          "anchor": "Call +82-10-3309-0843"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "https://wa.me/821033090843",
+          "anchor": "WhatsApp Inquiry"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "Experience"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "About"
+        },
+        {
+          "url": "https://snskoreatech.com/privacy.php",
+          "anchor": "Privacy Policy"
+        },
+        {
+          "url": "tel:+821033090843",
+          "anchor": "+82-10-3309-0843"
+        },
+        {
+          "url": "mailto:support@snskoreatech.com",
+          "anchor": "support@snskoreatech.com"
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "LocalBusiness",
+          "name": "SNS KOREA Ltd",
+          "alternateName": "에스엔에스코리아 유한회사",
+          "url": "https://snskoreatech.com",
+          "logo": "https://snskoreatech.com/assets/img/logo.svg",
+          "image": "https://snskoreatech.com/assets/img/og-card.svg",
+          "telephone": "+82-10-3309-0843",
+          "email": "support@snskoreatech.com",
+          "priceRange": "$$",
+          "openingHours": "Mo-Su 00:00-23:59",
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "South Korea"
+            },
+            {
+              "@type": "City",
+              "name": "Seoul"
+            },
+            {
+              "@type": "City",
+              "name": "Incheon"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Gyeonggi-do"
+            },
+            {
+              "@type": "City",
+              "name": "Busan"
+            },
+            {
+              "@type": "City",
+              "name": "Daegu"
+            },
+            {
+              "@type": "City",
+              "name": "Daejeon"
+            },
+            {
+              "@type": "City",
+              "name": "Gwangju"
+            },
+            {
+              "@type": "City",
+              "name": "Ulsan"
+            }
+          ],
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "9 Gangnamseo-ro, 7F 703-J68",
+            "addressLocality": "Yongin-si",
+            "addressRegion": "Gyeonggi-do",
+            "addressCountry": "KR"
+          },
+          "description": "SNS KOREA provides on-site IT support, Smart Hands, server maintenance, server parts replacement, network device installation and replacement, and field engineer dispatch across South Korea.",
+          "knowsAbout": [
+            "On-site IT support in Korea",
+            "Smart Hands Korea",
+            "Server maintenance",
+            "Server parts replacement",
+            "Network device installation",
+            "Router firewall switch replacement",
+            "Field engineer support"
+          ],
+          "makesOffer": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "On-site IT Support in Korea",
+                "serviceType": "On-site IT Support",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Smart Hands Korea",
+                "serviceType": "Smart Hands / Remote Hands",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Server Maintenance and Parts Replacement",
+                "serviceType": "Server Maintenance",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Network Device Installation and Replacement",
+                "serviceType": "Network Installation",
+                "areaServed": "South Korea"
+              }
+            }
+          ]
+        }
+      ],
+      "textLength": 3713,
+      "korean": true,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "smart hands",
+        "smart hand",
+        "dispatch",
+        "English"
+      ]
+    },
+    {
+      "status": 200,
+      "finalUrl": "https://snskoreatech.com/services.php",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 433,
+      "bytes": 27306,
+      "url": "https://snskoreatech.com/services.php",
+      "title": "IT Support Services in Korea | SNS KOREA",
+      "description": "On-site IT support, network installation, server maintenance, Smart Hands, hardware procurement, and emergency IT support services in Korea.",
+      "canonical": "https://snskoreatech.com/services.php",
+      "robots": "index, follow",
+      "h1": [
+        "Practical IT support services for Korea operations"
+      ],
+      "h2": [
+        "Service areas",
+        "On-site IT Support",
+        "Network Device Installation & Maintenance",
+        "Server Maintenance",
+        "IT Asset Management & Hardware Procurement",
+        "Emergency IT Support",
+        "Tell us what needs to be checked, installed, repaired, or documented."
+      ],
+      "hreflang": [
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "https://snskoreatech.com/services.php"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ko",
+          "href": "https://snskoreatech.com/ko/services.php"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "x-default",
+          "href": "https://snskoreatech.com/services.php"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://snskoreatech.com/services.php#main",
+          "anchor": "Skip to main content"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "SNS KOREA IT Support Partner"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "Experience"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "About"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "English"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/services.php",
+          "anchor": "한국어"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "Experience"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "About"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "English"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/services.php",
+          "anchor": "한국어"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request a quote"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands service"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php#onsite",
+          "anchor": "On-site IT Support"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php#network",
+          "anchor": "Network Device Installation"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php#server",
+          "anchor": "Server Maintenance"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php#assets",
+          "anchor": "IT Assets & Hardware"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php#emergency",
+          "anchor": "Emergency Support"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request emergency support"
+        },
+        {
+          "url": "tel:+821033090843",
+          "anchor": "Call +82-10-3309-0843"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "https://wa.me/821033090843",
+          "anchor": "WhatsApp Inquiry"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "Experience"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "About"
+        },
+        {
+          "url": "https://snskoreatech.com/privacy.php",
+          "anchor": "Privacy Policy"
+        },
+        {
+          "url": "tel:+821033090843",
+          "anchor": "+82-10-3309-0843"
+        },
+        {
+          "url": "mailto:support@snskoreatech.com",
+          "anchor": "support@snskoreatech.com"
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "LocalBusiness",
+          "name": "SNS KOREA Ltd",
+          "alternateName": "에스엔에스코리아 유한회사",
+          "url": "https://snskoreatech.com",
+          "logo": "https://snskoreatech.com/assets/img/logo.svg",
+          "image": "https://snskoreatech.com/assets/img/og-card.svg",
+          "telephone": "+82-10-3309-0843",
+          "email": "support@snskoreatech.com",
+          "priceRange": "$$",
+          "openingHours": "Mo-Su 00:00-23:59",
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "South Korea"
+            },
+            {
+              "@type": "City",
+              "name": "Seoul"
+            },
+            {
+              "@type": "City",
+              "name": "Incheon"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Gyeonggi-do"
+            },
+            {
+              "@type": "City",
+              "name": "Busan"
+            },
+            {
+              "@type": "City",
+              "name": "Daegu"
+            },
+            {
+              "@type": "City",
+              "name": "Daejeon"
+            },
+            {
+              "@type": "City",
+              "name": "Gwangju"
+            },
+            {
+              "@type": "City",
+              "name": "Ulsan"
+            }
+          ],
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "9 Gangnamseo-ro, 7F 703-J68",
+            "addressLocality": "Yongin-si",
+            "addressRegion": "Gyeonggi-do",
+            "addressCountry": "KR"
+          },
+          "description": "SNS KOREA provides on-site IT support, Smart Hands, server maintenance, server parts replacement, network device installation and replacement, and field engineer dispatch across South Korea.",
+          "knowsAbout": [
+            "On-site IT support in Korea",
+            "Smart Hands Korea",
+            "Server maintenance",
+            "Server parts replacement",
+            "Network device installation",
+            "Router firewall switch replacement",
+            "Field engineer support"
+          ],
+          "makesOffer": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "On-site IT Support in Korea",
+                "serviceType": "On-site IT Support",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Smart Hands Korea",
+                "serviceType": "Smart Hands / Remote Hands",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Server Maintenance and Parts Replacement",
+                "serviceType": "Server Maintenance",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Network Device Installation and Replacement",
+                "serviceType": "Network Installation",
+                "areaServed": "South Korea"
+              }
+            }
+          ]
+        }
+      ],
+      "textLength": 3713,
+      "korean": true,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "smart hands",
+        "smart hand",
+        "dispatch",
+        "English"
+      ]
+    },
+    {
+      "status": 200,
+      "finalUrl": "https://snskoreatech.com/privacy.php",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 498,
+      "bytes": 18491,
+      "url": "https://snskoreatech.com/privacy.php",
+      "title": "Privacy Policy | SNS KOREA",
+      "description": "SNS KOREA privacy policy for website inquiries and contact form submissions.",
+      "canonical": "https://snskoreatech.com/privacy.php",
+      "robots": "index, follow",
+      "h1": [
+        "Privacy Policy"
+      ],
+      "h2": [
+        "Information collected",
+        "Use of information",
+        "Retention",
+        "Contact",
+        "Tell us what needs to be checked, installed, repaired, or documented."
+      ],
+      "hreflang": [
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "https://snskoreatech.com/privacy.php"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ko",
+          "href": "https://snskoreatech.com/ko/privacy.php"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "x-default",
+          "href": "https://snskoreatech.com/privacy.php"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://snskoreatech.com/privacy.php#main",
+          "anchor": "Skip to main content"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "SNS KOREA IT Support Partner"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "Experience"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "About"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://snskoreatech.com/privacy.php",
+          "anchor": "English"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/privacy.php",
+          "anchor": "한국어"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "https://snskoreatech.com/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "Experience"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "About"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://snskoreatech.com/privacy.php",
+          "anchor": "English"
+        },
+        {
+          "url": "https://snskoreatech.com/ko/privacy.php",
+          "anchor": "한국어"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "mailto:support@snskoreatech.com",
+          "anchor": "support@snskoreatech.com"
+        },
+        {
+          "url": "https://snskoreatech.com/contact.php",
+          "anchor": "Request Support"
+        },
+        {
+          "url": "https://wa.me/821033090843",
+          "anchor": "WhatsApp Inquiry"
+        },
+        {
+          "url": "https://snskoreatech.com/services.php",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://snskoreatech.com/smart-hands.php",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://snskoreatech.com/clients.php",
+          "anchor": "Experience"
+        },
+        {
+          "url": "https://snskoreatech.com/about.php",
+          "anchor": "About"
+        },
+        {
+          "url": "https://snskoreatech.com/privacy.php",
+          "anchor": "Privacy Policy"
+        },
+        {
+          "url": "tel:+821033090843",
+          "anchor": "+82-10-3309-0843"
+        },
+        {
+          "url": "mailto:support@snskoreatech.com",
+          "anchor": "support@snskoreatech.com"
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "LocalBusiness",
+          "name": "SNS KOREA Ltd",
+          "alternateName": "에스엔에스코리아 유한회사",
+          "url": "https://snskoreatech.com",
+          "logo": "https://snskoreatech.com/assets/img/logo.svg",
+          "image": "https://snskoreatech.com/assets/img/og-card.svg",
+          "telephone": "+82-10-3309-0843",
+          "email": "support@snskoreatech.com",
+          "priceRange": "$$",
+          "openingHours": "Mo-Su 00:00-23:59",
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "South Korea"
+            },
+            {
+              "@type": "City",
+              "name": "Seoul"
+            },
+            {
+              "@type": "City",
+              "name": "Incheon"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Gyeonggi-do"
+            },
+            {
+              "@type": "City",
+              "name": "Busan"
+            },
+            {
+              "@type": "City",
+              "name": "Daegu"
+            },
+            {
+              "@type": "City",
+              "name": "Daejeon"
+            },
+            {
+              "@type": "City",
+              "name": "Gwangju"
+            },
+            {
+              "@type": "City",
+              "name": "Ulsan"
+            }
+          ],
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "9 Gangnamseo-ro, 7F 703-J68",
+            "addressLocality": "Yongin-si",
+            "addressRegion": "Gyeonggi-do",
+            "addressCountry": "KR"
+          },
+          "description": "SNS KOREA provides on-site IT support, Smart Hands, server maintenance, server parts replacement, network device installation and replacement, and field engineer dispatch across South Korea.",
+          "knowsAbout": [
+            "On-site IT support in Korea",
+            "Smart Hands Korea",
+            "Server maintenance",
+            "Server parts replacement",
+            "Network device installation",
+            "Router firewall switch replacement",
+            "Field engineer support"
+          ],
+          "makesOffer": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "On-site IT Support in Korea",
+                "serviceType": "On-site IT Support",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Smart Hands Korea",
+                "serviceType": "Smart Hands / Remote Hands",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Server Maintenance and Parts Replacement",
+                "serviceType": "Server Maintenance",
+                "areaServed": "South Korea"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Network Device Installation and Replacement",
+                "serviceType": "Network Installation",
+                "areaServed": "South Korea"
+              }
+            }
+          ]
+        }
+      ],
+      "textLength": 2171,
+      "korean": true,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "smart hands",
+        "smart hand",
+        "English"
+      ]
+    }
+  ],
+  "discoveredPublicUrls": [
+    "https://snskoreatech.com/#main",
+    "https://snskoreatech.com/",
+    "https://snskoreatech.com/services.php",
+    "https://snskoreatech.com/smart-hands.php",
+    "https://snskoreatech.com/clients.php",
+    "https://snskoreatech.com/about.php",
+    "https://snskoreatech.com/contact.php",
+    "https://snskoreatech.com/ko/",
+    "https://snskoreatech.com/services.php#network",
+    "https://snskoreatech.com/services.php#server",
+    "https://snskoreatech.com/privacy.php"
+  ],
+  "inventoryLimit": "Homepage links and top-level sitemap only; not a complete site census. Nested sitemap indexes not expanded.",
+  "resources": {
+    "/robots.txt": {
+      "status": 200,
+      "finalUrl": "https://snskoreatech.com/robots.txt",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/plain",
+      "elapsedMs": 327,
+      "bytes": 70,
+      "body": "User-agent: *\nAllow: /\n\nSitemap: https://snskoreatech.com/sitemap.xml\n"
+    },
+    "/sitemap.xml": {
+      "status": 200,
+      "finalUrl": "https://snskoreatech.com/sitemap.xml",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "application/xml",
+      "elapsedMs": 3073,
+      "bytes": 2445,
+      "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\">\n  <url><loc>https://snskoreatech.com/</loc><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://snskoreatech.com/\"/><xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://snskoreatech.com/ko/\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://snskoreatech.com/\"/></url>\n  <url><loc>https://snskoreatech.com/services.php</loc><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://snskoreatech.com/services.php\"/><xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://snskoreatech.com/ko/services.php\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://snskoreatech.com/services.php\"/></url>\n  <url><loc>https://snskoreatech.com/smart-hands.php</loc><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://snskoreatech.com/smart-hands.php\"/><xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://snskoreatech.com/ko/smart-hands.php\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://snskoreatech.com/smart-hands.php\"/></url>\n  <url><loc>https://snskoreatech.com/clients.php</loc><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://snskoreatech.com/clients.php\"/><xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://snskoreatech.com/ko/clients.php\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://snskoreatech.com/clients.php\"/></url>\n  <url><loc>https://snskoreatech.com/about.php</loc><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://snskoreatech.com/about.php\"/><xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://snskoreatech.com/ko/about.php\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://snskoreatech.com/about.php\"/></url>\n  <url><loc>https://snskoreatech.com/contact.php</loc><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://snskoreatech.com/contact.php\"/><xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://snskoreatech.com/ko/contact.php\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://snskoreatech.com/contact.php\"/></url>\n  <url><loc>https://snskoreatech.com/privacy.php</loc><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://snskoreatech.com/privacy.php\"/><xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://snskoreatech.com/ko/privacy.php\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://snskoreatech.com/privacy.php\"/></url>\n</urlset>\n"
+    }
+  },
+  "unavailable": [
+    "Authenticated rankings",
+    "AI product recommendations",
+    "Backlink totals",
+    "Field CWV",
+    "Private registration verification"
+  ]
+}

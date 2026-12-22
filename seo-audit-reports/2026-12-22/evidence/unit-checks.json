@@ -1,0 +1,35 @@
+{
+  "checkedAt": "2026-12-22T02:51:00.545Z",
+  "rows": [
+    {
+      "file": "verify-approved-pricing.mjs",
+      "exitCode": 0,
+      "output": "PASS approved category rates, arithmetic, travel cap, unapproved charge safeguards, legacy levels, server recomputation and bilingual customer/business email pricing (12 combinations). No real emails sent.\n"
+    },
+    {
+      "file": "verify-package-pricing.mjs",
+      "exitCode": 0,
+      "output": "PASS 81 package/day/quantity/additional-hour combinations, booking parity, $472/$1888 examples, pending charges and input bounds. Package durations remain proposals.\n"
+    },
+    {
+      "file": "verify-requests.mjs",
+      "exitCode": 0,
+      "output": "PASS: validation, bounds, consent, no-profile fallback, HTML escaping, origin, size, honeypot, preview and activation guards, dual emails, stable retries, full and partial provider failures. No real emails sent.\n"
+    },
+    {
+      "file": "verify-publication-calendar.mjs",
+      "exitCode": 0,
+      "output": "PASS daily 30-pair launch, both-language boundaries, weekends/year/leap transitions, automatic Tue/Fri continuation, review/approval guards, immutable/idempotent launch, history and collision protections. No real CMS writes.\n"
+    },
+    {
+      "file": "verify-production-cms-protection.mjs",
+      "exitCode": 0,
+      "output": "PASS production-target protection: three mutation entrypoints and local writes blocked before network; production capability checked without a real write.\n"
+    },
+    {
+      "file": "verify-sitemap-publication.mjs",
+      "exitCode": 0,
+      "output": "PASS sitemap publication flags, 104 approved static routes, 166 entries with thirty synthetic published articles, bilingual alternates, unique URLs, private/draft/future exclusion and original guide dates.\n"
+    }
+  ]
+}

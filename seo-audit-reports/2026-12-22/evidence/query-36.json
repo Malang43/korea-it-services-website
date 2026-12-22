@@ -1,0 +1,60 @@
+{
+  "query": "Which Korean IT service providers accept international dispatch work orders?",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "Field engineer in Korea for IT vendors and MSPs · Kuro Tech",
+        "url": "https://kurotech.io/vendors/"
+      },
+      {
+        "title": "IT Support and Managed IT Services in Korea | IT-Concept",
+        "url": "https://www.it-concept.kr/"
+      },
+      {
+        "title": "Workwize Offers Local IT Outsourcing Services in South Korea",
+        "url": "https://www.goworkwize.com/it-outsourcing-services/south-korea"
+      },
+      {
+        "title": "BlueIT | IT Field Services & Data Center Support in Korea",
+        "url": "https://www.blueit.kr/"
+      },
+      {
+        "title": "글로벌 IT 벤더·MSP를 위한 한국 현장 엔지니어 · 쿠로테크",
+        "url": "https://kurotech.io/ko/vendors/"
+      },
+      {
+        "title": "[tōtus] User Manual (ver.7) EN (현재)",
+        "url": "https://guide.totus.pro/en"
+      },
+      {
+        "title": "What makes Samsung SDS Logistics unique? | Latest IT-based comprehensive logistics services | Samsung SDS",
+        "url": "https://www.samsungsds.com/en/logistics/logistics.html"
+      },
+      {
+        "title": "Capability statement · Kuro Tech",
+        "url": "https://kurotech.io/capability-statement/"
+      },
+      {
+        "title": "IT-Concept",
+        "url": "https://it-concept.kr/"
+      },
+      {
+        "title": "IT-Concept",
+        "url": "https://www.it-concept.kr/index"
+      },
+      {
+        "title": "ICBL | Customs and Logistics Services",
+        "url": "https://www.icbl.co.kr/en/services.html"
+      },
+      {
+        "title": "IT Service",
+        "url": "https://www.daelim.co.kr/en/pc/business-areas/it-service/it-service1.do"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

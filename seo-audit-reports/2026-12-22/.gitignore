@@ -1,0 +1,6 @@
+# Retain local screenshots for review without committing image evidence.
+evidence/**/*.png
+!evidence/final-build.log
+!evidence/final-lint.log
+!evidence/final-typecheck.log
+!evidence/engineer-test.log

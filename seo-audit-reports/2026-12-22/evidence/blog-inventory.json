@@ -1,0 +1,558 @@
+{
+  "checkedAt": "2026-12-22T02:08:55.819Z",
+  "method": "Read-only authenticated GET of editorial store; export limited to article titles, topics and publication status. No credentials or customer data exported.",
+  "articles": [
+    {
+      "slug": "enterprise-onsite-it-support-south-korea-guide",
+      "enTitle": "Introducing Onsite IT Desk: Your Local IT Support Partner in South Korea",
+      "koTitle": "Onsite IT Desk 소개: 한국 현장을 연결하는 IT 지원 파트너",
+      "status": "approved",
+      "publishAt": "2026-12-18T00:00:00.000Z",
+      "services": [
+        "onsite-it-field-engineering",
+        "remote-smart-hands",
+        "server-data-center",
+        "network-infrastructure",
+        "desktop-euc-support",
+        "av-workplace-technology",
+        "it-asset-lifecycle",
+        "it-equipment-supply-fiber-optics"
+      ],
+      "engineers": [
+        "oit-107b7b350409",
+        "oit-4658e29dc34b"
+      ],
+      "enSections": 8,
+      "koSections": 8
+    },
+    {
+      "slug": "how-to-book-it-engineer-south-korea",
+      "enTitle": "How to Book an IT Engineer in South Korea: From Request to Handover",
+      "koTitle": "한국 IT 엔지니어 예약 가이드: 요청부터 작업 인계까지",
+      "status": "approved",
+      "publishAt": "2026-12-19T00:00:00.000Z",
+      "services": [
+        "onsite-it-field-engineering",
+        "desktop-euc-support"
+      ],
+      "engineers": [
+        "oit-b246fafb5a55"
+      ],
+      "enSections": 8,
+      "koSections": 8
+    },
+    {
+      "slug": "data-center-smart-hands-service-guide",
+      "enTitle": "Smart Hands and Remote Hands in Korea: A Complete Field Workflow",
+      "koTitle": "한국 스마트 핸즈·리모트 핸즈 현장 업무 가이드",
+      "status": "approved",
+      "publishAt": "2026-12-20T00:00:00.000Z",
+      "services": [
+        "remote-smart-hands",
+        "server-data-center"
+      ],
+      "engineers": [
+        "oit-107b7b350409",
+        "oit-4658e29dc34b"
+      ],
+      "enSections": 8,
+      "koSections": 8
+    },
+    {
+      "slug": "enterprise-rack-stack-south-korea",
+      "enTitle": "Rack and Stack in Korea: Receiving, Installation, Testing and Handover",
+      "koTitle": "한국 랙 앤 스택 가이드: 입고부터 설치·검증·인계까지",
+      "status": "approved",
+      "publishAt": "2026-12-21T00:00:00.000Z",
+      "services": [
+        "server-data-center",
+        "network-infrastructure"
+      ],
+      "engineers": [
+        "oit-988375c6f678"
+      ],
+      "enSections": 8,
+      "koSections": 8
+    },
+    {
+      "slug": "data-center-rack-installation-readiness-checklist",
+      "enTitle": "Data Center and Server Support: Plan the Visit from Readiness to Handover",
+      "koTitle": "데이터센터·서버 지원: 현장 준비부터 검증과 인계까지",
+      "status": "approved",
+      "publishAt": "2026-12-22T00:00:00.000Z",
+      "services": [
+        "server-data-center"
+      ],
+      "engineers": [
+        "oit-988375c6f678"
+      ],
+      "enSections": 7,
+      "koSections": 7
+    },
+    {
+      "slug": "network-switch-installation-replacement-checklist",
+      "enTitle": "Network Infrastructure Support in Korea: A Controlled Installation and Cutover",
+      "koTitle": "한국 네트워크 인프라 지원: 설치와 전환을 통제하는 방법",
+      "status": "approved",
+      "publishAt": "2026-12-23T00:00:00.000Z",
+      "services": [
+        "network-infrastructure"
+      ],
+      "engineers": [
+        "oit-f8b2a288be87",
+        "oit-2a8ff7fdb611"
+      ],
+      "enSections": 7,
+      "koSections": 7
+    },
+    {
+      "slug": "desktop-euc-onsite-support-korea-guide",
+      "enTitle": "Desktop and EUC Support in Korea: From User Symptoms to a Tested Handover",
+      "koTitle": "한국 데스크톱·EUC 지원: 사용자 증상부터 검증과 인계까지",
+      "status": "approved",
+      "publishAt": "2026-12-24T00:00:00.000Z",
+      "services": [
+        "desktop-euc-support"
+      ],
+      "engineers": [
+        "oit-b246fafb5a55",
+        "oit-c66df8b36557"
+      ],
+      "enSections": 6,
+      "koSections": 6
+    },
+    {
+      "slug": "teams-rooms-enterprise-av-onsite-support",
+      "enTitle": "AV and Workplace Technology Support: Test the Whole Meeting",
+      "koTitle": "AV·워크플레이스 지원: 회의 전체 흐름을 검증하세요",
+      "status": "approved",
+      "publishAt": "2026-12-25T00:00:00.000Z",
+      "services": [
+        "av-workplace-technology"
+      ],
+      "engineers": [],
+      "enSections": 6,
+      "koSections": 6
+    },
+    {
+      "slug": "it-asset-decommissioning-secure-disposal-guide",
+      "enTitle": "IT Asset Decommissioning in Korea: A Controlled Retirement Workflow",
+      "koTitle": "한국 IT 자산 철거·폐기: 데이터와 인계를 통제하는 절차",
+      "status": "approved",
+      "publishAt": "2026-12-26T00:00:00.000Z",
+      "services": [
+        "it-asset-lifecycle",
+        "server-data-center"
+      ],
+      "engineers": [
+        "oit-107b7b350409",
+        "oit-4658e29dc34b"
+      ],
+      "enSections": 8,
+      "koSections": 8
+    },
+    {
+      "slug": "it-procurement-shipping-south-korea",
+      "enTitle": "IT Equipment Supply and Fiber Optics in Korea: Specify, Receive and Verify",
+      "koTitle": "한국 IT 장비 공급·광통신: 사양부터 입고와 검증까지",
+      "status": "approved",
+      "publishAt": "2026-12-27T00:00:00.000Z",
+      "services": [
+        "it-equipment-supply-fiber-optics"
+      ],
+      "engineers": [
+        "oit-188e7c63f710"
+      ],
+      "enSections": 7,
+      "koSections": 7
+    },
+    {
+      "slug": "smart-hands-vs-remote-hands-guide",
+      "enTitle": "Smart Hands Decision Rights: An MSP Responsibility Matrix",
+      "koTitle": "스마트 핸즈 변경 권한: MSP와 현장의 책임표",
+      "status": "approved",
+      "publishAt": "2026-12-28T00:00:00.000Z",
+      "services": [
+        "remote-smart-hands",
+        "server-data-center"
+      ],
+      "engineers": [
+        "oit-b246fafb5a55",
+        "oit-2a8ff7fdb611"
+      ],
+      "enSections": 5,
+      "koSections": 5
+    },
+    {
+      "slug": "cisco-meraki-onsite-network-support-korea",
+      "enTitle": "Cisco and Meraki Onsite Support: Prepare the Platform Before the Visit",
+      "koTitle": "Cisco·Meraki 현장 지원: 방문 전에 플랫폼 준비하기",
+      "status": "approved",
+      "publishAt": "2026-12-29T00:00:00.000Z",
+      "services": [
+        "network-infrastructure",
+        "remote-smart-hands"
+      ],
+      "engineers": [
+        "oit-f8b2a288be87",
+        "oit-2a8ff7fdb611"
+      ],
+      "enSections": 5,
+      "koSections": 5
+    },
+    {
+      "slug": "intune-autopilot-onsite-deployment-guide",
+      "enTitle": "Intune and Windows Autopilot: Prepare an Onsite Deployment That Can Finish",
+      "koTitle": "Intune·Windows Autopilot: 현장에서 완료할 수 있는 배포 준비",
+      "status": "approved",
+      "publishAt": "2026-12-30T00:00:00.000Z",
+      "services": [
+        "desktop-euc-support"
+      ],
+      "engineers": [
+        "oit-b246fafb5a55",
+        "oit-c66df8b36557"
+      ],
+      "enSections": 5,
+      "koSections": 5
+    },
+    {
+      "slug": "structured-cabling-fiber-optics-seoul-guide",
+      "enTitle": "Structured Cabling and Fiber in Seoul: Specify the Test, Not Just the Cable",
+      "koTitle": "서울 구조화 배선·광통신: 케이블뿐 아니라 시험을 지정하세요",
+      "status": "approved",
+      "publishAt": "2026-12-31T00:00:00.000Z",
+      "services": [
+        "network-infrastructure",
+        "it-equipment-supply-fiber-optics"
+      ],
+      "engineers": [
+        "oit-188e7c63f710"
+      ],
+      "enSections": 5,
+      "koSections": 5
+    },
+    {
+      "slug": "enterprise-server-break-fix-maintenance-guide",
+      "enTitle": "Enterprise Server Break/Fix: Diagnose Before Replacing Parts",
+      "koTitle": "기업 서버 수리: 부품 교체 전에 진단하기",
+      "status": "approved",
+      "publishAt": "2027-01-01T00:00:00.000Z",
+      "services": [
+        "server-data-center",
+        "remote-smart-hands"
+      ],
+      "engineers": [
+        "oit-107b7b350409",
+        "oit-4658e29dc34b"
+      ],
+      "enSections": 5,
+      "koSections": 5
+    },
+    {
+      "slug": "imac-imacd-enterprise-services-guide",
+      "enTitle": "IMAC and IMACD: Keep Each Move, Add and Change Accountable",
+      "koTitle": "IMAC·IMACD: 이동·추가·변경을 자산별로 관리하기",
+      "status": "approved",
+      "publishAt": "2027-01-02T00:00:00.000Z",
+      "services": [
+        "desktop-euc-support",
+        "it-asset-lifecycle"
+      ],
+      "engineers": [
+        "oit-b246fafb5a55",
+        "oit-c66df8b36557"
+      ],
+      "enSections": 4,
+      "koSections": 4
+    },
+    {
+      "slug": "it-spares-local-hardware-sourcing-korea",
+      "enTitle": "Sourcing IT Spares in Korea: Identify the Exact Part Before Dispatch",
+      "koTitle": "한국 IT 예비품 조달: 출동 전에 정확한 부품 식별하기",
+      "status": "approved",
+      "publishAt": "2027-01-03T00:00:00.000Z",
+      "services": [
+        "it-equipment-supply-fiber-optics"
+      ],
+      "engineers": [
+        "oit-188e7c63f710"
+      ],
+      "enSections": 5,
+      "koSections": 5
+    },
+    {
+      "slug": "it-field-service-completion-report-guide",
+      "enTitle": "IT Field Service Completion Reports: Evidence the Next Team Can Use",
+      "koTitle": "IT 현장 작업 완료 보고서: 다음 팀이 활용할 수 있는 증빙",
+      "status": "approved",
+      "publishAt": "2027-01-04T00:00:00.000Z",
+      "services": [
+        "onsite-it-field-engineering",
+        "remote-smart-hands"
+      ],
+      "engineers": [
+        "oit-b246fafb5a55",
+        "oit-2a8ff7fdb611"
+      ],
+      "enSections": 4,
+      "koSections": 4
+    },
+    {
+      "slug": "enterprise-it-migration-planning-korea",
+      "enTitle": "IT Infrastructure Migration in Korea: Build the Dependency and Recovery Plan",
+      "koTitle": "한국 IT 인프라 이전: 의존 관계와 복구 계획 만들기",
+      "status": "approved",
+      "publishAt": "2027-01-05T00:00:00.000Z",
+      "services": [
+        "server-data-center",
+        "network-infrastructure",
+        "desktop-euc-support"
+      ],
+      "engineers": [
+        "oit-107b7b350409",
+        "oit-4658e29dc34b"
+      ],
+      "enSections": 5,
+      "koSections": 5
+    },
+    {
+      "slug": "multisite-it-deployment-south-korea-plan",
+      "enTitle": "Multisite IT Deployment in South Korea: Release Each Site by Readiness",
+      "koTitle": "한국 다중 현장 IT 배포: 준비된 현장부터 진행하기",
+      "status": "approved",
+      "publishAt": "2027-01-06T00:00:00.000Z",
+      "services": [
+        "onsite-it-field-engineering",
+        "network-infrastructure",
+        "desktop-euc-support"
+      ],
+      "engineers": [
+        "oit-f8b2a288be87",
+        "oit-2a8ff7fdb611"
+      ],
+      "enSections": 4,
+      "koSections": 4
+    },
+    {
+      "slug": "global-msp-local-it-partner-korea",
+      "enTitle": "Emergency IT Support in Korea: Build a Local Escalation Plan Before an Outage",
+      "koTitle": "한국 긴급 IT 지원: 장애 전에 현장 대응 경로 만들기",
+      "status": "approved",
+      "publishAt": "2027-01-07T00:00:00.000Z",
+      "services": [
+        "onsite-it-field-engineering",
+        "remote-smart-hands"
+      ],
+      "engineers": [
+        "oit-b246fafb5a55",
+        "oit-2a8ff7fdb611"
+      ],
+      "enSections": 6,
+      "koSections": 6
+    },
+    {
+      "slug": "outsource-it-field-services-korea-msp",
+      "enTitle": "Outsourcing IT Field Services in Korea: Design the MSP Work Order",
+      "koTitle": "한국 IT 현장 업무 외주: MSP 작업 지시서 설계하기",
+      "status": "approved",
+      "publishAt": "2027-01-08T00:00:00.000Z",
+      "services": [
+        "onsite-it-field-engineering",
+        "remote-smart-hands"
+      ],
+      "engineers": [
+        "oit-b246fafb5a55",
+        "oit-2a8ff7fdb611"
+      ],
+      "enSections": 4,
+      "koSections": 4
+    },
+    {
+      "slug": "onsite-it-support-cost-south-korea",
+      "enTitle": "Onsite IT Support Costs in Korea: Build a Comparable Estimate",
+      "koTitle": "한국 현장 IT 지원 비용: 같은 기준으로 견적 비교하기",
+      "status": "approved",
+      "publishAt": "2027-01-09T00:00:00.000Z",
+      "services": [
+        "desktop-euc-support",
+        "network-infrastructure"
+      ],
+      "engineers": [
+        "oit-b246fafb5a55",
+        "oit-c66df8b36557"
+      ],
+      "enSections": 5,
+      "koSections": 5
+    },
+    {
+      "slug": "l1-l2-l3-it-support-engineers",
+      "enTitle": "L1, L2 or L3? Match an IT Engineer to the Actual Work",
+      "koTitle": "L1·L2·L3 선택: 실제 업무에 맞는 IT 엔지니어 찾기",
+      "status": "approved",
+      "publishAt": "2027-01-10T00:00:00.000Z",
+      "services": [
+        "desktop-euc-support",
+        "network-infrastructure",
+        "server-data-center"
+      ],
+      "engineers": [
+        "oit-b246fafb5a55",
+        "oit-c66df8b36557"
+      ],
+      "enSections": 5,
+      "koSections": 5
+    },
+    {
+      "slug": "english-speaking-it-engineer-seoul",
+      "enTitle": "Booking an English-Speaking IT Engineer in Seoul: Plan the Communication",
+      "koTitle": "서울 영어 가능 IT 엔지니어 예약: 현장 소통 준비하기",
+      "status": "approved",
+      "publishAt": "2027-01-11T00:00:00.000Z",
+      "services": [
+        "onsite-it-field-engineering",
+        "network-infrastructure"
+      ],
+      "engineers": [
+        "oit-f8b2a288be87",
+        "oit-2a8ff7fdb611"
+      ],
+      "enSections": 5,
+      "koSections": 5
+    },
+    {
+      "slug": "it-support-foreign-companies-south-korea",
+      "enTitle": "IT Support for Foreign Companies in Korea: Establish Local Ownership",
+      "koTitle": "외국계 기업의 한국 IT 지원: 현지 업무 책임 정하기",
+      "status": "approved",
+      "publishAt": "2027-01-12T00:00:00.000Z",
+      "services": [
+        "onsite-it-field-engineering",
+        "desktop-euc-support"
+      ],
+      "engineers": [
+        "oit-b246fafb5a55",
+        "oit-c66df8b36557"
+      ],
+      "enSections": 4,
+      "koSections": 4
+    },
+    {
+      "slug": "on-demand-vs-resident-it-engineers",
+      "enTitle": "On-Demand or Resident IT Engineers? Compare the Workload Before the Rate",
+      "koTitle": "요청형과 상주형 IT 엔지니어: 요금 전에 업무량 비교하기",
+      "status": "approved",
+      "publishAt": "2027-01-13T00:00:00.000Z",
+      "services": [
+        "onsite-it-field-engineering",
+        "desktop-euc-support"
+      ],
+      "engineers": [
+        "oit-b246fafb5a55"
+      ],
+      "enSections": 5,
+      "koSections": 5
+    },
+    {
+      "slug": "retail-store-onsite-it-support-korea",
+      "enTitle": "Retail IT Support in Korea: Protect Trading Hours and Store Access",
+      "koTitle": "한국 매장 IT 지원: 영업 시간과 현장 출입을 고려하기",
+      "status": "approved",
+      "publishAt": "2027-01-14T00:00:00.000Z",
+      "services": [
+        "onsite-it-field-engineering",
+        "network-infrastructure",
+        "desktop-euc-support"
+      ],
+      "engineers": [
+        "oit-f8b2a288be87",
+        "oit-2a8ff7fdb611"
+      ],
+      "enSections": 4,
+      "koSections": 4
+    },
+    {
+      "slug": "warehouse-manufacturing-industrial-it-support",
+      "enTitle": "Warehouse and Manufacturing IT: Keep the IT–OT Boundary Clear",
+      "koTitle": "창고·제조 현장 IT 지원: IT와 OT의 경계 지키기",
+      "status": "approved",
+      "publishAt": "2027-01-15T00:00:00.000Z",
+      "services": [
+        "onsite-it-field-engineering",
+        "network-infrastructure"
+      ],
+      "engineers": [
+        "oit-f8b2a288be87",
+        "oit-2a8ff7fdb611"
+      ],
+      "enSections": 4,
+      "koSections": 4
+    },
+    {
+      "slug": "choose-it-field-engineering-partner-korea",
+      "enTitle": "Choosing an IT Field Engineering Partner in Korea: Check the Evidence",
+      "koTitle": "한국 IT 현장 파트너 선정: 주장보다 증빙 확인하기",
+      "status": "approved",
+      "publishAt": "2027-01-16T00:00:00.000Z",
+      "services": [
+        "onsite-it-field-engineering",
+        "remote-smart-hands"
+      ],
+      "engineers": [
+        "oit-b246fafb5a55",
+        "oit-2a8ff7fdb611"
+      ],
+      "enSections": 4,
+      "koSections": 4
+    }
+  ],
+  "revision": 30,
+  "schedule": {
+    "strategy": "daily-30-then-tue-fri",
+    "timeZone": "Asia/Seoul",
+    "weekdays": [
+      2,
+      5
+    ],
+    "initialDays": 30,
+    "publicationTime": "09:00",
+    "legacyDailyLaunch": {
+      "slugs": [
+        "enterprise-onsite-it-support-south-korea-guide",
+        "how-to-book-it-engineer-south-korea",
+        "data-center-smart-hands-service-guide",
+        "enterprise-rack-stack-south-korea",
+        "data-center-rack-installation-readiness-checklist",
+        "network-switch-installation-replacement-checklist",
+        "desktop-euc-onsite-support-korea-guide",
+        "teams-rooms-enterprise-av-onsite-support",
+        "it-asset-decommissioning-secure-disposal-guide",
+        "it-procurement-shipping-south-korea",
+        "smart-hands-vs-remote-hands-guide",
+        "cisco-meraki-onsite-network-support-korea",
+        "intune-autopilot-onsite-deployment-guide",
+        "structured-cabling-fiber-optics-seoul-guide",
+        "enterprise-server-break-fix-maintenance-guide",
+        "imac-imacd-enterprise-services-guide",
+        "it-spares-local-hardware-sourcing-korea",
+        "it-field-service-completion-report-guide",
+        "enterprise-it-migration-planning-korea",
+        "multisite-it-deployment-south-korea-plan",
+        "global-msp-local-it-partner-korea",
+        "outsource-it-field-services-korea-msp",
+        "onsite-it-support-cost-south-korea",
+        "l1-l2-l3-it-support-engineers",
+        "english-speaking-it-engineer-seoul",
+        "it-support-foreign-companies-south-korea",
+        "on-demand-vs-resident-it-engineers",
+        "retail-store-onsite-it-support-korea",
+        "warehouse-manufacturing-industrial-it-support",
+        "choose-it-field-engineering-partner-korea"
+      ],
+      "firstPublishAt": "2026-12-18T00:00:00.000Z",
+      "lastDailyPublishAt": "2027-01-16T00:00:00.000Z",
+      "continuationStartsAt": "2027-01-19T00:00:00.000Z",
+      "existingEditorialApprovalsRetained": true
+    }
+  }
+}

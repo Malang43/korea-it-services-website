@@ -1,0 +1,44 @@
+{
+  "query": "Smart Hands South Korea",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "Korea On-site IT Support & Smart Hands | SNS KOREA",
+        "url": "https://snskoreatech.com/"
+      },
+      {
+        "title": "Smart Hands Service in Korea | SNS KOREA",
+        "url": "https://www.snskoreatech.com/smart-hands.php"
+      },
+      {
+        "title": "Smart Hands South Korea | Layer 3+ Datacenter Support",
+        "url": "https://www.rebootmonkey.com/en/south-korea/smart-hands"
+      },
+      {
+        "title": "Smart Hands in Seoul, South Korea | Reboot Monkey",
+        "url": "https://www.rebootmonkey.com/en/south-korea/seoul/smart-hands"
+      },
+      {
+        "title": "Smart Hands South Korea | Layer 3+ Datacenter Support",
+        "url": "https://www.rebootmonkey.com/en/smart-hands/south-korea"
+      },
+      {
+        "title": "A South Korean startup captures workers' techniques to develop AI brains for robots",
+        "url": "https://apnews.com/article/c3e00f5264e109b8b767559e9e09c3dc"
+      },
+      {
+        "title": "Glasses and shirt buttons will be examined to stop cheating in South Korea's college entrance exams",
+        "url": "https://apnews.com/article/e25b5612dbf4bd09fdf9197254c4547e"
+      },
+      {
+        "title": "South Korean doctors' anger goes beyond medical student enrollment numbers",
+        "url": "https://www.lemonde.fr/en/international/article/2024/03/27/south-korean-doctors-anger-goes-beyond-medical-student-enrollment-numbers_6657627_4.html"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

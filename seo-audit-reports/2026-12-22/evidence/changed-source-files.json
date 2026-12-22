@@ -1,0 +1,13 @@
+[
+  "src/app/production-optimization.css",
+  "src/components/koreatech/engineering-guidance.tsx",
+  "src/components/koreatech/enterprise-home.tsx",
+  "src/components/koreatech/platform-pages.tsx",
+  "src/components/koreatech/service-commercial-sections.tsx",
+  "src/components/koreatech/website.tsx",
+  "src/content/platform-seo.ts",
+  "src/content/search.ts",
+  "src/content/service-commercial-detail.ts",
+  "src/lib/sitemap-entries.ts",
+  "src/lib/structured-data.ts"
+]

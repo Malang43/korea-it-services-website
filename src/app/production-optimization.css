@@ -58,3 +58,5 @@
 @media(max-width:600px){.oit-short-booking .oit-form-grid{grid-template-columns:minmax(0,1fr)}.kt-korea-map{padding:8px!important}.kt-korea-map .kt-city text{font-size:18px}}
 @media(max-width:900px){.ep-site .kt-coverage{grid-template-columns:minmax(0,1fr)}.ep-site .kt-korea-map{max-width:600px;width:100%;box-sizing:border-box;margin-inline:auto}}
 @media(prefers-reduced-motion:reduce){.ep-site .ep-tech-track{animation:none;transform:none}.ep-site .ep-tech-track>div[aria-hidden=true]{display:none}.ep-site .ep-tech-window{overflow-x:auto;mask-image:none}}
+/* Keep moving technology labels readable at narrow viewport edges. */
+@media(max-width:600px){.ep-site .ep-tech-window{mask-image:none}}

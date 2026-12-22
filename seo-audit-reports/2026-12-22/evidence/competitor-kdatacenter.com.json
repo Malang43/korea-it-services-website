@@ -1,0 +1,766 @@
+{
+  "domain": "kdatacenter.com",
+  "checkedAt": "2026-12-21T20:21:21.201Z",
+  "pages": [
+    {
+      "status": 200,
+      "finalUrl": "https://kdatacenter.com/",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 3453,
+      "bytes": 42508,
+      "url": "https://kdatacenter.com/",
+      "title": "Kdatacenter | Enterprise Cloud Infrastructure",
+      "description": "VPS, Dedicated Servers, Fully Managed Colocation, Managed IT Services &amp; TCP-Optimized High-Speed Connectivity Across Asia",
+      "canonical": "https://www.kdatacenter.com/",
+      "h1": [
+        "Host in Korea. Reach Asia."
+      ],
+      "h2": [
+        "Technical Services",
+        "Enterprise Partner. 15+ Years in Korea.",
+        "Hardened Security at the Edge Layer.",
+        "The Kdatacenter Promise",
+        "Ready to evolve your infrastructure?"
+      ],
+      "hreflang": [
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "https://www.kdatacenter.com/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "zh-CN",
+          "href": "https://www.kdatacenter.com/cn"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "x-default",
+          "href": "https://www.kdatacenter.com/"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://kdatacenter.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://kdatacenter.com/korea-ssd-vps",
+          "anchor": "tune PRIME VPS"
+        },
+        {
+          "url": "https://kdatacenter.com/korea-linux-vps.html",
+          "anchor": "terminal LINUX VPS"
+        },
+        {
+          "url": "https://kdatacenter.com/korea-windows-vps.html",
+          "anchor": "desktop_windows WINDOWS VPS"
+        },
+        {
+          "url": "https://kdatacenter.com/korea-dedicated-server",
+          "anchor": "DEDICATED SERVER"
+        },
+        {
+          "url": "https://kdatacenter.com/kd-enterprise-cdn",
+          "anchor": "SECURE CDN"
+        },
+        {
+          "url": "https://kdatacenter.com/korea-colocation",
+          "anchor": "dns COLOCATION Colocation infrastructure in Seoul, Korea."
+        },
+        {
+          "url": "https://kdatacenter.com/ddos-protection",
+          "anchor": "shield_lock DDOS Always-on mitigation for L3 to L7 attacks."
+        },
+        {
+          "url": "https://kdatacenter.com/network-equipments",
+          "anchor": "router NETWORK EQUIPMENT Routers, switches and managed hardware options."
+        },
+        {
+          "url": "https://kdatacenter.com/maintenance-in-korea",
+          "anchor": "construction MAINTENANCE 24/7 monitoring with scheduled care support."
+        },
+        {
+          "url": "https://kdatacenter.com/managed-hosting",
+          "anchor": "KOREA ON-SITE"
+        },
+        {
+          "url": "https://kdatacenter.com/",
+          "anchor": "English"
+        },
+        {
+          "url": "https://kdatacenter.com/cn",
+          "anchor": "简体中文"
+        },
+        {
+          "url": "https://kdatacenter.com/",
+          "anchor": "English"
+        },
+        {
+          "url": "https://kdatacenter.com/cn",
+          "anchor": "简体中文"
+        },
+        {
+          "url": "https://www.kdatacenter.com/myportal/index.php?/clientarea/&languagechange=English",
+          "anchor": "MYPORTAL"
+        },
+        {
+          "url": "https://www.kdatacenter.com/myportal/index.php?/clientarea/&languagechange=English",
+          "anchor": "Get Started arrow_forward"
+        },
+        {
+          "url": "https://kdatacenter.com/customer-support#support",
+          "anchor": "TALK TO SALES"
+        },
+        {
+          "url": "https://kdatacenter.com/korea-ssd-vps",
+          "anchor": "Korea VPS"
+        },
+        {
+          "url": "https://kdatacenter.com/korea-dedicated-server",
+          "anchor": "Dedicated Servers"
+        },
+        {
+          "url": "https://kdatacenter.com/korea-colocation",
+          "anchor": "Colocation"
+        },
+        {
+          "url": "https://www.speedtest.net/server/kdatacenter",
+          "anchor": "Speed Test"
+        },
+        {
+          "url": "https://t.me/Kdatacenter_bot",
+          "anchor": "Kdatacenter_bot"
+        },
+        {
+          "url": "https://kdatacenter.com/customer-support",
+          "anchor": "FAQ"
+        },
+        {
+          "url": "https://kdatacenter.com/about-kdatacenter",
+          "anchor": "About us"
+        },
+        {
+          "url": "https://kdatacenter.com/contact.html",
+          "anchor": "Contact us"
+        },
+        {
+          "url": "https://kdatacenter.com/terms-of-service",
+          "anchor": "Terms of Service"
+        },
+        {
+          "url": "https://kdatacenter.com/privacy-policy",
+          "anchor": "Privacy Policy"
+        },
+        {
+          "url": "https://kdatacenter.com/acceptable-use-policy",
+          "anchor": "AUP"
+        },
+        {
+          "url": "https://kdatacenter.com/customer-support#support",
+          "anchor": "forum TALK TO SALES"
+        },
+        {
+          "url": "https://www.facebook.com/kdatacenter/",
+          "anchor": "Facebook"
+        },
+        {
+          "url": "https://twitter.com/kdatacenter",
+          "anchor": "Twitter"
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Organization",
+              "@id": "https://www.kdatacenter.com/#organization",
+              "name": "Kdatacenter",
+              "legalName": "KCInfra Inc.",
+              "url": "https://www.kdatacenter.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://www.kdatacenter.com/renewal-assets/img/kdatacenter-organization-adb3b9e95bb8.png",
+                "width": 512,
+                "height": 512
+              },
+              "telephone": "+82-2-536-1186",
+              "email": "support@kdatacenter.com",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "126, Beolmal-ro, Dongan-gu",
+                "addressLocality": "Anyang-si",
+                "addressRegion": "Gyeonggi-do",
+                "addressCountry": "KR"
+              },
+              "sameAs": [
+                "https://www.facebook.com/kdatacenter/",
+                "https://twitter.com/kdatacenter"
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.kdatacenter.com/#website",
+              "name": "Kdatacenter",
+              "url": "https://www.kdatacenter.com/",
+              "inLanguage": [
+                "en",
+                "zh-CN"
+              ],
+              "publisher": {
+                "@id": "https://www.kdatacenter.com/#organization"
+              }
+            }
+          ]
+        }
+      ],
+      "textLength": 4145,
+      "korean": false,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "remote hands",
+        "rack",
+        "English",
+        "Korean"
+      ]
+    },
+    {
+      "status": 200,
+      "finalUrl": "https://kdatacenter.com/korea-ssd-vps",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 455,
+      "bytes": 61346,
+      "url": "https://kdatacenter.com/korea-ssd-vps",
+      "title": "Korea VPS Hosting - Seoul SSD & NVMe Servers | Kdatacenter",
+      "description": "High-performance SSD and NVMe VPS hosting in Seoul, South Korea. Low-latency connectivity to Asia with precision-engineered infrastructure.",
+      "canonical": "https://www.kdatacenter.com/korea-ssd-vps",
+      "h1": [
+        "PRIME VPS: Low-Latency High Performance"
+      ],
+      "h2": [
+        "PRIME VPS",
+        "SSD VPS LIGHT",
+        "NVMe VPS Standard",
+        "Included Features and Services"
+      ],
+      "hreflang": [
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "https://www.kdatacenter.com/korea-ssd-vps"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "zh-CN",
+          "href": "https://www.kdatacenter.com/cn_korea-ssd-vps"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "x-default",
+          "href": "https://www.kdatacenter.com/korea-ssd-vps"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://kdatacenter.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://kdatacenter.com/korea-ssd-vps",
+          "anchor": "tune PRIME VPS"
+        },
+        {
+          "url": "https://kdatacenter.com/korea-linux-vps.html",
+          "anchor": "terminal LINUX VPS"
+        },
+        {
+          "url": "https://kdatacenter.com/korea-windows-vps.html",
+          "anchor": "desktop_windows WINDOWS VPS"
+        },
+        {
+          "url": "https://kdatacenter.com/korea-dedicated-server",
+          "anchor": "DEDICATED SERVER"
+        },
+        {
+          "url": "https://kdatacenter.com/kd-enterprise-cdn",
+          "anchor": "SECURE CDN"
+        },
+        {
+          "url": "https://kdatacenter.com/korea-colocation",
+          "anchor": "dns COLOCATION Colocation infrastructure in Seoul, Korea."
+        },
+        {
+          "url": "https://kdatacenter.com/ddos-protection",
+          "anchor": "shield_lock DDOS Always-on mitigation for L3 to L7 attacks."
+        },
+        {
+          "url": "https://kdatacenter.com/network-equipments",
+          "anchor": "router NETWORK EQUIPMENT Routers, switches and managed hardware options."
+        },
+        {
+          "url": "https://kdatacenter.com/maintenance-in-korea",
+          "anchor": "construction MAINTENANCE 24/7 monitoring with scheduled care support."
+        },
+        {
+          "url": "https://kdatacenter.com/managed-hosting",
+          "anchor": "KOREA ON-SITE"
+        },
+        {
+          "url": "https://kdatacenter.com/",
+          "anchor": "English"
+        },
+        {
+          "url": "https://kdatacenter.com/cn",
+          "anchor": "简体中文"
+        },
+        {
+          "url": "https://kdatacenter.com/",
+          "anchor": "English"
+        },
+        {
+          "url": "https://kdatacenter.com/cn",
+          "anchor": "简体中文"
+        },
+        {
+          "url": "https://www.kdatacenter.com/myportal/index.php?/clientarea/&languagechange=English",
+          "anchor": "MYPORTAL"
+        },
+        {
+          "url": "https://kdatacenter.com/korea-ssd-vps#vps-plans",
+          "anchor": "View VPS Plans"
+        },
+        {
+          "url": "https://kdatacenter.com/customer-support#support",
+          "anchor": "TALK TO SALES"
+        },
+        {
+          "url": "https://t.me/Kdatacenter_bot",
+          "anchor": "@Kdatacenter_bot"
+        },
+        {
+          "url": "https://www.kdatacenter.com/myportal/?cmd=cart&action=add&id=107&languagechange=English",
+          "anchor": "Customize"
+        },
+        {
+          "url": "https://www.kdatacenter.com/myportal/?cmd=cart&action=add&id=108&languagechange=English",
+          "anchor": "Customize"
+        },
+        {
+          "url": "https://www.kdatacenter.com/myportal/?cmd=cart&action=add&id=109&languagechange=English",
+          "anchor": "Customize"
+        },
+        {
+          "url": "https://www.kdatacenter.com/myportal/?cmd=cart&action=add&id=216&languagechange=English",
+          "anchor": "Customize"
+        },
+        {
+          "url": "https://www.kdatacenter.com/myportal/?cmd=cart&action=add&id=217&languagechange=English",
+          "anchor": "Customize"
+        },
+        {
+          "url": "https://www.kdatacenter.com/myportal/?cmd=cart&action=add&id=218&languagechange=English",
+          "anchor": "Customize"
+        },
+        {
+          "url": "https://www.kdatacenter.com/myportal/?cmd=cart&action=add&id=20&languagechange=English",
+          "anchor": "Customize"
+        },
+        {
+          "url": "https://www.kdatacenter.com/myportal/?cmd=cart&action=add&id=21&languagechange=English",
+          "anchor": "Customize"
+        },
+        {
+          "url": "https://www.kdatacenter.com/myportal/?cmd=cart&action=add&id=22&languagechange=English",
+          "anchor": "Customize"
+        },
+        {
+          "url": "https://www.kdatacenter.com/myportal/?cmd=cart&action=add&id=219&languagechange=English",
+          "anchor": "Customize"
+        },
+        {
+          "url": "https://www.kdatacenter.com/myportal/?cmd=cart&action=add&id=221&languagechange=English",
+          "anchor": "Customize"
+        },
+        {
+          "url": "https://www.kdatacenter.com/myportal/?cmd=cart&action=add&id=439&languagechange=English",
+          "anchor": "Customize"
+        },
+        {
+          "url": "https://t.me/Kdatacenter_bot",
+          "anchor": "Kdatacenter_bot"
+        },
+        {
+          "url": "https://kdatacenter.com/customer-support",
+          "anchor": "FAQ"
+        },
+        {
+          "url": "https://kdatacenter.com/about-kdatacenter",
+          "anchor": "About us"
+        },
+        {
+          "url": "https://kdatacenter.com/contact.html",
+          "anchor": "Contact us"
+        },
+        {
+          "url": "https://kdatacenter.com/terms-of-service",
+          "anchor": "Terms of Service"
+        },
+        {
+          "url": "https://kdatacenter.com/privacy-policy",
+          "anchor": "Privacy Policy"
+        },
+        {
+          "url": "https://kdatacenter.com/acceptable-use-policy",
+          "anchor": "AUP"
+        },
+        {
+          "url": "https://kdatacenter.com/customer-support#support",
+          "anchor": "forum TALK TO SALES"
+        },
+        {
+          "url": "https://www.facebook.com/kdatacenter/",
+          "anchor": "Facebook"
+        },
+        {
+          "url": "https://twitter.com/kdatacenter",
+          "anchor": "Twitter"
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Organization",
+              "@id": "https://www.kdatacenter.com/#organization",
+              "name": "Kdatacenter",
+              "legalName": "KCInfra Inc.",
+              "url": "https://www.kdatacenter.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://www.kdatacenter.com/renewal-assets/img/kdatacenter-organization-adb3b9e95bb8.png",
+                "width": 512,
+                "height": 512
+              },
+              "telephone": "+82-2-536-1186",
+              "email": "support@kdatacenter.com",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "126, Beolmal-ro, Dongan-gu",
+                "addressLocality": "Anyang-si",
+                "addressRegion": "Gyeonggi-do",
+                "addressCountry": "KR"
+              },
+              "sameAs": [
+                "https://www.facebook.com/kdatacenter/",
+                "https://twitter.com/kdatacenter"
+              ]
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.kdatacenter.com/korea-ssd-vps#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://www.kdatacenter.com/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "PRIME VPS: Low-Latency High Performance",
+                  "item": "https://www.kdatacenter.com/korea-ssd-vps"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "textLength": 5228,
+      "korean": false,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "English",
+        "Korean"
+      ]
+    },
+    {
+      "status": 200,
+      "finalUrl": "https://kdatacenter.com/korea-linux-vps.html",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 419,
+      "bytes": 38078,
+      "url": "https://kdatacenter.com/korea-linux-vps.html",
+      "title": "Linux VPS Hosting | Kdatacenter",
+      "description": "Kdatacenter Linux VPS hosting plans in Seoul with NVMe storage, a dedicated IP address and a 1 Gbps port.",
+      "canonical": "https://www.kdatacenter.com/korea-linux-vps.html",
+      "robots": "noindex, nofollow",
+      "h1": [
+        "Linux VPS: Instant Provisioning"
+      ],
+      "h2": [
+        "Built for people who just want a Linux box, now",
+        "Linux VPS plans",
+        "Management and reliability, at no extra cost",
+        "Choose your Linux at checkout",
+        "Ready in minutes, not business days"
+      ],
+      "hreflang": [],
+      "links": [
+        {
+          "url": "https://kdatacenter.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://kdatacenter.com/korea-ssd-vps",
+          "anchor": "tune PRIME VPS"
+        },
+        {
+          "url": "https://kdatacenter.com/korea-linux-vps.html",
+          "anchor": "terminal LINUX VPS"
+        },
+        {
+          "url": "https://kdatacenter.com/korea-windows-vps.html",
+          "anchor": "desktop_windows WINDOWS VPS"
+        },
+        {
+          "url": "https://kdatacenter.com/korea-dedicated-server",
+          "anchor": "DEDICATED SERVER"
+        },
+        {
+          "url": "https://kdatacenter.com/kd-enterprise-cdn",
+          "anchor": "SECURE CDN"
+        },
+        {
+          "url": "https://kdatacenter.com/korea-colocation",
+          "anchor": "dns COLOCATION Colocation infrastructure in Seoul, Korea."
+        },
+        {
+          "url": "https://kdatacenter.com/ddos-protection",
+          "anchor": "shield_lock DDOS Always-on mitigation for L3 to L7 attacks."
+        },
+        {
+          "url": "https://kdatacenter.com/network-equipments",
+          "anchor": "router NETWORK EQUIPMENT Routers, switches and managed hardware options."
+        },
+        {
+          "url": "https://kdatacenter.com/maintenance-in-korea",
+          "anchor": "construction MAINTENANCE 24/7 monitoring with scheduled care support."
+        },
+        {
+          "url": "https://kdatacenter.com/managed-hosting",
+          "anchor": "KOREA ON-SITE"
+        },
+        {
+          "url": "https://kdatacenter.com/",
+          "anchor": "English"
+        },
+        {
+          "url": "https://kdatacenter.com/cn",
+          "anchor": "简体中文"
+        },
+        {
+          "url": "https://kdatacenter.com/",
+          "anchor": "English"
+        },
+        {
+          "url": "https://kdatacenter.com/cn",
+          "anchor": "简体中文"
+        },
+        {
+          "url": "https://www.kdatacenter.com/myportal/index.php?/clientarea/&languagechange=English",
+          "anchor": "MYPORTAL"
+        },
+        {
+          "url": "https://kdatacenter.com/korea-linux-vps.html#plans",
+          "anchor": "View Linux VPS Plans"
+        },
+        {
+          "url": "https://kdatacenter.com/customer-support#support",
+          "anchor": "TALK TO SALES"
+        },
+        {
+          "url": "https://www.kdatacenter.com/myportal/?cmd=cart&action=add&id=603&languagechange=English",
+          "anchor": "ORDER"
+        },
+        {
+          "url": "https://www.kdatacenter.com/myportal/?cmd=cart&action=add&id=632&languagechange=English",
+          "anchor": "ORDER"
+        },
+        {
+          "url": "https://www.kdatacenter.com/myportal/?cmd=cart&action=add&id=633&languagechange=English",
+          "anchor": "ORDER"
+        },
+        {
+          "url": "https://www.kdatacenter.com/myportal/?cmd=cart&action=add&id=634&languagechange=English",
+          "anchor": "ORDER"
+        },
+        {
+          "url": "https://www.kdatacenter.com/myportal/?cmd=cart&action=add&id=635&languagechange=English",
+          "anchor": "ORDER"
+        },
+        {
+          "url": "https://www.kdatacenter.com/myportal/?cmd=cart&action=add&id=636&languagechange=English",
+          "anchor": "ORDER"
+        },
+        {
+          "url": "https://t.me/Kdatacenter_bot",
+          "anchor": "@Kdatacenter_bot"
+        },
+        {
+          "url": "https://kdatacenter.com/korea-linux-vps.html#plans",
+          "anchor": "Review plans"
+        },
+        {
+          "url": "https://kdatacenter.com/customer-support#support",
+          "anchor": "TALK TO SALES"
+        },
+        {
+          "url": "https://t.me/Kdatacenter_bot",
+          "anchor": "Kdatacenter_bot"
+        },
+        {
+          "url": "https://kdatacenter.com/customer-support",
+          "anchor": "FAQ"
+        },
+        {
+          "url": "https://kdatacenter.com/about-kdatacenter",
+          "anchor": "About us"
+        },
+        {
+          "url": "https://kdatacenter.com/contact.html",
+          "anchor": "Contact us"
+        },
+        {
+          "url": "https://kdatacenter.com/terms-of-service",
+          "anchor": "Terms of Service"
+        },
+        {
+          "url": "https://kdatacenter.com/privacy-policy",
+          "anchor": "Privacy Policy"
+        },
+        {
+          "url": "https://kdatacenter.com/acceptable-use-policy",
+          "anchor": "AUP"
+        },
+        {
+          "url": "https://kdatacenter.com/customer-support#support",
+          "anchor": "forum TALK TO SALES"
+        },
+        {
+          "url": "https://www.facebook.com/kdatacenter/",
+          "anchor": "Facebook"
+        },
+        {
+          "url": "https://twitter.com/kdatacenter",
+          "anchor": "Twitter"
+        }
+      ],
+      "schemas": [],
+      "textLength": 4217,
+      "korean": false,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "pricing",
+        "English",
+        "Korean"
+      ]
+    }
+  ],
+  "discoveredPublicUrls": [
+    "https://kdatacenter.com/",
+    "https://kdatacenter.com/korea-ssd-vps",
+    "https://kdatacenter.com/korea-linux-vps.html",
+    "https://kdatacenter.com/korea-windows-vps.html",
+    "https://kdatacenter.com/korea-dedicated-server",
+    "https://kdatacenter.com/kd-enterprise-cdn",
+    "https://kdatacenter.com/korea-colocation",
+    "https://kdatacenter.com/ddos-protection",
+    "https://kdatacenter.com/network-equipments",
+    "https://kdatacenter.com/maintenance-in-korea",
+    "https://kdatacenter.com/managed-hosting",
+    "https://kdatacenter.com/cn",
+    "https://kdatacenter.com/customer-support#support",
+    "https://kdatacenter.com/customer-support",
+    "https://kdatacenter.com/about-kdatacenter",
+    "https://kdatacenter.com/contact.html",
+    "https://kdatacenter.com/terms-of-service",
+    "https://kdatacenter.com/privacy-policy",
+    "https://kdatacenter.com/acceptable-use-policy",
+    "https://www.kdatacenter.com/",
+    "https://www.kdatacenter.com/cn",
+    "https://www.kdatacenter.com/korea-ssd-vps",
+    "https://www.kdatacenter.com/cn_korea-ssd-vps",
+    "https://www.kdatacenter.com/korea-dedicated-server",
+    "https://www.kdatacenter.com/cn_korea-dedicated-server",
+    "https://www.kdatacenter.com/ddos-protection",
+    "https://www.kdatacenter.com/cn_ddos-protection",
+    "https://www.kdatacenter.com/korea-colocation",
+    "https://www.kdatacenter.com/cn_korea-colocation",
+    "https://www.kdatacenter.com/network-equipments",
+    "https://www.kdatacenter.com/cn_network-equipments",
+    "https://www.kdatacenter.com/maintenance-in-korea",
+    "https://www.kdatacenter.com/cn_maintenance-in-korea",
+    "https://www.kdatacenter.com/korea-on-site",
+    "https://www.kdatacenter.com/cn_korea-on-site",
+    "https://www.kdatacenter.com/customer-support",
+    "https://www.kdatacenter.com/cn_customer-support",
+    "https://www.kdatacenter.com/about-kdatacenter",
+    "https://www.kdatacenter.com/cn_about-kdatacenter",
+    "https://www.kdatacenter.com/terms-of-service",
+    "https://www.kdatacenter.com/cn_terms-of-service",
+    "https://www.kdatacenter.com/privacy-policy",
+    "https://www.kdatacenter.com/cn_privacy-policy",
+    "https://www.kdatacenter.com/acceptable-use-policy",
+    "https://www.kdatacenter.com/cn_acceptable-use-policy",
+    "https://www.kdatacenter.com/service-add-ons",
+    "https://www.kdatacenter.com/cn_service-add-ons",
+    "https://www.kdatacenter.com/managed-firewall",
+    "https://www.kdatacenter.com/cn_managed-firewall",
+    "https://www.kdatacenter.com/managed-loadbalancing",
+    "https://www.kdatacenter.com/cn_managed-loadbalancing",
+    "https://www.kdatacenter.com/ddos-protection-service",
+    "https://www.kdatacenter.com/cn_ddos-protection-service",
+    "https://www.kdatacenter.com/contact.html",
+    "https://www.kdatacenter.com/cn/contact.html",
+    "https://www.kdatacenter.com/find-hosting-company"
+  ],
+  "inventoryLimit": "Homepage links and top-level sitemap only; not a complete site census. Nested sitemap indexes not expanded.",
+  "resources": {
+    "/robots.txt": {
+      "status": 200,
+      "finalUrl": "https://kdatacenter.com/robots.txt",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/plain",
+      "elapsedMs": 701,
+      "bytes": 117,
+      "body": "User-agent: *\r\nDisallow: /myportal/\r\n\r\nAllow: /myportal/?affid=\r\n\r\nSitemap: https://www.kdatacenter.com/sitemap.xml\r\n"
+    },
+    "/sitemap.xml": {
+      "status": 200,
+      "finalUrl": "https://kdatacenter.com/sitemap.xml",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/xml; charset=utf-8",
+      "elapsedMs": 3119,
+      "bytes": 2760,
+      "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\r\n  <url><loc>https://www.kdatacenter.com/</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/cn</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/korea-ssd-vps</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/cn_korea-ssd-vps</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/korea-dedicated-server</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/cn_korea-dedicated-server</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/ddos-protection</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/cn_ddos-protection</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/korea-colocation</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/cn_korea-colocation</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/network-equipments</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/cn_network-equipments</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/maintenance-in-korea</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/cn_maintenance-in-korea</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/korea-on-site</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/cn_korea-on-site</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/customer-support</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/cn_customer-support</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/about-kdatacenter</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/cn_about-kdatacenter</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/terms-of-service</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/cn_terms-of-service</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/privacy-policy</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/cn_privacy-policy</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/acceptable-use-policy</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/cn_acceptable-use-policy</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/service-add-ons</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/cn_service-add-ons</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/managed-firewall</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/cn_managed-firewall</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/managed-loadbalancing</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/cn_managed-loadbalancing</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/ddos-protection-service</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/cn_ddos-protection-service</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/contact.html</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/cn/contact.html</loc></url>\r\n  <url><loc>https://www.kdatacenter.com/find-hosting-company</loc></url>\r\n</urlset>\r\n"
+    }
+  },
+  "unavailable": [
+    "Authenticated rankings",
+    "AI product recommendations",
+    "Backlink totals",
+    "Field CWV",
+    "Private registration verification"
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "domain": "it-concept.kr",
+  "checkedAt": "2026-12-21T20:21:03.037Z",
+  "pages": [
+    {
+      "status": 200,
+      "finalUrl": "https://www.it-concept.kr/",
+      "redirected": true,
+      "xRobots": null,
+      "contentType": "text/html; charset=utf-8",
+      "elapsedMs": 12081,
+      "bytes": 79763,
+      "url": "https://www.it-concept.kr/",
+      "title": "IT Support and Managed IT Services in Korea | IT-Concept",
+      "description": "IT partner for international companies in Korea: helpdesk in English, Korean and French, IT asset management, project management, resale and integration.",
+      "canonical": "https://www.it-concept.kr/",
+      "robots": "index, follow",
+      "h1": [
+        "Your IT partner in South Korea",
+        "Our Services",
+        "Our team",
+        "Our expertise"
+      ],
+      "h2": [],
+      "hreflang": [
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "https://www.it-concept.kr/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "fr",
+          "href": "https://www.it-concept.kr/fr.html"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ko",
+          "href": "https://www.it-concept.kr/kr.html"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "x-default",
+          "href": "https://www.it-concept.kr/"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://remote.it-concept.kr/",
+          "anchor": "remote control"
+        },
+        {
+          "url": "tel:+8225537854",
+          "anchor": "+82 2-553-7854"
+        },
+        {
+          "url": "https://www.it-concept.kr/fr.html",
+          "anchor": "FR"
+        },
+        {
+          "url": "https://www.it-concept.kr/#",
+          "anchor": "EN"
+        },
+        {
+          "url": "https://www.it-concept.kr/kr.html",
+          "anchor": "한"
+        },
+        {
+          "url": "https://www.it-concept.kr/#",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.it-concept.kr/#services",
+          "anchor": "Our Services"
+        },
+        {
+          "url": "https://www.it-concept.kr/#team",
+          "anchor": "Our team"
+        },
+        {
+          "url": "https://www.it-concept.kr/#expertize",
+          "anchor": "Our expertise"
+        },
+        {
+          "url": "https://www.it-concept.kr/#contact",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://www.it-concept.kr/jobs.html",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://www.it-concept.kr/ITC_Presentation_2024.pdf",
+          "anchor": "Brochure"
+        },
+        {
+          "url": "https://www.it-concept.kr/#collapseOne",
+          "anchor": "IT Project Management"
+        },
+        {
+          "url": "https://www.it-concept.kr/#collapseTwo",
+          "anchor": "IT asset management"
+        },
+        {
+          "url": "https://www.it-concept.kr/#collapseThree",
+          "anchor": "User Support"
+        },
+        {
+          "url": "https://www.it-concept.kr/#collapseFour",
+          "anchor": "Resale and integration"
+        },
+        {
+          "url": "https://www.it-concept.kr/#collapseFive",
+          "anchor": "Development"
+        },
+        {
+          "url": "https://www.it-concept.kr/#collapseSix",
+          "anchor": "Hosting"
+        },
+        {
+          "url": "https://www.it-concept.kr/#collapseOne-bis",
+          "anchor": "Case Study"
+        },
+        {
+          "url": "https://marketplace.microsoft.com/en-us/partners/fbab81fb-f104-4a87-be4c-3ac3ad7966a7/overview",
+          "anchor": "Microsoft Cloud Solution Provider (CSP) reseller"
+        },
+        {
+          "url": "mailto:info@it-concept.kr?subject=Inquiry",
+          "anchor": "info@it-concept.kr"
+        },
+        {
+          "url": "tel:+8225537854",
+          "anchor": ""
+        },
+        {
+          "url": "tel:+8225537854",
+          "anchor": "Office: +82 2-553-7854"
+        },
+        {
+          "url": "https://www.linkedin.com/company/itconcept/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.it-concept.kr/fr.html",
+          "anchor": "FR"
+        },
+        {
+          "url": "https://www.it-concept.kr/#",
+          "anchor": "EN"
+        },
+        {
+          "url": "https://www.it-concept.kr/kr.html",
+          "anchor": "한"
+        },
+        {
+          "url": "https://www.it-concept.kr/#",
+          "anchor": "IT-Concept Group Co., Ltd."
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "IT-Concept",
+          "legalName": "IT-Concept Group Co., Ltd.",
+          "alternateName": [
+            "아이티컨셉트그룹",
+            "주식회사 아이티컨셉트그룹"
+          ],
+          "description": "IT-Concept is a managed service provider (MSP) for international companies and organizations in South Korea, providing IT governance and IT support. Based in Seoul and active since 2011, its team works in English, Korean and French with local management and headquarters IT, adapting group standards to Korean requirements. It offers IT consulting on risks, security and compliance with standards such as ISO 27001, and delivers transformation projects such as cloud and Microsoft 365 modern workplace migrations. Its managed IT services cover remote and on-site support, on-site engineer dispatch, networks, servers, Azure, and IT equipment supply and integration. It is a Microsoft Cloud Solution Provider (CSP) reseller.",
+          "knowsLanguage": [
+            "en",
+            "ko",
+            "fr"
+          ],
+          "areaServed": {
+            "@type": "Country",
+            "name": "South Korea"
+          },
+          "url": "https://www.it-concept.kr/",
+          "logo": "https://www.it-concept.kr/img/logo/og-logo.png",
+          "email": "info@it-concept.kr",
+          "telephone": "+82-2-553-7854",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "#604 Dangsan Bldg, 147 Yeongdeungpo-ro, Yeongdeungpo-gu",
+            "addressLocality": "Seoul",
+            "postalCode": "07266",
+            "addressCountry": "KR"
+          },
+          "sameAs": [
+            "https://www.linkedin.com/company/itconcept/",
+            "https://maps.google.com/?cid=8579256235624494415"
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          "name": "IT-Concept",
+          "alternateName": [
+            "IT-Concept Group",
+            "it-concept.kr"
+          ],
+          "url": "https://www.it-concept.kr/"
+        }
+      ],
+      "textLength": 8120,
+      "korean": false,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "dispatch",
+        "MSP",
+        "English",
+        "Korean"
+      ]
+    }
+  ],
+  "discoveredPublicUrls": [
+    "https://www.it-concept.kr/fr.html",
+    "https://www.it-concept.kr/#",
+    "https://www.it-concept.kr/kr.html",
+    "https://www.it-concept.kr/#services",
+    "https://www.it-concept.kr/#team",
+    "https://www.it-concept.kr/#expertize",
+    "https://www.it-concept.kr/#contact",
+    "https://www.it-concept.kr/jobs.html",
+    "https://www.it-concept.kr/ITC_Presentation_2024.pdf",
+    "https://www.it-concept.kr/#collapseOne",
+    "https://www.it-concept.kr/#collapseTwo",
+    "https://www.it-concept.kr/#collapseThree",
+    "https://www.it-concept.kr/#collapseFour",
+    "https://www.it-concept.kr/#collapseFive",
+    "https://www.it-concept.kr/#collapseSix",
+    "https://www.it-concept.kr/#collapseOne-bis",
+    "https://www.it-concept.kr/"
+  ],
+  "inventoryLimit": "Homepage links and top-level sitemap only; not a complete site census. Nested sitemap indexes not expanded.",
+  "resources": {
+    "/robots.txt": {
+      "status": 200,
+      "finalUrl": "https://www.it-concept.kr/robots.txt",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/plain; charset=utf-8",
+      "elapsedMs": 498,
+      "bytes": 71,
+      "body": "User-agent: *\nAllow: /\n\nSitemap: https://www.it-concept.kr/sitemap.xml\n"
+    },
+    "/sitemap.xml": {
+      "status": 200,
+      "finalUrl": "https://www.it-concept.kr/sitemap.xml",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/xml",
+      "elapsedMs": 487,
+      "bytes": 453,
+      "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url><loc>https://www.it-concept.kr/</loc><lastmod>2026-12-10</lastmod></url>\n  <url><loc>https://www.it-concept.kr/fr.html</loc><lastmod>2026-12-10</lastmod></url>\n  <url><loc>https://www.it-concept.kr/kr.html</loc><lastmod>2026-12-10</lastmod></url>\n  <url><loc>https://www.it-concept.kr/jobs.html</loc><lastmod>2026-12-11</lastmod></url>\n</urlset>\n"
+    }
+  },
+  "unavailable": [
+    "Authenticated rankings",
+    "AI product recommendations",
+    "Backlink totals",
+    "Field CWV",
+    "Private registration verification"
+  ]
+}

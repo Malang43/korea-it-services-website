@@ -1,0 +1,88 @@
+{
+  "query": "서버 유지보수 한국",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "서버유지보수-방화벽서버,서버관리,보안관제,서버보안",
+        "url": "https://vivoldi.com/server/maintenance/"
+      },
+      {
+        "title": "서버 운영·유지보수 — 서버관리·웹사이트 유지보수 대행 | 워프로랩",
+        "url": "https://wor-pro.com/managed-server/"
+      },
+      {
+        "title": "서버유지보수-서버관리,하드웨어 인프라 관리,서버보안,서버방화벽",
+        "url": "https://vivoldi.com/server/maintenance/total"
+      },
+      {
+        "title": "가비아 IDC - 하드웨어 유지보수",
+        "url": "https://idc.gabia.com/server/maintenance"
+      },
+      {
+        "title": "전문 유지보수 서비스",
+        "url": "https://www.kclkorea.kr/services.html?service=server"
+      },
+      {
+        "title": "유지보수 서비스 | 데이터퓨처테크놀로지",
+        "url": "https://www.datafuture.co.kr/maintenance"
+      },
+      {
+        "title": "IT 인프라 통합 유지보수 서비스(MA) | 아이티켓",
+        "url": "https://www.itket.com/maint/maint_intro.php"
+      },
+      {
+        "title": "서버 유지보수 — 서버 구축·이전·관리 대행·장애 대응 | 넥스트티",
+        "url": "https://www.next-t.co.kr/ai-cloud/managed"
+      },
+      {
+        "title": "시스템 유지보수 전문기업 프로시스템",
+        "url": "https://www.prosystem.co.kr/"
+      },
+      {
+        "title": "서버 관리 · 유지보수 | 원더래빗 IT센터",
+        "url": "https://wonder-rabbit.com/itcenter_managed"
+      },
+      {
+        "title": "서버 구축/이전 - 디알소프트 - IT 토탈 솔루션",
+        "url": "https://drsoft.co.kr/sub/server.php"
+      },
+      {
+        "title": "FAQ | 가주정보기술",
+        "url": "https://gaju.kr/new/faq.php"
+      },
+      {
+        "title": "IDC 운용대행",
+        "url": "https://m.biz.kt.com/attach/prod/3CCCB0/160462266418400030.pdf#page=5"
+      },
+      {
+        "title": "20240604_03",
+        "url": "https://supersolution.co.kr/20240624.pdf#page=3"
+      },
+      {
+        "title": "<tr><th>요구사항 고유번호</th>",
+        "url": "https://www.kctdi.or.kr/kctdi/inform/inform01.do?articleNo=202&attachNo=3039&mode=download#page=8"
+      },
+      {
+        "title": "Web/App 유지보수",
+        "url": "https://www.yubi.co.kr/intro_data/yubi_kor.pdf#page=41"
+      },
+      {
+        "title": "PowerPoint 프레젠테이션",
+        "url": "https://www.techsg.co.kr/contents/TIMS_Introduction.pdf#page=64"
+      },
+      {
+        "title": "○ 사 업 명 : 2026년 하반기 서버 유지보수 및",
+        "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00263880&fileSeq=2&fileType=BFDTL#page=4"
+      },
+      {
+        "title": "아티가 알려주는 FAQ🐰 3탄. 서버관리대행, 알고싶어요 🎈 - YouTube",
+        "url": "https://www.youtube.com/watch?v=4J0rFuMnAhE"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

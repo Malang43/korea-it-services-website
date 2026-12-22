@@ -1,0 +1,215 @@
+{
+  "domain": "orbidut.com",
+  "checkedAt": "2026-12-21T20:21:19.701Z",
+  "pages": [
+    {
+      "status": 200,
+      "finalUrl": "https://orbidut.com/",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 1388,
+      "bytes": 377866,
+      "url": "https://orbidut.com/",
+      "title": "Book Verified IT Field Engineers Globally | Orbidut",
+      "description": "Book verified IT field engineers in 196 countries. On-demand smart hands for MSPs and IT teams — transparent rates, secured payments.",
+      "canonical": "https://orbidut.com/",
+      "robots": "index, follow",
+      "h1": [
+        "Book Verified IT Field Engineers — On-Site, Anywhere in the World"
+      ],
+      "h2": [],
+      "hreflang": [],
+      "links": [],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "@id": "https://orbidut.com/#organization",
+          "name": "Orbidut",
+          "legalName": "Orbidut Ltd",
+          "url": "https://orbidut.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://orbidut.com/#logo",
+            "url": "https://orbidut.com/og-image.png",
+            "width": 1200,
+            "height": 630,
+            "caption": "Orbidut"
+          },
+          "image": {
+            "@id": "https://orbidut.com/#logo"
+          },
+          "description": "Orbidut is a B2B marketplace connecting IT teams and MSPs with verified on-site field engineers across 196 countries. The platform enables next-business-day deployment of EUC, Network, and Smart Hands engineers through a network of pre-verified local suppliers.",
+          "foundingDate": "2024",
+          "numberOfEmployees": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 10
+          },
+          "knowsAbout": [
+            "IT Field Services",
+            "EUC Smart Hands",
+            "Network Smart Hands",
+            "IMAC Services",
+            "Managed Service Providers",
+            "IT Outsourcing",
+            "Break-Fix Services",
+            "Deskside Support",
+            "Remote Hands",
+            "IT Staffing"
+          ],
+          "areaServed": {
+            "@type": "Place",
+            "name": "Worldwide"
+          },
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "IT Field Engineer Services",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "@id": "https://orbidut.com/services/smart-hands#service",
+                  "name": "Smart Hands Services",
+                  "url": "https://orbidut.com/services/smart-hands"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "@id": "https://orbidut.com/services/euc-support#service",
+                  "name": "EUC Support Services",
+                  "url": "https://orbidut.com/services/euc-support"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "@id": "https://orbidut.com/services/network-smart-hands#service",
+                  "name": "Network Smart Hands",
+                  "url": "https://orbidut.com/services/network-smart-hands"
+                }
+              }
+            ]
+          },
+          "contactPoint": [
+            {
+              "@type": "ContactPoint",
+              "contactType": "customer support",
+              "email": "hello@orbidut.com",
+              "url": "https://orbidut.com/contact",
+              "availableLanguage": "English"
+            },
+            {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "email": "enterprise@orbidut.com",
+              "url": "https://orbidut.com/contact",
+              "availableLanguage": "English"
+            }
+          ],
+          "sameAs": [
+            "https://www.wikidata.org/wiki/Q139057397",
+            "https://www.linkedin.com/company/orbidut",
+            "https://twitter.com/orbidut",
+            "https://www.crunchbase.com/organization/orbidut",
+            "https://www.g2.com/products/orbidut",
+            "https://www.producthunt.com/products/orbidut"
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "SoftwareApplication",
+          "@id": "https://orbidut.com/#software",
+          "name": "Orbidut",
+          "url": "https://orbidut.com",
+          "applicationCategory": "BusinessApplication",
+          "applicationSubCategory": "MarketplaceApplication",
+          "operatingSystem": "Web",
+          "description": "On-demand marketplace for booking verified EUC and Network IT field engineers globally. Transparent hourly rates, secured payments, next-business-day deployment across 196 countries.",
+          "featureList": [
+            "196-country engineer coverage",
+            "Verified supplier network",
+            "Secured escrow payments",
+            "Live job tracking",
+            "Next-business-day deployment",
+            "MSP and IT team portal"
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "GBP",
+            "description": "Free to register. Pay only when you book an engineer."
+          },
+          "publisher": {
+            "@id": "https://orbidut.com/#organization"
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          "@id": "https://orbidut.com/#website",
+          "name": "Orbidut",
+          "url": "https://orbidut.com",
+          "description": "The on-demand smart hands marketplace for MSPs and IT teams — 196 countries covered.",
+          "publisher": {
+            "@id": "https://orbidut.com/#organization"
+          },
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://orbidut.com/?q={search_term_string}"
+            },
+            "query-input": "required name=search_term_string"
+          }
+        }
+      ],
+      "textLength": 147,
+      "korean": false,
+      "imagesMissingAlt": 0,
+      "terms": []
+    }
+  ],
+  "discoveredPublicUrls": [
+    "https://orbidut.com/sitemap-pages.xml",
+    "https://orbidut.com/sitemap-coverage.xml",
+    "https://orbidut.com/sitemap-glossary.xml",
+    "https://orbidut.com/sitemap-blog.xml",
+    "https://orbidut.com/sitemap-comparisons.xml"
+  ],
+  "inventoryLimit": "Homepage links and top-level sitemap only; not a complete site census. Nested sitemap indexes not expanded.",
+  "resources": {
+    "/robots.txt": {
+      "status": 200,
+      "finalUrl": "https://orbidut.com/robots.txt",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/plain; charset=utf-8",
+      "elapsedMs": 189,
+      "bytes": 4202,
+      "body": "# ── Orbidut Robots.txt ────────────────────────────────────────────────────────\n# https://orbidut.com — On-demand smart hands marketplace\n# Headquarters: Dubai, UAE | Coverage: 196 countries\n\n# ── General crawlers ──────────────────────────────────────────────────────────\nUser-agent: *\nAllow: /\n\n# Block private portal areas (authenticated users only)\nDisallow: /portal/\nDisallow: /customer/\nDisallow: /supplier/\nDisallow: /superadmin/\nDisallow: /engineer/\nDisallow: /auth/\nDisallow: /api/\nDisallow: /e/\nDisallow: /job-confirmation/\nDisallow: /reset-password\nDisallow: /forgot-password\nDisallow: /404\n\n# ── Google (Search + AI Overviews + Gemini) ───────────────────────────────────\nUser-agent: Googlebot\nAllow: /\n\nUser-agent: Google-Extended\nAllow: /\n\n# ── OpenAI / ChatGPT ─────────────────────────────────────────────────────────\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: ChatGPT-User\nAllow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n\n# ── Perplexity ────────────────────────────────────────────────────────────────\nUser-agent: PerplexityBot\nAllow: /\n\n# ── Anthropic / Claude ────────────────────────────────────────────────────────\nUser-agent: anthropic-ai\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nUser-agent: Claude-Web\nAllow: /\n\n# ── Microsoft Copilot / Bing ──────────────────────────────────────────────────\nUser-agent: Bingbot\nAllow: /\n\nUser-agent: msnbot\nAllow: /\n\n# ── Common Crawl (AI training data) ──────────────────────────────────────────\nUser-agent: CCBot\nAllow: /\n\n# ── Apple ─────────────────────────────────────────────────────────────────────\nUser-agent: Applebot\nAllow: /\n\nUser-agent: Applebot-Extended\nAllow: /\n\n# ── Meta AI ───────────────────────────────────────────────────────────────────\nUser-agent: FacebookBot\nAllow: /\n\n# ── Cohere ────────────────────────────────────────────────────────────────────\nUser-agent: cohere-ai\nAllow: /\n\n# ── Yandex ────────────────────────────────────────────────────────────────────\nUser-agent: YandexBot\nAllow: /\n\n# ── Baidu ─────────────────────────────────────────────────────────────────────\nUser-agent: Baiduspider\nAllow: /\n\n# ── Crawl-delay (polite crawling for smaller bots) ────────────────────────────\nUser-agent: AhrefsBot\nCrawl-delay: 10\nAllow: /\n\nUser-agent: SemrushBot\nCrawl-delay: 10\nAllow: /\n\nUser-agent: DotBot\nCrawl-delay: 10\nAllow: /\n\n# ── Sitemaps ──────────────────────────────────────────────────────────────────\nSitemap: https://orbidut.com/sitemap.xml\n"
+    },
+    "/sitemap.xml": {
+      "status": 200,
+      "finalUrl": "https://orbidut.com/sitemap.xml",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "application/xml; charset=utf-8",
+      "elapsedMs": 223,
+      "bytes": 693,
+      "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <sitemap>\n    <loc>https://orbidut.com/sitemap-pages.xml</loc>\n    <lastmod>2026-05-13</lastmod>\n  </sitemap>\n  <sitemap>\n    <loc>https://orbidut.com/sitemap-coverage.xml</loc>\n    <lastmod>2026-05-13</lastmod>\n  </sitemap>\n  <sitemap>\n    <loc>https://orbidut.com/sitemap-glossary.xml</loc>\n    <lastmod>2026-05-13</lastmod>\n  </sitemap>\n  <sitemap>\n    <loc>https://orbidut.com/sitemap-blog.xml</loc>\n    <lastmod>2026-05-13</lastmod>\n  </sitemap>\n  <sitemap>\n    <loc>https://orbidut.com/sitemap-comparisons.xml</loc>\n    <lastmod>2026-05-13</lastmod>\n  </sitemap>\n</sitemapindex>\n"
+    }
+  },
+  "unavailable": [
+    "Authenticated rankings",
+    "AI product recommendations",
+    "Backlink totals",
+    "Field CWV",
+    "Private registration verification"
+  ]
+}

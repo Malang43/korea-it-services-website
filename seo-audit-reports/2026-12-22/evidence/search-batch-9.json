@@ -1,0 +1,111 @@
+{
+  "queries": [
+    "Network deployment companies in South Korea",
+    "IT outsourcing partners for foreign companies in Korea",
+    "Where can I book an onsite IT technician in Busan?",
+    "Which Korean IT service providers accept international dispatch work orders?"
+  ],
+  "testDate": "2026-12-22",
+  "platform": "web search tool; underlying engine and egress undisclosed; not a Google or AI product rank test",
+  "result": {
+    "urls": [
+      {
+        "title": "IT-Concept",
+        "url": "https://it-concept.kr/"
+      },
+      {
+        "title": "Wipro in Korea",
+        "url": "https://www.wipro.com/en-KR/overview/"
+      },
+      {
+        "title": "Outsourcing services in Korea",
+        "url": "https://www.forvismazars.com/kr/en/services/outsourcing"
+      },
+      {
+        "title": "TaxBPO | Hanul LLC",
+        "url": "https://www.crowe.com/kr/en-us/services/tax"
+      },
+      {
+        "title": "South Korea | Vistra",
+        "url": "https://www.vistra.com/locations/asia-pacific/south-korea?hsLang=ko"
+      },
+      {
+        "title": "IT Outsourcing | Enterprise IT Service | Business | KOLON BENIT",
+        "url": "https://www.kolonbenit.com/eng/business/contentsid/148/index.do"
+      },
+      {
+        "title": "7 IT Outsourcing in Korea, Best Recommendation - Gini Talent",
+        "url": "https://ginitalent.com/it-outsourcing-in-korea/"
+      },
+      {
+        "title": "BSG Overview",
+        "url": "https://www.english.bsgglobal.com/company"
+      },
+      {
+        "title": "BAPKOREA | IT 아웃소싱 & 글로벌 비즈니스 전략",
+        "url": "https://bapkorea.kr/"
+      },
+      {
+        "title": "Korea turns to Southeast Asia for IT outsourcing - 매일경제 영문뉴스 펄스(Pulse)",
+        "url": "https://pulse.mk.co.kr/news/english/11079417"
+      },
+      {
+        "title": "Outsourcing and Local Contractor Management in Korea - KOISRA UP",
+        "url": "https://www.koisraup.com/outsourcing-local-contractor-management-in-korea/"
+      },
+      {
+        "title": "TP in Korea | AI-driven CX Outsourcing & Digital Operations",
+        "url": "https://www.tp.com/ko-kr/locations/south-korea/about-us/"
+      },
+      {
+        "title": "Doing business in Korea 2025",
+        "url": "https://www.forvismazars.com/kr/ko/content/download/1239443/file/Doing%20business%20in%20Korea%202025.pdf#page=25"
+      },
+      {
+        "title": "SotaTek Korea - YouTube",
+        "url": "https://www.youtube.com/channel/UC6d-hZvX53yZMsIFpuvzveg"
+      },
+      {
+        "title": "골드윈 파트너스 (GOLDWIN Partners) - YouTube",
+        "url": "https://www.youtube.com/channel/UC9cRVaVDuP_nnQULWERX2pA"
+      },
+      {
+        "title": "Press Release",
+        "url": "https://www.trans-cosmos.co.jp/english/company/news/pdf/2022/220510.pdf#page=1"
+      },
+      {
+        "title": "PowerPoint 프레젠테이션",
+        "url": "https://www.kbiz.or.kr/download.do?fleDwnDs=eventFile&orgalFle=28eab3b5eca78029204b6f726561202d20566965746e616d2049544f204e6574776f726b696e6720696e204b6f7265612e706466&saveFle=175801126485583717.pdf&seq=9301#page=3"
+      },
+      {
+        "title": "Nowak & Partner",
+        "url": "https://www.nowak-partner.com/upload/document/2021_np_e-commerce-market_korea.pdf#page=10"
+      },
+      {
+        "title": "Thrive fuels APAC expansion ambitions with double leadership hire",
+        "url": "https://www.itpro.com/business/leadership/thrive-fuels-apac-expansion-ambitions-with-double-leadership-hire"
+      },
+      {
+        "title": "The power of partner ecosystems in today's tax landscape",
+        "url": "https://www.itpro.com/business/business-strategy/the-power-of-partner-ecosystems-in-todays-tax-landscape"
+      },
+      {
+        "title": "China's Huawei to enter South Korean AI chip market with new Atlas SuperPods, clusters pack 8,192 Ascend 950 accelerators per deployment - reportedly challenges Nvidia dominance with 'tripled inference performance' of H20 at one-quarter the cost",
+        "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-to-enter-south-korean-ai-chip-market-with-new-atlas-superpods-clusters-pack-8-192-ascend-950-accelerators-per-deployment-reportedly-challenges-nvidia-dominance-with-tripled-inference-performance-of-h20-at-one-quarter-the-cost"
+      },
+      {
+        "title": "Nvidia partners with South Korean government, companies to boost AI development",
+        "url": "https://apnews.com/article/ab6b67c6546223c67735693e684b0a17"
+      },
+      {
+        "title": "The Future of AI and Trade",
+        "url": "https://time.com/article/2026/05/29/the-future-of-ai-and-trade/"
+      },
+      {
+        "title": "German companies are increasingly outsourcing production",
+        "url": "https://www.lemonde.fr/en/economy/article/2024/05/13/german-companies-are-increasingly-outsourcing-production_6671244_19.html"
+      }
+    ],
+    "limitation": "Merged batch results cannot establish per-query appearances."
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "query": "Smart Hands",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "Smart Hands - Left & Right Hands - RobotShop",
+        "url": "https://eu.robotshop.com/products/roboworks-smart-hands-left-right-hands/3"
+      },
+      {
+        "title": "Smart Hands - Left & Right Hands - RobotShop",
+        "url": "https://eu.robotshop.com/products/roboworks-smart-hands-left-right-hands/"
+      },
+      {
+        "title": "Smart Hands | Roboworks AU (Reserved)",
+        "url": "https://www.roboworks.com.au/store/p/smarthands"
+      },
+      {
+        "title": "Smart Hands - Keyboard Knights",
+        "url": "https://www.keyboardknights.co.uk/smart-hands/"
+      },
+      {
+        "title": "Remote Hands | Smart Hand Services FAQs | Server Room Environments",
+        "url": "https://www.serverroomenvironments.co.uk/faqs/smart-hands-remote-hands-faqs"
+      },
+      {
+        "title": "Smart Hands - Infrastructure Services",
+        "url": "https://www.riverdomain.com/smart-hands"
+      },
+      {
+        "title": "IT Smart Hands - IT Technical Services | Hypertec SP",
+        "url": "https://hypertecsp.com/knowledge-base/smart-hands/"
+      },
+      {
+        "title": "Smart Hands Global | AI-Orchestrated Field Execution",
+        "url": "https://www.smarthands.me/"
+      },
+      {
+        "title": "SmartHands.Asia - Home",
+        "url": "https://www.smarthands.asia/"
+      },
+      {
+        "title": "What's the difference between smart hands and remote hands? - Technimove",
+        "url": "https://technimove.com/whats-the-difference-between-smart-hands-and-remote-hands/"
+      },
+      {
+        "title": "Smart Hands Reviews | Read Customer Service Reviews of smarthands.uk",
+        "url": "https://uk.trustpilot.com/review/smarthands.uk"
+      },
+      {
+        "title": "SMART HANDS Trademark | Trademarkia",
+        "url": "https://www.trademarkia.com/smart-hands-98709111"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

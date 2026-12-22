@@ -1,0 +1,813 @@
+{
+  "domain": "equinix.com",
+  "checkedAt": "2026-12-21T20:21:12.985Z",
+  "pages": [
+    {
+      "status": 200,
+      "finalUrl": "https://www.equinix.com/",
+      "redirected": true,
+      "xRobots": null,
+      "contentType": "text/html;charset=utf-8",
+      "elapsedMs": 11135,
+      "bytes": 181305,
+      "url": "https://www.equinix.com/",
+      "title": "Data Center Company &amp; Enterprise Network Technologies | Equinix",
+      "description": "Equinix is the largest global data center and colocation provider for enterprise network and cloud computing. Secure datacenter management technologies and systems.",
+      "canonical": "https://www.equinix.com/",
+      "h1": [
+        "The future doesn't need another cloud. It needs every cloud, connected"
+      ],
+      "h2": [
+        "Enterprise AI is distributed everywhere. That's why you need Equinix.",
+        "The ecosystem that connects everything.",
+        "Your business (co)located everywhere your data is .",
+        "Merck KGaA lives on Equinix",
+        "Built for the people who build enterprise AI",
+        "Resources to get you connected."
+      ],
+      "hreflang": [],
+      "links": [
+        {
+          "url": "https://www.equinix.com/#content",
+          "anchor": "Skip to main content"
+        },
+        {
+          "url": "https://www.equinix.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.equinix.com/product-solutions",
+          "anchor": "Products &amp; Solutions"
+        },
+        {
+          "url": "https://www.equinix.com/product-solutions",
+          "anchor": "Solutions"
+        },
+        {
+          "url": "https://www.equinix.com/product-solutions",
+          "anchor": "Solutions"
+        },
+        {
+          "url": "https://www.equinix.com/product-solutions/ai",
+          "anchor": "AI Build AI-ready infrastructure"
+        },
+        {
+          "url": "https://www.equinix.com/product-solutions/networking",
+          "anchor": "Networking Scale software-defined connectivity"
+        },
+        {
+          "url": "https://www.equinix.com/product-solutions/sovereignty",
+          "anchor": "Sovereignty Meet data residency needs"
+        },
+        {
+          "url": "https://www.equinix.com/product-solutions",
+          "anchor": "Products"
+        },
+        {
+          "url": "https://www.equinix.com/product-solutions",
+          "anchor": "Products"
+        },
+        {
+          "url": "https://www.equinix.com/product-solutions/colocation",
+          "anchor": "Colocation Secure space and power"
+        },
+        {
+          "url": "https://www.equinix.com/product-solutions/connectivity",
+          "anchor": "Connectivity Build and operate intelligent connectivity"
+        },
+        {
+          "url": "https://www.equinix.com/product-solutions/managed-solutions",
+          "anchor": "Managed solutions Let experts run infrastructure"
+        },
+        {
+          "url": "https://www.equinix.com/product-solutions/connectivity/fabric/one",
+          "anchor": "Fabric One Any-to-any connectivity across clouds"
+        },
+        {
+          "url": "https://www.equinix.com/product-solutions/connectivity/fabric/last-mile",
+          "anchor": "Fabric Last Mile Integrated last-mile connectivity"
+        },
+        {
+          "url": "https://www.equinix.com/product-solutions/connectivity/fabric/geozones",
+          "anchor": "Geo Zones Traffic within geographic boundaries"
+        },
+        {
+          "url": "https://www.equinix.com/product-solutions/connectivity/fabric-cloud-router",
+          "anchor": "Fabric Cloud Router Virtual routing between clouds"
+        },
+        {
+          "url": "https://www.equinix.com/product-solutions/connectivity/fabric",
+          "anchor": "Equinix Fabric Interconnect on demand from a single platform"
+        },
+        {
+          "url": "https://www.equinix.com/insights",
+          "anchor": "Insights"
+        },
+        {
+          "url": "https://www.equinix.com/insights",
+          "anchor": "Insights Expert perspectives and trends"
+        },
+        {
+          "url": "https://www.equinix.com/insights/customer-success",
+          "anchor": "Case studies See real customer results"
+        },
+        {
+          "url": "https://www.equinix.com/insights/analyst-industry-research",
+          "anchor": "Analyst reports Independent third-party research"
+        },
+        {
+          "url": "https://www.equinix.com/resources",
+          "anchor": "Resource library Guides, white papers, tools"
+        },
+        {
+          "url": "https://blog.equinix.com/",
+          "anchor": "Blog Latest thinking and trends"
+        },
+        {
+          "url": "https://marketplace.equinix.com/",
+          "anchor": "Marketplace Discover partner solutions"
+        },
+        {
+          "url": "https://community.equinix.com/",
+          "anchor": "Community Connect with your peers"
+        },
+        {
+          "url": "https://docs.equinix.com/",
+          "anchor": "Developer docs APIs, guides and references"
+        },
+        {
+          "url": "https://www.equinix.com/resources/whitepapers/state-of-multicloud-ai",
+          "anchor": "The State of Multicloud AI 2027 Read the Equinix study that examines how IT leaders navigate decisions around AI"
+        },
+        {
+          "url": "https://www.equinix.com/industries",
+          "anchor": "Industries &amp; Teams"
+        },
+        {
+          "url": "https://www.equinix.com/industries/financial-services",
+          "anchor": "Financial services Low-latency trading infrastructure"
+        },
+        {
+          "url": "https://www.equinix.com/industries/technology-software-companies",
+          "anchor": "High tech Scale rapid innovation"
+        },
+        {
+          "url": "https://www.equinix.com/industries/public-sector",
+          "anchor": "Public sector Secure, compliant infrastructure"
+        },
+        {
+          "url": "https://www.equinix.com/industries/network-service-providers",
+          "anchor": "Network service providers Expand your network reach"
+        },
+        {
+          "url": "https://www.equinix.com/teams/ai-leaders",
+          "anchor": "AI leaders Deploy AI at scale"
+        },
+        {
+          "url": "https://www.equinix.com/teams/cloud-architects",
+          "anchor": "Cloud architects Design hybrid multicloud"
+        },
+        {
+          "url": "https://www.equinix.com/teams/infrastructure-leaders",
+          "anchor": "Infrastructure leaders Modernize your infrastructure"
+        },
+        {
+          "url": "https://www.equinix.com/teams/network-architects",
+          "anchor": "Network architects Build resilient networks"
+        },
+        {
+          "url": "https://www.equinix.com/industries/financial-services/capital-markets",
+          "anchor": "Capital markets Trade closer to global liquidity"
+        },
+        {
+          "url": "https://www.equinix.com/data-centers",
+          "anchor": "Data Centers"
+        },
+        {
+          "url": "https://www.equinix.com/data-centers",
+          "anchor": "Our locations"
+        },
+        {
+          "url": "https://www.equinix.com/data-centers",
+          "anchor": "Our locations"
+        },
+        {
+          "url": "https://www.equinix.com/data-centers/americas-colocation",
+          "anchor": "Americas Coverage across the Americas"
+        },
+        {
+          "url": "https://www.equinix.com/data-centers/europe-colocation",
+          "anchor": "Europe, Middle East &amp; Africa Coverage across EMEA"
+        },
+        {
+          "url": "https://www.equinix.com/data-centers/asia-pacific-colocation",
+          "anchor": "Asia Pacific Coverage across Asia-Pacific"
+        },
+        {
+          "url": "https://www.equinix.com/data-centers/explore",
+          "anchor": "Explore Find a location"
+        },
+        {
+          "url": "https://www.equinix.com/data-centers/expansions",
+          "anchor": "Expansions New and upcoming sites"
+        },
+        {
+          "url": "https://www.equinix.com/data-centers/hyperscale-data-centers",
+          "anchor": "xScale Enable multi-megawatt, AI-ready capacity"
+        },
+        {
+          "url": "https://www.equinix.com/data-centers/explore#tours",
+          "anchor": "See our data centers Request a free tour"
+        },
+        {
+          "url": "https://www.equinix.com/partners",
+          "anchor": "Partners"
+        },
+        {
+          "url": "https://customerportal.equinix.com/",
+          "anchor": "Login"
+        },
+        {
+          "url": "https://www.equinix.com/contact-us",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://www.equinix.com/",
+          "anchor": "English Italiano */--> 한국어 */-->"
+        },
+        {
+          "url": "https://www.equinix.com/br/pt/",
+          "anchor": "Italiano */--> Português Brasileiro 한국어 */-->"
+        },
+        {
+          "url": "https://www.equinix.com/mx/es/",
+          "anchor": "Italiano */--> LATAM Español 한국어 */-->"
+        },
+        {
+          "url": "https://www.equinix.com/fr/fr/",
+          "anchor": "Français Italiano */--> 한국어 */-->"
+        },
+        {
+          "url": "https://www.equinix.com/de/de/",
+          "anchor": "Deutsch Italiano */--> 한국어 */-->"
+        },
+        {
+          "url": "https://www.equinix.com/es/es/",
+          "anchor": "Italiano */--> Español 한국어 */-->"
+        },
+        {
+          "url": "https://www.equinix.com/jp/ja/",
+          "anchor": "Italiano */--> 日本語 한국어 */-->"
+        },
+        {
+          "url": "https://customerportal.equinix.com/",
+          "anchor": "Login"
+        },
+        {
+          "url": "https://www.equinix.com/contact-us",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://www.equinix.com/product-solutions/cloud-connectivity-architecture",
+          "anchor": "Explore Connectivity Solutions"
+        },
+        {
+          "url": "https://www.equinix.com/contact-us/sales",
+          "anchor": "Talk to Equinix"
+        },
+        {
+          "url": "https://www.equinix.com/product-solutions/ai",
+          "anchor": "Explore Distributed AI"
+        },
+        {
+          "url": "https://www.equinix.com/contact-us/sales",
+          "anchor": "Talk to an expert"
+        },
+        {
+          "url": "https://www.equinix.com/product-solutions/sovereignty",
+          "anchor": "Sovereignty Gain more control over your data with in-country data centers, trusted local partners and private global connectivity."
+        },
+        {
+          "url": "https://www.equinix.com/product-solutions/data-center",
+          "anchor": "Data Center Equinix operates data centers engineered for reliability at global scale for more than 300 Global Fortune 500 companies."
+        },
+        {
+          "url": "https://www.equinix.com/product-solutions/networking",
+          "anchor": "Networking Modernize with a complete stack: physical connectivity, software-defined orchestration, observability and security."
+        },
+        {
+          "url": "https://www.equinix.com/data-centers/ecosystem-discovery",
+          "anchor": "Explore the marketplace"
+        },
+        {
+          "url": "https://www.equinix.com/product-solutions-old/colocation/deployment-support-1",
+          "anchor": "Explore Equinix colocation"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=DGW5un0HfOA",
+          "anchor": "Get the story"
+        },
+        {
+          "url": "https://www.equinix.com/teams/ai-leaders",
+          "anchor": "AI leaders Take AI from demo to deployment Deploy at AI speed. Any cloud. Any geography. No waiting."
+        },
+        {
+          "url": "https://www.equinix.com/teams/cloud-architects",
+          "anchor": "Cloud architects Architect solutions across every cloud One place to connect every cloud, model and data platform, without the sprawl."
+        },
+        {
+          "url": "https://www.equinix.com/teams/infrastructure-leaders",
+          "anchor": "Infrastructure leaders Stop piloting. Start running AI at global scale. Compliant. Resilient. Global scale. Infrastructure. You control."
+        },
+        {
+          "url": "https://www.equinix.com/teams/network-architects",
+          "anchor": "Network architects Provision connectivity in minutes, not months Global Software-defined networks that instantly connect clouds, data centers and platforms."
+        },
+        {
+          "url": "https://www.equinix.com/resources/solution-briefs/ai-ready-data-center-solution-design",
+          "anchor": "Discovery AI-ready data center considerations Discover modern data centers and hybrid infrastructure strategies."
+        },
+        {
+          "url": "https://www.equinix.com/resources/webinars/tech-talk-liquid-cooling-in-an-ai-ready-data-center",
+          "anchor": "Innovate Liquid cooling in AI-ready DC Explore the benefits of liquid cooling and get an overview of liquid cooling technologies."
+        },
+        {
+          "url": "https://www.equinix.com/resources/infographics/data-center-decision-tree",
+          "anchor": "Evaluate Data center decision tree Navigate your next move to future-proof your digital infrastructure."
+        },
+        {
+          "url": "https://www.equinix.com/contact-us/sales",
+          "anchor": "Schedule a discovery session"
+        },
+        {
+          "url": "https://www.equinix.com/contact-us",
+          "anchor": "Talk to an expert"
+        },
+        {
+          "url": "https://www.linkedin.com/company/equinix/",
+          "anchor": "Follow us on LinkedIn Follow us on LinkedIn"
+        },
+        {
+          "url": "https://twitter.com/Equinix",
+          "anchor": "Follow us on Twitter Follow us on Twitter"
+        },
+        {
+          "url": "https://www.youtube.com/@Equinix",
+          "anchor": "Subscribe our YouTube Channel Subscribe our YouTube Channel"
+        },
+        {
+          "url": "https://www.facebook.com/Equinix/",
+          "anchor": "Follow us on Facebook Follow us on Facebook"
+        },
+        {
+          "url": "https://www.equinix.com/about",
+          "anchor": "About"
+        },
+        {
+          "url": "https://careers.equinix.com/homepage",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://www.equinix.com/about/leadership",
+          "anchor": "Leadership"
+        },
+        {
+          "url": "https://www.equinix.com/newsroom",
+          "anchor": "Newsroom"
+        },
+        {
+          "url": "https://www.equinix.com/about/sustainability",
+          "anchor": "Sustainability"
+        },
+        {
+          "url": "https://equinixtogether.com/",
+          "anchor": "Local Engagement"
+        },
+        {
+          "url": "https://www.equinix.com/about/equinix-foundation",
+          "anchor": "Equinix Foundation"
+        },
+        {
+          "url": "http://investor.equinix.com/",
+          "anchor": "Investor Relations"
+        },
+        {
+          "url": "https://www.equinix.com/product-solutions/connectivity",
+          "anchor": "Connectivity"
+        },
+        {
+          "url": "https://www.equinix.com/product-solutions/colocation",
+          "anchor": "Colocation"
+        },
+        {
+          "url": "https://www.equinix.com/product-solutions/managed-solutions",
+          "anchor": "Managed Services"
+        },
+        {
+          "url": "https://partnercentral.equinix.com/s/?language=en_US",
+          "anchor": "Partner login"
+        },
+        {
+          "url": "https://www.equinix.com/partners/partner-directory",
+          "anchor": "Reseller directory"
+        },
+        {
+          "url": "https://www.equinix.com/partners/authorized-distributors",
+          "anchor": "Authorized distributors"
+        },
+        {
+          "url": "https://www.equinix.com/partners/technology-service-distributors",
+          "anchor": "Technology service distributors"
+        },
+        {
+          "url": "https://www.equinix.com/about/legal/terms",
+          "anchor": "Legal"
+        },
+        {
+          "url": "https://www.equinix.com/about/legal/privacy",
+          "anchor": "Privacy"
+        },
+        {
+          "url": "https://digital.equinix.com/Preference-Management-Center-WW",
+          "anchor": "Preferences"
+        },
+        {
+          "url": "https://www.equinix.com/about/legal/privacy/global-privacy-policy",
+          "anchor": "Binding corporate rules"
+        },
+        {
+          "url": "https://www.equinix.com/about/legal/patents",
+          "anchor": "Patents"
+        },
+        {
+          "url": "https://www.equinix.com/about/legal/gender-pay-report",
+          "anchor": "Gender pay report (UK)"
+        },
+        {
+          "url": "https://www.equinix.com/about/legal/ukmsa",
+          "anchor": "Modern slavery act"
+        },
+        {
+          "url": "https://www.equinix.com/#",
+          "anchor": "Cookie Preference"
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "ItemList",
+          "@id": "https://www.equinix.com/#main-navigation",
+          "name": "Main Navigation",
+          "numberOfItems": 7,
+          "itemListElement": [
+            {
+              "@type": "SiteNavigationElement",
+              "position": 1,
+              "name": "Products & Solutions",
+              "url": "https://www.equinix.com/product-solutions",
+              "hasPart": [
+                {
+                  "@type": "SiteNavigationElement",
+                  "position": 1,
+                  "name": "AI",
+                  "url": "https://www.equinix.com/product-solutions/ai"
+                },
+                {
+                  "@type": "SiteNavigationElement",
+                  "position": 2,
+                  "name": "Networking",
+                  "url": "https://www.equinix.com/product-solutions/networking"
+                },
+                {
+                  "@type": "SiteNavigationElement",
+                  "position": 3,
+                  "name": "Sovereignty",
+                  "url": "https://www.equinix.com/product-solutions/sovereignty"
+                },
+                {
+                  "@type": "SiteNavigationElement",
+                  "position": 4,
+                  "name": "Colocation",
+                  "url": "https://www.equinix.com/product-solutions/colocation"
+                },
+                {
+                  "@type": "SiteNavigationElement",
+                  "position": 5,
+                  "name": "Connectivity",
+                  "url": "https://www.equinix.com/product-solutions/connectivity"
+                },
+                {
+                  "@type": "SiteNavigationElement",
+                  "position": 6,
+                  "name": "Managed solutions",
+                  "url": "https://www.equinix.com/product-solutions/managed-solutions"
+                },
+                {
+                  "@type": "SiteNavigationElement",
+                  "position": 7,
+                  "name": "Fabric One",
+                  "url": "https://www.equinix.com/product-solutions/connectivity/fabric/one"
+                },
+                {
+                  "@type": "SiteNavigationElement",
+                  "position": 8,
+                  "name": "Fabric Last Mile",
+                  "url": "https://www.equinix.com/product-solutions/connectivity/fabric/last-mile"
+                },
+                {
+                  "@type": "SiteNavigationElement",
+                  "position": 9,
+                  "name": "Geo Zones",
+                  "url": "https://www.equinix.com/product-solutions/connectivity/fabric/geozones"
+                },
+                {
+                  "@type": "SiteNavigationElement",
+                  "position": 10,
+                  "name": "Fabric Cloud Router",
+                  "url": "https://www.equinix.com/product-solutions/connectivity/fabric-cloud-router"
+                }
+              ]
+            },
+            {
+              "@type": "SiteNavigationElement",
+              "position": 2,
+              "name": "Insights",
+              "url": "https://www.equinix.com/insights",
+              "hasPart": [
+                {
+                  "@type": "SiteNavigationElement",
+                  "position": 1,
+                  "name": "Case studies",
+                  "url": "https://www.equinix.com/insights/customer-success"
+                },
+                {
+                  "@type": "SiteNavigationElement",
+                  "position": 2,
+                  "name": "Analyst reports",
+                  "url": "https://www.equinix.com/insights/analyst-industry-research"
+                },
+                {
+                  "@type": "SiteNavigationElement",
+                  "position": 3,
+                  "name": "Resource library",
+                  "url": "https://www.equinix.com/resources"
+                },
+                {
+                  "@type": "SiteNavigationElement",
+                  "position": 4,
+                  "name": "Blog",
+                  "url": "https://blog.equinix.com"
+                },
+                {
+                  "@type": "SiteNavigationElement",
+                  "position": 5,
+                  "name": "Marketplace",
+                  "url": "https://marketplace.equinix.com"
+                },
+                {
+                  "@type": "SiteNavigationElement",
+                  "position": 6,
+                  "name": "Community",
+                  "url": "https://community.equinix.com/"
+                },
+                {
+                  "@type": "SiteNavigationElement",
+                  "position": 7,
+                  "name": "Developer docs",
+                  "url": "https://docs.equinix.com/"
+                }
+              ]
+            },
+            {
+              "@type": "SiteNavigationElement",
+              "position": 3,
+              "name": "Industries & Teams",
+              "url": "https://www.equinix.com/industries",
+              "hasPart": [
+                {
+                  "@type": "SiteNavigationElement",
+                  "position": 1,
+                  "name": "Financial services",
+                  "url": "https://www.equinix.com/industries/financial-services"
+                },
+                {
+                  "@type": "SiteNavigationElement",
+                  "position": 2,
+                  "name": "High tech",
+                  "url": "https://www.equinix.com/industries/technology-software-companies"
+                },
+                {
+                  "@type": "SiteNavigationElement",
+                  "position": 3,
+                  "name": "Public sector",
+                  "url": "https://www.equinix.com/industries/public-sector"
+                },
+                {
+                  "@type": "SiteNavigationElement",
+                  "position": 4,
+                  "name": "Network service providers",
+                  "url": "https://www.equinix.com/industries/network-service-providers"
+                },
+                {
+                  "@type": "SiteNavigationElement",
+                  "position": 5,
+                  "name": "AI leaders",
+                  "url": "https://www.equinix.com/teams/ai-leaders"
+                },
+                {
+                  "@type": "SiteNavigationElement",
+                  "position": 6,
+                  "name": "Cloud architects",
+                  "url": "https://www.equinix.com/teams/cloud-architects"
+                },
+                {
+                  "@type": "SiteNavigationElement",
+                  "position": 7,
+                  "name": "Infrastructure leaders",
+                  "url": "https://www.equinix.com/teams/infrastructure-leaders"
+                },
+                {
+                  "@type": "SiteNavigationElement",
+                  "position": 8,
+                  "name": "Network architects",
+                  "url": "https://www.equinix.com/teams/network-architects"
+                }
+              ]
+            },
+            {
+              "@type": "SiteNavigationElement",
+              "position": 4,
+              "name": "Data Centers",
+              "url": "https://www.equinix.com/data-centers",
+              "hasPart": [
+                {
+                  "@type": "SiteNavigationElement",
+                  "position": 1,
+                  "name": "Americas",
+                  "url": "https://www.equinix.com/data-centers/americas-colocation"
+                },
+                {
+                  "@type": "SiteNavigationElement",
+                  "position": 2,
+                  "name": "Europe, Middle East & Africa",
+                  "url": "https://www.equinix.com/data-centers/europe-colocation"
+                },
+                {
+                  "@type": "SiteNavigationElement",
+                  "position": 3,
+                  "name": "Asia Pacific",
+                  "url": "https://www.equinix.com/data-centers/asia-pacific-colocation"
+                },
+                {
+                  "@type": "SiteNavigationElement",
+                  "position": 4,
+                  "name": "Explore",
+                  "url": "https://www.equinix.com/data-centers/explore"
+                },
+                {
+                  "@type": "SiteNavigationElement",
+                  "position": 5,
+                  "name": "Expansions",
+                  "url": "https://www.equinix.com/data-centers/expansions"
+                },
+                {
+                  "@type": "SiteNavigationElement",
+                  "position": 6,
+                  "name": "xScale",
+                  "url": "https://www.equinix.com/data-centers/hyperscale-data-centers"
+                }
+              ]
+            },
+            {
+              "@type": "SiteNavigationElement",
+              "position": 5,
+              "name": "Partners",
+              "url": "https://www.equinix.com/partners"
+            },
+            {
+              "@type": "SiteNavigationElement",
+              "position": 6,
+              "name": "Login",
+              "url": "https://customerportal.equinix.com"
+            },
+            {
+              "@type": "SiteNavigationElement",
+              "position": 7,
+              "name": "Contact",
+              "url": "https://www.equinix.com/contact-us"
+            }
+          ]
+        }
+      ],
+      "textLength": 6679,
+      "korean": true,
+      "imagesMissingAlt": 1,
+      "terms": [
+        "English"
+      ]
+    }
+  ],
+  "discoveredPublicUrls": [
+    "https://www.equinix.com/#content",
+    "https://www.equinix.com/",
+    "https://www.equinix.com/product-solutions",
+    "https://www.equinix.com/product-solutions/ai",
+    "https://www.equinix.com/product-solutions/networking",
+    "https://www.equinix.com/product-solutions/sovereignty",
+    "https://www.equinix.com/product-solutions/colocation",
+    "https://www.equinix.com/product-solutions/connectivity",
+    "https://www.equinix.com/product-solutions/managed-solutions",
+    "https://www.equinix.com/product-solutions/connectivity/fabric/one",
+    "https://www.equinix.com/product-solutions/connectivity/fabric/last-mile",
+    "https://www.equinix.com/product-solutions/connectivity/fabric/geozones",
+    "https://www.equinix.com/product-solutions/connectivity/fabric-cloud-router",
+    "https://www.equinix.com/product-solutions/connectivity/fabric",
+    "https://www.equinix.com/insights",
+    "https://www.equinix.com/insights/customer-success",
+    "https://www.equinix.com/insights/analyst-industry-research",
+    "https://www.equinix.com/resources",
+    "https://www.equinix.com/resources/whitepapers/state-of-multicloud-ai",
+    "https://www.equinix.com/industries",
+    "https://www.equinix.com/industries/financial-services",
+    "https://www.equinix.com/industries/technology-software-companies",
+    "https://www.equinix.com/industries/public-sector",
+    "https://www.equinix.com/industries/network-service-providers",
+    "https://www.equinix.com/teams/ai-leaders",
+    "https://www.equinix.com/teams/cloud-architects",
+    "https://www.equinix.com/teams/infrastructure-leaders",
+    "https://www.equinix.com/teams/network-architects",
+    "https://www.equinix.com/industries/financial-services/capital-markets",
+    "https://www.equinix.com/data-centers",
+    "https://www.equinix.com/data-centers/americas-colocation",
+    "https://www.equinix.com/data-centers/europe-colocation",
+    "https://www.equinix.com/data-centers/asia-pacific-colocation",
+    "https://www.equinix.com/data-centers/explore",
+    "https://www.equinix.com/data-centers/expansions",
+    "https://www.equinix.com/data-centers/hyperscale-data-centers",
+    "https://www.equinix.com/data-centers/explore#tours",
+    "https://www.equinix.com/partners",
+    "https://www.equinix.com/contact-us",
+    "https://www.equinix.com/br/pt/",
+    "https://www.equinix.com/mx/es/",
+    "https://www.equinix.com/fr/fr/",
+    "https://www.equinix.com/de/de/",
+    "https://www.equinix.com/es/es/",
+    "https://www.equinix.com/jp/ja/",
+    "https://www.equinix.com/product-solutions/cloud-connectivity-architecture",
+    "https://www.equinix.com/contact-us/sales",
+    "https://www.equinix.com/product-solutions/data-center",
+    "https://www.equinix.com/data-centers/ecosystem-discovery",
+    "https://www.equinix.com/product-solutions-old/colocation/deployment-support-1",
+    "https://www.equinix.com/resources/solution-briefs/ai-ready-data-center-solution-design",
+    "https://www.equinix.com/resources/webinars/tech-talk-liquid-cooling-in-an-ai-ready-data-center",
+    "https://www.equinix.com/resources/infographics/data-center-decision-tree",
+    "https://www.equinix.com/about",
+    "https://www.equinix.com/about/leadership",
+    "https://www.equinix.com/newsroom",
+    "https://www.equinix.com/about/sustainability",
+    "https://www.equinix.com/about/equinix-foundation",
+    "https://www.equinix.com/partners/partner-directory",
+    "https://www.equinix.com/partners/authorized-distributors",
+    "https://www.equinix.com/partners/technology-service-distributors",
+    "https://www.equinix.com/about/legal/terms",
+    "https://www.equinix.com/about/legal/privacy",
+    "https://www.equinix.com/about/legal/privacy/global-privacy-policy",
+    "https://www.equinix.com/about/legal/patents",
+    "https://www.equinix.com/about/legal/gender-pay-report",
+    "https://www.equinix.com/about/legal/ukmsa",
+    "https://www.equinix.com/#",
+    "https://www.equinix.com/sitemap-core.xml",
+    "https://www.equinix.com/sitemap-resources.xml",
+    "https://www.equinix.com/sitemap-prs.xml"
+  ],
+  "inventoryLimit": "Homepage links and top-level sitemap only; not a complete site census. Nested sitemap indexes not expanded.",
+  "resources": {
+    "/robots.txt": {
+      "status": 200,
+      "finalUrl": "https://www.equinix.com/robots.txt",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/plain; charset=UTF-8",
+      "elapsedMs": 1201,
+      "bytes": 56,
+      "body": "User-agent: *\n\nAllow: /\nDisallow: /content/dam/eqxcorp/*"
+    },
+    "/sitemap.xml": {
+      "status": 200,
+      "finalUrl": "https://www.equinix.com/sitemap.xml",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/xml",
+      "elapsedMs": 738,
+      "bytes": 392,
+      "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n    <sitemap>\n        <loc>https://www.equinix.com/sitemap-core.xml</loc>\n    </sitemap>\n    <sitemap>\n        <loc>https://www.equinix.com/sitemap-resources.xml</loc>\n    </sitemap>\n    <sitemap>\n        <loc>https://www.equinix.com/sitemap-prs.xml</loc>\n    </sitemap>\n</sitemapindex>"
+    }
+  },
+  "unavailable": [
+    "Authenticated rankings",
+    "AI product recommendations",
+    "Backlink totals",
+    "Field CWV",
+    "Private registration verification"
+  ]
+}

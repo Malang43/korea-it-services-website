@@ -1,0 +1,76 @@
+{
+  "query": "Rack and stack service providers in Korea",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "Rack and Stack South Korea | Server Installation Seoul",
+        "url": "https://www.rebootmonkey.com/en/south-korea/rack-and-stack"
+      },
+      {
+        "title": "Rack and Stack South Korea | Server Installation Seoul",
+        "url": "https://www.rebootmonkey.com/en/rack-and-stack/south-korea"
+      },
+      {
+        "title": "Rack and Stack in Seoul, South Korea | Reboot Monkey",
+        "url": "https://www.rebootmonkey.com/en/south-korea/seoul/rack-and-stack"
+      },
+      {
+        "title": "Smart Hands & Data Center Support in Korea | BlueIT",
+        "url": "https://blueit.kr/services/smart-hands-data-center/"
+      },
+      {
+        "title": "Rack and Network Design in Seoul | Reboot Monkey Services",
+        "url": "https://www.rebootmonkey.com/en/south-korea/seoul/rack-and-network-design"
+      },
+      {
+        "title": "Field deployment and smart hands in Seoul · Kuro Tech",
+        "url": "https://kurotech.io/field-services/"
+      },
+      {
+        "title": "Smart Hands South Korea | Layer 3+ Datacenter Support",
+        "url": "https://www.rebootmonkey.com/en/smart-hands/south-korea"
+      },
+      {
+        "title": "Server Migration South Korea | Physical DC Relocation",
+        "url": "https://www.rebootmonkey.com/en/south-korea/server-migration"
+      },
+      {
+        "title": "What Are Rack and Stack Services? | Hemmersbach",
+        "url": "https://www.hemmersbach.com/rack-and-stack"
+      },
+      {
+        "title": "PowerPoint 프레젠테이션",
+        "url": "https://company.kinx.net/wp-content/uploads/2025/06/KINX_IR_Book_Kor_250617.pdf#page=7"
+      },
+      {
+        "title": "Hardware Inventory in South Korea|Asset Audits and Inventory",
+        "url": "https://www.rebootmonkey.com/en/south-korea/asset-audits-and-inventory"
+      },
+      {
+        "title": "세기위더스",
+        "url": "https://blog.daara.co.kr/m/Seki"
+      },
+      {
+        "title": "Rack and Stack - Salute",
+        "url": "https://salute.com/lifecycle-of-services/operate/rack-and-stack/"
+      },
+      {
+        "title": "Our Business",
+        "url": "https://pantechcnieng.com/download/%ED%8C%AC%ED%83%9D%EC%94%A8%EC%95%A4%EC%95%84%EC%9D%B4%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81_2025.pdf#page=14"
+      },
+      {
+        "title": "Best colocation provider of 2025",
+        "url": "https://www.techradar.com/news/best-colocation-hosting"
+      },
+      {
+        "title": "Korean startup backed by Samsung and Arm launches rack-sized inference monsters, claims \"6x lower power consumption\" and up to 75% cheaper acquisition cost compared to Nvidia",
+        "url": "https://www.techradar.com/pro/korean-startup-backed-by-samsung-and-arm-launches-rack-sized-inference-monsters-claims-6x-lower-power-consumption-and-up-to-75-percent-cheaper-acquisition-cost-compared-to-nvidia"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

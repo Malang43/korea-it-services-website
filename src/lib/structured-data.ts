@@ -7,6 +7,7 @@ import { engineerPresentation } from './engineer-presentation';
 import { engineerProfileDates } from './profile-dates';
 import { engineerProjectScope } from '@/content/engineer-project-scope';
 import {pagePhotographs,photographSrc,serviceGalleryIds} from '@/content/infrastructure-photographs';
+import { searchMetadata } from '@/content/search';
 
 export function websiteData() {
   const root = `${siteConfig.origin}/`;
@@ -25,6 +26,10 @@ export function pageGraph(
   name: string,
   description: string,
 ) {
+  // Keep the graph consistent with the reviewed title and description sent to
+  // search engines, including overrides for the home and service pages.
+  const page = getPage(slug);
+  if (page) ({ title: name, description } = searchMetadata(page, locale));
   const root = `${siteConfig.origin}/`,
     home = locale === "ko" ? `${root}ko/` : root;
   const url = `${home}${slug ? `${slug}/` : ""}`;

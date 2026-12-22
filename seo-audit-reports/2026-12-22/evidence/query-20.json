@@ -1,0 +1,60 @@
+{
+  "query": "IT Engineer Dispatch Korea",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "Preferable - Crafting Careers IT Engineer — 경기도, 대한민국 | LinkedIn 채용공고",
+        "url": "https://kr.linkedin.com/jobs/view/it-engineer-at-preferable-crafting-careers-4484058557"
+      },
+      {
+        "title": "Preferable - Crafting Careers IT Support Engineer(수원) 채용중 | LinkedIn",
+        "url": "https://kr.linkedin.com/jobs/view/it-support-engineer-at-preferable-crafting-careers-4461238173"
+      },
+      {
+        "title": "IT Support Engineer Jobs in preferable.ai in Cheonan-si - South Korea | Dr. Job",
+        "url": "https://www.drjobpro.com/south-korea/jobs/it-support-engineer-cheonan-si-preferableai-MTIJ0NA68FBOTIS"
+      },
+      {
+        "title": "Preferable - Crafting Careers hiring IT Field Engineer / Technician - System / EUC / Desktop / Network / Service Desk / Help desk / Infra Onsite Support in Busan, Busan, South Korea | LinkedIn",
+        "url": "https://www.linkedin.com/jobs/view/it-field-engineer-technician-system-euc-desktop-network-service-desk-help-desk-infra-onsite-support-at-preferable-crafting-careers-4417029603"
+      },
+      {
+        "title": "[LG에릭슨] Field Dispatch Engineer 채용 | 고객상담_TM",
+        "url": "https://zighang.com/recruitment/33e5de53-8ebd-4c84-8709-bda808bd8767"
+      },
+      {
+        "title": "JS Network Operations IT Field Engineer (Busan) — 부산, 대한민국 | LinkedIn 채용공고",
+        "url": "https://kr.linkedin.com/jobs/view/it-field-engineer-busan-at-js-network-operations-4301119430"
+      },
+      {
+        "title": "Staff IT Operations Engineer (대구3 물류센터), South Korea | Coupang Careers",
+        "url": "https://www.coupang.jobs/en/jobs/8436068/staff-it-operations-engineer-%EB%8C%80%EA%B5%AC3-%EB%AC%BC%EB%A5%98%EC%84%BC%ED%84%B0/"
+      },
+      {
+        "title": "Staff IT Operations Engineer (대구 물류센터), Seoul, South Korea | Coupang Careers",
+        "url": "https://www.coupang.jobs/en/jobs/8404550/staff-it-operations-engineer-%EB%8C%80%EA%B5%AC-%EB%AC%BC%EB%A5%98%EC%84%BC%ED%84%B0/?gh_jid=8404550"
+      },
+      {
+        "title": "[LG에릭슨] Field Dispatch Engineer 채용 | 고객상담_TM",
+        "url": "https://zighang.com/recruitment/1444af54-9e22-4256-b3d2-b0aff3b44f75"
+      },
+      {
+        "title": "IT Technician (Helpdesk, Dispatch)",
+        "url": "https://kowork.kr/en/post/5089"
+      },
+      {
+        "title": "[LG에릭슨] Field Dispatch Engineer 채용 | 기획_전략_경영",
+        "url": "https://zighang.com/recruitment/2d64e7a0-7dac-426b-af1e-16f6772e734a"
+      },
+      {
+        "title": "IT Engineer — preferable.ai, south korea, 41, kr (Hiring Now) | South Korea Jobs Expertini",
+        "url": "https://kr.expertini.com/job/it-engineer-south-korea-41-kr-preferableai-643469886949041872/"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

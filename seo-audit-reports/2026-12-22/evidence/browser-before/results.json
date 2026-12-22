@@ -1,0 +1,298 @@
+{
+  "mode": "before",
+  "base": "http://127.0.0.1:3110",
+  "checkedAt": "2026-12-22T02:12:27.437Z",
+  "method": "Headless local Chromium; one unthrottled observation per page/viewport, not field CWV or Lighthouse. API writes blocked.",
+  "rows": [
+    {
+      "path": "/",
+      "width": 390,
+      "status": 200,
+      "h1": [
+        "Enterprise IT Support.On Demand in South Korea."
+      ],
+      "title": "Onsite IT Desk Korea | Smart Hands & IT Engineers",
+      "description": "Onsite IT support, smart hands, network installation and field engineering in South Korea for international businesses, MSPs and enterprise IT teams.",
+      "scrollWidth": 390,
+      "viewport": 390,
+      "lcp": 2872,
+      "cls": 0,
+      "requests": 26,
+      "transferBytes": 499196
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "status": 200,
+      "h1": [
+        "Enterprise IT Support.On Demand in South Korea."
+      ],
+      "title": "Onsite IT Desk Korea | Smart Hands & IT Engineers",
+      "description": "Onsite IT support, smart hands, network installation and field engineering in South Korea for international businesses, MSPs and enterprise IT teams.",
+      "scrollWidth": 768,
+      "viewport": 768,
+      "lcp": 1352,
+      "cls": 0.00022068684895833334,
+      "requests": 28,
+      "transferBytes": 510784
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "h1": [
+        "Enterprise IT Support.On Demand in South Korea."
+      ],
+      "title": "Onsite IT Desk Korea | Smart Hands & IT Engineers",
+      "description": "Onsite IT support, smart hands, network installation and field engineering in South Korea for international businesses, MSPs and enterprise IT teams.",
+      "scrollWidth": 1440,
+      "viewport": 1440,
+      "lcp": 1400,
+      "cls": 0.02499722069931774,
+      "requests": 29,
+      "transferBytes": 620194
+    },
+    {
+      "path": "/ko/",
+      "width": 390,
+      "status": 200,
+      "h1": [
+        "기업 IT 지원.대한민국에서, 필요한 순간."
+      ],
+      "title": "한국 현장 IT 지원 · 스마트 핸즈 | Onsite IT Desk",
+      "description": "해외 기업, MSP, 기업 IT팀을 위한 한국 현장 IT 지원, 스마트 핸즈, 네트워크 설치 및 엔지니어 파견 요청. 범위와 일정은 담당자 확인 후 확정합니다.",
+      "scrollWidth": 390,
+      "viewport": 390,
+      "lcp": 900,
+      "cls": 0.0011241130406989131,
+      "requests": 29,
+      "transferBytes": 2652544
+    },
+    {
+      "path": "/ko/",
+      "width": 768,
+      "status": 200,
+      "h1": [
+        "기업 IT 지원.대한민국에서, 필요한 순간."
+      ],
+      "title": "한국 현장 IT 지원 · 스마트 핸즈 | Onsite IT Desk",
+      "description": "해외 기업, MSP, 기업 IT팀을 위한 한국 현장 IT 지원, 스마트 핸즈, 네트워크 설치 및 엔지니어 파견 요청. 범위와 일정은 담당자 확인 후 확정합니다.",
+      "scrollWidth": 768,
+      "viewport": 768,
+      "lcp": 784,
+      "cls": 0.03160079621854801,
+      "requests": 29,
+      "transferBytes": 2652544
+    },
+    {
+      "path": "/ko/",
+      "width": 1440,
+      "status": 200,
+      "h1": [
+        "기업 IT 지원.대한민국에서, 필요한 순간."
+      ],
+      "title": "한국 현장 IT 지원 · 스마트 핸즈 | Onsite IT Desk",
+      "description": "해외 기업, MSP, 기업 IT팀을 위한 한국 현장 IT 지원, 스마트 핸즈, 네트워크 설치 및 엔지니어 파견 요청. 범위와 일정은 담당자 확인 후 확정합니다.",
+      "scrollWidth": 1440,
+      "viewport": 1440,
+      "lcp": 736,
+      "cls": 0,
+      "requests": 30,
+      "transferBytes": 2761954
+    },
+    {
+      "path": "/services/remote-smart-hands/",
+      "width": 390,
+      "status": 200,
+      "h1": [
+        "Smart Hands & Remote Hands"
+      ],
+      "title": "Smart Hands & Remote Hands Korea | Onsite IT Desk",
+      "description": "Onsite IT Desk connects your remote technical team with local hands-on support.",
+      "scrollWidth": 390,
+      "viewport": 390,
+      "lcp": 1196,
+      "cls": 0,
+      "requests": 24,
+      "transferBytes": 379712
+    },
+    {
+      "path": "/services/remote-smart-hands/",
+      "width": 768,
+      "status": 200,
+      "h1": [
+        "Smart Hands & Remote Hands"
+      ],
+      "title": "Smart Hands & Remote Hands Korea | Onsite IT Desk",
+      "description": "Onsite IT Desk connects your remote technical team with local hands-on support.",
+      "scrollWidth": 768,
+      "viewport": 768,
+      "lcp": 620,
+      "cls": 0,
+      "requests": 24,
+      "transferBytes": 374682
+    },
+    {
+      "path": "/services/remote-smart-hands/",
+      "width": 1440,
+      "status": 200,
+      "h1": [
+        "Smart Hands & Remote Hands"
+      ],
+      "title": "Smart Hands & Remote Hands Korea | Onsite IT Desk",
+      "description": "Onsite IT Desk connects your remote technical team with local hands-on support.",
+      "scrollWidth": 1440,
+      "viewport": 1440,
+      "lcp": 612,
+      "cls": 0,
+      "requests": 24,
+      "transferBytes": 379712
+    },
+    {
+      "path": "/ko/services/remote-smart-hands/",
+      "width": 390,
+      "status": 200,
+      "h1": [
+        "스마트 핸즈 및 리모트 핸즈"
+      ],
+      "title": "한국 스마트 핸즈 · 리모트 핸즈 | Onsite IT Desk",
+      "description": "Onsite IT Desk는 원격 기술팀과 국내 현장 지원을 연결합니다.",
+      "scrollWidth": 390,
+      "viewport": 390,
+      "lcp": 852,
+      "cls": 0,
+      "requests": 25,
+      "transferBytes": 2521472
+    },
+    {
+      "path": "/ko/services/remote-smart-hands/",
+      "width": 768,
+      "status": 200,
+      "h1": [
+        "스마트 핸즈 및 리모트 핸즈"
+      ],
+      "title": "한국 스마트 핸즈 · 리모트 핸즈 | Onsite IT Desk",
+      "description": "Onsite IT Desk는 원격 기술팀과 국내 현장 지원을 연결합니다.",
+      "scrollWidth": 768,
+      "viewport": 768,
+      "lcp": 752,
+      "cls": 0,
+      "requests": 25,
+      "transferBytes": 2516442
+    },
+    {
+      "path": "/ko/services/remote-smart-hands/",
+      "width": 1440,
+      "status": 200,
+      "h1": [
+        "스마트 핸즈 및 리모트 핸즈"
+      ],
+      "title": "한국 스마트 핸즈 · 리모트 핸즈 | Onsite IT Desk",
+      "description": "Onsite IT Desk는 원격 기술팀과 국내 현장 지원을 연결합니다.",
+      "scrollWidth": 1440,
+      "viewport": 1440,
+      "lcp": 1276,
+      "cls": 0.006444862965564591,
+      "requests": 25,
+      "transferBytes": 2521472
+    },
+    {
+      "path": "/services/onsite-it-field-engineering/",
+      "width": 390,
+      "status": 200,
+      "h1": [
+        "Onsite IT Field Engineering"
+      ],
+      "title": "Onsite IT Field Engineering Korea | Onsite IT Desk",
+      "description": "Practical onsite assistance for deployments, incidents and scheduled maintenance. Connect your remote engineering team with the equipment and people at your South Korean site.",
+      "scrollWidth": 390,
+      "viewport": 390,
+      "lcp": 448,
+      "cls": 0,
+      "requests": 24,
+      "transferBytes": 396922
+    },
+    {
+      "path": "/services/onsite-it-field-engineering/",
+      "width": 768,
+      "status": 200,
+      "h1": [
+        "Onsite IT Field Engineering"
+      ],
+      "title": "Onsite IT Field Engineering Korea | Onsite IT Desk",
+      "description": "Practical onsite assistance for deployments, incidents and scheduled maintenance. Connect your remote engineering team with the equipment and people at your South Korean site.",
+      "scrollWidth": 768,
+      "viewport": 768,
+      "lcp": 456,
+      "cls": 0,
+      "requests": 24,
+      "transferBytes": 410394
+    },
+    {
+      "path": "/services/onsite-it-field-engineering/",
+      "width": 1440,
+      "status": 200,
+      "h1": [
+        "Onsite IT Field Engineering"
+      ],
+      "title": "Onsite IT Field Engineering Korea | Onsite IT Desk",
+      "description": "Practical onsite assistance for deployments, incidents and scheduled maintenance. Connect your remote engineering team with the equipment and people at your South Korean site.",
+      "scrollWidth": 1440,
+      "viewport": 1440,
+      "lcp": 456,
+      "cls": 0,
+      "requests": 24,
+      "transferBytes": 396922
+    },
+    {
+      "path": "/ko/services/onsite-it-field-engineering/",
+      "width": 390,
+      "status": 200,
+      "h1": [
+        "현장 IT 엔지니어링"
+      ],
+      "title": "현장 IT 엔지니어링 · 한국 | Onsite IT Desk",
+      "description": "장비 구축, 장애 대응, 정기 유지보수에 필요한 현장 기술을 지원합니다. 해외 엔지니어링 팀과 한국 현장의 장비 및 담당자를 연결합니다.",
+      "scrollWidth": 390,
+      "viewport": 390,
+      "lcp": 948,
+      "cls": 0.00043467899886355564,
+      "requests": 24,
+      "transferBytes": 480694
+    },
+    {
+      "path": "/ko/services/onsite-it-field-engineering/",
+      "width": 768,
+      "status": 200,
+      "h1": [
+        "현장 IT 엔지니어링"
+      ],
+      "title": "현장 IT 엔지니어링 · 한국 | Onsite IT Desk",
+      "description": "장비 구축, 장애 대응, 정기 유지보수에 필요한 현장 기술을 지원합니다. 해외 엔지니어링 팀과 한국 현장의 장비 및 담당자를 연결합니다.",
+      "scrollWidth": 768,
+      "viewport": 768,
+      "lcp": 1136,
+      "cls": 0,
+      "requests": 24,
+      "transferBytes": 494166
+    },
+    {
+      "path": "/ko/services/onsite-it-field-engineering/",
+      "width": 1440,
+      "status": 200,
+      "h1": [
+        "현장 IT 엔지니어링"
+      ],
+      "title": "현장 IT 엔지니어링 · 한국 | Onsite IT Desk",
+      "description": "장비 구축, 장애 대응, 정기 유지보수에 필요한 현장 기술을 지원합니다. 해외 엔지니어링 팀과 한국 현장의 장비 및 담당자를 연결합니다.",
+      "scrollWidth": 1440,
+      "viewport": 1440,
+      "lcp": 1064,
+      "cls": 0,
+      "requests": 24,
+      "transferBytes": 480694
+    }
+  ],
+  "errors": [],
+  "failures": []
+}

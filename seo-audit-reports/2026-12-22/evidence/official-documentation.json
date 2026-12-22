@@ -1,0 +1,25 @@
+{
+  "checkedDate": "2026-12-22",
+  "sources": [
+    {
+      "title": "Google AI guidance",
+      "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+      "observation": "Retrieved; SEO and crawl/index eligibility remain relevant."
+    },
+    {
+      "title": "OpenAI crawler documentation",
+      "url": "https://developers.openai.com/api/docs/bots",
+      "observation": "Retrieved; OAI-SearchBot search and GPTBot training permissions are independent."
+    },
+    {
+      "title": "Perplexity crawlers",
+      "url": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers",
+      "observation": "Retrieved; review documented crawler controls and current network identities."
+    },
+    {
+      "title": "Anthropic crawler documentation",
+      "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+      "observation": "Retrieved; distinguish search, user retrieval and training crawlers."
+    }
+  ]
+}

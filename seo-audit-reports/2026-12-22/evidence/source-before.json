@@ -1,0 +1,638 @@
+[
+  {
+    "slug": "become-a-partner",
+    "locale": "en",
+    "title": "Become Our IT Service Partner in South Korea | Onsite IT Desk",
+    "description": "Apply for technical collaboration with Onsite IT Desk in South Korea. Engineers, MSPs, specialist service companies and suppliers can submit a secure application for manual review."
+  },
+  {
+    "slug": "become-a-partner",
+    "locale": "ko",
+    "title": "한국 IT 서비스 파트너 신청 | Onsite IT Desk",
+    "description": "Onsite IT Desk와 한국 현장 기술 협력을 신청하세요. 엔지니어, MSP, 전문 서비스 기업 및 공급사는 안전한 신청서를 제출하고 담당자 검토를 받을 수 있습니다."
+  },
+  {
+    "slug": "book-engineer",
+    "locale": "en",
+    "title": "Book an IT Engineer in Korea | Onsite IT Desk",
+    "description": "Request an onsite engineer in South Korea. Share your service, location and preferred schedule; availability and scope require manual confirmation."
+  },
+  {
+    "slug": "book-engineer",
+    "locale": "ko",
+    "title": "한국 현장 IT 엔지니어 요청 | Onsite IT Desk",
+    "description": "한국 현장 IT 엔지니어를 요청하세요. 서비스, 위치, 희망 일정을 알려 주시면 담당자가 범위와 엔지니어 가용 여부를 확인합니다. 요청만으로 예약이 확정되지 않습니다."
+  },
+  {
+    "slug": "get-quotation",
+    "locale": "en",
+    "title": "IT Support Quotation Korea | Onsite IT Desk",
+    "description": "Request a project quotation for onsite IT support, smart hands or infrastructure work in South Korea. Scope, travel and pricing are confirmed individually."
+  },
+  {
+    "slug": "get-quotation",
+    "locale": "ko",
+    "title": "한국 IT 지원 견적 요청 | Onsite IT Desk",
+    "description": "한국 현장 IT 지원, 스마트 핸즈 및 인프라 작업 견적을 요청하세요. 작업 범위, 출장 조건, 비용은 개별 협의 후 확정합니다."
+  },
+  {
+    "slug": "pricing",
+    "locale": "en",
+    "title": "IT Support Pricing in Korea | Onsite IT Desk",
+    "description": "Plan onsite and remote IT support in South Korea. Prepare a nonbinding estimate request; rates, travel, scope and availability need a confirmed quotation."
+  },
+  {
+    "slug": "pricing",
+    "locale": "ko",
+    "title": "한국 현장 IT 지원 요금 및 견적 | Onsite IT Desk",
+    "description": "한국 현장 및 원격 IT 지원 견적을 준비하세요. 요금, 출장비, 작업 범위와 가용 일정은 개별 견적 확인 후 확정합니다."
+  },
+  {
+    "slug": "",
+    "locale": "en",
+    "title": "Onsite IT Desk Korea | Smart Hands & IT Engineers",
+    "description": "Onsite IT support, smart hands, network installation and field engineering in South Korea for international businesses, MSPs and enterprise IT teams."
+  },
+  {
+    "slug": "",
+    "locale": "ko",
+    "title": "한국 현장 IT 지원 · 스마트 핸즈 | Onsite IT Desk",
+    "description": "해외 기업, MSP, 기업 IT팀을 위한 한국 현장 IT 지원, 스마트 핸즈, 네트워크 설치 및 엔지니어 파견 요청. 범위와 일정은 담당자 확인 후 확정합니다."
+  },
+  {
+    "slug": "services",
+    "locale": "en",
+    "title": "IT Infrastructure Services | Onsite IT Desk",
+    "description": "Explore technical services for enterprise infrastructure, onsite engineering and workplace IT in South Korea."
+  },
+  {
+    "slug": "services",
+    "locale": "ko",
+    "title": "IT 인프라 서비스 | Onsite IT Desk",
+    "description": "한국 기업 현장을 위한 인프라, 현장 엔지니어링, 업무용 IT 분야의 기술 서비스를 살펴보세요."
+  },
+  {
+    "slug": "industries",
+    "locale": "en",
+    "title": "Industries & Delivery Teams | Onsite IT Desk",
+    "description": "Local engineering support for international IT vendors, MSPs, enterprises, data center operators and system integrators."
+  },
+  {
+    "slug": "industries",
+    "locale": "ko",
+    "title": "산업별 지원 및 협업 | Onsite IT Desk",
+    "description": "해외 IT 기업, MSP, 기업 IT 부서, 데이터센터 운영사, 시스템 통합업체를 위한 현지 기술 지원입니다."
+  },
+  {
+    "slug": "projects",
+    "locale": "en",
+    "title": "Professional Engineering Experience | Onsite IT Desk",
+    "description": "Explore documented prior engineering assignments in network deployment, migration, endpoint investigation and workplace support."
+  },
+  {
+    "slug": "projects",
+    "locale": "ko",
+    "title": "전문 엔지니어링 경험 | Onsite IT Desk",
+    "description": "네트워크 구축, 마이그레이션, 엔드포인트 조사, 업무 현장 지원에 관한 이전 전문 엔지니어링 경험을 소개합니다."
+  },
+  {
+    "slug": "technology-expertise",
+    "locale": "en",
+    "title": "Technology Expertise | Onsite IT Desk",
+    "description": "Practical experience with Cisco, Meraki, Juniper, Fortinet, Windows, Microsoft Intune, Active Directory and enterprise hardware."
+  },
+  {
+    "slug": "technology-expertise",
+    "locale": "ko",
+    "title": "기술 역량 | Onsite IT Desk",
+    "description": "Cisco, Meraki, Juniper, Fortinet, Windows, Microsoft Intune, Active Directory 및 기업 하드웨어 실무 경험을 소개합니다."
+  },
+  {
+    "slug": "about",
+    "locale": "en",
+    "title": "About Onsite IT Desk | Onsite IT Desk",
+    "description": "An independent South Korea-focused IT infrastructure service brand built around practical engineering, remote coordination and clear documentation."
+  },
+  {
+    "slug": "about",
+    "locale": "ko",
+    "title": "온사이트 IT 지원 소개 | Onsite IT Desk",
+    "description": "실무 엔지니어링, 원격 협업, 명확한 문서화를 바탕으로 한국 현장에 집중하는 독립 IT 인프라 서비스 브랜드입니다."
+  },
+  {
+    "slug": "insights",
+    "locale": "en",
+    "title": "Insights & Resources | Onsite IT Desk",
+    "description": "Practical preparation guides for onsite IT work, network change windows and responsible equipment handovers in Korea."
+  },
+  {
+    "slug": "insights",
+    "locale": "ko",
+    "title": "인사이트 및 자료 | Onsite IT Desk",
+    "description": "한국 현장 IT 작업, 네트워크 변경 시간, 책임 있는 장비 인수인계를 위한 실무 준비 자료입니다."
+  },
+  {
+    "slug": "insights/onsite-project-checklist",
+    "locale": "en",
+    "title": "Preparing an Onsite IT Work Order | Onsite IT Desk",
+    "description": "A practical checklist for equipment details, access requirements, change control and technical handover before an onsite IT visit."
+  },
+  {
+    "slug": "insights/onsite-project-checklist",
+    "locale": "ko",
+    "title": "현장 IT 작업 지시서 준비 | Onsite IT Desk",
+    "description": "현장 IT 방문 전 장비 정보, 출입 요건, 변경 관리, 기술 인수인계를 준비하기 위한 실무 체크리스트입니다."
+  },
+  {
+    "slug": "insights/network-change-readiness",
+    "locale": "en",
+    "title": "Network Change & Rollback Readiness | Onsite IT Desk",
+    "description": "Prepare port maps, remote access, test criteria and rollback decisions before a network migration window."
+  },
+  {
+    "slug": "insights/network-change-readiness",
+    "locale": "ko",
+    "title": "네트워크 변경 및 롤백 준비 | Onsite IT Desk",
+    "description": "네트워크 변경 전 포트 구성, 원격 접근, 시험 기준, 롤백 판단 절차를 준비하세요."
+  },
+  {
+    "slug": "contact",
+    "locale": "en",
+    "title": "Contact Our Korea IT Support Team | Onsite IT Desk",
+    "description": "Contact Onsite IT Desk about engineering requirements in South Korea. Submit your project details for manual review and scope confirmation."
+  },
+  {
+    "slug": "contact",
+    "locale": "ko",
+    "title": "한국 IT 지원 문의 | Onsite IT Desk",
+    "description": "한국 현장 IT 작업을 문의하세요. 프로젝트 정보를 보내 주시면 담당자가 요구사항, 작업 범위 및 일정을 확인합니다."
+  },
+  {
+    "slug": "privacy",
+    "locale": "en",
+    "title": "Privacy & Review Notice | Onsite IT Desk",
+    "description": "Understand how the Onsite IT Support review website handles local form entries, hosting requests and future business contact configuration."
+  },
+  {
+    "slug": "privacy",
+    "locale": "ko",
+    "title": "개인정보 및 검토 사이트 안내 | Onsite IT Desk",
+    "description": "온사이트 IT 지원 검토 사이트의 양식 입력, 호스팅 요청, 향후 사업 연락 수단 설정에 대해 안내합니다."
+  },
+  {
+    "slug": "capability-statement",
+    "locale": "en",
+    "title": "Engineering Capabilities | Onsite IT Desk",
+    "description": "Review Onsite IT Support technical scope, delivery process and engagement boundaries for onsite IT projects in South Korea."
+  },
+  {
+    "slug": "capability-statement",
+    "locale": "ko",
+    "title": "엔지니어링 역량 안내 | Onsite IT Desk",
+    "description": "한국 현장 IT 프로젝트를 위한 온사이트 IT 지원의 기술 범위, 수행 절차, 협의 사항을 확인하세요."
+  },
+  {
+    "slug": "engineers",
+    "locale": "en",
+    "title": "Book IT Engineers in South Korea | Onsite IT Desk",
+    "description": "Meet IT engineers in South Korea and explore profiles, technical skills, working languages and hourly rates. Request onsite engineering in South Korea."
+  },
+  {
+    "slug": "engineers",
+    "locale": "ko",
+    "title": "한국 IT 엔지니어 예약 | Onsite IT Desk",
+    "description": "한국 IT 엔지니어의 전문 분야, 기술, 업무 언어와 시간당 요금을 확인하고 현장 IT 지원을 요청하세요."
+  },
+  {
+    "slug": "engineers/oit-188e7c63f710",
+    "locale": "en",
+    "title": "Lee | Fiber & Network Engineer in Busan, Korea | Onsite IT Desk",
+    "description": "Meet Lee, an L2 engineer in Busan for fiber connectivity, structured cabling and network checks. Korean — Native; English — Expert. Request a scoped visit."
+  },
+  {
+    "slug": "engineers/oit-188e7c63f710",
+    "locale": "ko",
+    "title": "Lee | 부산 네트워크·광 연결 엔지니어 | Onsite IT Desk",
+    "description": "부산에서 광 연결, 구조화 배선과 네트워크 점검을 지원하는 L2 Lee 엔지니어를 소개합니다. 한국어는 모국어이며 영어는 전문가 수준입니다. 방문 전 업무 범위와 일정을 확인하세요."
+  },
+  {
+    "slug": "engineers/oit-f8b2a288be87",
+    "locale": "en",
+    "title": "Deep | Network Infrastructure Engineer in Seoul, Korea | Onsite IT Desk",
+    "description": "Deep handles LAN/WAN, router, switch and firewall support in Seoul. L2 engineer; English — Native, Korean — Expert. Confirm scope and availability."
+  },
+  {
+    "slug": "engineers/oit-f8b2a288be87",
+    "locale": "ko",
+    "title": "Deep | 서울 네트워크 인프라 엔지니어 | Onsite IT Desk",
+    "description": "서울에서 LAN/WAN, 라우터·스위치와 방화벽 지원을 담당하는 L2 Deep 엔지니어입니다. 영어는 모국어이며 한국어는 전문가 수준입니다. 장비와 필요한 작업을 알려 주세요."
+  },
+  {
+    "slug": "engineers/oit-b246fafb5a55",
+    "locale": "en",
+    "title": "Engli | Desktop & IT Support Engineer in Seoul, Korea | Onsite IT Desk",
+    "description": "Engli provides L1 IT assistance in Seoul, including service desk tasks, device checks and desktop troubleshooting. Working language: English."
+  },
+  {
+    "slug": "engineers/oit-b246fafb5a55",
+    "locale": "ko",
+    "title": "Engli | 서울 데스크톱·IT 지원 엔지니어 | Onsite IT Desk",
+    "description": "서울에서 서비스 데스크 업무, 장치 점검과 데스크톱 문제 해결을 지원하는 L1 Engli 엔지니어입니다. 업무 언어는 영어입니다. 사용자 증상과 대상 장치를 알려 주세요."
+  },
+  {
+    "slug": "engineers/oit-107b7b350409",
+    "locale": "en",
+    "title": "Jeff | Server & Data Center Engineer in Seoul, Korea | Onsite IT Desk",
+    "description": "Jeff is an L3 engineer in Seoul for server hardware diagnostics and rack installation. Working languages: English and Korean. Discuss your site requirements."
+  },
+  {
+    "slug": "engineers/oit-107b7b350409",
+    "locale": "ko",
+    "title": "Jeff | 서울 서버·데이터센터 엔지니어 | Onsite IT Desk",
+    "description": "서버 지원, 하드웨어 진단과 랙 설치를 다루는 서울의 L3 Jeff 엔지니어입니다. 영어와 한국어로 업무를 수행합니다. 방문 전에 장비, 출입 조건과 완료 확인 기준을 협의하세요."
+  },
+  {
+    "slug": "engineers/oit-2a8ff7fdb611",
+    "locale": "en",
+    "title": "Jhon | Smart Hands & Network Engineer in Busan, Korea | Onsite IT Desk",
+    "description": "Jhon offers L2 Smart Hands, network checks and technical documentation in Busan. English-speaking coordination for remote teams and international MSPs."
+  },
+  {
+    "slug": "engineers/oit-2a8ff7fdb611",
+    "locale": "ko",
+    "title": "Jhon | 부산 스마트 핸즈·네트워크 엔지니어 | Onsite IT Desk",
+    "description": "부산의 L2 Jhon 엔지니어는 네트워크 지원, 장치 점검과 기술 문서화를 다룹니다. 영어로 원격팀이나 해외 MSP와 현장 업무를 조율할 수 있으며 작업 범위는 사전에 확인합니다."
+  },
+  {
+    "slug": "engineers/oit-c66df8b36557",
+    "locale": "en",
+    "title": "Kathi | Desktop & Reimaging Engineer in Seoul, Korea | Onsite IT Desk",
+    "description": "Kathi supports desktop troubleshooting, approved reimaging and asset records in Seoul. L1 engineer working in English; product-specific tasks require review."
+  },
+  {
+    "slug": "engineers/oit-c66df8b36557",
+    "locale": "ko",
+    "title": "Kathi | 서울 데스크톱·재이미징 엔지니어 | Onsite IT Desk",
+    "description": "서울에서 데스크톱 문제 해결, 승인된 재이미징과 자산 기록을 지원하는 L1 Kathi 엔지니어입니다. 업무 언어는 영어이며 특정 제품 관련 작업은 별도로 확인합니다."
+  },
+  {
+    "slug": "engineers/oit-4658e29dc34b",
+    "locale": "en",
+    "title": "Kim | Infrastructure & Change Support Engineer in Seoul, Korea | Onsite IT Desk",
+    "description": "Kim combines L3 infrastructure diagnostics, server support and change coordination in Seoul. Working languages: English and Korean. Review the technical scope."
+  },
+  {
+    "slug": "engineers/oit-4658e29dc34b",
+    "locale": "ko",
+    "title": "Kim | 서울 인프라·변경 지원 엔지니어 | Onsite IT Desk",
+    "description": "서울의 L3 Kim 엔지니어는 인프라 진단, 서버 지원과 변경 조율을 함께 다룹니다. 영어와 한국어로 업무를 수행하며 고객 담당자와 작업 순서 및 보고 범위를 협의합니다."
+  },
+  {
+    "slug": "engineers/oit-ee19c5563f6e",
+    "locale": "en",
+    "title": "Park | Enterprise Server Support Engineer in Seoul, Korea | Onsite IT Desk",
+    "description": "Park supports enterprise server checks, infrastructure diagnostics and technical handover in Seoul. L3 engineer working in English and Korean."
+  },
+  {
+    "slug": "engineers/oit-ee19c5563f6e",
+    "locale": "ko",
+    "title": "Park | 서울 기업 서버 지원 엔지니어 | Onsite IT Desk",
+    "description": "서버 점검, 인프라 진단과 기술 문서화를 지원하는 서울의 L3 Park 엔지니어입니다. 영어와 한국어로 업무를 수행합니다. 필요한 점검 항목과 인수인계 형식을 알려 주세요."
+  },
+  {
+    "slug": "engineers/oit-988375c6f678",
+    "locale": "en",
+    "title": "Ravi | Rack & Stack Engineer in Incheon, Korea | Onsite IT Desk",
+    "description": "Ravi handles L2 Rack and Stack tasks in Incheon, including cable labeling and equipment handover. Working language: English. Confirm the rack plan before booking."
+  },
+  {
+    "slug": "engineers/oit-988375c6f678",
+    "locale": "ko",
+    "title": "Ravi | 인천 랙 설치·장비 배치 엔지니어 | Onsite IT Desk",
+    "description": "인천에서 랙 설치·장비 배치, 케이블 라벨링과 장비 인수인계를 지원하는 L2 Ravi 엔지니어입니다. 업무 언어는 영어입니다. 예약 전에 랙 계획과 장착 요건을 확인하세요."
+  },
+  {
+    "slug": "engineers/oit-02fe74957d28",
+    "locale": "en",
+    "title": "Stefan | Server & Network Support Engineer in Gyeonggi-do, Korea | Onsite IT Desk",
+    "description": "Stefan provides L2 server and network checks with hardware diagnostics in Gyeonggi-do. Working language: English. Share the exact site address for review."
+  },
+  {
+    "slug": "engineers/oit-02fe74957d28",
+    "locale": "ko",
+    "title": "Stefan | 경기도 서버·네트워크 지원 엔지니어 | Onsite IT Desk",
+    "description": "경기도에서 서버 지원, 네트워크 점검과 하드웨어 진단을 다루는 L2 Stefan 엔지니어입니다. 업무 언어는 영어이며 방문 가능 여부를 확인하려면 정확한 현장 주소가 필요합니다."
+  },
+  {
+    "slug": "service-areas",
+    "locale": "en",
+    "title": "Onsite IT Support Service Areas in South Korea | Onsite IT Desk",
+    "description": "Plan onsite IT work in Seoul, Incheon, Gyeonggi-do and other South Korean regions. Site access, travel and engineer availability require confirmation."
+  },
+  {
+    "slug": "service-areas",
+    "locale": "ko",
+    "title": "한국 현장 IT 지원 요청 지역 | Onsite IT Desk",
+    "description": "서울, 인천, 경기도 및 전국 현장 IT 지원을 요청하세요. 지역별 출입 조건, 출장과 엔지니어 가용 여부는 개별 확인이 필요합니다."
+  },
+  {
+    "slug": "insights/smart-hands-vs-remote-hands",
+    "locale": "en",
+    "title": "Smart hands vs remote hands in Korea | Onsite IT Desk",
+    "description": "Choose a practical support scope for a remotely managed site, without relying on ambiguous service labels."
+  },
+  {
+    "slug": "insights/smart-hands-vs-remote-hands",
+    "locale": "ko",
+    "title": "한국 스마트 핸즈와 리모트 핸즈 비교 | Onsite IT Desk",
+    "description": "서비스 명칭보다 실제 작업과 책임을 기준으로 원격 관리 현장의 지원 범위를 정리합니다."
+  },
+  {
+    "slug": "insights/rack-and-stack-readiness",
+    "locale": "en",
+    "title": "Rack and stack preparation checklist | Onsite IT Desk",
+    "description": "Plan equipment, rack access, cabling and acceptance before a supervised server installation."
+  },
+  {
+    "slug": "insights/rack-and-stack-readiness",
+    "locale": "ko",
+    "title": "서버 랙 설치 사전 준비 체크리스트 | Onsite IT Desk",
+    "description": "감독하에 진행하는 서버 설치 전 장비, 랙 접근, 케이블과 인수 기준을 확인합니다."
+  },
+  {
+    "slug": "services/onsite-it-field-engineering",
+    "locale": "en",
+    "title": "Onsite IT Field Engineering Korea | Onsite IT Desk",
+    "description": "Practical onsite assistance for deployments, incidents and scheduled maintenance. Connect your remote engineering team with the equipment and people at your South Korean site."
+  },
+  {
+    "slug": "services/onsite-it-field-engineering",
+    "locale": "ko",
+    "title": "현장 IT 엔지니어링 · 한국 | Onsite IT Desk",
+    "description": "장비 구축, 장애 대응, 정기 유지보수에 필요한 현장 기술을 지원합니다. 해외 엔지니어링 팀과 한국 현장의 장비 및 담당자를 연결합니다."
+  },
+  {
+    "slug": "services/network-infrastructure",
+    "locale": "en",
+    "title": "Network Installation & Engineer Support Korea | Onsite IT Desk",
+    "description": "Keep enterprise connectivity projects moving with onsite network engineers for installation, LAN/WAN troubleshooting and planned migrations."
+  },
+  {
+    "slug": "services/network-infrastructure",
+    "locale": "ko",
+    "title": "한국 네트워크 구축 · 현장 엔지니어 지원 | Onsite IT Desk",
+    "description": "설치, LAN/WAN 문제 해결과 계획 이전을 위한 현장 네트워크 엔지니어를 연결합니다."
+  },
+  {
+    "slug": "services/server-data-center",
+    "locale": "en",
+    "title": "Rack & Stack, Server & Data Center Support Korea | Onsite IT Desk",
+    "description": "Onsite IT Desk provides physical infrastructure support for enterprise servers and data center equipment."
+  },
+  {
+    "slug": "services/server-data-center",
+    "locale": "ko",
+    "title": "한국 서버 랙 설치 · 데이터센터 지원 | Onsite IT Desk",
+    "description": "Onsite IT Desk는 기업 서버와 데이터센터 장비의 물리 인프라를 지원합니다."
+  },
+  {
+    "slug": "services/remote-smart-hands",
+    "locale": "en",
+    "title": "Smart Hands & Remote Hands Korea | Onsite IT Desk",
+    "description": "Onsite IT Desk connects your remote technical team with local hands-on support."
+  },
+  {
+    "slug": "services/remote-smart-hands",
+    "locale": "ko",
+    "title": "한국 스마트 핸즈 · 리모트 핸즈 | Onsite IT Desk",
+    "description": "Onsite IT Desk는 원격 기술팀과 국내 현장 지원을 연결합니다."
+  },
+  {
+    "slug": "services/desktop-euc-support",
+    "locale": "en",
+    "title": "Desktop & EUC Support Korea | Intune & Windows | Onsite IT Desk",
+    "description": "Support business users with onsite desktop engineers for workstation checks, troubleshooting and endpoint deployment."
+  },
+  {
+    "slug": "services/desktop-euc-support",
+    "locale": "ko",
+    "title": "한국 기업 PC 유지보수 · EUC 지원 | Onsite IT Desk",
+    "description": "PC 점검, 문제 해결과 엔드포인트 배포를 위한 현장 데스크톱 엔지니어를 지원합니다."
+  },
+  {
+    "slug": "services/microsoft-endpoint-support",
+    "locale": "en",
+    "title": "Microsoft Enterprise & Endpoint Support Korea | Onsite IT Desk",
+    "description": "Support for Microsoft workplace environments and device deployment. Investigate enrollment, configuration and compliance issues alongside the administrators responsible for your tenant."
+  },
+  {
+    "slug": "services/microsoft-endpoint-support",
+    "locale": "ko",
+    "title": "Microsoft 기업 환경 및 엔드포인트 지원 · 한국 | Onsite IT Desk",
+    "description": "Microsoft 업무 환경과 장치 배포를 지원합니다. 테넌트 관리자와 협력하여 등록, 구성, 규정 준수 문제를 점검합니다."
+  },
+  {
+    "slug": "services/it-asset-lifecycle",
+    "locale": "en",
+    "title": "IT Asset Decommissioning & Disposal Coordination Korea | Onsite IT Desk",
+    "description": "Onsite IT Desk supports the physical retirement of enterprise IT equipment through equipment identification, de-racking, disconnection and organized handover."
+  },
+  {
+    "slug": "services/it-asset-lifecycle",
+    "locale": "ko",
+    "title": "한국 IT 자산 철거 · 전산장비 폐기 협의 | Onsite IT Desk",
+    "description": "Onsite IT Desk는 장비 식별, 랙 분리, 연결 해제와 체계적인 인수인계로 기업 IT 장비의 물리 철거를 지원합니다."
+  },
+  {
+    "slug": "services/structured-cabling-migration",
+    "locale": "en",
+    "title": "Structured Cabling & Network Migration Korea | Onsite IT Desk",
+    "description": "Physical connectivity support for network changes. Confirm patching plans, cable labels, test steps and rollback criteria with your engineering team before work begins."
+  },
+  {
+    "slug": "services/structured-cabling-migration",
+    "locale": "ko",
+    "title": "구내 배선 및 네트워크 마이그레이션 · 한국 | Onsite IT Desk",
+    "description": "네트워크 변경에 필요한 물리적 연결 작업을 지원합니다. 작업 전 엔지니어링 팀과 패치 계획, 케이블 라벨, 시험 절차, 롤백 기준을 확인합니다."
+  },
+  {
+    "slug": "services/av-workplace-technology",
+    "locale": "en",
+    "title": "AV & Meeting Room IT Support Korea | Onsite IT Desk",
+    "description": "Keep meeting spaces ready for business with AV installation and conference room IT support in Korea."
+  },
+  {
+    "slug": "services/av-workplace-technology",
+    "locale": "ko",
+    "title": "한국 회의실 AV · 화상회의 현장 지원 | Onsite IT Desk",
+    "description": "국내 AV 설치와 회의실 IT 지원으로 업무 공간을 준비하세요."
+  },
+  {
+    "slug": "services/it-equipment-supply-fiber-optics",
+    "locale": "en",
+    "title": "IT Equipment & Fiber Optic Sourcing Enquiries Korea | Onsite IT Desk",
+    "description": "Onsite IT Desk reviews equipment sourcing requests for network infrastructure, enterprise server hardware and replacement parts."
+  },
+  {
+    "slug": "services/it-equipment-supply-fiber-optics",
+    "locale": "ko",
+    "title": "한국 네트워크 장비 · 광케이블 공급 문의 | Onsite IT Desk",
+    "description": "Onsite IT Desk는 네트워크 인프라, 기업 서버 하드웨어와 교체 부품 조달 문의를 검토합니다."
+  },
+  {
+    "slug": "projects/enterprise-network-deployment",
+    "locale": "en",
+    "title": "Enterprise network equipment deployment | Onsite IT Desk",
+    "description": "Onsite installation assistance for an enterprise network equipment deployment, coordinated with a remote technical team."
+  },
+  {
+    "slug": "projects/enterprise-network-deployment",
+    "locale": "ko",
+    "title": "기업 네트워크 장비 구축 | Onsite IT Desk",
+    "description": "원격 기술팀과 협력하여 수행한 기업 네트워크 장비 구축 현장 지원 경험입니다."
+  },
+  {
+    "slug": "projects/network-migration-rollback",
+    "locale": "en",
+    "title": "Network migration & rollback | Onsite IT Desk",
+    "description": "Physical network migration assistance with remote technical coordination and rollback activity."
+  },
+  {
+    "slug": "projects/network-migration-rollback",
+    "locale": "ko",
+    "title": "네트워크 마이그레이션 및 롤백 | Onsite IT Desk",
+    "description": "원격 기술팀과 협력하여 네트워크 변경 및 롤백을 지원한 경험입니다."
+  },
+  {
+    "slug": "projects/enterprise-endpoint-support",
+    "locale": "en",
+    "title": "Enterprise endpoint investigation | Onsite IT Desk",
+    "description": "Investigation of device compliance and update behavior within a Microsoft endpoint environment."
+  },
+  {
+    "slug": "projects/enterprise-endpoint-support",
+    "locale": "ko",
+    "title": "기업 엔드포인트 문제 조사 | Onsite IT Desk",
+    "description": "Microsoft 엔드포인트 환경에서 장치 규정 준수 및 업데이트 동작을 조사한 경험입니다."
+  },
+  {
+    "slug": "projects/workplace-it-deployment",
+    "locale": "en",
+    "title": "Workplace IT deployment | Onsite IT Desk",
+    "description": "Preparation of Windows workplace devices for enterprise use."
+  },
+  {
+    "slug": "projects/workplace-it-deployment",
+    "locale": "ko",
+    "title": "업무용 IT 장비 배포 | Onsite IT Desk",
+    "description": "기업 업무 환경을 위한 Windows 장비 준비 경험입니다."
+  },
+  {
+    "slug": "projects/hardware-maintenance",
+    "locale": "en",
+    "title": "Laptop hardware maintenance | Onsite IT Desk",
+    "description": "Physical memory maintenance on a laptop."
+  },
+  {
+    "slug": "projects/hardware-maintenance",
+    "locale": "ko",
+    "title": "노트북 하드웨어 유지보수 | Onsite IT Desk",
+    "description": "노트북 메모리 유지보수 작업 경험입니다."
+  },
+  {
+    "slug": "projects/it-asset-management",
+    "locale": "en",
+    "title": "IT asset inventory & verification | Onsite IT Desk",
+    "description": "Physical stock auditing and technical asset documentation."
+  },
+  {
+    "slug": "projects/it-asset-management",
+    "locale": "ko",
+    "title": "IT 자산 실사 및 확인 | Onsite IT Desk",
+    "description": "실물 재고 점검과 기술 자산 문서화 경험입니다."
+  },
+  {
+    "slug": "projects/enterprise-printer-support",
+    "locale": "en",
+    "title": "Enterprise printer support | Onsite IT Desk",
+    "description": "Workplace printer support involving Ricoh and Fuji Xerox equipment."
+  },
+  {
+    "slug": "projects/enterprise-printer-support",
+    "locale": "ko",
+    "title": "기업 프린터 지원 | Onsite IT Desk",
+    "description": "Ricoh 및 Fuji Xerox 장비에 대한 업무 현장 프린터 지원 경험입니다."
+  },
+  {
+    "slug": "projects/remote-engineering-assistance",
+    "locale": "en",
+    "title": "Remote engineering assistance | Onsite IT Desk",
+    "description": "Onsite assistance connecting remote technical specialists with physical infrastructure."
+  },
+  {
+    "slug": "projects/remote-engineering-assistance",
+    "locale": "ko",
+    "title": "원격 엔지니어링 현장 지원 | Onsite IT Desk",
+    "description": "원격 기술 전문가와 현장 인프라를 연결하는 지원 경험입니다."
+  },
+  {
+    "slug": "industries/international-it-vendors",
+    "locale": "en",
+    "title": "International IT Vendors | Onsite IT Desk",
+    "description": "Extend your delivery team into South Korea with locally coordinated installation, equipment verification and technical handover. Agree the work order, escalation path and reporting requirements before dispatch."
+  },
+  {
+    "slug": "industries/international-it-vendors",
+    "locale": "ko",
+    "title": "해외 IT 서비스 기업 | Onsite IT Desk",
+    "description": "한국 현장의 설치, 장비 확인, 기술 인수인계를 통해 해외 서비스팀의 업무를 지원합니다. 방문 전 작업 지시서, 에스컬레이션 경로, 보고 요건을 협의합니다."
+  },
+  {
+    "slug": "industries/managed-service-providers",
+    "locale": "en",
+    "title": "Managed Service Providers | Onsite IT Desk",
+    "description": "Connect remote operations with onsite execution. Arrange smart hands, workplace support and scheduled hardware tasks within your ticketing and change-management process."
+  },
+  {
+    "slug": "industries/managed-service-providers",
+    "locale": "ko",
+    "title": "매니지드 서비스 제공업체 | Onsite IT Desk",
+    "description": "원격 운영과 현장 작업을 연결합니다. 고객사의 티켓 및 변경 관리 절차에 맞춰 스마트 핸즈, 업무 현장 지원, 계획된 하드웨어 작업을 협의합니다."
+  },
+  {
+    "slug": "industries/enterprise-organizations",
+    "locale": "en",
+    "title": "Enterprise Organizations | Onsite IT Desk",
+    "description": "Support workplace technology and physical infrastructure through clearly scoped projects. Prepare endpoints, investigate local issues and maintain asset documentation alongside your IT department."
+  },
+  {
+    "slug": "industries/enterprise-organizations",
+    "locale": "ko",
+    "title": "기업 IT 부서 | Onsite IT Desk",
+    "description": "명확한 프로젝트 범위를 바탕으로 업무용 기술과 물리적 인프라를 지원합니다. IT 부서와 함께 엔드포인트 준비, 현장 문제 조사, 자산 문서 관리를 수행합니다."
+  },
+  {
+    "slug": "industries/data-center-operators",
+    "locale": "en",
+    "title": "Data Center Operators | Onsite IT Desk",
+    "description": "Arrange physical inspection, equipment verification, rack installation and hardware replacement assistance. Site access, safety procedures, change windows and remote ownership are agreed in advance."
+  },
+  {
+    "slug": "industries/data-center-operators",
+    "locale": "ko",
+    "title": "데이터센터 운영사 | Onsite IT Desk",
+    "description": "물리적 점검, 장비 확인, 랙 설치, 하드웨어 교체 지원을 협의합니다. 출입, 안전 절차, 변경 시간, 원격 담당자의 역할을 사전에 확인합니다."
+  },
+  {
+    "slug": "industries/system-integrators",
+    "locale": "en",
+    "title": "System Integrators | Onsite IT Desk",
+    "description": "Add local engineering assistance to a broader rollout. Coordinate network installation, site surveys and documentation while your project team retains solution design and final acceptance responsibilities."
+  },
+  {
+    "slug": "industries/system-integrators",
+    "locale": "ko",
+    "title": "시스템 통합업체 | Onsite IT Desk",
+    "description": "대규모 구축 프로젝트에 현지 기술 지원을 더합니다. 프로젝트팀의 설계 및 최종 승인 체계 안에서 네트워크 설치, 현장 조사, 문서화를 지원합니다."
+  }
+]

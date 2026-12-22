@@ -19,7 +19,16 @@ export function sitemapEntries(enabled: boolean, blogEnabled: boolean, values: u
     ...Object.fromEntries(pages.filter(page=>pagePhotographs(page.slug).length).map(page=>[page.slug,photographContentModified])),
     ...Object.fromEntries(publishedEngineers.map(e=>[`engineers/${e.id}`,engineerContentModified])),
     ...Object.fromEntries(Object.keys(engineeringGuidance).map(slug=>[`services/${slug}`,engineeringGuidanceModified])),
-    '': '2026-12-17', contact: '2026-12-17',
+    '': '2026-12-22',
+    // These service headings or visible introductions changed in this release.
+    ...Object.fromEntries([
+      'onsite-it-field-engineering', 'network-infrastructure', 'server-data-center',
+      'desktop-euc-support', 'av-workplace-technology', 'it-asset-lifecycle',
+      'it-equipment-supply-fiber-optics',
+      'microsoft-endpoint-support', 'structured-cabling-migration',
+    ].map(slug=>[`services/${slug}`, '2026-12-22'])),
+    'services/remote-smart-hands': '2026-12-22',
+    contact: '2026-12-17',
     'insights/onsite-project-checklist': '2026-12-17',
     'insights/rack-and-stack-readiness': '2026-12-17',
   };

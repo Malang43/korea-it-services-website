@@ -1,0 +1,68 @@
+{
+  "query": "한국 현장 IT 지원",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "에스엔에스코리아 | 현장 IT 지원·Smart Hands·네트워크 유지보수",
+        "url": "https://www.snskoreatech.com/ko/"
+      },
+      {
+        "title": "에스엔에스코리아 | 현장 IT 지원·Smart Hands·네트워크 유지보수",
+        "url": "https://snskoreatech.com/ko/"
+      },
+      {
+        "title": "[(주)맨파워그룹코리아] [삼성역/신입가능] 포르쉐코리아 본사 IT Service Desk - 사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=53435108"
+      },
+      {
+        "title": "[송파] 독일계 광학기술 기업 IT Local Site Support Associate 담당 | (주)맨파워그룹코리아",
+        "url": "https://manpowergroupkorea.ninehire.site/job_posting/LzfDtDy1"
+      },
+      {
+        "title": "[광화문역/6개월] 싱가폴계 은행 IT Support (IT 헬프데스크) - (주)맨파워그룹코리아, ManpowerGroup Korea, Inc - 피플앤잡",
+        "url": "https://www.peoplenjob.com/jobfairs/recruit.manpower.com/jobs/6325808?field=scope.workLocationTag&page=5&q=%EC%84%9C%EC%9A%B8+%EC%A2%85%EB%A1%9C%EA%B5%AC"
+      },
+      {
+        "title": "[광화문역/6개월] 싱가폴계 은행 IT Support (IT 헬프데스크) - (주)맨파워그룹코리아, ManpowerGroup Korea, Inc - 피플앤잡",
+        "url": "https://www.peoplenjob.com/jobfairs/recruit.manpower.com/jobs/6325808?field=scope.workLocationTag&page=3&q=%EC%95%BC%ED%83%91%EC%97%AD"
+      },
+      {
+        "title": "[잠실] 글로벌 반도체 기업 IT Helpdesk (1Y) | (주)맨파워그룹코리아",
+        "url": "https://manpowergroupkorea.ninehire.site/job_posting/8Sq5VYtV"
+      },
+      {
+        "title": "IT 지원 서비스 | 에스엔에스코리아",
+        "url": "https://snskoreatech.com/ko/services.php"
+      },
+      {
+        "title": "HUFS 대학일자리플러스본부",
+        "url": "https://job.hufs.ac.kr/job/ncEm/job/rcrt/nor/rcrt/view.do?dataSeq=1110742"
+      },
+      {
+        "title": "회사소개 | 에스엔에스코리아",
+        "url": "https://snskoreatech.com/ko/about.php"
+      },
+      {
+        "title": "문의하기 | 에스엔에스코리아",
+        "url": "https://snskoreatech.com/ko/contact.php"
+      },
+      {
+        "title": "기술지원 취업 | 직업별 채용정보 - 사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/list/job-category?cat_kewd=81"
+      },
+      {
+        "title": "IT 해결사 ISAC을 소개합니다! - SK이노베이션 ISAC 심현보 수석 - YouTube",
+        "url": "https://www.youtube.com/watch?v=YttCm5kOYZI"
+      },
+      {
+        "title": "취업테크 솔로몬 - YouTube",
+        "url": "https://www.youtube.com/channel/UCyvH6iDqDFUKWSUl03X3duA"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

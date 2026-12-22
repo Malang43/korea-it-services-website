@@ -1,0 +1,72 @@
+{
+  "query": "Smart Hand",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "خرید ماساژور دست SMART HAND MASSAGER",
+        "url": "https://topgadjett.ir/products/%D9%85%D8%A7%D8%B3%D8%A7%DA%98%D9%88%D8%B1-%D8%AF%D8%B3%D8%AA-smart-hand-massager"
+      },
+      {
+        "title": "Smart Hand - Left - RobotShop",
+        "url": "https://eu.robotshop.com/products/roboworks-smart-hand-left/"
+      },
+      {
+        "title": "Smart Hand (WATCH1) User Manual",
+        "url": "https://manuals.plus/m/39c28f659a2736559f6e134e7211598246250b97d8e8fd0dea1fb7b7fa877351"
+      },
+      {
+        "title": "Smart Hand Massager - Beauty World",
+        "url": "https://beautyworld.co.id/produk/smart-hand-massager-2/"
+      },
+      {
+        "title": "Массажер для рук компрессионный для кистей от боли и онемения с прогревом Medistellar Smart Hand, массажер беспроводной купить на OZON по низкой цене (294377323)",
+        "url": "https://www.ozon.ru/product/massazher-dlya-ruk-kompressionnyy-dlya-kistey-ot-boli-i-onemeniya-s-progrevom-medistellar-smart-hand-294377323/?at=1iKu1Uchmuk4Q__xZLb5aZv4xjEacaIt"
+      },
+      {
+        "title": "REHA HOMECARE(홈케어·재활·복지전시회)",
+        "url": "https://www.rehahomecare.com/en/visitor/exhi_prodview.asp?idx=1690&ref_idx=1329"
+      },
+      {
+        "title": "Массажер для рук компрессионный для кистей от боли и онемения с прогревом Medistellar Smart Hand, массажер беспроводной купить на OZON по низкой цене (294377323)",
+        "url": "https://www.ozon.ru/product/massazher-dlya-ruk-kompressionnyy-dlya-kistey-ot-boli-i-onemeniya-s-progrevom-medistellar-smart-hand-294377323/?at=1rus1WuvqF-5F6NabN3xKKeWN6HvcNds"
+      },
+      {
+        "title": "3D Printed Hands Are Giving Syrian Children a Second Chance - WAYA",
+        "url": "https://waya.media/a-helping-hand-for-syrian-children/"
+      },
+      {
+        "title": "Smart Hands | Roboworks AU (Reserved)",
+        "url": "https://www.roboworks.com.au/store/p/smarthands"
+      },
+      {
+        "title": "Smart Hands - Left & Right Hands - RobotShop",
+        "url": "https://eu.robotshop.com/products/roboworks-smart-hands-left-right-hands/3"
+      },
+      {
+        "title": "SMART HAND REHABILITATION GLOVE AV-OMO07 - Altivox Health Store",
+        "url": "https://altivoxhealthstore.com/smart-hand-rehabilitation-glove-av-omo07/"
+      },
+      {
+        "title": "Smart Hand - robotic hand gives amputees a sense of touch - RobAid",
+        "url": "https://www.robaid.com/bionics/smart-hand-robotic-hand-gives-amputees-a-sense-of-touch.htm"
+      },
+      {
+        "title": "# Smart Hand manual",
+        "url": "https://manuals.plus/m/39c28f659a2736559f6e134e7211598246250b97d8e8fd0dea1fb7b7fa877351.pdf#page=1"
+      },
+      {
+        "title": "SmartHand: Towards Embedded Smart Hands for Prosthetic and Robotic Applications",
+        "url": "https://arxiv.org/abs/2107.14598"
+      },
+      {
+        "title": "Chinese manufacturers are lowering robotic-hand prices and expanding production",
+        "url": "https://www.techradar.com/pro/chinese-manufacturers-just-slashed-robotic-hand-prices-down-to-usd1-000-yet-affordable-hardware-wont-unlock-useful-humanoid-robots-until-physical-ai-catches-up"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

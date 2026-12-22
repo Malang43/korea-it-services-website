@@ -1,0 +1,2120 @@
+{
+  "domain": "servcom.my",
+  "checkedAt": "2026-12-22T02:24:42.315Z",
+  "pages": [
+    {
+      "status": 200,
+      "finalUrl": "https://www.servcom.my/",
+      "redirected": true,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 2163,
+      "bytes": 178167,
+      "url": "https://www.servcom.my/",
+      "title": "IT Support Malaysia | Network Solutions | Servcom Solutions",
+      "description": "IT support Malaysia made easy — Servcom Solutions offers network management, hardware repair and smart hands services. Contact us today.",
+      "canonical": "https://www.servcom.my/",
+      "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "h1": [
+        "IT Support Malaysia & APAC — Reliable Support & Smart Hands"
+      ],
+      "h2": [
+        "Our Services",
+        "Why Choose Servcom?",
+        "IT Support Malaysia & APAC — About Servcom Solutions",
+        "Frequently Asked Questions",
+        "Ready to Solve Your IT Challenges?"
+      ],
+      "hreflang": [],
+      "links": [
+        {
+          "url": "https://www.servcom.my/#content",
+          "anchor": "Skip to content"
+        },
+        {
+          "url": "https://www.servcom.my/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.servcom.my/",
+          "anchor": "Servcom Solutions"
+        },
+        {
+          "url": "https://www.servcom.my/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://www.servcom.my/about-us/",
+          "anchor": "About Us"
+        },
+        {
+          "url": "https://www.servcom.my/#",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-services/",
+          "anchor": "IT Support Services"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-penang/",
+          "anchor": "IT Support Penang"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-kl/",
+          "anchor": "IT Support KL"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-selangor/",
+          "anchor": "IT Support Selangor"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-johor-bahru/",
+          "anchor": "IT Support Johor Bahru"
+        },
+        {
+          "url": "https://www.servcom.my/business-firewall-solutions-malaysia/",
+          "anchor": "Business Firewall Solutions Malaysia"
+        },
+        {
+          "url": "https://www.servcom.my/network-management/",
+          "anchor": "Network Management"
+        },
+        {
+          "url": "https://www.servcom.my/it-hardware-repair-malaysia/",
+          "anchor": "Hardware Sales and Repair"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-services/",
+          "anchor": "Smart Hands Services"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-malaysia/",
+          "anchor": "Smart Hands Malaysia"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-singapore/",
+          "anchor": "Smart Hands Singapore"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-indonesia/",
+          "anchor": "Smart Hands Indonesia"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-philippines/",
+          "anchor": "Smart Hands Philippines"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-thailand/",
+          "anchor": "Smart Hands Thailand"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-vietnam/",
+          "anchor": "Smart Hands Vietnam"
+        },
+        {
+          "url": "https://www.servcom.my/it-project-management-malaysia/",
+          "anchor": "IT Project Management"
+        },
+        {
+          "url": "https://www.servcom.my/wifi-services-malaysia/",
+          "anchor": "WiFi Services"
+        },
+        {
+          "url": "https://www.servcom.my/office-it-relocation-malaysia/",
+          "anchor": "Office IT Relocation"
+        },
+        {
+          "url": "https://www.servcom.my/server-room-office-relocation-malaysia-zh/",
+          "anchor": "服务器与办公室搬迁（中文）"
+        },
+        {
+          "url": "https://www.servcom.my/server-relocation-malaysia/",
+          "anchor": "Server Relocation Malaysia"
+        },
+        {
+          "url": "https://www.servcom.my/industries-we-serve/",
+          "anchor": "Industries We Serve"
+        },
+        {
+          "url": "https://www.servcom.my/faq/",
+          "anchor": "FAQ"
+        },
+        {
+          "url": "https://www.servcom.my/blog/",
+          "anchor": "Blog"
+        },
+        {
+          "url": "https://www.servcom.my/contact-us/",
+          "anchor": "Contact Us"
+        },
+        {
+          "url": "https://www.servcom.my/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.servcom.my/",
+          "anchor": "Servcom Solutions"
+        },
+        {
+          "url": "https://www.servcom.my/about-us/",
+          "anchor": "About Us"
+        },
+        {
+          "url": "https://www.servcom.my/blog/",
+          "anchor": "Blog"
+        },
+        {
+          "url": "https://www.servcom.my/business-firewall-solutions-malaysia/",
+          "anchor": "Business Firewall Solutions Malaysia"
+        },
+        {
+          "url": "https://www.servcom.my/careers/",
+          "anchor": "Careers &#8211; IT Executive &#038; IT Intern | Servcom"
+        },
+        {
+          "url": "https://www.servcom.my/contact-us/",
+          "anchor": "Contact Us"
+        },
+        {
+          "url": "https://www.servcom.my/faq/",
+          "anchor": "FAQ"
+        },
+        {
+          "url": "https://www.servcom.my/it-hardware-repair-malaysia/",
+          "anchor": "Hardware Sales and Repair"
+        },
+        {
+          "url": "https://www.servcom.my/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://www.servcom.my/industries-we-serve/",
+          "anchor": "Industries We Serve"
+        },
+        {
+          "url": "https://www.servcom.my/it-project-management-malaysia/",
+          "anchor": "IT Project Management"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-johor-bahru/",
+          "anchor": "IT Support Johor Bahru"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-kl/",
+          "anchor": "IT Support KL"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-penang/",
+          "anchor": "IT Support Penang"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-selangor/",
+          "anchor": "IT Support Selangor"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-services/",
+          "anchor": "IT Support Services"
+        },
+        {
+          "url": "https://www.servcom.my/network-management/",
+          "anchor": "Network Management"
+        },
+        {
+          "url": "https://www.servcom.my/office-it-relocation-malaysia/",
+          "anchor": "Office IT Relocation"
+        },
+        {
+          "url": "https://www.servcom.my/server-relocation-malaysia/",
+          "anchor": "Server Relocation Services in Malaysia"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-malaysia/",
+          "anchor": "Smart Hands Malaysia"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-philippines/",
+          "anchor": "Smart Hands Philippines"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-services/",
+          "anchor": "Smart Hands Services"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-singapore/",
+          "anchor": "Smart Hands Singapore"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-thailand/",
+          "anchor": "Smart Hands Thailand"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-vietnam/",
+          "anchor": "Smart Hands Vietnam"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-indonesia/",
+          "anchor": "smart-hands-indonesia"
+        },
+        {
+          "url": "https://www.servcom.my/thank-you/",
+          "anchor": "Thank You"
+        },
+        {
+          "url": "https://www.servcom.my/wifi-services-malaysia/",
+          "anchor": "WiFi Services"
+        },
+        {
+          "url": "https://www.servcom.my/server-room-office-relocation-malaysia-zh/",
+          "anchor": "马来西亚服务器机房搬迁与办公室搬迁服务"
+        },
+        {
+          "url": "https://www.servcom.my/contact-us",
+          "anchor": "Get a Free Consultation"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-services/",
+          "anchor": "IT Support On-site & remote IT support for all your business needs across Malaysia & APAC."
+        },
+        {
+          "url": "https://www.servcom.my/network-management/",
+          "anchor": "Network Management Proactive monitoring & management of your network infrastructure."
+        },
+        {
+          "url": "https://www.servcom.my/it-hardware-repair-malaysia/",
+          "anchor": "Hardware Sales & Repair Supply, installation and repair of all IT hardware and equipment."
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-services/",
+          "anchor": "Smart Hands Services Remote-assist field technicians across Malaysia & APAC."
+        },
+        {
+          "url": "https://www.servcom.my/wifi-services-malaysia/",
+          "anchor": "WiFi Services Site survey, installation, configuration and ongoing wireless network support."
+        },
+        {
+          "url": "https://www.servcom.my/it-project-management-malaysia/",
+          "anchor": "IT Project Management End-to-end planning and execution of IT deployments and rollouts."
+        },
+        {
+          "url": "https://www.servcom.my/contact-us",
+          "anchor": "Contact Us Now"
+        },
+        {
+          "url": "https://www.linkedin.com/company/servcom-solutions",
+          "anchor": "LinkedIn"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-services/",
+          "anchor": "IT Support Services"
+        },
+        {
+          "url": "https://www.servcom.my/business-firewall-solutions-malaysia/",
+          "anchor": "Business Firewall Solutions"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-kl/",
+          "anchor": "IT Support KL"
+        },
+        {
+          "url": "https://www.servcom.my/network-management/",
+          "anchor": "Network Management"
+        },
+        {
+          "url": "https://www.servcom.my/it-hardware-repair-malaysia/",
+          "anchor": "Hardware Sales & Repair"
+        },
+        {
+          "url": "https://www.servcom.my/it-project-management-malaysia/",
+          "anchor": "IT Project Management"
+        },
+        {
+          "url": "https://www.servcom.my/wifi-services-malaysia/",
+          "anchor": "WiFi Services"
+        },
+        {
+          "url": "https://www.servcom.my/office-it-relocation-malaysia/",
+          "anchor": "Office IT Relocation"
+        },
+        {
+          "url": "https://www.servcom.my/server-relocation-malaysia/",
+          "anchor": "Server Relocation Malaysia"
+        },
+        {
+          "url": "https://www.servcom.my/server-room-office-relocation-malaysia-zh/",
+          "anchor": "服务器与办公室搬迁（中文）"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-malaysia/",
+          "anchor": "Smart Hands Malaysia"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-singapore/",
+          "anchor": "Smart Hands Singapore"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-indonesia/",
+          "anchor": "Smart Hands Indonesia"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-philippines/",
+          "anchor": "Smart Hands Philippines"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-thailand/",
+          "anchor": "Smart Hands Thailand"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-vietnam/",
+          "anchor": "Smart Hands Vietnam"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-services/",
+          "anchor": "APAC Smart Hands Hub"
+        },
+        {
+          "url": "https://www.servcom.my/about-us/",
+          "anchor": "About Us"
+        },
+        {
+          "url": "https://www.servcom.my/industries-we-serve/",
+          "anchor": "Industries We Serve"
+        },
+        {
+          "url": "https://www.servcom.my/faq/",
+          "anchor": "FAQ"
+        },
+        {
+          "url": "https://www.servcom.my/blog/",
+          "anchor": "Blog"
+        },
+        {
+          "url": "https://www.servcom.my/contact-us/",
+          "anchor": "Contact Us"
+        },
+        {
+          "url": "https://www.servcom.my/careers/",
+          "anchor": "Careers"
+        },
+        {
+          "url": "tel:+60125359138",
+          "anchor": "📞 +60 12-535 9138"
+        },
+        {
+          "url": "https://wa.me/60123273889",
+          "anchor": "💬 WhatsApp Us"
+        },
+        {
+          "url": "mailto:enquiry@servcom.my",
+          "anchor": "✉️ enquiry@servcom.my"
+        },
+        {
+          "url": "https://www.linkedin.com/company/servcom-solutions",
+          "anchor": "LinkedIn →"
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Place",
+              "@id": "https://www.servcom.my/#place",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "No.129A, Jalan Pendamar 27/90, Taman Bunga Negara, Section 27",
+                "addressRegion": "Selangor",
+                "postalCode": "40400",
+                "addressCountry": "MY",
+                "addressLocality": "Shah Alam"
+              }
+            },
+            {
+              "@type": [
+                "ProfessionalService",
+                "Organization"
+              ],
+              "@id": "https://www.servcom.my/#organization",
+              "name": "Servcom Solutions",
+              "url": "https://www.servcom.my",
+              "email": "enquiry@servcom.my",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "No.129A, Jalan Pendamar 27/90, Taman Bunga Negara, Section 27",
+                "addressRegion": "Selangor",
+                "postalCode": "40400",
+                "addressCountry": "MY",
+                "addressLocality": "Shah Alam"
+              },
+              "logo": {
+                "@type": "ImageObject",
+                "@id": "https://www.servcom.my/#logo",
+                "url": "https://www.servcom.my/wp-content/uploads/2026/04/Logo-001.jpeg",
+                "contentUrl": "https://www.servcom.my/wp-content/uploads/2026/04/Logo-001.jpeg",
+                "caption": "Servcom Solutions",
+                "inLanguage": "en-US",
+                "width": "747",
+                "height": "677"
+              },
+              "openingHours": [
+                "Mo,Tu,We,Th,Fr 09:00-18:00"
+              ],
+              "description": "Servcom Solutions is a professional IT support and managed services company based in Selangor, Malaysia, serving businesses across the Asia Pacific region for over 10 years.",
+              "legalName": "Servcom Solutions Sdn Bhd",
+              "location": {
+                "@id": "https://www.servcom.my/#place"
+              },
+              "image": {
+                "@id": "https://www.servcom.my/#logo"
+              },
+              "telephone": "+60 12-327 3889"
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.servcom.my/#website",
+              "url": "https://www.servcom.my",
+              "name": "Servcom Solutions",
+              "alternateName": "Servcom",
+              "publisher": {
+                "@id": "https://www.servcom.my/#organization"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": {
+                "@type": "SearchAction",
+                "target": "https://www.servcom.my/?s={search_term_string}",
+                "query-input": "required name=search_term_string"
+              }
+            },
+            {
+              "@type": "ImageObject",
+              "@id": "https://www.servcom.my/wp-content/uploads/2026/04/servcom-home-hero-v2.png",
+              "url": "https://www.servcom.my/wp-content/uploads/2026/04/servcom-home-hero-v2.png",
+              "width": "1672",
+              "height": "941",
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "WebPage",
+              "@id": "https://www.servcom.my/#webpage",
+              "url": "https://www.servcom.my/",
+              "name": "IT Support Malaysia | Network Solutions | Servcom Solutions",
+              "datePublished": "2026-04-17T03:44:35+08:00",
+              "dateModified": "2026-11-06T18:40:55+08:00",
+              "about": {
+                "@id": "https://www.servcom.my/#organization"
+              },
+              "isPartOf": {
+                "@id": "https://www.servcom.my/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://www.servcom.my/wp-content/uploads/2026/04/servcom-home-hero-v2.png"
+              },
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Person",
+              "@id": "https://www.servcom.my/author/servcom_admin/",
+              "name": "admin",
+              "url": "https://www.servcom.my/author/servcom_admin/",
+              "image": {
+                "@type": "ImageObject",
+                "@id": "https://secure.gravatar.com/avatar/e5f192b286351ddc09f89b26ecfcb1b44768614b1e332cc59de81183e154dd17?s=96&amp;d=mm&amp;r=g",
+                "url": "https://secure.gravatar.com/avatar/e5f192b286351ddc09f89b26ecfcb1b44768614b1e332cc59de81183e154dd17?s=96&amp;d=mm&amp;r=g",
+                "caption": "admin",
+                "inLanguage": "en-US"
+              },
+              "sameAs": [
+                "https://www.servcom.my"
+              ],
+              "worksFor": {
+                "@id": "https://www.servcom.my/#organization"
+              }
+            },
+            {
+              "@type": "Article",
+              "headline": "IT Support Malaysia | Network Solutions | Servcom Solutions",
+              "keywords": "it support malaysia",
+              "datePublished": "2026-04-17T03:44:35+08:00",
+              "dateModified": "2026-11-06T18:40:55+08:00",
+              "author": {
+                "@id": "https://www.servcom.my/author/servcom_admin/",
+                "name": "admin"
+              },
+              "publisher": {
+                "@id": "https://www.servcom.my/#organization"
+              },
+              "description": "IT support Malaysia made easy — Servcom Solutions offers network management, hardware repair and smart hands services. Contact us today.",
+              "name": "IT Support Malaysia | Network Solutions | Servcom Solutions",
+              "@id": "https://www.servcom.my/#richSnippet",
+              "isPartOf": {
+                "@id": "https://www.servcom.my/#webpage"
+              },
+              "image": {
+                "@id": "https://www.servcom.my/wp-content/uploads/2026/04/servcom-home-hero-v2.png"
+              },
+              "inLanguage": "en-US",
+              "mainEntityOfPage": {
+                "@id": "https://www.servcom.my/#webpage"
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "LocalBusiness",
+          "@id": "https://www.servcom.my/#organization",
+          "name": "Servcom Solutions Sdn. Bhd.",
+          "alternateName": "Servcom Solutions",
+          "description": "Servcom Solutions is a B2B IT managed services provider headquartered in Shah Alam, Selangor, Malaysia, delivering IT support, network management, hardware services, WiFi deployment and Smart Hands solutions for SMEs and MNCs across Malaysia and APAC.",
+          "image": "https://www.servcom.my/wp-content/uploads/2026/04/servcom-home-hero-v2.png",
+          "logo": "https://www.servcom.my/wp-content/uploads/2026/04/Logo-001.jpeg",
+          "url": "https://www.servcom.my/",
+          "telephone": "+60125359138",
+          "email": "enquiry@servcom.my",
+          "foundingDate": "2015",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "No.129A, Jalan Pendamar 27/90",
+            "addressLocality": "Shah Alam",
+            "addressRegion": "Selangor",
+            "addressCountry": "MY"
+          },
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "Malaysia"
+            },
+            {
+              "@type": "Country",
+              "name": "Singapore"
+            },
+            {
+              "@type": "Country",
+              "name": "Indonesia"
+            },
+            {
+              "@type": "Country",
+              "name": "Philippines"
+            },
+            {
+              "@type": "Country",
+              "name": "Thailand"
+            },
+            {
+              "@type": "Country",
+              "name": "Vietnam"
+            },
+            {
+              "@type": "Country",
+              "name": "Japan"
+            },
+            {
+              "@type": "Country",
+              "name": "South Korea"
+            }
+          ],
+          "sameAs": [
+            "https://www.linkedin.com/company/servcom-solutions"
+          ],
+          "makesOffer": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "IT Support Services"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Network Management"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Hardware Sales and Repair"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Smart Hands Services"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "WiFi Services"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "IT Project Management"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Office IT Relocation"
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What does Servcom Solutions do?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Servcom Solutions is a B2B IT managed services company that provides IT support, network management, hardware supply and repair, Smart Hands/Remote Hands services, WiFi deployment, structured cabling, and IT project management to SMEs and MNCs across Malaysia and the APAC region."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which countries does Servcom Solutions cover?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Servcom Solutions is headquartered in Shah Alam, Selangor, Malaysia and provides on-site IT support and Smart Hands services across Malaysia, Singapore, Indonesia, the Philippines, Thailand, Vietnam, Japan and South Korea."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is Smart Hands / Remote Hands and does Servcom offer it?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Smart Hands and Remote Hands services involve a local technician performing on-site IT tasks — such as hardware installation, rack and stack, cabling, or troubleshooting — under the direction of a client's remote IT team. Servcom provides these services across Malaysia and the wider APAC region, allowing multinational companies to handle local IT tasks without sending their own engineers on-site."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How quickly does Servcom respond to IT support requests?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Servcom aims to reply to all enquiries within 1 business day and provides fast on-site and remote response for clients across Klang Valley, Penang, Johor Bahru and other major Malaysian cities."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does Servcom serve small businesses or only large enterprises?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Servcom serves businesses of all sizes — from SMEs to large enterprises and multinational corporations — across Malaysia and APAC, with managed services tailored to each client's scale and budget."
+              }
+            }
+          ]
+        }
+      ],
+      "textLength": 6079,
+      "korean": false,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "smart hands",
+        "smart hand",
+        "remote hands"
+      ]
+    },
+    {
+      "status": 200,
+      "finalUrl": "https://www.servcom.my/smart-hands-services/",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 933,
+      "bytes": 204814,
+      "url": "https://www.servcom.my/smart-hands-services/",
+      "title": "Professional Smart Hands Services – 8 APAC Countries | Servcom",
+      "description": "Smart Hands services across APAC — Malaysia, Singapore, Indonesia, Philippines, Thailand, Vietnam, Korea and Japan. On-site IT support, rack &amp; stack and data centre support.",
+      "canonical": "https://www.servcom.my/smart-hands-services/",
+      "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "h1": [
+        "Smart Hands Services Across Asia Pacific"
+      ],
+      "h2": [
+        "Your Remote IT Team Needs Local Hands Across APAC",
+        "Countries We Support",
+        "What Are Smart Hands Services?",
+        "Smart Hands Services Across APAC",
+        "Why Choose Servcom for APAC Smart Hands?",
+        "Industries We Support",
+        "Smart Hands Use Cases Across APAC",
+        "Frequently Asked Questions",
+        "Need Smart Hands Support Across Asia Pacific?",
+        "Explore Smart Hands Services by Country"
+      ],
+      "hreflang": [],
+      "links": [
+        {
+          "url": "https://www.servcom.my/smart-hands-services/#content",
+          "anchor": "Skip to content"
+        },
+        {
+          "url": "https://www.servcom.my/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.servcom.my/",
+          "anchor": "Servcom Solutions"
+        },
+        {
+          "url": "https://www.servcom.my/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://www.servcom.my/about-us/",
+          "anchor": "About Us"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-services/#",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-services/",
+          "anchor": "IT Support Services"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-penang/",
+          "anchor": "IT Support Penang"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-kl/",
+          "anchor": "IT Support KL"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-selangor/",
+          "anchor": "IT Support Selangor"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-johor-bahru/",
+          "anchor": "IT Support Johor Bahru"
+        },
+        {
+          "url": "https://www.servcom.my/business-firewall-solutions-malaysia/",
+          "anchor": "Business Firewall Solutions Malaysia"
+        },
+        {
+          "url": "https://www.servcom.my/network-management/",
+          "anchor": "Network Management"
+        },
+        {
+          "url": "https://www.servcom.my/it-hardware-repair-malaysia/",
+          "anchor": "Hardware Sales and Repair"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-services/",
+          "anchor": "Smart Hands Services"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-malaysia/",
+          "anchor": "Smart Hands Malaysia"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-singapore/",
+          "anchor": "Smart Hands Singapore"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-indonesia/",
+          "anchor": "Smart Hands Indonesia"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-philippines/",
+          "anchor": "Smart Hands Philippines"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-thailand/",
+          "anchor": "Smart Hands Thailand"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-vietnam/",
+          "anchor": "Smart Hands Vietnam"
+        },
+        {
+          "url": "https://www.servcom.my/it-project-management-malaysia/",
+          "anchor": "IT Project Management"
+        },
+        {
+          "url": "https://www.servcom.my/wifi-services-malaysia/",
+          "anchor": "WiFi Services"
+        },
+        {
+          "url": "https://www.servcom.my/office-it-relocation-malaysia/",
+          "anchor": "Office IT Relocation"
+        },
+        {
+          "url": "https://www.servcom.my/server-room-office-relocation-malaysia-zh/",
+          "anchor": "服务器与办公室搬迁（中文）"
+        },
+        {
+          "url": "https://www.servcom.my/server-relocation-malaysia/",
+          "anchor": "Server Relocation Malaysia"
+        },
+        {
+          "url": "https://www.servcom.my/industries-we-serve/",
+          "anchor": "Industries We Serve"
+        },
+        {
+          "url": "https://www.servcom.my/faq/",
+          "anchor": "FAQ"
+        },
+        {
+          "url": "https://www.servcom.my/blog/",
+          "anchor": "Blog"
+        },
+        {
+          "url": "https://www.servcom.my/contact-us/",
+          "anchor": "Contact Us"
+        },
+        {
+          "url": "https://www.servcom.my/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.servcom.my/",
+          "anchor": "Servcom Solutions"
+        },
+        {
+          "url": "https://www.servcom.my/about-us/",
+          "anchor": "About Us"
+        },
+        {
+          "url": "https://www.servcom.my/blog/",
+          "anchor": "Blog"
+        },
+        {
+          "url": "https://www.servcom.my/business-firewall-solutions-malaysia/",
+          "anchor": "Business Firewall Solutions Malaysia"
+        },
+        {
+          "url": "https://www.servcom.my/careers/",
+          "anchor": "Careers &#8211; IT Executive &#038; IT Intern | Servcom"
+        },
+        {
+          "url": "https://www.servcom.my/contact-us/",
+          "anchor": "Contact Us"
+        },
+        {
+          "url": "https://www.servcom.my/faq/",
+          "anchor": "FAQ"
+        },
+        {
+          "url": "https://www.servcom.my/it-hardware-repair-malaysia/",
+          "anchor": "Hardware Sales and Repair"
+        },
+        {
+          "url": "https://www.servcom.my/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://www.servcom.my/industries-we-serve/",
+          "anchor": "Industries We Serve"
+        },
+        {
+          "url": "https://www.servcom.my/it-project-management-malaysia/",
+          "anchor": "IT Project Management"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-johor-bahru/",
+          "anchor": "IT Support Johor Bahru"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-kl/",
+          "anchor": "IT Support KL"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-penang/",
+          "anchor": "IT Support Penang"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-selangor/",
+          "anchor": "IT Support Selangor"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-services/",
+          "anchor": "IT Support Services"
+        },
+        {
+          "url": "https://www.servcom.my/network-management/",
+          "anchor": "Network Management"
+        },
+        {
+          "url": "https://www.servcom.my/office-it-relocation-malaysia/",
+          "anchor": "Office IT Relocation"
+        },
+        {
+          "url": "https://www.servcom.my/server-relocation-malaysia/",
+          "anchor": "Server Relocation Services in Malaysia"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-malaysia/",
+          "anchor": "Smart Hands Malaysia"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-philippines/",
+          "anchor": "Smart Hands Philippines"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-services/",
+          "anchor": "Smart Hands Services"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-singapore/",
+          "anchor": "Smart Hands Singapore"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-thailand/",
+          "anchor": "Smart Hands Thailand"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-vietnam/",
+          "anchor": "Smart Hands Vietnam"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-indonesia/",
+          "anchor": "smart-hands-indonesia"
+        },
+        {
+          "url": "https://www.servcom.my/thank-you/",
+          "anchor": "Thank You"
+        },
+        {
+          "url": "https://www.servcom.my/wifi-services-malaysia/",
+          "anchor": "WiFi Services"
+        },
+        {
+          "url": "https://www.servcom.my/server-room-office-relocation-malaysia-zh/",
+          "anchor": "马来西亚服务器机房搬迁与办公室搬迁服务"
+        },
+        {
+          "url": "https://www.servcom.my/contact-us/",
+          "anchor": "Get a Quote"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-malaysia/",
+          "anchor": "Smart Hands Malaysia →"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-singapore/",
+          "anchor": "Smart Hands Singapore →"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-indonesia/",
+          "anchor": "Smart Hands Indonesia →"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-philippines/",
+          "anchor": "Smart Hands Philippines →"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-thailand/",
+          "anchor": "Smart Hands Thailand →"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-vietnam/",
+          "anchor": "Smart Hands Vietnam →"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Information_technology_management",
+          "anchor": "IT management"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-malaysia/",
+          "anchor": "Malaysia"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-singapore/",
+          "anchor": "Singapore"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-indonesia/",
+          "anchor": "Indonesia"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-philippines/",
+          "anchor": "Philippines"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-thailand/",
+          "anchor": "Thailand"
+        },
+        {
+          "url": "https://www.servcom.my/contact-us/",
+          "anchor": "contact us"
+        },
+        {
+          "url": "https://www.servcom.my/contact-us/",
+          "anchor": "Get a Quote"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-malaysia/",
+          "anchor": "🇲🇾 Smart Hands Malaysia"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-singapore/",
+          "anchor": "🇸🇬 Smart Hands Singapore"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-indonesia/",
+          "anchor": "🇮🇩 Smart Hands Indonesia"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-philippines/",
+          "anchor": "🇵🇭 Smart Hands Philippines"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-thailand/",
+          "anchor": "🇹🇭 Smart Hands Thailand"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-services/",
+          "anchor": "IT Support Services"
+        },
+        {
+          "url": "https://www.servcom.my/network-management/",
+          "anchor": "Network Management"
+        },
+        {
+          "url": "https://www.servcom.my/office-it-relocation-malaysia/",
+          "anchor": "Office IT Relocation"
+        },
+        {
+          "url": "https://www.servcom.my/contact-us/",
+          "anchor": "Contact Us"
+        },
+        {
+          "url": "https://www.linkedin.com/company/servcom-solutions",
+          "anchor": "LinkedIn"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-services/",
+          "anchor": "IT Support Services"
+        },
+        {
+          "url": "https://www.servcom.my/business-firewall-solutions-malaysia/",
+          "anchor": "Business Firewall Solutions"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-kl/",
+          "anchor": "IT Support KL"
+        },
+        {
+          "url": "https://www.servcom.my/network-management/",
+          "anchor": "Network Management"
+        },
+        {
+          "url": "https://www.servcom.my/it-hardware-repair-malaysia/",
+          "anchor": "Hardware Sales & Repair"
+        },
+        {
+          "url": "https://www.servcom.my/it-project-management-malaysia/",
+          "anchor": "IT Project Management"
+        },
+        {
+          "url": "https://www.servcom.my/wifi-services-malaysia/",
+          "anchor": "WiFi Services"
+        },
+        {
+          "url": "https://www.servcom.my/office-it-relocation-malaysia/",
+          "anchor": "Office IT Relocation"
+        },
+        {
+          "url": "https://www.servcom.my/server-relocation-malaysia/",
+          "anchor": "Server Relocation Malaysia"
+        },
+        {
+          "url": "https://www.servcom.my/server-room-office-relocation-malaysia-zh/",
+          "anchor": "服务器与办公室搬迁（中文）"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-malaysia/",
+          "anchor": "Smart Hands Malaysia"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-singapore/",
+          "anchor": "Smart Hands Singapore"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-indonesia/",
+          "anchor": "Smart Hands Indonesia"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-philippines/",
+          "anchor": "Smart Hands Philippines"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-thailand/",
+          "anchor": "Smart Hands Thailand"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-vietnam/",
+          "anchor": "Smart Hands Vietnam"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-services/",
+          "anchor": "APAC Smart Hands Hub"
+        },
+        {
+          "url": "https://www.servcom.my/about-us/",
+          "anchor": "About Us"
+        },
+        {
+          "url": "https://www.servcom.my/industries-we-serve/",
+          "anchor": "Industries We Serve"
+        },
+        {
+          "url": "https://www.servcom.my/faq/",
+          "anchor": "FAQ"
+        },
+        {
+          "url": "https://www.servcom.my/blog/",
+          "anchor": "Blog"
+        },
+        {
+          "url": "https://www.servcom.my/contact-us/",
+          "anchor": "Contact Us"
+        },
+        {
+          "url": "https://www.servcom.my/careers/",
+          "anchor": "Careers"
+        },
+        {
+          "url": "tel:+60125359138",
+          "anchor": "📞 +60 12-535 9138"
+        },
+        {
+          "url": "https://wa.me/60123273889",
+          "anchor": "💬 WhatsApp Us"
+        },
+        {
+          "url": "mailto:enquiry@servcom.my",
+          "anchor": "✉️ enquiry@servcom.my"
+        },
+        {
+          "url": "https://www.linkedin.com/company/servcom-solutions",
+          "anchor": "LinkedIn →"
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Place",
+              "@id": "https://www.servcom.my/#place",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "No.129A, Jalan Pendamar 27/90, Taman Bunga Negara, Section 27",
+                "addressRegion": "Selangor",
+                "postalCode": "40400",
+                "addressCountry": "MY",
+                "addressLocality": "Shah Alam"
+              }
+            },
+            {
+              "@type": [
+                "ProfessionalService",
+                "Organization"
+              ],
+              "@id": "https://www.servcom.my/#organization",
+              "name": "Servcom Solutions",
+              "url": "https://www.servcom.my",
+              "email": "enquiry@servcom.my",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "No.129A, Jalan Pendamar 27/90, Taman Bunga Negara, Section 27",
+                "addressRegion": "Selangor",
+                "postalCode": "40400",
+                "addressCountry": "MY",
+                "addressLocality": "Shah Alam"
+              },
+              "logo": {
+                "@type": "ImageObject",
+                "@id": "https://www.servcom.my/#logo",
+                "url": "https://www.servcom.my/wp-content/uploads/2026/04/Logo-001.jpeg",
+                "contentUrl": "https://www.servcom.my/wp-content/uploads/2026/04/Logo-001.jpeg",
+                "caption": "Servcom Solutions",
+                "inLanguage": "en-US",
+                "width": "747",
+                "height": "677"
+              },
+              "openingHours": [
+                "Mo,Tu,We,Th,Fr 09:00-18:00"
+              ],
+              "description": "Servcom Solutions is a professional IT support and managed services company based in Selangor, Malaysia, serving businesses across the Asia Pacific region for over 10 years.",
+              "legalName": "Servcom Solutions Sdn Bhd",
+              "location": {
+                "@id": "https://www.servcom.my/#place"
+              },
+              "image": {
+                "@id": "https://www.servcom.my/#logo"
+              },
+              "telephone": "+60 12-327 3889"
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.servcom.my/#website",
+              "url": "https://www.servcom.my",
+              "name": "Servcom Solutions",
+              "alternateName": "Servcom",
+              "publisher": {
+                "@id": "https://www.servcom.my/#organization"
+              },
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "ImageObject",
+              "@id": "https://www.servcom.my/wp-content/uploads/2026/04/servcom-smart-hands-herov2.png",
+              "url": "https://www.servcom.my/wp-content/uploads/2026/04/servcom-smart-hands-herov2.png",
+              "width": "1672",
+              "height": "941",
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.servcom.my/smart-hands-services/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": "1",
+                  "item": {
+                    "@id": "https://www.servcom.my",
+                    "name": "Home"
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": "2",
+                  "item": {
+                    "@id": "https://www.servcom.my/smart-hands-services/",
+                    "name": "Smart Hands Services"
+                  }
+                }
+              ]
+            },
+            {
+              "@type": "WebPage",
+              "@id": "https://www.servcom.my/smart-hands-services/#webpage",
+              "url": "https://www.servcom.my/smart-hands-services/",
+              "name": "Professional Smart Hands Services – 8 APAC Countries | Servcom",
+              "datePublished": "2026-04-17T03:40:56+08:00",
+              "dateModified": "2026-11-06T18:43:18+08:00",
+              "isPartOf": {
+                "@id": "https://www.servcom.my/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://www.servcom.my/wp-content/uploads/2026/04/servcom-smart-hands-herov2.png"
+              },
+              "inLanguage": "en-US",
+              "breadcrumb": {
+                "@id": "https://www.servcom.my/smart-hands-services/#breadcrumb"
+              }
+            },
+            {
+              "@type": "Service",
+              "name": "Professional Smart Hands Services – 8 APAC Countries | Servcom",
+              "description": "Smart Hands services across APAC — Malaysia, Singapore, Indonesia, Philippines, Thailand, Vietnam, Korea and Japan. On-site IT support, rack &amp; stack and data centre support.",
+              "serviceType": "Smart Hands IT Support",
+              "offers": {
+                "@type": "Offer",
+                "availability": "InStock"
+              },
+              "image": {
+                "@id": "https://www.servcom.my/wp-content/uploads/2026/04/servcom-smart-hands-herov2.png"
+              },
+              "@id": "https://www.servcom.my/smart-hands-services/#schema-8183",
+              "mainEntityOfPage": {
+                "@id": "https://www.servcom.my/smart-hands-services/#webpage"
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What are APAC Smart Hands Services?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "APAC Smart Hands Services provide qualified on-site technical assistance across Asia Pacific countries, allowing remote IT teams to perform physical tasks through local engineers without travelling internationally. Services include hardware installation, network deployment, rack and stack, cable patching, WiFi deployment, and data centre support."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which countries does Servcom support for Smart Hands?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Servcom currently provides Smart Hands and Remote Hands support across Malaysia, Singapore, Indonesia, Philippines, Thailand, Vietnam, South Korea, and Japan."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the difference between Smart Hands and Remote Hands?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Remote Hands typically covers basic physical tasks such as equipment reboots, cable connections, and status checks. Smart Hands extends to more advanced work such as hardware installation, network deployment, structured cabling, and on-site troubleshooting under the direction of your remote IT team."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can Servcom support multi-country IT rollouts across APAC?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Servcom coordinates Smart Hands deployments across multiple APAC countries through a single point of contact, with consistent reporting and communication throughout the project."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does Servcom provide data centre Smart Hands support?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We provide rack and stack services, equipment installation, hardware replacement, cable patching, console access, and remote hands support at data centres across Asia Pacific."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How quickly can Smart Hands engineers be deployed?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Response times depend on location and scope. Scheduled projects and maintenance windows can be planned in advance. Urgent service requests are subject to engineer availability in the specific country."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you work with MSPs and system integrators?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. A significant portion of our engagements are with MSPs and system integrators who require reliable local hands in APAC countries where they do not have permanent staff."
+              }
+            }
+          ]
+        }
+      ],
+      "textLength": 13844,
+      "korean": false,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "smart hands",
+        "smart hand",
+        "remote hands",
+        "field service",
+        "dispatch",
+        "rack",
+        "MSP"
+      ]
+    },
+    {
+      "status": 200,
+      "finalUrl": "https://www.servcom.my/smart-hands-malaysia/",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 149,
+      "bytes": 189125,
+      "url": "https://www.servcom.my/smart-hands-malaysia/",
+      "title": "Smart Hands Malaysia | #1 On-Site IT Field Support | Servcom",
+      "description": "Smart Hands Malaysia — on-site IT field technicians across KL, Selangor, Penang and JB. Response within 1 business day. Call Servcom.",
+      "canonical": "https://www.servcom.my/smart-hands-malaysia/",
+      "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "h1": [
+        "Smart Hands Services Malaysia"
+      ],
+      "h2": [
+        "Smart Hands Malaysia: Your Remote IT Team on the Ground",
+        "Smart Hands Malaysia — What We Do On-Site",
+        "Smart Hands Coverage Across Malaysia",
+        "Industries We Serve in Malaysia",
+        "Why Choose Servcom for Smart Hands in Malaysia",
+        "Frequently Asked Questions",
+        "Need IT Field Support in Malaysia?"
+      ],
+      "hreflang": [],
+      "links": [
+        {
+          "url": "https://www.servcom.my/smart-hands-malaysia/#content",
+          "anchor": "Skip to content"
+        },
+        {
+          "url": "https://www.servcom.my/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.servcom.my/",
+          "anchor": "Servcom Solutions"
+        },
+        {
+          "url": "https://www.servcom.my/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://www.servcom.my/about-us/",
+          "anchor": "About Us"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-malaysia/#",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-services/",
+          "anchor": "IT Support Services"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-penang/",
+          "anchor": "IT Support Penang"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-kl/",
+          "anchor": "IT Support KL"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-selangor/",
+          "anchor": "IT Support Selangor"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-johor-bahru/",
+          "anchor": "IT Support Johor Bahru"
+        },
+        {
+          "url": "https://www.servcom.my/business-firewall-solutions-malaysia/",
+          "anchor": "Business Firewall Solutions Malaysia"
+        },
+        {
+          "url": "https://www.servcom.my/network-management/",
+          "anchor": "Network Management"
+        },
+        {
+          "url": "https://www.servcom.my/it-hardware-repair-malaysia/",
+          "anchor": "Hardware Sales and Repair"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-services/",
+          "anchor": "Smart Hands Services"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-malaysia/",
+          "anchor": "Smart Hands Malaysia"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-singapore/",
+          "anchor": "Smart Hands Singapore"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-indonesia/",
+          "anchor": "Smart Hands Indonesia"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-philippines/",
+          "anchor": "Smart Hands Philippines"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-thailand/",
+          "anchor": "Smart Hands Thailand"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-vietnam/",
+          "anchor": "Smart Hands Vietnam"
+        },
+        {
+          "url": "https://www.servcom.my/it-project-management-malaysia/",
+          "anchor": "IT Project Management"
+        },
+        {
+          "url": "https://www.servcom.my/wifi-services-malaysia/",
+          "anchor": "WiFi Services"
+        },
+        {
+          "url": "https://www.servcom.my/office-it-relocation-malaysia/",
+          "anchor": "Office IT Relocation"
+        },
+        {
+          "url": "https://www.servcom.my/server-room-office-relocation-malaysia-zh/",
+          "anchor": "服务器与办公室搬迁（中文）"
+        },
+        {
+          "url": "https://www.servcom.my/server-relocation-malaysia/",
+          "anchor": "Server Relocation Malaysia"
+        },
+        {
+          "url": "https://www.servcom.my/industries-we-serve/",
+          "anchor": "Industries We Serve"
+        },
+        {
+          "url": "https://www.servcom.my/faq/",
+          "anchor": "FAQ"
+        },
+        {
+          "url": "https://www.servcom.my/blog/",
+          "anchor": "Blog"
+        },
+        {
+          "url": "https://www.servcom.my/contact-us/",
+          "anchor": "Contact Us"
+        },
+        {
+          "url": "https://www.servcom.my/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.servcom.my/",
+          "anchor": "Servcom Solutions"
+        },
+        {
+          "url": "https://www.servcom.my/about-us/",
+          "anchor": "About Us"
+        },
+        {
+          "url": "https://www.servcom.my/blog/",
+          "anchor": "Blog"
+        },
+        {
+          "url": "https://www.servcom.my/business-firewall-solutions-malaysia/",
+          "anchor": "Business Firewall Solutions Malaysia"
+        },
+        {
+          "url": "https://www.servcom.my/careers/",
+          "anchor": "Careers &#8211; IT Executive &#038; IT Intern | Servcom"
+        },
+        {
+          "url": "https://www.servcom.my/contact-us/",
+          "anchor": "Contact Us"
+        },
+        {
+          "url": "https://www.servcom.my/faq/",
+          "anchor": "FAQ"
+        },
+        {
+          "url": "https://www.servcom.my/it-hardware-repair-malaysia/",
+          "anchor": "Hardware Sales and Repair"
+        },
+        {
+          "url": "https://www.servcom.my/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://www.servcom.my/industries-we-serve/",
+          "anchor": "Industries We Serve"
+        },
+        {
+          "url": "https://www.servcom.my/it-project-management-malaysia/",
+          "anchor": "IT Project Management"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-johor-bahru/",
+          "anchor": "IT Support Johor Bahru"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-kl/",
+          "anchor": "IT Support KL"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-penang/",
+          "anchor": "IT Support Penang"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-selangor/",
+          "anchor": "IT Support Selangor"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-services/",
+          "anchor": "IT Support Services"
+        },
+        {
+          "url": "https://www.servcom.my/network-management/",
+          "anchor": "Network Management"
+        },
+        {
+          "url": "https://www.servcom.my/office-it-relocation-malaysia/",
+          "anchor": "Office IT Relocation"
+        },
+        {
+          "url": "https://www.servcom.my/server-relocation-malaysia/",
+          "anchor": "Server Relocation Services in Malaysia"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-malaysia/",
+          "anchor": "Smart Hands Malaysia"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-philippines/",
+          "anchor": "Smart Hands Philippines"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-services/",
+          "anchor": "Smart Hands Services"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-singapore/",
+          "anchor": "Smart Hands Singapore"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-thailand/",
+          "anchor": "Smart Hands Thailand"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-vietnam/",
+          "anchor": "Smart Hands Vietnam"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-indonesia/",
+          "anchor": "smart-hands-indonesia"
+        },
+        {
+          "url": "https://www.servcom.my/thank-you/",
+          "anchor": "Thank You"
+        },
+        {
+          "url": "https://www.servcom.my/wifi-services-malaysia/",
+          "anchor": "WiFi Services"
+        },
+        {
+          "url": "https://www.servcom.my/server-room-office-relocation-malaysia-zh/",
+          "anchor": "马来西亚服务器机房搬迁与办公室搬迁服务"
+        },
+        {
+          "url": "https://www.servcom.my/contact-us/",
+          "anchor": "Contact Us"
+        },
+        {
+          "url": "https://www.servcom.my/contact-us/",
+          "anchor": "Contact Us →"
+        },
+        {
+          "url": "https://www.servcom.my/contact-us/",
+          "anchor": "Contact us"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-vietnam/",
+          "anchor": "Vietnam"
+        },
+        {
+          "url": "https://www.servcom.my/faq/",
+          "anchor": "full FAQ page"
+        },
+        {
+          "url": "https://www.servcom.my/contact-us/",
+          "anchor": "contact us directly"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Remote_hands",
+          "anchor": "what remote hands and smart hands services are"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-singapore/",
+          "anchor": "Smart Hands Singapore"
+        },
+        {
+          "url": "https://www.servcom.my/contact-us/",
+          "anchor": "Contact Us"
+        },
+        {
+          "url": "tel:+60125359138",
+          "anchor": "+60 12-535 9138"
+        },
+        {
+          "url": "mailto:enquiry@servcom.my",
+          "anchor": "enquiry@servcom.my"
+        },
+        {
+          "url": "https://www.linkedin.com/company/servcom-solutions",
+          "anchor": "LinkedIn"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-services/",
+          "anchor": "IT Support Services"
+        },
+        {
+          "url": "https://www.servcom.my/business-firewall-solutions-malaysia/",
+          "anchor": "Business Firewall Solutions"
+        },
+        {
+          "url": "https://www.servcom.my/it-support-kl/",
+          "anchor": "IT Support KL"
+        },
+        {
+          "url": "https://www.servcom.my/network-management/",
+          "anchor": "Network Management"
+        },
+        {
+          "url": "https://www.servcom.my/it-hardware-repair-malaysia/",
+          "anchor": "Hardware Sales & Repair"
+        },
+        {
+          "url": "https://www.servcom.my/it-project-management-malaysia/",
+          "anchor": "IT Project Management"
+        },
+        {
+          "url": "https://www.servcom.my/wifi-services-malaysia/",
+          "anchor": "WiFi Services"
+        },
+        {
+          "url": "https://www.servcom.my/office-it-relocation-malaysia/",
+          "anchor": "Office IT Relocation"
+        },
+        {
+          "url": "https://www.servcom.my/server-relocation-malaysia/",
+          "anchor": "Server Relocation Malaysia"
+        },
+        {
+          "url": "https://www.servcom.my/server-room-office-relocation-malaysia-zh/",
+          "anchor": "服务器与办公室搬迁（中文）"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-malaysia/",
+          "anchor": "Smart Hands Malaysia"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-singapore/",
+          "anchor": "Smart Hands Singapore"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-indonesia/",
+          "anchor": "Smart Hands Indonesia"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-philippines/",
+          "anchor": "Smart Hands Philippines"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-thailand/",
+          "anchor": "Smart Hands Thailand"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-vietnam/",
+          "anchor": "Smart Hands Vietnam"
+        },
+        {
+          "url": "https://www.servcom.my/smart-hands-services/",
+          "anchor": "APAC Smart Hands Hub"
+        },
+        {
+          "url": "https://www.servcom.my/about-us/",
+          "anchor": "About Us"
+        },
+        {
+          "url": "https://www.servcom.my/industries-we-serve/",
+          "anchor": "Industries We Serve"
+        },
+        {
+          "url": "https://www.servcom.my/faq/",
+          "anchor": "FAQ"
+        },
+        {
+          "url": "https://www.servcom.my/blog/",
+          "anchor": "Blog"
+        },
+        {
+          "url": "https://www.servcom.my/contact-us/",
+          "anchor": "Contact Us"
+        },
+        {
+          "url": "https://www.servcom.my/careers/",
+          "anchor": "Careers"
+        },
+        {
+          "url": "tel:+60125359138",
+          "anchor": "📞 +60 12-535 9138"
+        },
+        {
+          "url": "https://wa.me/60123273889",
+          "anchor": "💬 WhatsApp Us"
+        },
+        {
+          "url": "mailto:enquiry@servcom.my",
+          "anchor": "✉️ enquiry@servcom.my"
+        },
+        {
+          "url": "https://www.linkedin.com/company/servcom-solutions",
+          "anchor": "LinkedIn →"
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Place",
+              "@id": "https://www.servcom.my/#place",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "No.129A, Jalan Pendamar 27/90, Taman Bunga Negara, Section 27",
+                "addressRegion": "Selangor",
+                "postalCode": "40400",
+                "addressCountry": "MY",
+                "addressLocality": "Shah Alam"
+              }
+            },
+            {
+              "@type": [
+                "ProfessionalService",
+                "Organization"
+              ],
+              "@id": "https://www.servcom.my/#organization",
+              "name": "Servcom Solutions",
+              "url": "https://www.servcom.my",
+              "email": "enquiry@servcom.my",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "No.129A, Jalan Pendamar 27/90, Taman Bunga Negara, Section 27",
+                "addressRegion": "Selangor",
+                "postalCode": "40400",
+                "addressCountry": "MY",
+                "addressLocality": "Shah Alam"
+              },
+              "logo": {
+                "@type": "ImageObject",
+                "@id": "https://www.servcom.my/#logo",
+                "url": "https://www.servcom.my/wp-content/uploads/2026/04/Logo-001.jpeg",
+                "contentUrl": "https://www.servcom.my/wp-content/uploads/2026/04/Logo-001.jpeg",
+                "caption": "Servcom Solutions",
+                "inLanguage": "en-US",
+                "width": "747",
+                "height": "677"
+              },
+              "openingHours": [
+                "Mo,Tu,We,Th,Fr 09:00-18:00"
+              ],
+              "description": "Servcom Solutions is a professional IT support and managed services company based in Selangor, Malaysia, serving businesses across the Asia Pacific region for over 10 years.",
+              "legalName": "Servcom Solutions Sdn Bhd",
+              "location": {
+                "@id": "https://www.servcom.my/#place"
+              },
+              "image": {
+                "@id": "https://www.servcom.my/#logo"
+              },
+              "telephone": "+60 12-327 3889"
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.servcom.my/#website",
+              "url": "https://www.servcom.my",
+              "name": "Servcom Solutions",
+              "alternateName": "Servcom",
+              "publisher": {
+                "@id": "https://www.servcom.my/#organization"
+              },
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "ImageObject",
+              "@id": "https://www.servcom.my/wp-content/uploads/2026/06/05-smart-hand-malaysia-1.png",
+              "url": "https://www.servcom.my/wp-content/uploads/2026/06/05-smart-hand-malaysia-1.png",
+              "width": "1536",
+              "height": "1024",
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.servcom.my/smart-hands-malaysia/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": "1",
+                  "item": {
+                    "@id": "https://www.servcom.my",
+                    "name": "Home"
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": "2",
+                  "item": {
+                    "@id": "https://www.servcom.my/smart-hands-malaysia/",
+                    "name": "Smart Hands Malaysia"
+                  }
+                }
+              ]
+            },
+            {
+              "@type": "WebPage",
+              "@id": "https://www.servcom.my/smart-hands-malaysia/#webpage",
+              "url": "https://www.servcom.my/smart-hands-malaysia/",
+              "name": "Smart Hands Malaysia | #1 On-Site IT Field Support | Servcom",
+              "datePublished": "2026-06-08T09:43:56+08:00",
+              "dateModified": "2026-11-06T18:42:49+08:00",
+              "isPartOf": {
+                "@id": "https://www.servcom.my/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://www.servcom.my/wp-content/uploads/2026/06/05-smart-hand-malaysia-1.png"
+              },
+              "inLanguage": "en-US",
+              "breadcrumb": {
+                "@id": "https://www.servcom.my/smart-hands-malaysia/#breadcrumb"
+              }
+            },
+            {
+              "@type": "Person",
+              "@id": "https://www.servcom.my/author/servcom_admin/",
+              "name": "admin",
+              "url": "https://www.servcom.my/author/servcom_admin/",
+              "image": {
+                "@type": "ImageObject",
+                "@id": "https://secure.gravatar.com/avatar/e5f192b286351ddc09f89b26ecfcb1b44768614b1e332cc59de81183e154dd17?s=96&amp;d=mm&amp;r=g",
+                "url": "https://secure.gravatar.com/avatar/e5f192b286351ddc09f89b26ecfcb1b44768614b1e332cc59de81183e154dd17?s=96&amp;d=mm&amp;r=g",
+                "caption": "admin",
+                "inLanguage": "en-US"
+              },
+              "sameAs": [
+                "https://www.servcom.my"
+              ],
+              "worksFor": {
+                "@id": "https://www.servcom.my/#organization"
+              }
+            },
+            {
+              "@type": "Article",
+              "headline": "Smart Hands Malaysia | #1 On-Site IT Field Support | Servcom",
+              "keywords": "smart hands malaysia",
+              "datePublished": "2026-06-08T09:43:56+08:00",
+              "dateModified": "2026-11-06T18:42:49+08:00",
+              "author": {
+                "@id": "https://www.servcom.my/author/servcom_admin/",
+                "name": "admin"
+              },
+              "publisher": {
+                "@id": "https://www.servcom.my/#organization"
+              },
+              "description": "Smart Hands Malaysia — on-site IT field technicians across KL, Selangor, Penang and JB. Response within 1 business day. Call Servcom.",
+              "name": "Smart Hands Malaysia | #1 On-Site IT Field Support | Servcom",
+              "@id": "https://www.servcom.my/smart-hands-malaysia/#richSnippet",
+              "isPartOf": {
+                "@id": "https://www.servcom.my/smart-hands-malaysia/#webpage"
+              },
+              "image": {
+                "@id": "https://www.servcom.my/wp-content/uploads/2026/06/05-smart-hand-malaysia-1.png"
+              },
+              "inLanguage": "en-US",
+              "mainEntityOfPage": {
+                "@id": "https://www.servcom.my/smart-hands-malaysia/#webpage"
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What exactly is a Smart Hands technician?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A Smart Hands technician is a skilled on-site IT field engineer who carries out physical IT tasks at your location, guided remotely by your internal team or NOC. Unlike general handymen, our technicians understand networking equipment, servers, structured cabling and IT infrastructure — so they can follow technical instructions accurately."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How quickly can you dispatch a technician in Malaysia?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "For most locations in the Klang Valley (KL, Selangor, PJ, Shah Alam), we can typically dispatch within the same day or next business day. For Penang, JB and other states, our standard response time is 1 business day. For urgent projects, contact us via WhatsApp for the fastest coordination."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you handle large-scale or multi-site rollouts?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We regularly support enterprise clients with simultaneous multi-site deployments across Malaysia — new office openings, network refresh projects and corporate relocations. We assign a dedicated coordinator for each project."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What if I also need coverage in Singapore or other APAC countries?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Servcom operates across Malaysia, Singapore, Philippines, Indonesia, Thailand, Vietnam, Japan and Korea. We can extend the same Smart Hands service across your APAC locations through one point of contact."
+              }
+            }
+          ]
+        }
+      ],
+      "textLength": 8825,
+      "korean": false,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "smart hands",
+        "smart hand",
+        "remote hands",
+        "dispatch",
+        "rack",
+        "MSP"
+      ]
+    }
+  ],
+  "discoveredPublicUrls": [
+    "https://www.servcom.my/#content",
+    "https://www.servcom.my/",
+    "https://www.servcom.my/about-us/",
+    "https://www.servcom.my/#",
+    "https://www.servcom.my/it-support-services/",
+    "https://www.servcom.my/it-support-penang/",
+    "https://www.servcom.my/it-support-kl/",
+    "https://www.servcom.my/it-support-selangor/",
+    "https://www.servcom.my/it-support-johor-bahru/",
+    "https://www.servcom.my/business-firewall-solutions-malaysia/",
+    "https://www.servcom.my/network-management/",
+    "https://www.servcom.my/it-hardware-repair-malaysia/",
+    "https://www.servcom.my/smart-hands-services/",
+    "https://www.servcom.my/smart-hands-malaysia/",
+    "https://www.servcom.my/smart-hands-singapore/",
+    "https://www.servcom.my/smart-hands-indonesia/",
+    "https://www.servcom.my/smart-hands-philippines/",
+    "https://www.servcom.my/smart-hands-thailand/",
+    "https://www.servcom.my/smart-hands-vietnam/",
+    "https://www.servcom.my/it-project-management-malaysia/",
+    "https://www.servcom.my/wifi-services-malaysia/",
+    "https://www.servcom.my/office-it-relocation-malaysia/",
+    "https://www.servcom.my/server-room-office-relocation-malaysia-zh/",
+    "https://www.servcom.my/server-relocation-malaysia/",
+    "https://www.servcom.my/industries-we-serve/",
+    "https://www.servcom.my/faq/",
+    "https://www.servcom.my/blog/",
+    "https://www.servcom.my/contact-us/",
+    "https://www.servcom.my/careers/",
+    "https://www.servcom.my/thank-you/",
+    "https://www.servcom.my/contact-us",
+    "https://www.servcom.my/post-sitemap.xml",
+    "https://www.servcom.my/page-sitemap.xml",
+    "https://www.servcom.my/category-sitemap.xml"
+  ],
+  "inventoryLimit": "Homepage links and top-level sitemap only; not a complete site census. Nested sitemap indexes not expanded.",
+  "resources": {
+    "/robots.txt": {
+      "status": 200,
+      "finalUrl": "https://www.servcom.my/robots.txt",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/plain; charset=utf-8",
+      "elapsedMs": 566,
+      "bytes": 118,
+      "body": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://www.servcom.my/sitemap_index.xml\n"
+    },
+    "/sitemap.xml": {
+      "status": 200,
+      "finalUrl": "https://www.servcom.my/sitemap_index.xml",
+      "redirected": true,
+      "xRobots": null,
+      "contentType": "text/xml; charset=UTF-8",
+      "elapsedMs": 938,
+      "bytes": 925,
+      "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><?xml-stylesheet type=\"text/xsl\" href=\"//www.servcom.my/main-sitemap.xsl\"?>\n<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n\t<sitemap>\n\t\t<loc>https://www.servcom.my/post-sitemap.xml</loc>\n\t\t<lastmod>2026-11-06T10:40:21+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://www.servcom.my/page-sitemap.xml</loc>\n\t\t<lastmod>2026-11-06T10:45:40+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://www.servcom.my/category-sitemap.xml</loc>\n\t\t<lastmod>2026-11-06T10:40:21+00:00</lastmod>\n\t</sitemap>\n</sitemapindex>\n<!-- XML Sitemap generated by Rank Math SEO Plugin (c) Rank Math - rankmath.com -->\r\n<!--\r\nPerformance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3-total-cache/?utm_source=w3tc&utm_medium=footer_comment&utm_campaign=free_plugin\r\n\r\nPage Caching using Disk \r\n\r\nServed from: www.servcom.my @ 2026-12-22 10:02:12 by W3 Total Cache\r\n-->"
+    }
+  },
+  "unavailable": [
+    "Authenticated rankings",
+    "AI product recommendations",
+    "Backlink totals",
+    "Field CWV",
+    "Private registration verification"
+  ]
+}

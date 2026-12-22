@@ -1,0 +1,185 @@
+{
+  "limitations": "One local unthrottled observation per condition, different times and system load. Not field CWV, Lighthouse, INP or a causal estimate.",
+  "rows": [
+    {
+      "path": "/",
+      "width": 390,
+      "beforeLCP": 2872,
+      "afterLCP": 1748,
+      "beforeCLS": 0,
+      "afterCLS": 0,
+      "beforeRequests": 26,
+      "afterRequests": 28
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "beforeLCP": 1352,
+      "afterLCP": 696,
+      "beforeCLS": 0.00022068684895833334,
+      "afterCLS": 0,
+      "beforeRequests": 28,
+      "afterRequests": 28
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "beforeLCP": 1400,
+      "afterLCP": 1036,
+      "beforeCLS": 0.02499722069931774,
+      "afterCLS": 0.00019868003840257473,
+      "beforeRequests": 29,
+      "afterRequests": 29
+    },
+    {
+      "path": "/ko/",
+      "width": 390,
+      "beforeLCP": 900,
+      "afterLCP": 820,
+      "beforeCLS": 0.0011241130406989131,
+      "afterCLS": 0,
+      "beforeRequests": 29,
+      "afterRequests": 29
+    },
+    {
+      "path": "/ko/",
+      "width": 768,
+      "beforeLCP": 784,
+      "afterLCP": 676,
+      "beforeCLS": 0.03160079621854801,
+      "afterCLS": 0,
+      "beforeRequests": 29,
+      "afterRequests": 29
+    },
+    {
+      "path": "/ko/",
+      "width": 1440,
+      "beforeLCP": 736,
+      "afterLCP": 660,
+      "beforeCLS": 0,
+      "afterCLS": 0,
+      "beforeRequests": 30,
+      "afterRequests": 30
+    },
+    {
+      "path": "/services/remote-smart-hands/",
+      "width": 390,
+      "beforeLCP": 1196,
+      "afterLCP": 320,
+      "beforeCLS": 0,
+      "afterCLS": 0,
+      "beforeRequests": 24,
+      "afterRequests": 24
+    },
+    {
+      "path": "/services/remote-smart-hands/",
+      "width": 768,
+      "beforeLCP": 620,
+      "afterLCP": 564,
+      "beforeCLS": 0,
+      "afterCLS": 0,
+      "beforeRequests": 24,
+      "afterRequests": 24
+    },
+    {
+      "path": "/services/remote-smart-hands/",
+      "width": 1440,
+      "beforeLCP": 612,
+      "afterLCP": 552,
+      "beforeCLS": 0,
+      "afterCLS": 0,
+      "beforeRequests": 24,
+      "afterRequests": 24
+    },
+    {
+      "path": "/ko/services/remote-smart-hands/",
+      "width": 390,
+      "beforeLCP": 852,
+      "afterLCP": 924,
+      "beforeCLS": 0,
+      "afterCLS": 0,
+      "beforeRequests": 25,
+      "afterRequests": 25
+    },
+    {
+      "path": "/ko/services/remote-smart-hands/",
+      "width": 768,
+      "beforeLCP": 752,
+      "afterLCP": 796,
+      "beforeCLS": 0,
+      "afterCLS": 0,
+      "beforeRequests": 25,
+      "afterRequests": 25
+    },
+    {
+      "path": "/ko/services/remote-smart-hands/",
+      "width": 1440,
+      "beforeLCP": 1276,
+      "afterLCP": 1072,
+      "beforeCLS": 0.006444862965564591,
+      "afterCLS": 0,
+      "beforeRequests": 25,
+      "afterRequests": 25
+    },
+    {
+      "path": "/services/onsite-it-field-engineering/",
+      "width": 390,
+      "beforeLCP": 448,
+      "afterLCP": 488,
+      "beforeCLS": 0,
+      "afterCLS": 0,
+      "beforeRequests": 24,
+      "afterRequests": 24
+    },
+    {
+      "path": "/services/onsite-it-field-engineering/",
+      "width": 768,
+      "beforeLCP": 456,
+      "afterLCP": 644,
+      "beforeCLS": 0,
+      "afterCLS": 0,
+      "beforeRequests": 24,
+      "afterRequests": 24
+    },
+    {
+      "path": "/services/onsite-it-field-engineering/",
+      "width": 1440,
+      "beforeLCP": 456,
+      "afterLCP": 1564,
+      "beforeCLS": 0,
+      "afterCLS": 0.00014805855060103963,
+      "beforeRequests": 24,
+      "afterRequests": 24
+    },
+    {
+      "path": "/ko/services/onsite-it-field-engineering/",
+      "width": 390,
+      "beforeLCP": 948,
+      "afterLCP": 700,
+      "beforeCLS": 0.00043467899886355564,
+      "afterCLS": 0,
+      "beforeRequests": 24,
+      "afterRequests": 24
+    },
+    {
+      "path": "/ko/services/onsite-it-field-engineering/",
+      "width": 768,
+      "beforeLCP": 1136,
+      "afterLCP": 948,
+      "beforeCLS": 0,
+      "afterCLS": 0.0003476589777022737,
+      "beforeRequests": 24,
+      "afterRequests": 24
+    },
+    {
+      "path": "/ko/services/onsite-it-field-engineering/",
+      "width": 1440,
+      "beforeLCP": 1064,
+      "afterLCP": 1076,
+      "beforeCLS": 0,
+      "afterCLS": 0,
+      "beforeRequests": 24,
+      "afterRequests": 24
+    }
+  ]
+}

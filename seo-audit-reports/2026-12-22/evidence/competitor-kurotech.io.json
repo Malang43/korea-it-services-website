@@ -1,0 +1,27 @@
+{
+  "domain": "kurotech.io",
+  "checkedAt": "2026-12-21T20:21:11.050Z",
+  "pages": [
+    {
+      "error": "UND_ERR_CONNECT_TIMEOUT",
+      "url": "https://kurotech.io/"
+    }
+  ],
+  "discoveredPublicUrls": [],
+  "inventoryLimit": "Homepage links and top-level sitemap only; not a complete site census. Nested sitemap indexes not expanded.",
+  "resources": {
+    "/robots.txt": {
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    "/sitemap.xml": {
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    }
+  },
+  "unavailable": [
+    "Authenticated rankings",
+    "AI product recommendations",
+    "Backlink totals",
+    "Field CWV",
+    "Private registration verification"
+  ]
+}

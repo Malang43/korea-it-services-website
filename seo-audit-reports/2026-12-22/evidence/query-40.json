@@ -1,0 +1,92 @@
+{
+  "query": "IT infrastructure support providers in South Korea",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "Infrastructure | LG CNS | Global",
+        "url": "https://www.lgcns.com/en/service/modern-it-infra-on-cloud/infrastructure"
+      },
+      {
+        "title": "Infrastructure and operations | ONGYEOL",
+        "url": "https://www.ongyeol.com/en/infrastructure"
+      },
+      {
+        "title": "IT Support and Managed IT Services in Korea | IT-Concept",
+        "url": "https://www.it-concept.kr/"
+      },
+      {
+        "title": "Your IT Partner | YourIT",
+        "url": "https://yourit.co.kr/en"
+      },
+      {
+        "title": "BlueIT | IT Field Services & Data Center Support in Korea",
+        "url": "https://www.blueit.kr/"
+      },
+      {
+        "title": "Vgate",
+        "url": "https://vgate.co.kr/en/service/itbuild.php"
+      },
+      {
+        "title": "Company Overview — SOFTWORKS",
+        "url": "https://www.softworks.co.kr/en/company/index.html"
+      },
+      {
+        "title": "About Us | YourIT - Your IT Partner for 11 Years",
+        "url": "https://yourit.co.kr/en/about"
+      },
+      {
+        "title": "BlueIT | IT Helpdesk, IT Manager & IT Outsourcing · Data Center Support in Korea",
+        "url": "https://blueit.kr/"
+      },
+      {
+        "title": "IT and AV Services & Solutions in South Korea | systemsGo",
+        "url": "https://systemsgo.asia/seoul/"
+      },
+      {
+        "title": "It's IT Inc. | Korea Data Center & IT Infrastructure Partner",
+        "url": "https://itisitinc.com/"
+      },
+      {
+        "title": "Korea On-site IT Support & Smart Hands | SNS KOREA",
+        "url": "https://www.snskoreatech.com/"
+      },
+      {
+        "title": "Samsung SDS",
+        "url": "https://image.samsungsds.com/us/resources/__icsFiles/afieldfile/2017/03/31/Infra_biz_brief_EN.pdf?queryString=20231121110921#page=18"
+      },
+      {
+        "title": "Economic impact and dynamics of cloud services in South Korea",
+        "url": "https://www.analysysmason.com/contentassets/220476db38264e62ae8a708210f385c8/analysys_mason_cloud_services_south_korea_jul2023-_english.pdf#page=7"
+      },
+      {
+        "title": "NHN Cloud hit with malware through a vulnerability in Nvidia GPU software, but Korean cloud provider says no data stolen",
+        "url": "https://www.techradar.com/pro/security/nhn-cloud-hit-with-malware-through-a-vulnerability-in-nvidia-gpu-software-but-korean-cloud-provider-says-no-data-stolen"
+      },
+      {
+        "title": "What is a managed IT service?",
+        "url": "https://www.itpro.com/business-operations/31711/what-is-a-managed-it-service"
+      },
+      {
+        "title": "Why resilience is now a core responsibility for connectivity partners",
+        "url": "https://www.itpro.com/infrastructure/mobile-networks/why-resilience-is-now-a-core-responsibility-for-connectivity-partners"
+      },
+      {
+        "title": "What is a reseller?",
+        "url": "https://www.itpro.com/business/business-strategy/what-is-a-reseller"
+      },
+      {
+        "title": "South Korean president calls for aggressive AI spending in budget speech",
+        "url": "https://apnews.com/article/80db48ff3d6cdaabd10b79518d56dc0f"
+      },
+      {
+        "title": "클라우드 No.1, 메가존클라우드를 소개합니다! - YouTube",
+        "url": "https://www.youtube.com/watch?v=2kOzHb8G4wc"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

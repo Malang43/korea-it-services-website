@@ -1,0 +1,3816 @@
+{
+  "domain": "sycomp.com",
+  "checkedAt": "2026-12-21T20:21:29.263Z",
+  "pages": [
+    {
+      "status": 200,
+      "finalUrl": "https://sycomp.com/",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 1028,
+      "bytes": 870015,
+      "url": "https://sycomp.com/",
+      "title": "Sycomp Official Site",
+      "description": "Our global IT, logistics and business specialists have shipped, deployed, and managed complex projects just about everywhere",
+      "canonical": "https://sycomp.com/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "h1": [
+        "Evolving threats. Stronger defenses.",
+        "Technology means the world to us.",
+        "Data center infrastructure built to scale.",
+        "Endpoint management, built for global teams.",
+        "Expert thinking. Real-world delivery.",
+        "Delivering technology anywhere in the world."
+      ],
+      "h2": [
+        "We Drive Global Business with technology deployments in 150+ countries",
+        "Experience a World without boundaries",
+        "Global Partnerships that deliver unimaginable success",
+        "Latest from Sycomp",
+        "End-to-End IT & Logistics to support global scale",
+        "Simplifying the complex",
+        "Trusted Provider to Leading Fortune 100 companies",
+        "Let’s go places together",
+        "Tune in to our social sphere"
+      ],
+      "hreflang": [
+        {
+          "rel": "alternate",
+          "hreflang": "en-US",
+          "href": "https://sycomp.com/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "es-MX",
+          "href": "https://sycomp.com/es/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "pt-BR",
+          "href": "https://sycomp.com/pt/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "zh-CN",
+          "href": "https://sycomp.com/zh/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ja",
+          "href": "https://sycomp.com/ja/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ko-KR",
+          "href": "https://sycomp.com/ko/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "https://sycomp.com/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "es",
+          "href": "https://sycomp.com/es/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "pt",
+          "href": "https://sycomp.com/pt/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "zh",
+          "href": "https://sycomp.com/zh/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ko",
+          "href": "https://sycomp.com/ko/"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://sycomp.com/resource/sycomp-named-to-crns-2026-fast-growth-150-list/",
+          "anchor": "Read More"
+        },
+        {
+          "url": "https://sycomp.com/resource/experienced-ciso-todd-dekkinga-joins-sycomp-to-lead-expanded-security-practice/",
+          "anchor": "Read More"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomps-allen-shahdadi-honored-as-a-2026-crn-inclusive-channel-leader/",
+          "anchor": "Read More"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomps-lara-deruosi-and-cian-walsh-recognized-as-crn-2026-next-gen-solution-provider-leaders/",
+          "anchor": "Read More"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-named-to-crns-2026-solution-provider-500-list/",
+          "anchor": "Read More"
+        },
+        {
+          "url": "https://sycomp.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/#",
+          "anchor": "EN"
+        },
+        {
+          "url": "https://sycomp.com/#",
+          "anchor": "EN"
+        },
+        {
+          "url": "https://sycomp.com/es/",
+          "anchor": "ES"
+        },
+        {
+          "url": "https://sycomp.com/pt/",
+          "anchor": "PT"
+        },
+        {
+          "url": "https://sycomp.com/zh/",
+          "anchor": "ZH"
+        },
+        {
+          "url": "https://sycomp.com/ja/",
+          "anchor": "JA"
+        },
+        {
+          "url": "https://sycomp.com/ko/",
+          "anchor": "KO"
+        },
+        {
+          "url": "https://sycomp.com/customer-support/",
+          "anchor": "Customer Support"
+        },
+        {
+          "url": "https://sycomp.com/contact/",
+          "anchor": "Contact Us"
+        },
+        {
+          "url": "https://sycomp.com/solutions/",
+          "anchor": "Solutions"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/",
+          "anchor": "Artificial Intelligence"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/ai-infrastructure/",
+          "anchor": "AI Infrastructure"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/ai-software/",
+          "anchor": "AI Software"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/ai-security/",
+          "anchor": "AI Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/advanced-ai-technology-implementation/",
+          "anchor": "Advanced AI Technology Implementation"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/storage/",
+          "anchor": "Sycomp Intelligent Data Storage Platform"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/",
+          "anchor": "Cloud"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/intelligent-cloud-plus/",
+          "anchor": "Sycomp Intelligent Cloud+"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/intelligent-observability-plus/",
+          "anchor": "Sycomp Intelligent Observability+"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/vdi-in-the-cloud/",
+          "anchor": "VDI in the Cloud"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/storage/",
+          "anchor": "Storage"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/cloud-service-providers/",
+          "anchor": "Cloud Service Providers"
+        },
+        {
+          "url": "https://sycomp.com/solution/data-center/",
+          "anchor": "Data Center"
+        },
+        {
+          "url": "https://sycomp.com/solution/data-center/architecture/",
+          "anchor": "Architecture"
+        },
+        {
+          "url": "https://sycomp.com/solution/data-center/storage/",
+          "anchor": "Storage"
+        },
+        {
+          "url": "https://sycomp.com/solution/data-center/networking/",
+          "anchor": "Networking"
+        },
+        {
+          "url": "https://sycomp.com/solution/data-center/enterprise-applications/",
+          "anchor": "Enterprise Applications"
+        },
+        {
+          "url": "https://sycomp.com/solution/endpoint-management/",
+          "anchor": "Endpoint Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/endpoint-management/endpoint-lifecycle-management/",
+          "anchor": "Endpoint Lifecycle Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/endpoint-management/device-management/",
+          "anchor": "Device Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/endpoint-security/",
+          "anchor": "Endpoint Security &#038; Compliance"
+        },
+        {
+          "url": "https://sycomp.com/solution/endpoint-management/endpoint-advisory-optimization-services/",
+          "anchor": "Endpoint Advisory &#038; Optimization Services"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/",
+          "anchor": "HPC"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/design/",
+          "anchor": "HPC Design"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/information-architecture/",
+          "anchor": "Information Architecture"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/workload-management/",
+          "anchor": "Workload Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/storage/",
+          "anchor": "Sycomp Intelligent Data Storage Platform"
+        },
+        {
+          "url": "https://sycomp.com/solution/saas/",
+          "anchor": "SaaS"
+        },
+        {
+          "url": "https://sycomp.com/solution/saas/google/",
+          "anchor": "Google"
+        },
+        {
+          "url": "https://sycomp.com/solution/saas/microsoft/",
+          "anchor": "Microsoft"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/",
+          "anchor": "Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/application-web-security/",
+          "anchor": "Application &#038; Web Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/data-security-encryption/",
+          "anchor": "Data Security &#038; Encryption"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/identity-access-management/",
+          "anchor": "Identity &#038; Access Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/ai-security/",
+          "anchor": "AI Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/network-security/",
+          "anchor": "Network Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/endpoint-security/",
+          "anchor": "Endpoint Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/cloud-security/",
+          "anchor": "Cloud Security"
+        },
+        {
+          "url": "https://sycomp.com/services/",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://sycomp.com/service/global-integration-logistics/",
+          "anchor": "Global Integration &#038; Logistics"
+        },
+        {
+          "url": "https://sycomp.com/service/professional-services/",
+          "anchor": "Professional Services"
+        },
+        {
+          "url": "https://sycomp.com/service/professional-services/it-consulting/",
+          "anchor": "IT Consulting"
+        },
+        {
+          "url": "https://sycomp.com/service/professional-services/systems-integration/",
+          "anchor": "Systems Integration"
+        },
+        {
+          "url": "https://sycomp.com/service/professional-services/staff-augmentation/",
+          "anchor": "Staff Augmentation"
+        },
+        {
+          "url": "https://sycomp.com/service/professional-services/it-asset-disposition/",
+          "anchor": "IT Asset Disposition and Trade-In Services"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/",
+          "anchor": "Managed Services"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/infrastructure-lifecycle-management/",
+          "anchor": "Infrastructure Lifecycle Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/endpoint-management/",
+          "anchor": "Endpoint Management"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/managed-cloud/",
+          "anchor": "Managed Cloud"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/network-security-monitoring/",
+          "anchor": "Network &#038; Security Monitoring"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/smart-hands/",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/swift-response-it-services/",
+          "anchor": "Swift Response IT Services"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/third-party-maintenance/",
+          "anchor": "Third Party Maintenance"
+        },
+        {
+          "url": "https://sycomp.com/service/service-desk/",
+          "anchor": "Service Desk"
+        },
+        {
+          "url": "https://sycomp.com/service/program-management/",
+          "anchor": "Program Management"
+        },
+        {
+          "url": "https://sycomp.com/industries/",
+          "anchor": "Industries"
+        },
+        {
+          "url": "https://sycomp.com/industry/technology/",
+          "anchor": "Technology"
+        },
+        {
+          "url": "https://sycomp.com/industry/healthcare-life-sciences/",
+          "anchor": "Healthcare &#038; Life Sciences"
+        },
+        {
+          "url": "https://sycomp.com/industry/financial-services/",
+          "anchor": "Financial Services"
+        },
+        {
+          "url": "https://sycomp.com/industry/manufacturing/",
+          "anchor": "Manufacturing"
+        },
+        {
+          "url": "https://sycomp.com/industry/energy-utilities/",
+          "anchor": "Energy &#038; Utilities"
+        },
+        {
+          "url": "https://sycomp.com/industry/retail/",
+          "anchor": "Retail"
+        },
+        {
+          "url": "https://sycomp.com/resources/",
+          "anchor": "Resources"
+        },
+        {
+          "url": "https://sycomp.com/about/",
+          "anchor": "About"
+        },
+        {
+          "url": "https://sycomp.com/service/global-integration-logistics/",
+          "anchor": "Global Integration &#038; Logistics"
+        },
+        {
+          "url": "https://sycomp.com/partners/",
+          "anchor": "Partners"
+        },
+        {
+          "url": "https://sycomp.com/esg/",
+          "anchor": "Environment, Social &#038; Governance (ESG)"
+        },
+        {
+          "url": "https://sycomp.com/locations/",
+          "anchor": "Locations"
+        },
+        {
+          "url": "https://sycomp.com/our-people/",
+          "anchor": "Our People"
+        },
+        {
+          "url": "https://sycomp.com/resource-type/news/",
+          "anchor": "News"
+        },
+        {
+          "url": "https://sycomp.com/careers/",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/",
+          "anchor": "Explore Security Solutions"
+        },
+        {
+          "url": "https://sycomp.com/about/",
+          "anchor": "Learn more about Sycomp"
+        },
+        {
+          "url": "https://sycomp.com/solution/data-center/",
+          "anchor": "Explore Data Center Solutions"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-delivers-endpoint-management-solution-to-all-remote-open-source-development-company/",
+          "anchor": "Read Case Study"
+        },
+        {
+          "url": "https://sycomp.com/resource-type/blog/?s=",
+          "anchor": "Explore Blog"
+        },
+        {
+          "url": "https://sycomp.com/service/global-integration-logistics/",
+          "anchor": "Explore Our Global Advantage"
+        },
+        {
+          "url": "https://sycomp.com/locations/",
+          "anchor": "Explore our locations"
+        },
+        {
+          "url": "https://www.a10networks.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/amazon-web-services/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/amd/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/apple/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/arista/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.broadcom.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/check-point-software-technologies/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/cisco/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/cohesity/",
+          "anchor": ""
+        },
+        {
+          "url": "https://corelight.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/crowdstrike/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/dell/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/entrust/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/everpure/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/f5/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/fortinet/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/gigamon/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/google-cloud/",
+          "anchor": ""
+        },
+        {
+          "url": "https://hammerspace.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/hpe/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/aruba/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/hpe-juniper-networking/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/hitachi-vantara/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/ibm/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/infinidat/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.infoblox.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/jamf/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.ivanti.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/lenovo/",
+          "anchor": ""
+        },
+        {
+          "url": "https://meraki.cisco.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/microsoft/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.netscout.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/netskope/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/netapp/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/nutanix/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/nvidia/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/oracle/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/palo-alto-networks/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.panduit.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/proofpoint/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/radware-inc/",
+          "anchor": ""
+        },
+        {
+          "url": "https://riptie.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/rubrik/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.ruckusnetworks.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/schneider-electric/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/sentinelone/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.silver-peak.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/supermicro/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.tenable.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/thales/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.trellix.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/vertiv/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/partner/zscaler-inc/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-delivers-end-to-end-wireless-infrastructure-for-global-real-estate-technology-company/",
+          "anchor": "Sycomp Delivers End-to-End Wireless Infrastructure for Global Real Estate Technology Company A leading real estate technology company needed to establish wireless networking infrastructure for a new office in India as part&hellip; Read more Case Study"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-helps-network-value-automate-product-lifecycle-data-enrichment-with-ai/",
+          "anchor": "Sycomp Helps Network-Value Automate Product and Lifecycle Data Enrichment with AI As Network-Value prepared to relaunch its Network-Value Hardware storefront to a much larger community of channel sales agents, its manual&hellip; Read more Case Study"
+        },
+        {
+          "url": "https://sycomp.com/resource/how-sycomp-turned-a-customers-supplier-requirement-into-a-competitive-edge/",
+          "anchor": "How Sycomp Turned a Customer’s Supplier Requirement Into a Competitive Edge This article originally appeared on CNaught's blog&gt; Founded in 1994 by CEO Mike Symons, a former U.S. Marine, Sycomp has&hellip; Read more Blog"
+        },
+        {
+          "url": "https://sycomp.com/resource/ai-readiness-data-protection-roadmap/",
+          "anchor": "AI Readiness Starts with Data Protection: Turning Unknown Exposure into an Actionable Roadmap Responsible AI adoption begins with discovering sensitive data, evaluating protection maturity, quantifying exposure, and building a financially defensible roadmap. Artificial&hellip; Read more Blog"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-helps-medical-device-manufacturer-modernize-security-and-network-infrastructure/",
+          "anchor": "Sycomp Helps Medical Device Manufacturer Modernize Security and Network Infrastructure A global medical device manufacturer needed to modernize its security and networking environment to better support its operations and continued&hellip; Read more Case Study"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomps-2025-esg-report-turning-global-responsibility-into-meaningful-action/",
+          "anchor": "Sycomp’s 2025 ESG Report: Turning Global Responsibility into Meaningful Action From reducing emissions and investing in climate action to supporting employees and communities worldwide, Sycomp continues to advance its commitment&hellip; Read more Blog"
+        },
+        {
+          "url": "https://sycomp.com/resource/finops-101-bringing-financial-accountability-to-the-cloud/",
+          "anchor": "FinOps 101: Bringing Financial Accountability to the Cloud How collaboration among technology, finance, and business teams can turn cloud spending into measurable business value. As cloud and hybrid&hellip; Read more Blog"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-intelligent-cloud/",
+          "anchor": "Sycomp Intelligent Cloud+ Stay one step ahead with Sycomp Intelligent Cloud+, and optimize your cloud spend. Sycomp Intelligent Cloud+ gives you consolidated billing,&hellip; Read more Video"
+        },
+        {
+          "url": "https://sycomp.com/resource/microsoft-365-archive-cut-costs/",
+          "anchor": "Beyond Azure Blob Storage: How Microsoft 365 Archive Can Cut SharePoint Costs While Preserving Governance A practical guide to achieving substantial storage savings without moving governed content outside Microsoft 365. 75% Lower per-GB archive rate&hellip; Read more Blog"
+        },
+        {
+          "url": "https://sycomp.com/resource/microsoft-entra-passkey-auto-migration/",
+          "anchor": "Act Before September 1: Microsoft Entra’s Passkey Auto-Migration What tenant administrators need to know about the temporary opt-out, configuration changes, SMS and voice retirement, and the February 2027&hellip; Read more Blog"
+        },
+        {
+          "url": "https://sycomp.com/resource/microsoft-365-licensing-changes-july-2026/",
+          "anchor": "Microsoft 365 Licensing Changes in July 2026: Why Business Premium, E3, and E5 Deserve a Fresh Look Quick take: This licensing update is not just about price movement. It changes the value line between Microsoft 365 Business&hellip; Read more Blog"
+        },
+        {
+          "url": "https://sycomp.com/resource/technology-means-the-world-sycomp-capabilities-overview/",
+          "anchor": "Technology Means the World: Sycomp Capabilities Overview Every technology decision has global consequences. Each initiative touches dozens of systems, vendors, locations, and stakeholders. The technology itself isn’t&hellip; Read more Datasheet"
+        },
+        {
+          "url": "https://sycomp.com/resource/turn-decisions-into-defensible-business-cases-with-sycomps-ai-infrastructure-readiness-scorecard/",
+          "anchor": "Turn Decisions into Defensible Business Cases with Sycomp’s AI Infrastructure Readiness Scorecard Most AI infrastructure decisions are made on maturity alone. Organizations may know where they stand, but not what their gaps&hellip; Read more Datasheet"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-named-to-crns-2026-fast-growth-150-list/",
+          "anchor": "Sycomp Named to CRN’s Solution Provider 500 Fast Growth List For 2026 BURLINGAME, Calif., August 11, 2026 — Sycomp A Technology Company, Inc., announced today that it has been recognized by CRN®, a brand&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/experienced-ciso-todd-dekkinga-joins-sycomp-to-lead-expanded-security-practice/",
+          "anchor": "Experienced CISO Todd Dekkinga Joins Sycomp to Lead Expanded Security Practice BURLINGAME, Calif., August 4, 2026 — Sycomp A Technology Company, Inc., announced today that Todd Dekkinga, a career cybersecurity and&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomps-allen-shahdadi-honored-as-a-2026-crn-inclusive-channel-leader/",
+          "anchor": "Sycomp’s Allen Shahdadi Honored as a 2026 CRN Inclusive Channel Leader BURLINGAME, Calif., July 8, 2026 — Sycomp A Technology Company, Inc., announced today that CRN®, a brand of The Channel Company, has recognized&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomps-lara-deruosi-and-cian-walsh-recognized-as-crn-2026-next-gen-solution-provider-leaders/",
+          "anchor": "Sycomp’s Lara Deruosi and Cian Walsh Recognized as CRN 2026 Next-Gen Solution Provider Leaders BURLINGAME, Calif., June 18, 2026 — Sycomp A Technology Company, Inc., is proud to announce that CRN®, a brand of The Channel Company,&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-named-to-crns-2026-solution-provider-500-list/",
+          "anchor": "Sycomp Named to CRN’s 2026 Solution Provider 500 List BURLINGAME, Calif., June 10, 2026 — Sycomp A Technology Company, Inc., announced today that it has been recognized by CRN®, a brand of&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-intelligent-data-storage-platform-scalable-data-access-financial-market-maker/",
+          "anchor": "Sycomp Intelligent Data Storage Platform Unlocks Scalable, High- Performance Data Access for Global Financial Market Maker As one of the world’s largest and most influential financial institutions, this global leader in investment management and market-making faced&hellip; Read more Case Study"
+        },
+        {
+          "url": "https://sycomp.com/resource/60-gb-s-storage-on-google-cloud-our-first-look-at-the-c4n-instance/",
+          "anchor": "60 GB/s Storage on Google Cloud: Our First Look at the C4N Instance Google Cloud unveiled the high performance C4N instance type at Google Next 2026. C4N is a network-optimized instance purpose-built for&hellip; Read more Blog"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-modernizes-network-security-for-digital-advertising-platform-company-with-zero-trust-vpn/",
+          "anchor": "Sycomp Modernizes Network Security for Digital Advertising Platform Company with Zero-Trust VPN This leading digital advertising platform is highly dependent upon a secure and reliable networking infrastructure to keep their media buyers&hellip; Read more Case Study"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-leaders-recognized-on-crns-2026-women-of-the-channel-list/",
+          "anchor": "Sycomp Leaders Recognized on CRN’s 2026 Women of the Channel List BURLINGAME, Calif., May 6, 2026 — Sycomp A Technology Company, Inc., announced today that CRN®, a brand of The Channel Company, has named&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/why-your-ai-strategy-is-only-as-strong-as-your-oldest-vulnerabilities/",
+          "anchor": "Why Your AI Strategy is Only as Strong as Your Oldest Vulnerabilities Can a 25-year-old vulnerability compromise a 2026 AI strategy? The recent findings from CodeWall about McKinsey’s \"Lilli\" platform suggest the&hellip; Read more Blog"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-delivers-endpoint-management-solution-to-all-remote-open-source-development-company/",
+          "anchor": "Sycomp Delivers Endpoint Management Solution to All Remote Open-Source Development Company A leader in open-source computing, this global organization relies heavily on a highly productive, remote workforce with access to the&hellip; Read more Case Study"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-named-to-crns-2026-tech-elite-list/",
+          "anchor": "Sycomp Named to CRN’s 2026 Tech Elite List BURLINGAME, Calif., March 18, 2026 — Sycomp A Technology Company, Inc., announced today that it has been recognized by CRN®, a brand of&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-swiftresponse-dynamic-task-blocks-program/",
+          "anchor": "Sycomp SwiftResponse: Dynamic Task Blocks Program Enterprise IT teams face relentless demands: supporting hybrid clouds, global workforces, and rapid innovation—all while under pressure to control spend.&hellip; Read more Datasheet"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-delivers-strategic-global-it-sourcing-to-gilead-sciences/",
+          "anchor": "Sycomp Delivers Strategic Global IT Sourcing to Gilead Sciences Gilead Sciences faced significant challenges in simplifying and optimizing its global IT procurement and supply chain processes. The company needed&hellip; Read more Case Study"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomps-managed-security-services-program-strengthens-cyber-resilience-and-compliance-for-financial-services-administrator/",
+          "anchor": "Sycomp’s Managed Security Services Program Strengthens Cyber Resilience and Compliance for Financial Services Administrator Among North America’s largest financial services administrators, this organization manages highly sensitive financial and personal data for thousands of its&hellip; Read more Case Study"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-recognized-on-crns-2026-msp-500-in-the-elite-150-category/",
+          "anchor": "Sycomp Recognized on CRN’s 2026 MSP 500 in the Elite 150 Category BURLINGAME, Calif., February 17, 2026 — Sycomp A Technology Company, Inc., announced today that it has been named by CRN®, a brand of&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/cloud-adoption-made-easy-intelligent-cloud-plus/",
+          "anchor": "Cloud Adoption Made Easy with Sycomp Intelligent Cloud+ Sycomp’s Intelligent Cloud+ Solutions empower businesses to create a more secure and efficiently run operation. Whether your business is looking&hellip; Read more Datasheet"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-provides-white-glove-logistics-services-for-global-communications-leader/",
+          "anchor": "Sycomp Provides White Glove Logistics Services for Global Communications Leader Social networks rely on cutting-edge technology to keep billions of monthly users connected. Fueled by the growth of the internet,&hellip; Read more Case Study"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-delivers-global-it-advantage-logistics-for-leading-gaming-software-company/",
+          "anchor": "Sycomp Delivers Global IT Advantage &#038; Logistics for Leading Gaming Software Company This customer’s highly creative environment needs to be “game on” around the clock across 24 studios worldwide, securely delivering gaming&hellip; Read more Case Study"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-enhances-cloud-managed-services-program-with-new-customer-benefits/",
+          "anchor": "Sycomp Enhances Cloud Managed Services Program with New Customer Benefits BURLINGAME, Calif., January 21, 2026 — Sycomp A Technology Company, Inc., announced today enhancements to its Intelligent Cloud+ managed services with new FinOps&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/responsible-ai-agents-cloud-operations-observability/",
+          "anchor": "Responsible AI Agents in Cloud Operations: The Critical Role of Observability Imagine that you arrive at work on Monday morning to find your infrastructure completely reorganized overnight. You see new EC2&hellip; Read more Blog"
+        },
+        {
+          "url": "https://sycomp.com/resource/observability-foundation-aws-well-architected-cloud-infrastructure/",
+          "anchor": "Observability as the Foundation for AWS Well-Architected Cloud Infrastructure Your team just finished implementing a comprehensive AIOps platform. Automated alerting, intelligent correlation, even self-healing capabilities. Everything should be perfect,&hellip; Read more Blog"
+        },
+        {
+          "url": "https://sycomp.com/resource/what-to-do-gpfs-cloud/",
+          "anchor": "What Do You Do When You Want GPFS on the Cloud? This article originally appeared on The Next Platform &gt; While there are a lot of different file system and object&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-intelligent-data-storage-platform-now-available-on-google-cloud-cluster-toolkit/",
+          "anchor": "Sycomp Intelligent Data Storage Platform Now Available on Google Cloud Cluster Toolkit BURLINGAME, Calif., December 16, 2025 — Sycomp A Technology Company, Inc., announced today the availability of the Sycomp Intelligent Data Storage Platform, an&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/cut-complexity-and-costs-with-sycomp-network-as-a-service-naas/",
+          "anchor": "Cut Complexity and Costs with Sycomp Network-as-a-Service (NaaS) Organizations are moving away from traditional, capital-intensive networking models and embracing flexible, subscription-based services. Network-as-a-Service (NaaS) allows enterprises to access&hellip; Read more Datasheet"
+        },
+        {
+          "url": "https://sycomp.com/resource/hpcwire-features-sycomp-intelligent-data-storage-platform-at-sc25/",
+          "anchor": "HPCwire Features Sycomp Intelligent Data Storage Platform at SC25 Sycomp's John Zawistowski (JZ), Global Systems Solutions Executive, and Scott Fadden, Senior Solutions Architect, HPC and Storage, are interviewed in&hellip; Read more Video"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-participates-in-first-open-standard-for-exabyte-scale-data-interoperability/",
+          "anchor": "Sycomp Participates in First Open Standard for Exabyte-Scale Data Interoperability BURLINGAME, Calif., November 12, 2025 — Sycomp A Technology Company, Inc. today announced its support and participation in the public launch of the&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/single-namespace-forging-simplicity-out-of-the-complex/",
+          "anchor": "Single Namespace: Forging Simplicity out of the Complex The focus on driving solutions to enrich the positive patient outcomes requires the biomedical and pharmaceutical research communities to use&hellip; Read more Blog"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-delivers-hpc-infrastructure-running-oracle-exadata-to-support-high-volume-payment-transactions/",
+          "anchor": "Sycomp Delivers HPC Infrastructure Running Oracle Exadata to Support High Volume Payment Transactions Global commerce is always on and relies heavily on a modern IT infrastructure to keep it running securely and efficiently&hellip; Read more Case Study"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomps-cian-walsh-recognized-as-a-crn-2025-next-gen-solution-provider-leader/",
+          "anchor": "Sycomp’s Cian Walsh Recognized as a CRN 2025 Next-Gen Solution Provider Leader BURLINGAME, Calif., October 30, 2025 — Sycomp A Technology Company, Inc., is proud to announce today that CRN®, a brand of The Channel&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-intelligent-data-storage-platform-integrated-with-new-google-cloud-z3-virtual-machines/",
+          "anchor": "Sycomp Intelligent Data Storage Platform Integrated with New Google Cloud Z3 Virtual Machines BURLINGAME, Calif., October 16, 2025 — Sycomp A Technology Company, Inc., announced today that it has integrated its Sycomp Intelligent Data Storage&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-honored-as-a-crn-triple-crown-award-winner-for-2025/",
+          "anchor": "Sycomp Honored as a CRN Triple Crown Award Winner for 2025 BURLINGAME, Calif., October 14, 2025 — Sycomp A Technology Company, Inc., announced today that CRN®, a brand of The Channel Company, has named&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/achieving-97-gpu-utilization-on-google-cloud-with-sycomp-intelligent-data-storage-platform/",
+          "anchor": "Achieving 97% GPU Utilization on Google Cloud with Sycomp Intelligent Data Storage Platform As an HPC architect, I know that GPUs are a valuable resource—highly specialized, immensely powerful, and capable of extraordinary feats.&hellip; Read more Blog"
+        },
+        {
+          "url": "https://sycomp.com/resource/mlperf-and-fio-storage-benchmarking-with-sycomp-intelligent-data-storage-platform/",
+          "anchor": "MLPerf® and FIO Storage Benchmarking with Sycomp Intelligent Data Storage Platform Sycomp Intelligent Data Storage Platform, deployed on Google Cloud Platform (GCP) with A3 Ultra virtual machines, meets the performance criteria&hellip; Read more Technical Brief"
+        },
+        {
+          "url": "https://sycomp.com/resource/preparing-for-the-retirement-of-azure-hpc-cache-what-you-need-to-know/",
+          "anchor": "Preparing for the Retirement of Azure HPC Cache: What You Need to Know On March 14, 2024, Microsoft announced that Azure HPC Cache will be retired, with a full sunset date of September&hellip; Read more Blog"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-intelligent-data-storage-platform-data-access-financial-market-maker/",
+          "anchor": "Sycomp Intelligent Data Storage Platform Unlocks Scalable, High-Performance Data Access for Global Financial Market Maker As one of the world’s largest and most influential financial institutions, this global leader in investment management and market-making faced&hellip; Read more Case Study"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-ranks-on-crns-2025-fast-growth-150-list-for-outstanding-performance-and-growth/",
+          "anchor": "Sycomp Ranks on CRN’s 2025 Fast Growth 150 List for Outstanding Performance and Growth FOSTER CITY, Calif., August 5, 2025 — Sycomp A Technology Company, Inc., announced today that CRN®, a brand of The Channel Company, has&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/crn-honors-allen-shahdadi-2025-inclusive-channel-leader/",
+          "anchor": "CRN Honors Allen Shahdadi as a 2025 Inclusive Channel Leader FOSTER CITY, Calif., July 7, 2025 — Sycomp A Technology Company, Inc., announced today that CRN®, a brand of The Channel Company, has&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-druva-horizon3-tackle-cybersecurity-challenges-aws-reinforce/",
+          "anchor": "Tackling Real-World Cybersecurity Challenges at AWS Reinforce Sycomp teamed with Druva and Horizon3 to sponsor a special cybersecurity summit in conjunction with the recent AWS Reinforce event. &hellip; Read more Blog"
+        },
+        {
+          "url": "https://sycomp.com/resource/simplify-observability-stack-sycomp-intelligent-observability-for-aws/",
+          "anchor": "Simplify the Observability Stack and Eliminate Vendor Lock-In with Sycomp Intelligent Observability+ for AWS Organizations running applications on Amazon Web Services (AWS) often face challenges when it comes to observability. With so many services&hellip; Read more Datasheet"
+        },
+        {
+          "url": "https://sycomp.com/resource/cloud-based-ai-storage-at-1-2-terabyte-per-second/",
+          "anchor": "Sycomp Delivers Cloud-Based AI Storage at 1.2 Terabytes per Second for AI Workloads in Google Cloud Unlocking the full potential of artificial intelligence requires a robust, high-performance infrastructure. Imagine a cloud environment that can feed thousands&hellip; Read more Blog"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-logistics-integration-centers-video/",
+          "anchor": "Sycomp Logistics and Integration Centers From Sycomp’s modern warehouses and integration centers, our certified engineers, logistics specialists, project managers and warehouse professionals design, build, test,&hellip; Read more Video"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-earns-spot-on-crns-2025-solution-provider-500-list/",
+          "anchor": "Sycomp Earns Spot on CRN’s 2025 Solution Provider 500 List FOSTER CITY, Calif., May 27, 2025 — Sycomp A Technology Company, Inc., announced today that CRN®, a brand of The Channel Company, has&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-boosts-google-cloud-with-intelligent-data-storage-solution/",
+          "anchor": "Sycomp Boosts Google Cloud with Intelligent Data Storage Solution FOSTER CITY, Calif., May 20, 2025 — Sycomp A Technology Company, Inc., announced today that it has achieved data-to-GPU performance of 1.2 TB&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-optimizes-hr-benefits-communications-solutions-and-digital-technology-platform-provider-to-improve-performance-and-enhance-customer-experience/",
+          "anchor": "Sycomp Optimizes HR Benefits Communications Solutions and Digital Technology Platform Provider to Improve Performance and Enhance Customer Experience With more than 1,400 corporate clients across nearly every industry, including dozens of Fortune 500 companies and the top 10&hellip; Read more Case Study"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-leaders-recognized-on-the-2025-crn-women-of-the-channel-list/",
+          "anchor": "Sycomp Leaders Recognized on the 2025 CRN Women of the Channel List FOSTER CITY, Calif., May 12, 2025 -- Sycomp A Technology Company, Inc., announced today that CRN®, a brand of The Channel Company, has named global&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-expands-locations-and-warehouse-capacity-to-support-global-customers/",
+          "anchor": "Sycomp Expands Locations and Warehouse Capacity to Support Global Customers FOSTER CITY, Calif., May 6, 2025 -- Sycomp A Technology Company, Inc., announced today the expansion of its global operations with new&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-builds-scalable-infrastructure-for-artificial-intelligence-ai-workloads/",
+          "anchor": "Sycomp Builds Scalable Infrastructure for Artificial Intelligence (AI) Workloads Global enterprises in AI-driven, data-rich environments struggle with ensuring a high-performance infrastructure to prevent data starvation and failures. In industries&hellip; Read more Datasheet"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-storage-optimizes-gpu-performance-ai/",
+          "anchor": "Sycomp Intelligent Data Storage Platform Optimizes GPU Performance to 1.2 TB of IO Throughput for AI Scientific Discovery Facing significant obstacles arising from insufficient GPU resources, this industry leader in artificial intelligence (AI) development sought out a solution&hellip; Read more Case Study"
+        },
+        {
+          "url": "https://sycomp.com/resource/accelerate-your-ai-roadmap-with-sycomp-ai-software-services/",
+          "anchor": "Accelerate Your AI Roadmap with Sycomp AI Software &#038; Services Global IT teams are rapidly adopting AI-driven solutions to streamline workflows, generate content, analyze data, enhance customer service, and foster&hellip; Read more Datasheet"
+        },
+        {
+          "url": "https://sycomp.com/resource/endpoint-lifecycle-managed-services/",
+          "anchor": "Endpoint Lifecycle Managed Services The future of work continues to evolve, and companies look for new ways to find the right balance for employees&hellip; Read more Datasheet"
+        },
+        {
+          "url": "https://sycomp.com/resource/well-architected-framework-review-with-montycloud/",
+          "anchor": "Well-Architected Framework Review with MontyCloud The Well-Architected Framework Review (WAFR) is an assessment based on a set of concepts, design principles, and architectural best practices&hellip; Read more Datasheet"
+        },
+        {
+          "url": "https://sycomp.com/resource/it-installation-implementation-consumer-electronics-stores/",
+          "anchor": "Sycomp Provides Seamless, Predictable IT Installation &#038; Implementation to 600+ Consumer Electronics Stores Looking to ensure a high-performing, secure, and consistent IT environment, this global consumer electronics leader planned to enhance infrastructure across&hellip; Read more Case Study"
+        },
+        {
+          "url": "https://sycomp.com/resource/infrastructure-lifecycle-management-services/",
+          "anchor": "Infrastructure Lifecycle Management Services: Maintain IT Environments While Freeing Up Internal Teams Managing the global IT infrastructure for a multinational organization requires constant pivoting to adapt to technology and security challenges. Enterprises&hellip; Read more Datasheet"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-named-crn-tech-elite-250-2025/",
+          "anchor": "Sycomp Named to the Prestigious CRN Tech Elite 250 for 2025 FOSTER CITY, Calif., March 18, 2025 — Sycomp A Technology Company, Inc., announced today that CRN®, a brand of The Channel Company, has&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-recognized-crn-msp-500-elite-150/",
+          "anchor": "Sycomp Recognized on CRN’s 2025 MSP 500 in the Elite 150 Category FOSTER CITY, Calif., February 10, 2025 — Sycomp A Technology Company, Inc., announced today that CRN®, a brand of The Channel Company, has&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-architects-solution-global-creative-management-platform/",
+          "anchor": "Sycomp Architects Solution that Improves Performance and Reduces Costs of Global Creative Management Platform Provider ERP Platform Supporting a global network of digital creators with innovative, creative applications, requires a well-orchestrated system of high-performance computing (HPC) technologies&hellip; Read more Case Study"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-security-for-aws-environments/",
+          "anchor": "Detect, Prioritize and Remediate Cloud Security Risks with Sycomp for AWS Environments Enterprises need complete visibility into their AWS cloud environment and reliable tools to counter high-risk issues. Experience the dependability of&hellip; Read more Datasheet"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomps-global-advantage/",
+          "anchor": "Sycomp’s Global Advantage Partnering with top-tier technology leaders, Sycomp tackles the toughest challenges for enterprise industries scaling technology to meet global demand. Our&hellip; Read more Video"
+        },
+        {
+          "url": "https://sycomp.com/resource/intersection-observability-aiops/",
+          "anchor": "The Intersection of Observability and AIOps In my previous blog post, I discussed the basics of Cloud Observability and its importance when developing and operating workloads&hellip; Read more Blog"
+        },
+        {
+          "url": "https://sycomp.com/resource/value-aws-well-architected-framework-review/",
+          "anchor": "What is the Value of an AWS Well-Architected Framework Review? The Well-Architected Framework Review (WAFR) is an assessment based on a set of concepts, design principles and architectural best practices.&hellip; Read more Blog"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-automotive-case-study-data-center-rollouts/",
+          "anchor": "Sycomp Improves Time to Deploy for Large Data Center Rollouts with Turnkey IT Logistics and Specialized Engineering Expertise In order to support various high-performance computing applications, AI, machine learning and comprehensive data analytics, this Sycomp customer requires a&hellip; Read more Case Study"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-canalys-innovation-award/",
+          "anchor": "Sycomp Receives Canalys 2024 Candefero Innovation Partner of the Year Award FOSTER CITY, Calif., October 30, 2024 — Sycomp A Technology Company, Inc., was recognized for its technology expertise and presented with the Innovation&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-data-center-rack-integration-implementation/",
+          "anchor": "Sycomp Data Center Rack Integration &#038; Implementation Sycomp’s state-of-the-art Integration Centers located in North and South America, Asia and Europe are fully resourced with trained and certified&hellip; Read more Datasheet"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-security-solutions/",
+          "anchor": "Sycomp Security Solutions Sycomp Security Solutions empower global organizations with an enterprise security posture that enables the protection of critical information and data&hellip; Read more Datasheet"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-orca-security-aws-environments/",
+          "anchor": "Sycomp &#038; Orca Security for AWS Environments The Orca Cloud Security Platform earned the AWS Built-In (ABI) Competency in collaboration with AWS engineers due to their integrative&hellip; Read more Datasheet"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-hpc-ai-storage/",
+          "anchor": "Sycomp Intelligent Data Storage Platform for High Performance Computing &#038; AI Sycomp Intelligent Data Storage Platform is an Infrastructure as Code (IaC) solution that automates the deployment of scale-out storage to&hellip; Read more Datasheet"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-global-advantage/",
+          "anchor": "Sycomp Global Advantage Sycomp starts every global project understanding the customer's challenges and designs a solution that meets and exceeds their objectives with&hellip; Read more Datasheet"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-gilead-boss-magazine/",
+          "anchor": "Sycomp&#8217;s Strategic Partnership with Gilead Featured in BOSS Magazine We are pleased to share that Sycomp's strategic partnership with Gilead Sciences has been featured in a case study in&hellip; Read more Case Study"
+        },
+        {
+          "url": "https://sycomp.com/resource/understanding-observability-aws/",
+          "anchor": "Understanding Observability: a Primer for AWS Users As cloud computing continues to advance, ensuring the health and performance of your applications is crucial. While traditional monitoring tools&hellip; Read more Blog"
+        },
+        {
+          "url": "https://sycomp.com/resource/crn-honors-allen-shahdadi-2024/",
+          "anchor": "CRN Honors Allen Shahdadi as a 2024 Inclusive Channel Leader FOSTER CITY, Calif., July 10, 2024 — Sycomp A Technology Company, Inc., announced today that CRN®, a brand of The Channel Company, has&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-warehousing-logistics/",
+          "anchor": "Sycomp Warehousing &#038; Logistics Services Sycomp combines its IT professional and managed services with world-class warehousing and logistics capabilities, providing global IT and procurement teams&hellip; Read more Datasheet"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-esg-report-2023/",
+          "anchor": "Sycomp Recaps ESG Progress in 2023 Report FOSTER CITY, Calif., July 9, 2024 — Sycomp A Technology Company, Inc., released its 2023 Environment, Social and Governance (ESG) Report underscoring the&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/protecting-identities-microsoft-entra-id/",
+          "anchor": "Protecting Identities with Microsoft Entra ID According to Microsoft’s 2023 Digital Defense Report, over 99 percent of successful cyberattacks could be prevented by implementing a few&hellip; Read more Technical Brief"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-crn-solution-provider-2024/",
+          "anchor": "Sycomp Scores Spot on CRN’s 2024 Solution Provider 500 List FOSTER CITY, Calif., May 29, 2024 — Sycomp A Technology Company, Inc., announced today that CRN®, a brand of The Channel Company, has&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-channel-leaders-2024/",
+          "anchor": "CRN Recognizes Sycomp Channel Leaders on the 2024 Women of the Channel List Foster City, CA, May 14, 2024 – Sycomp A Technology Company, Inc., announced today that CRN®, a brand of The Channel Company,&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-integration-logistics-centers/",
+          "anchor": "Sycomp Integration &#038; Logistics Centers With cutting-edge Integration Centers strategically located in North America, South America, Europe and Asia, Sycomp provides streamlined technology integration, logistics&hellip; Read more Datasheet"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-30th-anniversary-ireland/",
+          "anchor": "Sycomp Celebrates 30th Anniversary and Opens New Integration Center in Ireland FOSTER CITY, Calif., April 2, 2024 — Sycomp A Technology Company, Inc., announced today that the company is celebrating its 30th anniversary and&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-check-point-security-school/",
+          "anchor": "Sycomp Helps Protect and Secure a Pennsylvania School District with Check Point Sycomp was excited to be named Check Point Software Technologies’ Cloud Partner of the Year at CPX 2024 in Las&hellip; Read more Video"
+        },
+        {
+          "url": "https://sycomp.com/resource/third-party-maintenance-services/",
+          "anchor": "Third Party Maintenance Services Maintaining IT assets from multiple original equipment manufacturers (OEMs) can be time consuming, complicated and costly. Sycomp offers a flexible&hellip; Read more Datasheet"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-orca-security-cloud-assessment/",
+          "anchor": "How Sycomp Teams with Orca Security to Assess Customers&#8217; Security Posture on the Cloud Sycomp's Senior Cloud Architect Bob Dussault talks to AWS Partner Network TV about the benefits of teaming with Orca Security&hellip; Read more Video"
+        },
+        {
+          "url": "https://sycomp.com/resource/smart-hands-support-services/",
+          "anchor": "Smart Hands Support Services Sycomp’s professional field services teams are made up of highly skilled and trained engineers who proactively anticipate and address global&hellip; Read more Datasheet"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-crn-msp-500-elite-150/",
+          "anchor": "Sycomp Recognized on CRN’s MSP 500 in the Elite 150 Category FOSTER CITY, Calif., February 12, 2024 — Sycomp A Technology Company, Inc., announced today that CRN®, a brand of The Channel Company, has&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/apple-management-security/",
+          "anchor": "Apple Management and Security Solutions Enterprise adoption of Apple® devices, such as Mac®, iPhone®, iPad® and Apple Watch®, is on the rise as many employees&hellip; Read more Datasheet"
+        },
+        {
+          "url": "https://sycomp.com/resource/apple-trade-in-made-easy/",
+          "anchor": "Trade-In Made Easy (TIME) with Apple Protecting the environment is a top priority at Sycomp, and a shared commitment by our customers and suppliers around the&hellip; Read more Datasheet"
+        },
+        {
+          "url": "https://sycomp.com/resource/it-asset-disposition-services/",
+          "anchor": "IT Asset Disposition Services IT asset disposition and electronic waste presents many security and environmental challenges for today’s technology-driven businesses. The best solution to&hellip; Read more Datasheet"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-canalys-sustainability-award/",
+          "anchor": "Sycomp Receives Canalys North America Candefero Sustainability Partner of the Year Award FOSTER CITY, Calif., Dec. 7, 2023 -- Sycomp A Technology Company, Inc., was recognized for its environmental, social and governance (ESG) practices&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-hpc-ai-storage-thecube/",
+          "anchor": "Sycomp Experts Discuss HPC, AI and Storage with theCUBE The Sycomp HPC team made waves at SC23, which took place in Denver, CO, from November 12-17. Sycomp showcased our&hellip; Read more Video"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-storage-ai-healthcare-azure/",
+          "anchor": "Sycomp Intelligent Data Storage Platform: Innovates AI for Healthcare with Migration of HPC Environment to Azure As part of its digital transformation journey and in preparation for future growth and innovation, this Sycomp customer, a leader&hellip; Read more Case Study"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-crn-fast-growth-2023/",
+          "anchor": "Sycomp Recognized on the 2023 CRN® Fast Growth 150 List FOSTER CITY, CA, August 7, 2023 — Sycomp, a global provider of innovative data center, cloud, and security services and&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-difenda-partnership/",
+          "anchor": "How Sycomp And Difenda Are Winning Together Difenda featured Sycomp Global Accounts Manager, Tyler Fanning, in this Build Partner Champion video. In this video, he discusses the value&hellip; Read more Video"
+        },
+        {
+          "url": "https://sycomp.com/resource/disaster-recovery-amazon-s3/",
+          "anchor": "Disaster Recovery Modernization with Amazon S3 Disaster recovery (DR) and business continuity are critical in any organization’s preparation for unforeseen risks to its IT infrastructure. Knowing&hellip; Read more Case Study"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-ibm-data-innovation/",
+          "anchor": "Sycomp Featured in IBM and Fast Company’s Data &#038; Innovation Virtual Forum This article and webinar originally appeared on Fast Company. You can read the full article and watch the webinar here&hellip; Read more Video"
+        },
+        {
+          "url": "https://sycomp.com/resource/ibm-storage-google-cloud/",
+          "anchor": "Sycomp Intelligent Data Storage Platform is Now Available in Google Cloud This article originally appeared on Google Cloud's Blog. You can read the full article here &gt; Google Cloud and Sycomp&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/well-architected-framework-review/",
+          "anchor": "Well-Architected Framework Review The Well-Architected Framework Review (WAFR) is an assessment based on a set of concepts, design principles, and architectural best practices.&hellip; Read more Datasheet"
+        },
+        {
+          "url": "https://sycomp.com/resource/sandy-alexander-sycomp-druva-security/",
+          "anchor": "Sandy Alexander Advances Security of SaaS Apps and Hybrid Workloads with Sycomp and Druva A marketing communications company whose roots are in traditional printing, Sandy Alexander has a key partnership with Sycomp. Sycomp supports&hellip; Read more Case Study"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-storage-google-cloud-marketplace/",
+          "anchor": "Sycomp Intelligent Data Storage Platform on Google Cloud now available in Google Marketplace Foster City, CA, March 13, 2023: Sycomp Intelligent Data Storage Platform is now available on Google Marketplace. This powerful solution&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-crn-triple-crown-award/",
+          "anchor": "CRN Confers Triple Crown Award on Sycomp in Recognition of Remarkable IT Market Leadership Foster City, CA, October 10, 2022 – Sycomp, A Technology Company, Inc. announced today that CRN, a brand of The Channel Company,&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-tehama-financial-case-study/",
+          "anchor": "Financial Services Firm Turns to Sycomp to Improve Productivity &#038; Response Time with Secure Virtual Desktops DriveWealth, a pioneering financial services firm, needed to keep pace with changes in the market while also supporting a quickly&hellip; Read more Case Study"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-crn-fast-growth/",
+          "anchor": "Sycomp Recognized on the 2022 CRN Fast Growth 150 List Foster City, CA, August 8, 2022 – Sycomp, announced today that it has earned a prestigious spot on the 2022&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-crn-solution-provider-500/",
+          "anchor": "CRN Recognizes Sycomp on 2022 Solution Provider 500 List Foster City, California, June 1, 2022 — Sycomp is proud to announce that CRN®, a brand of The Channel Company,&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-apple-endpoint-lifecycle/",
+          "anchor": "Sycomp adds Apple devices to Endpoint Lifecycle Managed Services Sycomp’s Endpoint Lifecycle Managed Services now supports Apple® products such as MacBook Pro®, MacBook Air®, and iPad Pro®. Sycomp has been&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-crn-triple-crown/",
+          "anchor": "Sycomp Achieves CRN Triple Crown Status Foster City, CA, October 11, 2021 – Sycomp today announced that CRN, a brand of The Channel Company, has named&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-prisma-cloud-specialization/",
+          "anchor": "Sycomp Achieves Prisma Cloud Specialization with Palo Alto Networks Foster City, CA, May 3, 2021 — Sycomp today announced the achievement of its Prisma Cloud Specialization with Palo Alto Networks.&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-crn-tech-elite-2021/",
+          "anchor": "Sycomp Honored on the 2021 CRN® Tech Elite 250 List Foster City, CA, March 23, 2021 — Sycomp, today announced that CRN®, a brand of The Channel Company, has recognized&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/introducing-intelligent-cloud/",
+          "anchor": "Introducing Intelligent Cloud+, a new cloud offering FOSTER CITY, Calif., Feb. 1, 2021 /PRNewswire/ -- Sycomp today announced their new Intelligent Cloud Plus (Intelligent Cloud+), a new offering&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-storage-ibm-azure/",
+          "anchor": "Introducing Sycomp Intelligent Data Storage Platform on Azure FOSTER CITY, Calif., Oct. 26, 2020 /PRNewswire/ -- Sycomp introduces the first IBM Storage Scale solution on Azure. As of October&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-palo-alto-regional-partner/",
+          "anchor": "Sycomp Is Palo Alto Networks NextWave 2019 Regional Partner of the Year Las Vegas, October 5, 2019 –Sycomp today announced it received the Palo Alto Networks NextWave Regional Partner of the Year, Americas&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-netapp-partner-year/",
+          "anchor": "Sycomp Named NetApp Professional Services Partner of the Year San Diego, CA – June 25, 2019 — Sycomp has been named NetApp Professional Services Partner of the Year for its&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/service/global-integration-logistics/",
+          "anchor": "Global Integration &#038; Logistics"
+        },
+        {
+          "url": "https://sycomp.com/service/professional-services/",
+          "anchor": "Professional Services"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/",
+          "anchor": "Managed Services"
+        },
+        {
+          "url": "https://sycomp.com/service/service-desk/",
+          "anchor": "Service Desk"
+        },
+        {
+          "url": "https://sycomp.com/service/program-management/",
+          "anchor": "Program Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/",
+          "anchor": "Artificial Intelligence"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/",
+          "anchor": "Cloud"
+        },
+        {
+          "url": "https://sycomp.com/solution/data-center/",
+          "anchor": "Data Center"
+        },
+        {
+          "url": "https://sycomp.com/solution/endpoint-management/",
+          "anchor": "Endpoint Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/",
+          "anchor": "HPC"
+        },
+        {
+          "url": "https://sycomp.com/solution/saas/",
+          "anchor": "SaaS"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/",
+          "anchor": "Security"
+        },
+        {
+          "url": "https://sycomp.com/industry/technology/",
+          "anchor": "Technology"
+        },
+        {
+          "url": "https://sycomp.com/industry/healthcare-life-sciences/",
+          "anchor": "Healthcare &#038; Life Sciences"
+        },
+        {
+          "url": "https://sycomp.com/industry/financial-services/",
+          "anchor": "Financial Services"
+        },
+        {
+          "url": "https://sycomp.com/industry/manufacturing/",
+          "anchor": "Manufacturing"
+        },
+        {
+          "url": "https://sycomp.com/industry/energy-utilities/",
+          "anchor": "Energy &#038; Utilities"
+        },
+        {
+          "url": "https://sycomp.com/industry/retail/",
+          "anchor": "Retail"
+        },
+        {
+          "url": "https://sycomp.com/contact/",
+          "anchor": "Let's Talk"
+        },
+        {
+          "url": "https://sycomp.com/solutions/",
+          "anchor": "Solutions"
+        },
+        {
+          "url": "https://sycomp.com/services/",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://sycomp.com/industries/",
+          "anchor": "Industries"
+        },
+        {
+          "url": "https://sycomp.com/resources/",
+          "anchor": "Resources"
+        },
+        {
+          "url": "https://sycomp.com/about/",
+          "anchor": "About"
+        },
+        {
+          "url": "https://sycomp.com/careers/",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://sycomp.com/customer-support/",
+          "anchor": "Customer Support"
+        },
+        {
+          "url": "https://www.instagram.com/sycomp_inc/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.facebook.com/SycompInc/",
+          "anchor": ""
+        },
+        {
+          "url": "https://x.com/Sycomp_Inc",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.youtube.com/@Sycomp",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.linkedin.com/company/sycomp/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/termsandconditions/",
+          "anchor": "Terms and conditions"
+        },
+        {
+          "url": "https://sycomp.com/privacy-policy/",
+          "anchor": "Privacy Policy"
+        },
+        {
+          "url": "https://sycomp.com/solutions/",
+          "anchor": "Solutions"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/",
+          "anchor": "Artificial Intelligence"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/ai-infrastructure/",
+          "anchor": "AI Infrastructure"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/ai-software/",
+          "anchor": "AI Software"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/ai-security/",
+          "anchor": "AI Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/advanced-ai-technology-implementation/",
+          "anchor": "Advanced AI Technology Implementation"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/storage/",
+          "anchor": "Sycomp Intelligent Data Storage Platform"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/",
+          "anchor": "Cloud"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/intelligent-cloud-plus/",
+          "anchor": "Sycomp Intelligent Cloud+"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/intelligent-observability-plus/",
+          "anchor": "Sycomp Intelligent Observability+"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/vdi-in-the-cloud/",
+          "anchor": "VDI in the Cloud"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/storage/",
+          "anchor": "Storage"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/cloud-service-providers/",
+          "anchor": "Cloud Service Providers"
+        },
+        {
+          "url": "https://sycomp.com/solution/data-center/",
+          "anchor": "Data Center"
+        },
+        {
+          "url": "https://sycomp.com/solution/data-center/architecture/",
+          "anchor": "Architecture"
+        },
+        {
+          "url": "https://sycomp.com/solution/data-center/storage/",
+          "anchor": "Storage"
+        },
+        {
+          "url": "https://sycomp.com/solution/data-center/networking/",
+          "anchor": "Networking"
+        },
+        {
+          "url": "https://sycomp.com/solution/data-center/enterprise-applications/",
+          "anchor": "Enterprise Applications"
+        },
+        {
+          "url": "https://sycomp.com/solution/endpoint-management/",
+          "anchor": "Endpoint Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/endpoint-management/endpoint-lifecycle-management/",
+          "anchor": "Endpoint Lifecycle Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/endpoint-management/device-management/",
+          "anchor": "Device Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/endpoint-security/",
+          "anchor": "Endpoint Security &#038; Compliance"
+        },
+        {
+          "url": "https://sycomp.com/solution/endpoint-management/endpoint-advisory-optimization-services/",
+          "anchor": "Endpoint Advisory &#038; Optimization Services"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/",
+          "anchor": "HPC"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/design/",
+          "anchor": "HPC Design"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/information-architecture/",
+          "anchor": "Information Architecture"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/workload-management/",
+          "anchor": "Workload Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/storage/",
+          "anchor": "Sycomp Intelligent Data Storage Platform"
+        },
+        {
+          "url": "https://sycomp.com/solution/saas/",
+          "anchor": "SaaS"
+        },
+        {
+          "url": "https://sycomp.com/solution/saas/google/",
+          "anchor": "Google"
+        },
+        {
+          "url": "https://sycomp.com/solution/saas/microsoft/",
+          "anchor": "Microsoft"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/",
+          "anchor": "Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/application-web-security/",
+          "anchor": "Application &#038; Web Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/data-security-encryption/",
+          "anchor": "Data Security &#038; Encryption"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/identity-access-management/",
+          "anchor": "Identity &#038; Access Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/ai-security/",
+          "anchor": "AI Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/network-security/",
+          "anchor": "Network Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/endpoint-security/",
+          "anchor": "Endpoint Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/cloud-security/",
+          "anchor": "Cloud Security"
+        },
+        {
+          "url": "https://sycomp.com/services/",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://sycomp.com/service/global-integration-logistics/",
+          "anchor": "Global Integration &#038; Logistics"
+        },
+        {
+          "url": "https://sycomp.com/service/professional-services/",
+          "anchor": "Professional Services"
+        },
+        {
+          "url": "https://sycomp.com/service/professional-services/it-consulting/",
+          "anchor": "IT Consulting"
+        },
+        {
+          "url": "https://sycomp.com/service/professional-services/systems-integration/",
+          "anchor": "Systems Integration"
+        },
+        {
+          "url": "https://sycomp.com/service/professional-services/staff-augmentation/",
+          "anchor": "Staff Augmentation"
+        },
+        {
+          "url": "https://sycomp.com/service/professional-services/it-asset-disposition/",
+          "anchor": "IT Asset Disposition and Trade-In Services"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/",
+          "anchor": "Managed Services"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/infrastructure-lifecycle-management/",
+          "anchor": "Infrastructure Lifecycle Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/endpoint-management/",
+          "anchor": "Endpoint Management"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/managed-cloud/",
+          "anchor": "Managed Cloud"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/network-security-monitoring/",
+          "anchor": "Network &#038; Security Monitoring"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/smart-hands/",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/swift-response-it-services/",
+          "anchor": "Swift Response IT Services"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/third-party-maintenance/",
+          "anchor": "Third Party Maintenance"
+        },
+        {
+          "url": "https://sycomp.com/service/service-desk/",
+          "anchor": "Service Desk"
+        },
+        {
+          "url": "https://sycomp.com/service/program-management/",
+          "anchor": "Program Management"
+        },
+        {
+          "url": "https://sycomp.com/industries/",
+          "anchor": "Industries"
+        },
+        {
+          "url": "https://sycomp.com/industry/technology/",
+          "anchor": "Technology"
+        },
+        {
+          "url": "https://sycomp.com/industry/healthcare-life-sciences/",
+          "anchor": "Healthcare &#038; Life Sciences"
+        },
+        {
+          "url": "https://sycomp.com/industry/financial-services/",
+          "anchor": "Financial Services"
+        },
+        {
+          "url": "https://sycomp.com/industry/manufacturing/",
+          "anchor": "Manufacturing"
+        },
+        {
+          "url": "https://sycomp.com/industry/energy-utilities/",
+          "anchor": "Energy &#038; Utilities"
+        },
+        {
+          "url": "https://sycomp.com/industry/retail/",
+          "anchor": "Retail"
+        },
+        {
+          "url": "https://sycomp.com/resources/",
+          "anchor": "Resources"
+        },
+        {
+          "url": "https://sycomp.com/about/",
+          "anchor": "About"
+        },
+        {
+          "url": "https://sycomp.com/service/global-integration-logistics/",
+          "anchor": "Global Integration &#038; Logistics"
+        },
+        {
+          "url": "https://sycomp.com/partners/",
+          "anchor": "Partners"
+        },
+        {
+          "url": "https://sycomp.com/esg/",
+          "anchor": "Environment, Social &#038; Governance (ESG)"
+        },
+        {
+          "url": "https://sycomp.com/locations/",
+          "anchor": "Locations"
+        },
+        {
+          "url": "https://sycomp.com/our-people/",
+          "anchor": "Our People"
+        },
+        {
+          "url": "https://sycomp.com/resource-type/news/",
+          "anchor": "News"
+        },
+        {
+          "url": "https://sycomp.com/careers/",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://sycomp.com/customer-support/",
+          "anchor": "Customer Support"
+        },
+        {
+          "url": "https://sycomp.com/contact/",
+          "anchor": "Contact Us"
+        },
+        {
+          "url": "https://www.webtoffee.com/product/gdpr-cookie-consent/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.webtoffee.com/product/gdpr-cookie-consent/",
+          "anchor": ""
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://sycomp.com/",
+              "url": "https://sycomp.com/",
+              "name": "Sycomp Official Site",
+              "isPartOf": {
+                "@id": "https://sycomp.com/#website"
+              },
+              "datePublished": "2024-08-09T01:01:37+00:00",
+              "dateModified": "2026-10-13T20:09:36+00:00",
+              "description": "Our global IT, logistics and business specialists have shipped, deployed, and managed complex projects just about everywhere",
+              "breadcrumb": {
+                "@id": "https://sycomp.com/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://sycomp.com/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://sycomp.com/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://sycomp.com/#website",
+              "url": "https://sycomp.com/",
+              "name": "Sycomp Inc",
+              "description": "",
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://sycomp.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            }
+          ]
+        }
+      ],
+      "textLength": 37264,
+      "korean": false,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "smart hands",
+        "smart hand",
+        "field service",
+        "rack",
+        "MSP"
+      ]
+    },
+    {
+      "status": 200,
+      "finalUrl": "https://sycomp.com/service/managed-services/smart-hands/",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 719,
+      "bytes": 329127,
+      "url": "https://sycomp.com/service/managed-services/smart-hands/",
+      "title": "Smart Hands Services by Sycomp | Onsite Technical Support",
+      "description": "Sycomp’s Smart Hands services provide expert onsite technical support for installations, maintenance, and troubleshooting.",
+      "canonical": "https://sycomp.com/service/managed-services/smart-hands/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "h1": [
+        "Smart Hands"
+      ],
+      "h2": [
+        "Smart Hands delivers unparalleled support",
+        "Managed Services",
+        "Featured resources",
+        "Let’s go places together"
+      ],
+      "hreflang": [
+        {
+          "rel": "alternate",
+          "hreflang": "en-US",
+          "href": "https://sycomp.com/service/managed-services/smart-hands/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "es-MX",
+          "href": "https://sycomp.com/es/servicio/servicios-gestionados/manos-inteligentes/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "pt-BR",
+          "href": "https://sycomp.com/pt/servico/servicos-gerenciados/maos-inteligentes/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "zh-CN",
+          "href": "https://sycomp.com/zh/%e6%9c%8d%e5%8a%a1/%e7%ae%a1%e7%90%86%e6%9c%8d%e5%8a%a1/%e5%b7%a7%e6%89%8b/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ja",
+          "href": "https://sycomp.com/ja/%e3%82%b5%e3%83%bc%e3%83%93%e3%82%b9/%e3%83%9e%e3%83%8d%e3%83%bc%e3%82%b8%e3%83%89%e3%83%bb%e3%82%b5%e3%83%bc%e3%83%93%e3%82%b9/%e3%81%a6%e3%81%a0%e3%82%8c/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ko-KR",
+          "href": "https://sycomp.com/ko/%ec%84%9c%eb%b9%84%ec%8a%a4/%ea%b4%80%eb%a6%ac%ed%98%95-%ec%84%9c%eb%b9%84%ec%8a%a4/%ec%8a%a4%eb%a7%88%ed%8a%b8-%ec%86%90/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "https://sycomp.com/service/managed-services/smart-hands/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "es",
+          "href": "https://sycomp.com/es/servicio/servicios-gestionados/manos-inteligentes/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "pt",
+          "href": "https://sycomp.com/pt/servico/servicos-gerenciados/maos-inteligentes/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "zh",
+          "href": "https://sycomp.com/zh/%e6%9c%8d%e5%8a%a1/%e7%ae%a1%e7%90%86%e6%9c%8d%e5%8a%a1/%e5%b7%a7%e6%89%8b/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ko",
+          "href": "https://sycomp.com/ko/%ec%84%9c%eb%b9%84%ec%8a%a4/%ea%b4%80%eb%a6%ac%ed%98%95-%ec%84%9c%eb%b9%84%ec%8a%a4/%ec%8a%a4%eb%a7%88%ed%8a%b8-%ec%86%90/"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://sycomp.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/smart-hands/#",
+          "anchor": "EN"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/smart-hands/#",
+          "anchor": "EN"
+        },
+        {
+          "url": "https://sycomp.com/es/servicio/servicios-gestionados/manos-inteligentes/",
+          "anchor": "ES"
+        },
+        {
+          "url": "https://sycomp.com/pt/servico/servicos-gerenciados/maos-inteligentes/",
+          "anchor": "PT"
+        },
+        {
+          "url": "https://sycomp.com/zh/%e6%9c%8d%e5%8a%a1/%e7%ae%a1%e7%90%86%e6%9c%8d%e5%8a%a1/%e5%b7%a7%e6%89%8b/",
+          "anchor": "ZH"
+        },
+        {
+          "url": "https://sycomp.com/ja/%e3%82%b5%e3%83%bc%e3%83%93%e3%82%b9/%e3%83%9e%e3%83%8d%e3%83%bc%e3%82%b8%e3%83%89%e3%83%bb%e3%82%b5%e3%83%bc%e3%83%93%e3%82%b9/%e3%81%a6%e3%81%a0%e3%82%8c/",
+          "anchor": "JA"
+        },
+        {
+          "url": "https://sycomp.com/ko/%ec%84%9c%eb%b9%84%ec%8a%a4/%ea%b4%80%eb%a6%ac%ed%98%95-%ec%84%9c%eb%b9%84%ec%8a%a4/%ec%8a%a4%eb%a7%88%ed%8a%b8-%ec%86%90/",
+          "anchor": "KO"
+        },
+        {
+          "url": "https://sycomp.com/customer-support/",
+          "anchor": "Customer Support"
+        },
+        {
+          "url": "https://sycomp.com/contact/",
+          "anchor": "Contact Us"
+        },
+        {
+          "url": "https://sycomp.com/solutions/",
+          "anchor": "Solutions"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/",
+          "anchor": "Artificial Intelligence"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/ai-infrastructure/",
+          "anchor": "AI Infrastructure"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/ai-software/",
+          "anchor": "AI Software"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/ai-security/",
+          "anchor": "AI Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/advanced-ai-technology-implementation/",
+          "anchor": "Advanced AI Technology Implementation"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/storage/",
+          "anchor": "Sycomp Intelligent Data Storage Platform"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/",
+          "anchor": "Cloud"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/intelligent-cloud-plus/",
+          "anchor": "Sycomp Intelligent Cloud+"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/intelligent-observability-plus/",
+          "anchor": "Sycomp Intelligent Observability+"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/vdi-in-the-cloud/",
+          "anchor": "VDI in the Cloud"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/storage/",
+          "anchor": "Storage"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/cloud-service-providers/",
+          "anchor": "Cloud Service Providers"
+        },
+        {
+          "url": "https://sycomp.com/solution/data-center/",
+          "anchor": "Data Center"
+        },
+        {
+          "url": "https://sycomp.com/solution/data-center/architecture/",
+          "anchor": "Architecture"
+        },
+        {
+          "url": "https://sycomp.com/solution/data-center/storage/",
+          "anchor": "Storage"
+        },
+        {
+          "url": "https://sycomp.com/solution/data-center/networking/",
+          "anchor": "Networking"
+        },
+        {
+          "url": "https://sycomp.com/solution/data-center/enterprise-applications/",
+          "anchor": "Enterprise Applications"
+        },
+        {
+          "url": "https://sycomp.com/solution/endpoint-management/",
+          "anchor": "Endpoint Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/endpoint-management/endpoint-lifecycle-management/",
+          "anchor": "Endpoint Lifecycle Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/endpoint-management/device-management/",
+          "anchor": "Device Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/endpoint-security/",
+          "anchor": "Endpoint Security &#038; Compliance"
+        },
+        {
+          "url": "https://sycomp.com/solution/endpoint-management/endpoint-advisory-optimization-services/",
+          "anchor": "Endpoint Advisory &#038; Optimization Services"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/",
+          "anchor": "HPC"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/design/",
+          "anchor": "HPC Design"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/information-architecture/",
+          "anchor": "Information Architecture"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/workload-management/",
+          "anchor": "Workload Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/storage/",
+          "anchor": "Sycomp Intelligent Data Storage Platform"
+        },
+        {
+          "url": "https://sycomp.com/solution/saas/",
+          "anchor": "SaaS"
+        },
+        {
+          "url": "https://sycomp.com/solution/saas/google/",
+          "anchor": "Google"
+        },
+        {
+          "url": "https://sycomp.com/solution/saas/microsoft/",
+          "anchor": "Microsoft"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/",
+          "anchor": "Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/application-web-security/",
+          "anchor": "Application &#038; Web Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/data-security-encryption/",
+          "anchor": "Data Security &#038; Encryption"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/identity-access-management/",
+          "anchor": "Identity &#038; Access Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/ai-security/",
+          "anchor": "AI Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/network-security/",
+          "anchor": "Network Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/endpoint-security/",
+          "anchor": "Endpoint Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/cloud-security/",
+          "anchor": "Cloud Security"
+        },
+        {
+          "url": "https://sycomp.com/services/",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://sycomp.com/service/global-integration-logistics/",
+          "anchor": "Global Integration &#038; Logistics"
+        },
+        {
+          "url": "https://sycomp.com/service/professional-services/",
+          "anchor": "Professional Services"
+        },
+        {
+          "url": "https://sycomp.com/service/professional-services/it-consulting/",
+          "anchor": "IT Consulting"
+        },
+        {
+          "url": "https://sycomp.com/service/professional-services/systems-integration/",
+          "anchor": "Systems Integration"
+        },
+        {
+          "url": "https://sycomp.com/service/professional-services/staff-augmentation/",
+          "anchor": "Staff Augmentation"
+        },
+        {
+          "url": "https://sycomp.com/service/professional-services/it-asset-disposition/",
+          "anchor": "IT Asset Disposition and Trade-In Services"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/",
+          "anchor": "Managed Services"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/infrastructure-lifecycle-management/",
+          "anchor": "Infrastructure Lifecycle Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/endpoint-management/",
+          "anchor": "Endpoint Management"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/managed-cloud/",
+          "anchor": "Managed Cloud"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/network-security-monitoring/",
+          "anchor": "Network &#038; Security Monitoring"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/smart-hands/",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/swift-response-it-services/",
+          "anchor": "Swift Response IT Services"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/third-party-maintenance/",
+          "anchor": "Third Party Maintenance"
+        },
+        {
+          "url": "https://sycomp.com/service/service-desk/",
+          "anchor": "Service Desk"
+        },
+        {
+          "url": "https://sycomp.com/service/program-management/",
+          "anchor": "Program Management"
+        },
+        {
+          "url": "https://sycomp.com/industries/",
+          "anchor": "Industries"
+        },
+        {
+          "url": "https://sycomp.com/industry/technology/",
+          "anchor": "Technology"
+        },
+        {
+          "url": "https://sycomp.com/industry/healthcare-life-sciences/",
+          "anchor": "Healthcare &#038; Life Sciences"
+        },
+        {
+          "url": "https://sycomp.com/industry/financial-services/",
+          "anchor": "Financial Services"
+        },
+        {
+          "url": "https://sycomp.com/industry/manufacturing/",
+          "anchor": "Manufacturing"
+        },
+        {
+          "url": "https://sycomp.com/industry/energy-utilities/",
+          "anchor": "Energy &#038; Utilities"
+        },
+        {
+          "url": "https://sycomp.com/industry/retail/",
+          "anchor": "Retail"
+        },
+        {
+          "url": "https://sycomp.com/resources/",
+          "anchor": "Resources"
+        },
+        {
+          "url": "https://sycomp.com/about/",
+          "anchor": "About"
+        },
+        {
+          "url": "https://sycomp.com/service/global-integration-logistics/",
+          "anchor": "Global Integration &#038; Logistics"
+        },
+        {
+          "url": "https://sycomp.com/partners/",
+          "anchor": "Partners"
+        },
+        {
+          "url": "https://sycomp.com/esg/",
+          "anchor": "Environment, Social &#038; Governance (ESG)"
+        },
+        {
+          "url": "https://sycomp.com/locations/",
+          "anchor": "Locations"
+        },
+        {
+          "url": "https://sycomp.com/our-people/",
+          "anchor": "Our People"
+        },
+        {
+          "url": "https://sycomp.com/resource-type/news/",
+          "anchor": "News"
+        },
+        {
+          "url": "https://sycomp.com/careers/",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://sycomp.com/resource/smart-hands-support-services/",
+          "anchor": "Explore the features of Smart Hands"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/infrastructure-lifecycle-management/",
+          "anchor": "Infrastructure Lifecycle Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/endpoint-management/",
+          "anchor": "Endpoint Management"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/managed-cloud/",
+          "anchor": "Managed Cloud"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/network-security-monitoring/",
+          "anchor": "Network & Security Monitoring"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/smart-hands/",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/swift-response-it-services/",
+          "anchor": "Swift Response IT Services"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/third-party-maintenance/",
+          "anchor": "Third Party Maintenance (TPM)"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-recognized-crn-msp-500-elite-150/",
+          "anchor": "Sycomp Recognized on CRN’s 2025 MSP 500 in the Elite 150 Category FOSTER CITY, Calif., February 10, 2025 — Sycomp A Technology Company, Inc., announced today that CRN®, a brand of The Channel Company, has&hellip; Read more News"
+        },
+        {
+          "url": "https://sycomp.com/resource/smart-hands-support-services/",
+          "anchor": "Smart Hands Support Services Sycomp’s professional field services teams are made up of highly skilled and trained engineers who proactively anticipate and address global&hellip; Read more Datasheet"
+        },
+        {
+          "url": "https://sycomp.com/resource/technology-means-the-world-sycomp-capabilities-overview/",
+          "anchor": "Technology Means the World: Sycomp Capabilities Overview Every technology decision has global consequences. Each initiative touches dozens of systems, vendors, locations, and stakeholders. The technology itself isn’t&hellip; Read more Datasheet"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-global-advantage/",
+          "anchor": "Sycomp Global Advantage Sycomp starts every global project understanding the customer's challenges and designs a solution that meets and exceeds their objectives with&hellip; Read more Datasheet"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-gilead-boss-magazine/",
+          "anchor": "Sycomp&#8217;s Strategic Partnership with Gilead Featured in BOSS Magazine We are pleased to share that Sycomp's strategic partnership with Gilead Sciences has been featured in a case study in&hellip; Read more Case Study"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-integration-logistics-centers/",
+          "anchor": "Sycomp Integration &#038; Logistics Centers With cutting-edge Integration Centers strategically located in North America, South America, Europe and Asia, Sycomp provides streamlined technology integration, logistics&hellip; Read more Datasheet"
+        },
+        {
+          "url": "https://sycomp.com/contact/",
+          "anchor": "Let's Talk"
+        },
+        {
+          "url": "https://sycomp.com/solutions/",
+          "anchor": "Solutions"
+        },
+        {
+          "url": "https://sycomp.com/services/",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://sycomp.com/industries/",
+          "anchor": "Industries"
+        },
+        {
+          "url": "https://sycomp.com/resources/",
+          "anchor": "Resources"
+        },
+        {
+          "url": "https://sycomp.com/about/",
+          "anchor": "About"
+        },
+        {
+          "url": "https://sycomp.com/careers/",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://sycomp.com/customer-support/",
+          "anchor": "Customer Support"
+        },
+        {
+          "url": "https://www.instagram.com/sycomp_inc/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.facebook.com/SycompInc/",
+          "anchor": ""
+        },
+        {
+          "url": "https://x.com/Sycomp_Inc",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.youtube.com/@Sycomp",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.linkedin.com/company/sycomp/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/termsandconditions/",
+          "anchor": "Terms and conditions"
+        },
+        {
+          "url": "https://sycomp.com/privacy-policy/",
+          "anchor": "Privacy Policy"
+        },
+        {
+          "url": "https://sycomp.com/solutions/",
+          "anchor": "Solutions"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/",
+          "anchor": "Artificial Intelligence"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/ai-infrastructure/",
+          "anchor": "AI Infrastructure"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/ai-software/",
+          "anchor": "AI Software"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/ai-security/",
+          "anchor": "AI Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/advanced-ai-technology-implementation/",
+          "anchor": "Advanced AI Technology Implementation"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/storage/",
+          "anchor": "Sycomp Intelligent Data Storage Platform"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/",
+          "anchor": "Cloud"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/intelligent-cloud-plus/",
+          "anchor": "Sycomp Intelligent Cloud+"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/intelligent-observability-plus/",
+          "anchor": "Sycomp Intelligent Observability+"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/vdi-in-the-cloud/",
+          "anchor": "VDI in the Cloud"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/storage/",
+          "anchor": "Storage"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/cloud-service-providers/",
+          "anchor": "Cloud Service Providers"
+        },
+        {
+          "url": "https://sycomp.com/solution/data-center/",
+          "anchor": "Data Center"
+        },
+        {
+          "url": "https://sycomp.com/solution/data-center/architecture/",
+          "anchor": "Architecture"
+        },
+        {
+          "url": "https://sycomp.com/solution/data-center/storage/",
+          "anchor": "Storage"
+        },
+        {
+          "url": "https://sycomp.com/solution/data-center/networking/",
+          "anchor": "Networking"
+        },
+        {
+          "url": "https://sycomp.com/solution/data-center/enterprise-applications/",
+          "anchor": "Enterprise Applications"
+        },
+        {
+          "url": "https://sycomp.com/solution/endpoint-management/",
+          "anchor": "Endpoint Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/endpoint-management/endpoint-lifecycle-management/",
+          "anchor": "Endpoint Lifecycle Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/endpoint-management/device-management/",
+          "anchor": "Device Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/endpoint-security/",
+          "anchor": "Endpoint Security &#038; Compliance"
+        },
+        {
+          "url": "https://sycomp.com/solution/endpoint-management/endpoint-advisory-optimization-services/",
+          "anchor": "Endpoint Advisory &#038; Optimization Services"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/",
+          "anchor": "HPC"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/design/",
+          "anchor": "HPC Design"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/information-architecture/",
+          "anchor": "Information Architecture"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/workload-management/",
+          "anchor": "Workload Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/storage/",
+          "anchor": "Sycomp Intelligent Data Storage Platform"
+        },
+        {
+          "url": "https://sycomp.com/solution/saas/",
+          "anchor": "SaaS"
+        },
+        {
+          "url": "https://sycomp.com/solution/saas/google/",
+          "anchor": "Google"
+        },
+        {
+          "url": "https://sycomp.com/solution/saas/microsoft/",
+          "anchor": "Microsoft"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/",
+          "anchor": "Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/application-web-security/",
+          "anchor": "Application &#038; Web Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/data-security-encryption/",
+          "anchor": "Data Security &#038; Encryption"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/identity-access-management/",
+          "anchor": "Identity &#038; Access Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/ai-security/",
+          "anchor": "AI Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/network-security/",
+          "anchor": "Network Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/endpoint-security/",
+          "anchor": "Endpoint Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/cloud-security/",
+          "anchor": "Cloud Security"
+        },
+        {
+          "url": "https://sycomp.com/services/",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://sycomp.com/service/global-integration-logistics/",
+          "anchor": "Global Integration &#038; Logistics"
+        },
+        {
+          "url": "https://sycomp.com/service/professional-services/",
+          "anchor": "Professional Services"
+        },
+        {
+          "url": "https://sycomp.com/service/professional-services/it-consulting/",
+          "anchor": "IT Consulting"
+        },
+        {
+          "url": "https://sycomp.com/service/professional-services/systems-integration/",
+          "anchor": "Systems Integration"
+        },
+        {
+          "url": "https://sycomp.com/service/professional-services/staff-augmentation/",
+          "anchor": "Staff Augmentation"
+        },
+        {
+          "url": "https://sycomp.com/service/professional-services/it-asset-disposition/",
+          "anchor": "IT Asset Disposition and Trade-In Services"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/",
+          "anchor": "Managed Services"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/infrastructure-lifecycle-management/",
+          "anchor": "Infrastructure Lifecycle Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/endpoint-management/",
+          "anchor": "Endpoint Management"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/managed-cloud/",
+          "anchor": "Managed Cloud"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/network-security-monitoring/",
+          "anchor": "Network &#038; Security Monitoring"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/smart-hands/",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/swift-response-it-services/",
+          "anchor": "Swift Response IT Services"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/third-party-maintenance/",
+          "anchor": "Third Party Maintenance"
+        },
+        {
+          "url": "https://sycomp.com/service/service-desk/",
+          "anchor": "Service Desk"
+        },
+        {
+          "url": "https://sycomp.com/service/program-management/",
+          "anchor": "Program Management"
+        },
+        {
+          "url": "https://sycomp.com/industries/",
+          "anchor": "Industries"
+        },
+        {
+          "url": "https://sycomp.com/industry/technology/",
+          "anchor": "Technology"
+        },
+        {
+          "url": "https://sycomp.com/industry/healthcare-life-sciences/",
+          "anchor": "Healthcare &#038; Life Sciences"
+        },
+        {
+          "url": "https://sycomp.com/industry/financial-services/",
+          "anchor": "Financial Services"
+        },
+        {
+          "url": "https://sycomp.com/industry/manufacturing/",
+          "anchor": "Manufacturing"
+        },
+        {
+          "url": "https://sycomp.com/industry/energy-utilities/",
+          "anchor": "Energy &#038; Utilities"
+        },
+        {
+          "url": "https://sycomp.com/industry/retail/",
+          "anchor": "Retail"
+        },
+        {
+          "url": "https://sycomp.com/resources/",
+          "anchor": "Resources"
+        },
+        {
+          "url": "https://sycomp.com/about/",
+          "anchor": "About"
+        },
+        {
+          "url": "https://sycomp.com/service/global-integration-logistics/",
+          "anchor": "Global Integration &#038; Logistics"
+        },
+        {
+          "url": "https://sycomp.com/partners/",
+          "anchor": "Partners"
+        },
+        {
+          "url": "https://sycomp.com/esg/",
+          "anchor": "Environment, Social &#038; Governance (ESG)"
+        },
+        {
+          "url": "https://sycomp.com/locations/",
+          "anchor": "Locations"
+        },
+        {
+          "url": "https://sycomp.com/our-people/",
+          "anchor": "Our People"
+        },
+        {
+          "url": "https://sycomp.com/resource-type/news/",
+          "anchor": "News"
+        },
+        {
+          "url": "https://sycomp.com/careers/",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://sycomp.com/customer-support/",
+          "anchor": "Customer Support"
+        },
+        {
+          "url": "https://sycomp.com/contact/",
+          "anchor": "Contact Us"
+        },
+        {
+          "url": "https://www.webtoffee.com/product/gdpr-cookie-consent/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.webtoffee.com/product/gdpr-cookie-consent/",
+          "anchor": ""
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://sycomp.com/service/managed-services/smart-hands/",
+              "url": "https://sycomp.com/service/managed-services/smart-hands/",
+              "name": "Smart Hands Services by Sycomp | Onsite Technical Support",
+              "isPartOf": {
+                "@id": "https://sycomp.com/#website"
+              },
+              "datePublished": "2024-09-04T20:08:24+00:00",
+              "dateModified": "2024-11-25T14:52:00+00:00",
+              "description": "Sycomp’s Smart Hands services provide expert onsite technical support for installations, maintenance, and troubleshooting.",
+              "breadcrumb": {
+                "@id": "https://sycomp.com/service/managed-services/smart-hands/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://sycomp.com/service/managed-services/smart-hands/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://sycomp.com/service/managed-services/smart-hands/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://sycomp.com/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Managed Services",
+                  "item": "https://sycomp.com/service/managed-services/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Smart Hands"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://sycomp.com/#website",
+              "url": "https://sycomp.com/",
+              "name": "Sycomp Inc",
+              "description": "",
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://sycomp.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            }
+          ]
+        }
+      ],
+      "textLength": 5519,
+      "korean": false,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "smart hands",
+        "smart hand",
+        "field service",
+        "MSP"
+      ]
+    },
+    {
+      "status": 200,
+      "finalUrl": "https://sycomp.com/resource/smart-hands-support-services/",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 702,
+      "bytes": 294063,
+      "url": "https://sycomp.com/resource/smart-hands-support-services/",
+      "title": "Smart Hands Support Services by Sycomp",
+      "description": "Sycomp’s Smart Hands support services provide on-site expertise to address IT infrastructure needs, including setup, troubleshooting, and maintenance for global operations.",
+      "canonical": "https://sycomp.com/resource/smart-hands-support-services/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "h1": [
+        "Smart Hands Support Services",
+        "Sycomp Delivers End-to-End Wireless Infrastructure for Global Real Estate Technology Company",
+        "Sycomp Helps Network-Value Automate Product and Lifecycle Data Enrichment with AI",
+        "How Sycomp Turned a Customer’s Supplier Requirement Into a Competitive Edge",
+        "AI Readiness Starts with Data Protection: Turning Unknown Exposure into an Actionable Roadmap"
+      ],
+      "h2": [
+        "Let’s go places together"
+      ],
+      "hreflang": [
+        {
+          "rel": "alternate",
+          "hreflang": "en-US",
+          "href": "https://sycomp.com/resource/smart-hands-support-services/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "es-MX",
+          "href": "https://sycomp.com/es/recurso/servicios-de-asistencia-smart-hands/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "pt-BR",
+          "href": "https://sycomp.com/pt/recurso/servicos-de-suporte-da-smart-hands/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "zh-CN",
+          "href": "https://sycomp.com/zh/%e8%b5%84%e6%ba%90-2/%e6%99%ba%e8%83%bd%e6%89%8b%e9%83%a8%e8%be%85%e5%8a%a9%e6%9c%8d%e5%8a%a1/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ja",
+          "href": "https://sycomp.com/ja/%e3%83%aa%e3%82%bd%e3%83%bc%e3%82%b9-2/%e3%82%b9%e3%83%9e%e3%83%bc%e3%83%88%e3%83%8f%e3%83%b3%e3%82%ba%e3%83%bb%e3%82%b5%e3%83%9d%e3%83%bc%e3%83%88%e3%83%bb%e3%82%b5%e3%83%bc%e3%83%93%e3%82%b9/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ko-KR",
+          "href": "https://sycomp.com/ko/%eb%a6%ac%ec%86%8c%ec%8a%a4-2/%ec%8a%a4%eb%a7%88%ed%8a%b8-%ed%95%b8%ec%a6%88-%ec%a7%80%ec%9b%90-%ec%84%9c%eb%b9%84%ec%8a%a4/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "https://sycomp.com/resource/smart-hands-support-services/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "es",
+          "href": "https://sycomp.com/es/recurso/servicios-de-asistencia-smart-hands/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "pt",
+          "href": "https://sycomp.com/pt/recurso/servicos-de-suporte-da-smart-hands/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "zh",
+          "href": "https://sycomp.com/zh/%e8%b5%84%e6%ba%90-2/%e6%99%ba%e8%83%bd%e6%89%8b%e9%83%a8%e8%be%85%e5%8a%a9%e6%9c%8d%e5%8a%a1/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ko",
+          "href": "https://sycomp.com/ko/%eb%a6%ac%ec%86%8c%ec%8a%a4-2/%ec%8a%a4%eb%a7%88%ed%8a%b8-%ed%95%b8%ec%a6%88-%ec%a7%80%ec%9b%90-%ec%84%9c%eb%b9%84%ec%8a%a4/"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://sycomp.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/resource/smart-hands-support-services/#",
+          "anchor": "EN"
+        },
+        {
+          "url": "https://sycomp.com/resource/smart-hands-support-services/#",
+          "anchor": "EN"
+        },
+        {
+          "url": "https://sycomp.com/es/recurso/servicios-de-asistencia-smart-hands/",
+          "anchor": "ES"
+        },
+        {
+          "url": "https://sycomp.com/pt/recurso/servicos-de-suporte-da-smart-hands/",
+          "anchor": "PT"
+        },
+        {
+          "url": "https://sycomp.com/zh/%e8%b5%84%e6%ba%90-2/%e6%99%ba%e8%83%bd%e6%89%8b%e9%83%a8%e8%be%85%e5%8a%a9%e6%9c%8d%e5%8a%a1/",
+          "anchor": "ZH"
+        },
+        {
+          "url": "https://sycomp.com/ja/%e3%83%aa%e3%82%bd%e3%83%bc%e3%82%b9-2/%e3%82%b9%e3%83%9e%e3%83%bc%e3%83%88%e3%83%8f%e3%83%b3%e3%82%ba%e3%83%bb%e3%82%b5%e3%83%9d%e3%83%bc%e3%83%88%e3%83%bb%e3%82%b5%e3%83%bc%e3%83%93%e3%82%b9/",
+          "anchor": "JA"
+        },
+        {
+          "url": "https://sycomp.com/ko/%eb%a6%ac%ec%86%8c%ec%8a%a4-2/%ec%8a%a4%eb%a7%88%ed%8a%b8-%ed%95%b8%ec%a6%88-%ec%a7%80%ec%9b%90-%ec%84%9c%eb%b9%84%ec%8a%a4/",
+          "anchor": "KO"
+        },
+        {
+          "url": "https://sycomp.com/customer-support/",
+          "anchor": "Customer Support"
+        },
+        {
+          "url": "https://sycomp.com/contact/",
+          "anchor": "Contact Us"
+        },
+        {
+          "url": "https://sycomp.com/solutions/",
+          "anchor": "Solutions"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/",
+          "anchor": "Artificial Intelligence"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/ai-infrastructure/",
+          "anchor": "AI Infrastructure"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/ai-software/",
+          "anchor": "AI Software"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/ai-security/",
+          "anchor": "AI Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/advanced-ai-technology-implementation/",
+          "anchor": "Advanced AI Technology Implementation"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/storage/",
+          "anchor": "Sycomp Intelligent Data Storage Platform"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/",
+          "anchor": "Cloud"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/intelligent-cloud-plus/",
+          "anchor": "Sycomp Intelligent Cloud+"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/intelligent-observability-plus/",
+          "anchor": "Sycomp Intelligent Observability+"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/vdi-in-the-cloud/",
+          "anchor": "VDI in the Cloud"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/storage/",
+          "anchor": "Storage"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/cloud-service-providers/",
+          "anchor": "Cloud Service Providers"
+        },
+        {
+          "url": "https://sycomp.com/solution/data-center/",
+          "anchor": "Data Center"
+        },
+        {
+          "url": "https://sycomp.com/solution/data-center/architecture/",
+          "anchor": "Architecture"
+        },
+        {
+          "url": "https://sycomp.com/solution/data-center/storage/",
+          "anchor": "Storage"
+        },
+        {
+          "url": "https://sycomp.com/solution/data-center/networking/",
+          "anchor": "Networking"
+        },
+        {
+          "url": "https://sycomp.com/solution/data-center/enterprise-applications/",
+          "anchor": "Enterprise Applications"
+        },
+        {
+          "url": "https://sycomp.com/solution/endpoint-management/",
+          "anchor": "Endpoint Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/endpoint-management/endpoint-lifecycle-management/",
+          "anchor": "Endpoint Lifecycle Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/endpoint-management/device-management/",
+          "anchor": "Device Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/endpoint-security/",
+          "anchor": "Endpoint Security &#038; Compliance"
+        },
+        {
+          "url": "https://sycomp.com/solution/endpoint-management/endpoint-advisory-optimization-services/",
+          "anchor": "Endpoint Advisory &#038; Optimization Services"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/",
+          "anchor": "HPC"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/design/",
+          "anchor": "HPC Design"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/information-architecture/",
+          "anchor": "Information Architecture"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/workload-management/",
+          "anchor": "Workload Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/storage/",
+          "anchor": "Sycomp Intelligent Data Storage Platform"
+        },
+        {
+          "url": "https://sycomp.com/solution/saas/",
+          "anchor": "SaaS"
+        },
+        {
+          "url": "https://sycomp.com/solution/saas/google/",
+          "anchor": "Google"
+        },
+        {
+          "url": "https://sycomp.com/solution/saas/microsoft/",
+          "anchor": "Microsoft"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/",
+          "anchor": "Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/application-web-security/",
+          "anchor": "Application &#038; Web Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/data-security-encryption/",
+          "anchor": "Data Security &#038; Encryption"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/identity-access-management/",
+          "anchor": "Identity &#038; Access Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/ai-security/",
+          "anchor": "AI Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/network-security/",
+          "anchor": "Network Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/endpoint-security/",
+          "anchor": "Endpoint Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/cloud-security/",
+          "anchor": "Cloud Security"
+        },
+        {
+          "url": "https://sycomp.com/services/",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://sycomp.com/service/global-integration-logistics/",
+          "anchor": "Global Integration &#038; Logistics"
+        },
+        {
+          "url": "https://sycomp.com/service/professional-services/",
+          "anchor": "Professional Services"
+        },
+        {
+          "url": "https://sycomp.com/service/professional-services/it-consulting/",
+          "anchor": "IT Consulting"
+        },
+        {
+          "url": "https://sycomp.com/service/professional-services/systems-integration/",
+          "anchor": "Systems Integration"
+        },
+        {
+          "url": "https://sycomp.com/service/professional-services/staff-augmentation/",
+          "anchor": "Staff Augmentation"
+        },
+        {
+          "url": "https://sycomp.com/service/professional-services/it-asset-disposition/",
+          "anchor": "IT Asset Disposition and Trade-In Services"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/",
+          "anchor": "Managed Services"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/infrastructure-lifecycle-management/",
+          "anchor": "Infrastructure Lifecycle Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/endpoint-management/",
+          "anchor": "Endpoint Management"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/managed-cloud/",
+          "anchor": "Managed Cloud"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/network-security-monitoring/",
+          "anchor": "Network &#038; Security Monitoring"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/smart-hands/",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/swift-response-it-services/",
+          "anchor": "Swift Response IT Services"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/third-party-maintenance/",
+          "anchor": "Third Party Maintenance"
+        },
+        {
+          "url": "https://sycomp.com/service/service-desk/",
+          "anchor": "Service Desk"
+        },
+        {
+          "url": "https://sycomp.com/service/program-management/",
+          "anchor": "Program Management"
+        },
+        {
+          "url": "https://sycomp.com/industries/",
+          "anchor": "Industries"
+        },
+        {
+          "url": "https://sycomp.com/industry/technology/",
+          "anchor": "Technology"
+        },
+        {
+          "url": "https://sycomp.com/industry/healthcare-life-sciences/",
+          "anchor": "Healthcare &#038; Life Sciences"
+        },
+        {
+          "url": "https://sycomp.com/industry/financial-services/",
+          "anchor": "Financial Services"
+        },
+        {
+          "url": "https://sycomp.com/industry/manufacturing/",
+          "anchor": "Manufacturing"
+        },
+        {
+          "url": "https://sycomp.com/industry/energy-utilities/",
+          "anchor": "Energy &#038; Utilities"
+        },
+        {
+          "url": "https://sycomp.com/industry/retail/",
+          "anchor": "Retail"
+        },
+        {
+          "url": "https://sycomp.com/resources/",
+          "anchor": "Resources"
+        },
+        {
+          "url": "https://sycomp.com/about/",
+          "anchor": "About"
+        },
+        {
+          "url": "https://sycomp.com/service/global-integration-logistics/",
+          "anchor": "Global Integration &#038; Logistics"
+        },
+        {
+          "url": "https://sycomp.com/partners/",
+          "anchor": "Partners"
+        },
+        {
+          "url": "https://sycomp.com/esg/",
+          "anchor": "Environment, Social &#038; Governance (ESG)"
+        },
+        {
+          "url": "https://sycomp.com/locations/",
+          "anchor": "Locations"
+        },
+        {
+          "url": "https://sycomp.com/our-people/",
+          "anchor": "Our People"
+        },
+        {
+          "url": "https://sycomp.com/resource-type/news/",
+          "anchor": "News"
+        },
+        {
+          "url": "https://sycomp.com/careers/",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://cta-service-cms2.hubspot.com/web-interactives/public/v1/track/redirect?encryptedPayload=AVxigLLNWNCXLY36EFUbGdt7aCdxf7MxnRM6i1Tu2%2BZBYxIa6XCrBWG3hAd55BQkxyTMkAZqhggwK1aYRGI199COi0%2FQ9Nviuis8kcjDdeX%2FCnkJgOVBx2wsCKBCg%2F%2FxNw4zy7IRzeg5Mt8lr1lzzdlLZN1eJilFwCRvVQU6Ogsk40xqfAaNc%2Fs%2FaRuG61Y8PlXDn5%2Fu8dxAx2uFG4TPCCpsPC4Tiq68WKnDSxkW87Xqq2xeKn05dEdDjmcpr1ISGi2xN4ZoVBWFD9qcsKAjm95dHWlIFKM%2BuNcBbdPgTUVw%2FZbo&webInteractiveContentId=181453966892&portalId=8836699",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-delivers-end-to-end-wireless-infrastructure-for-global-real-estate-technology-company/",
+          "anchor": "Sycomp Delivers End-to-End Wireless Infrastructure for Global Real Estate Technology Company"
+        },
+        {
+          "url": "https://sycomp.com/resource/sycomp-helps-network-value-automate-product-lifecycle-data-enrichment-with-ai/",
+          "anchor": "Sycomp Helps Network-Value Automate Product and Lifecycle Data Enrichment with AI"
+        },
+        {
+          "url": "https://sycomp.com/resource/how-sycomp-turned-a-customers-supplier-requirement-into-a-competitive-edge/",
+          "anchor": "How Sycomp Turned a Customer’s Supplier Requirement Into a Competitive Edge"
+        },
+        {
+          "url": "https://sycomp.com/resource/ai-readiness-data-protection-roadmap/",
+          "anchor": "AI Readiness Starts with Data Protection: Turning Unknown Exposure into an Actionable Roadmap"
+        },
+        {
+          "url": "https://sycomp.com/contact/",
+          "anchor": "Let's Talk"
+        },
+        {
+          "url": "https://sycomp.com/solutions/",
+          "anchor": "Solutions"
+        },
+        {
+          "url": "https://sycomp.com/services/",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://sycomp.com/industries/",
+          "anchor": "Industries"
+        },
+        {
+          "url": "https://sycomp.com/resources/",
+          "anchor": "Resources"
+        },
+        {
+          "url": "https://sycomp.com/about/",
+          "anchor": "About"
+        },
+        {
+          "url": "https://sycomp.com/careers/",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://sycomp.com/customer-support/",
+          "anchor": "Customer Support"
+        },
+        {
+          "url": "https://www.instagram.com/sycomp_inc/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.facebook.com/SycompInc/",
+          "anchor": ""
+        },
+        {
+          "url": "https://x.com/Sycomp_Inc",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.youtube.com/@Sycomp",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.linkedin.com/company/sycomp/",
+          "anchor": ""
+        },
+        {
+          "url": "https://sycomp.com/termsandconditions/",
+          "anchor": "Terms and conditions"
+        },
+        {
+          "url": "https://sycomp.com/privacy-policy/",
+          "anchor": "Privacy Policy"
+        },
+        {
+          "url": "https://sycomp.com/solutions/",
+          "anchor": "Solutions"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/",
+          "anchor": "Artificial Intelligence"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/ai-infrastructure/",
+          "anchor": "AI Infrastructure"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/ai-software/",
+          "anchor": "AI Software"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/ai-security/",
+          "anchor": "AI Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/advanced-ai-technology-implementation/",
+          "anchor": "Advanced AI Technology Implementation"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/storage/",
+          "anchor": "Sycomp Intelligent Data Storage Platform"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/",
+          "anchor": "Cloud"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/intelligent-cloud-plus/",
+          "anchor": "Sycomp Intelligent Cloud+"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/intelligent-observability-plus/",
+          "anchor": "Sycomp Intelligent Observability+"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/vdi-in-the-cloud/",
+          "anchor": "VDI in the Cloud"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/storage/",
+          "anchor": "Storage"
+        },
+        {
+          "url": "https://sycomp.com/solution/cloud/cloud-service-providers/",
+          "anchor": "Cloud Service Providers"
+        },
+        {
+          "url": "https://sycomp.com/solution/data-center/",
+          "anchor": "Data Center"
+        },
+        {
+          "url": "https://sycomp.com/solution/data-center/architecture/",
+          "anchor": "Architecture"
+        },
+        {
+          "url": "https://sycomp.com/solution/data-center/storage/",
+          "anchor": "Storage"
+        },
+        {
+          "url": "https://sycomp.com/solution/data-center/networking/",
+          "anchor": "Networking"
+        },
+        {
+          "url": "https://sycomp.com/solution/data-center/enterprise-applications/",
+          "anchor": "Enterprise Applications"
+        },
+        {
+          "url": "https://sycomp.com/solution/endpoint-management/",
+          "anchor": "Endpoint Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/endpoint-management/endpoint-lifecycle-management/",
+          "anchor": "Endpoint Lifecycle Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/endpoint-management/device-management/",
+          "anchor": "Device Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/endpoint-security/",
+          "anchor": "Endpoint Security &#038; Compliance"
+        },
+        {
+          "url": "https://sycomp.com/solution/endpoint-management/endpoint-advisory-optimization-services/",
+          "anchor": "Endpoint Advisory &#038; Optimization Services"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/",
+          "anchor": "HPC"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/design/",
+          "anchor": "HPC Design"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/information-architecture/",
+          "anchor": "Information Architecture"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/workload-management/",
+          "anchor": "Workload Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/hpc/storage/",
+          "anchor": "Sycomp Intelligent Data Storage Platform"
+        },
+        {
+          "url": "https://sycomp.com/solution/saas/",
+          "anchor": "SaaS"
+        },
+        {
+          "url": "https://sycomp.com/solution/saas/google/",
+          "anchor": "Google"
+        },
+        {
+          "url": "https://sycomp.com/solution/saas/microsoft/",
+          "anchor": "Microsoft"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/",
+          "anchor": "Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/application-web-security/",
+          "anchor": "Application &#038; Web Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/data-security-encryption/",
+          "anchor": "Data Security &#038; Encryption"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/identity-access-management/",
+          "anchor": "Identity &#038; Access Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/artificial-intelligence/ai-security/",
+          "anchor": "AI Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/network-security/",
+          "anchor": "Network Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/endpoint-security/",
+          "anchor": "Endpoint Security"
+        },
+        {
+          "url": "https://sycomp.com/solution/security/cloud-security/",
+          "anchor": "Cloud Security"
+        },
+        {
+          "url": "https://sycomp.com/services/",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://sycomp.com/service/global-integration-logistics/",
+          "anchor": "Global Integration &#038; Logistics"
+        },
+        {
+          "url": "https://sycomp.com/service/professional-services/",
+          "anchor": "Professional Services"
+        },
+        {
+          "url": "https://sycomp.com/service/professional-services/it-consulting/",
+          "anchor": "IT Consulting"
+        },
+        {
+          "url": "https://sycomp.com/service/professional-services/systems-integration/",
+          "anchor": "Systems Integration"
+        },
+        {
+          "url": "https://sycomp.com/service/professional-services/staff-augmentation/",
+          "anchor": "Staff Augmentation"
+        },
+        {
+          "url": "https://sycomp.com/service/professional-services/it-asset-disposition/",
+          "anchor": "IT Asset Disposition and Trade-In Services"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/",
+          "anchor": "Managed Services"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/infrastructure-lifecycle-management/",
+          "anchor": "Infrastructure Lifecycle Management"
+        },
+        {
+          "url": "https://sycomp.com/solution/endpoint-management/",
+          "anchor": "Endpoint Management"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/managed-cloud/",
+          "anchor": "Managed Cloud"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/network-security-monitoring/",
+          "anchor": "Network &#038; Security Monitoring"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/smart-hands/",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/swift-response-it-services/",
+          "anchor": "Swift Response IT Services"
+        },
+        {
+          "url": "https://sycomp.com/service/managed-services/third-party-maintenance/",
+          "anchor": "Third Party Maintenance"
+        },
+        {
+          "url": "https://sycomp.com/service/service-desk/",
+          "anchor": "Service Desk"
+        },
+        {
+          "url": "https://sycomp.com/service/program-management/",
+          "anchor": "Program Management"
+        },
+        {
+          "url": "https://sycomp.com/industries/",
+          "anchor": "Industries"
+        },
+        {
+          "url": "https://sycomp.com/industry/technology/",
+          "anchor": "Technology"
+        },
+        {
+          "url": "https://sycomp.com/industry/healthcare-life-sciences/",
+          "anchor": "Healthcare &#038; Life Sciences"
+        },
+        {
+          "url": "https://sycomp.com/industry/financial-services/",
+          "anchor": "Financial Services"
+        },
+        {
+          "url": "https://sycomp.com/industry/manufacturing/",
+          "anchor": "Manufacturing"
+        },
+        {
+          "url": "https://sycomp.com/industry/energy-utilities/",
+          "anchor": "Energy &#038; Utilities"
+        },
+        {
+          "url": "https://sycomp.com/industry/retail/",
+          "anchor": "Retail"
+        },
+        {
+          "url": "https://sycomp.com/resources/",
+          "anchor": "Resources"
+        },
+        {
+          "url": "https://sycomp.com/about/",
+          "anchor": "About"
+        },
+        {
+          "url": "https://sycomp.com/service/global-integration-logistics/",
+          "anchor": "Global Integration &#038; Logistics"
+        },
+        {
+          "url": "https://sycomp.com/partners/",
+          "anchor": "Partners"
+        },
+        {
+          "url": "https://sycomp.com/esg/",
+          "anchor": "Environment, Social &#038; Governance (ESG)"
+        },
+        {
+          "url": "https://sycomp.com/locations/",
+          "anchor": "Locations"
+        },
+        {
+          "url": "https://sycomp.com/our-people/",
+          "anchor": "Our People"
+        },
+        {
+          "url": "https://sycomp.com/resource-type/news/",
+          "anchor": "News"
+        },
+        {
+          "url": "https://sycomp.com/careers/",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://sycomp.com/customer-support/",
+          "anchor": "Customer Support"
+        },
+        {
+          "url": "https://sycomp.com/contact/",
+          "anchor": "Contact Us"
+        },
+        {
+          "url": "https://www.webtoffee.com/product/gdpr-cookie-consent/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.webtoffee.com/product/gdpr-cookie-consent/",
+          "anchor": ""
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Article",
+              "@id": "https://sycomp.com/resource/smart-hands-support-services/#article",
+              "isPartOf": {
+                "@id": "https://sycomp.com/resource/smart-hands-support-services/"
+              },
+              "author": {
+                "name": "seditor",
+                "@id": "https://sycomp.com/#/schema/person/c4d3ba86cdb69673b678fab921ae411e"
+              },
+              "headline": "Smart Hands Support Services",
+              "datePublished": "2024-02-22T01:19:31+00:00",
+              "dateModified": "2024-11-22T19:12:58+00:00",
+              "mainEntityOfPage": {
+                "@id": "https://sycomp.com/resource/smart-hands-support-services/"
+              },
+              "wordCount": 145,
+              "image": {
+                "@id": "https://sycomp.com/resource/smart-hands-support-services/#primaryimage"
+              },
+              "thumbnailUrl": "https://sycomp.com/wp-content/uploads/2024/09/extend.jpg",
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "WebPage",
+              "@id": "https://sycomp.com/resource/smart-hands-support-services/",
+              "url": "https://sycomp.com/resource/smart-hands-support-services/",
+              "name": "Smart Hands Support Services by Sycomp",
+              "isPartOf": {
+                "@id": "https://sycomp.com/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://sycomp.com/resource/smart-hands-support-services/#primaryimage"
+              },
+              "image": {
+                "@id": "https://sycomp.com/resource/smart-hands-support-services/#primaryimage"
+              },
+              "thumbnailUrl": "https://sycomp.com/wp-content/uploads/2024/09/extend.jpg",
+              "datePublished": "2024-02-22T01:19:31+00:00",
+              "dateModified": "2024-11-22T19:12:58+00:00",
+              "author": {
+                "@id": "https://sycomp.com/#/schema/person/c4d3ba86cdb69673b678fab921ae411e"
+              },
+              "description": "Sycomp’s Smart Hands support services provide on-site expertise to address IT infrastructure needs, including setup, troubleshooting, and maintenance for global operations.",
+              "breadcrumb": {
+                "@id": "https://sycomp.com/resource/smart-hands-support-services/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://sycomp.com/resource/smart-hands-support-services/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://sycomp.com/resource/smart-hands-support-services/#primaryimage",
+              "url": "https://sycomp.com/wp-content/uploads/2024/09/extend.jpg",
+              "contentUrl": "https://sycomp.com/wp-content/uploads/2024/09/extend.jpg",
+              "width": 1100,
+              "height": 625
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://sycomp.com/resource/smart-hands-support-services/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://sycomp.com/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Resources",
+                  "item": "https://sycomp.com/resources/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Smart Hands Support Services"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://sycomp.com/#website",
+              "url": "https://sycomp.com/",
+              "name": "Sycomp Inc",
+              "description": "",
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://sycomp.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Person",
+              "@id": "https://sycomp.com/#/schema/person/c4d3ba86cdb69673b678fab921ae411e",
+              "name": "seditor",
+              "image": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://secure.gravatar.com/avatar/89d2f740fa5fa57777eb1be92d26e409d85b74a2217c1d86098cec18db1c8d0e?s=96&d=mm&r=g",
+                "url": "https://secure.gravatar.com/avatar/89d2f740fa5fa57777eb1be92d26e409d85b74a2217c1d86098cec18db1c8d0e?s=96&d=mm&r=g",
+                "contentUrl": "https://secure.gravatar.com/avatar/89d2f740fa5fa57777eb1be92d26e409d85b74a2217c1d86098cec18db1c8d0e?s=96&d=mm&r=g",
+                "caption": "seditor"
+              },
+              "sameAs": [
+                "https://sycomp.com"
+              ]
+            }
+          ]
+        }
+      ],
+      "textLength": 4361,
+      "korean": false,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "smart hands",
+        "smart hand",
+        "field service"
+      ]
+    }
+  ],
+  "discoveredPublicUrls": [
+    "https://sycomp.com/resource/sycomp-named-to-crns-2026-fast-growth-150-list/",
+    "https://sycomp.com/resource/experienced-ciso-todd-dekkinga-joins-sycomp-to-lead-expanded-security-practice/",
+    "https://sycomp.com/resource/sycomps-allen-shahdadi-honored-as-a-2026-crn-inclusive-channel-leader/",
+    "https://sycomp.com/resource/sycomps-lara-deruosi-and-cian-walsh-recognized-as-crn-2026-next-gen-solution-provider-leaders/",
+    "https://sycomp.com/resource/sycomp-named-to-crns-2026-solution-provider-500-list/",
+    "https://sycomp.com/",
+    "https://sycomp.com/#",
+    "https://sycomp.com/es/",
+    "https://sycomp.com/pt/",
+    "https://sycomp.com/zh/",
+    "https://sycomp.com/ja/",
+    "https://sycomp.com/ko/",
+    "https://sycomp.com/customer-support/",
+    "https://sycomp.com/contact/",
+    "https://sycomp.com/solutions/",
+    "https://sycomp.com/solution/artificial-intelligence/",
+    "https://sycomp.com/solution/artificial-intelligence/ai-infrastructure/",
+    "https://sycomp.com/solution/artificial-intelligence/ai-software/",
+    "https://sycomp.com/solution/artificial-intelligence/ai-security/",
+    "https://sycomp.com/solution/artificial-intelligence/advanced-ai-technology-implementation/",
+    "https://sycomp.com/solution/hpc/storage/",
+    "https://sycomp.com/solution/cloud/",
+    "https://sycomp.com/solution/cloud/intelligent-cloud-plus/",
+    "https://sycomp.com/solution/cloud/intelligent-observability-plus/",
+    "https://sycomp.com/solution/cloud/vdi-in-the-cloud/",
+    "https://sycomp.com/solution/cloud/storage/",
+    "https://sycomp.com/solution/cloud/cloud-service-providers/",
+    "https://sycomp.com/solution/data-center/",
+    "https://sycomp.com/solution/data-center/architecture/",
+    "https://sycomp.com/solution/data-center/storage/",
+    "https://sycomp.com/solution/data-center/networking/",
+    "https://sycomp.com/solution/data-center/enterprise-applications/",
+    "https://sycomp.com/solution/endpoint-management/",
+    "https://sycomp.com/solution/endpoint-management/endpoint-lifecycle-management/",
+    "https://sycomp.com/solution/endpoint-management/device-management/",
+    "https://sycomp.com/solution/security/endpoint-security/",
+    "https://sycomp.com/solution/endpoint-management/endpoint-advisory-optimization-services/",
+    "https://sycomp.com/solution/hpc/",
+    "https://sycomp.com/solution/hpc/design/",
+    "https://sycomp.com/solution/hpc/information-architecture/",
+    "https://sycomp.com/solution/hpc/workload-management/",
+    "https://sycomp.com/solution/saas/",
+    "https://sycomp.com/solution/saas/google/",
+    "https://sycomp.com/solution/saas/microsoft/",
+    "https://sycomp.com/solution/security/",
+    "https://sycomp.com/solution/security/application-web-security/",
+    "https://sycomp.com/solution/security/data-security-encryption/",
+    "https://sycomp.com/solution/security/identity-access-management/",
+    "https://sycomp.com/solution/security/network-security/",
+    "https://sycomp.com/solution/security/cloud-security/",
+    "https://sycomp.com/services/",
+    "https://sycomp.com/service/global-integration-logistics/",
+    "https://sycomp.com/service/professional-services/",
+    "https://sycomp.com/service/professional-services/it-consulting/",
+    "https://sycomp.com/service/professional-services/systems-integration/",
+    "https://sycomp.com/service/professional-services/staff-augmentation/",
+    "https://sycomp.com/service/professional-services/it-asset-disposition/",
+    "https://sycomp.com/service/managed-services/",
+    "https://sycomp.com/service/managed-services/infrastructure-lifecycle-management/",
+    "https://sycomp.com/service/managed-services/managed-cloud/",
+    "https://sycomp.com/service/managed-services/network-security-monitoring/",
+    "https://sycomp.com/service/managed-services/smart-hands/",
+    "https://sycomp.com/service/managed-services/swift-response-it-services/",
+    "https://sycomp.com/service/managed-services/third-party-maintenance/",
+    "https://sycomp.com/service/service-desk/",
+    "https://sycomp.com/service/program-management/",
+    "https://sycomp.com/industries/",
+    "https://sycomp.com/industry/technology/",
+    "https://sycomp.com/industry/healthcare-life-sciences/",
+    "https://sycomp.com/industry/financial-services/",
+    "https://sycomp.com/industry/manufacturing/",
+    "https://sycomp.com/industry/energy-utilities/",
+    "https://sycomp.com/industry/retail/",
+    "https://sycomp.com/resources/",
+    "https://sycomp.com/about/",
+    "https://sycomp.com/partners/",
+    "https://sycomp.com/esg/",
+    "https://sycomp.com/locations/",
+    "https://sycomp.com/our-people/",
+    "https://sycomp.com/resource-type/news/",
+    "https://sycomp.com/careers/",
+    "https://sycomp.com/resource/sycomp-delivers-endpoint-management-solution-to-all-remote-open-source-development-company/",
+    "https://sycomp.com/resource-type/blog/?s=",
+    "https://sycomp.com/partner/amazon-web-services/",
+    "https://sycomp.com/partner/amd/",
+    "https://sycomp.com/partner/apple/",
+    "https://sycomp.com/partner/arista/",
+    "https://sycomp.com/partner/check-point-software-technologies/",
+    "https://sycomp.com/partner/cisco/",
+    "https://sycomp.com/partner/cohesity/",
+    "https://sycomp.com/partner/crowdstrike/",
+    "https://sycomp.com/partner/dell/",
+    "https://sycomp.com/partner/entrust/",
+    "https://sycomp.com/partner/everpure/",
+    "https://sycomp.com/partner/f5/",
+    "https://sycomp.com/partner/fortinet/",
+    "https://sycomp.com/partner/gigamon/",
+    "https://sycomp.com/partner/google-cloud/",
+    "https://sycomp.com/partner/hpe/",
+    "https://sycomp.com/partner/aruba/",
+    "https://sycomp.com/partner/hpe-juniper-networking/",
+    "https://sycomp.com/partner/hitachi-vantara/",
+    "https://sycomp.com/partner/ibm/",
+    "https://sycomp.com/partner/infinidat/",
+    "https://sycomp.com/partner/jamf/",
+    "https://sycomp.com/partner/lenovo/",
+    "https://sycomp.com/partner/microsoft/",
+    "https://sycomp.com/partner/netskope/",
+    "https://sycomp.com/partner/netapp/",
+    "https://sycomp.com/partner/nutanix/",
+    "https://sycomp.com/partner/nvidia/",
+    "https://sycomp.com/partner/oracle/",
+    "https://sycomp.com/partner/palo-alto-networks/",
+    "https://sycomp.com/partner/proofpoint/",
+    "https://sycomp.com/partner/radware-inc/",
+    "https://sycomp.com/partner/rubrik/",
+    "https://sycomp.com/partner/schneider-electric/",
+    "https://sycomp.com/partner/sentinelone/",
+    "https://sycomp.com/partner/supermicro/",
+    "https://sycomp.com/partner/thales/",
+    "https://sycomp.com/partner/vertiv/",
+    "https://sycomp.com/partner/zscaler-inc/",
+    "https://sycomp.com/resource/sycomp-delivers-end-to-end-wireless-infrastructure-for-global-real-estate-technology-company/",
+    "https://sycomp.com/resource/sycomp-helps-network-value-automate-product-lifecycle-data-enrichment-with-ai/",
+    "https://sycomp.com/resource/how-sycomp-turned-a-customers-supplier-requirement-into-a-competitive-edge/",
+    "https://sycomp.com/resource/ai-readiness-data-protection-roadmap/",
+    "https://sycomp.com/resource/sycomp-helps-medical-device-manufacturer-modernize-security-and-network-infrastructure/",
+    "https://sycomp.com/resource/sycomps-2025-esg-report-turning-global-responsibility-into-meaningful-action/",
+    "https://sycomp.com/resource/finops-101-bringing-financial-accountability-to-the-cloud/",
+    "https://sycomp.com/resource/sycomp-intelligent-cloud/",
+    "https://sycomp.com/resource/microsoft-365-archive-cut-costs/",
+    "https://sycomp.com/resource/microsoft-entra-passkey-auto-migration/",
+    "https://sycomp.com/resource/microsoft-365-licensing-changes-july-2026/",
+    "https://sycomp.com/resource/technology-means-the-world-sycomp-capabilities-overview/",
+    "https://sycomp.com/resource/turn-decisions-into-defensible-business-cases-with-sycomps-ai-infrastructure-readiness-scorecard/",
+    "https://sycomp.com/resource/sycomp-intelligent-data-storage-platform-scalable-data-access-financial-market-maker/",
+    "https://sycomp.com/resource/60-gb-s-storage-on-google-cloud-our-first-look-at-the-c4n-instance/",
+    "https://sycomp.com/resource/sycomp-modernizes-network-security-for-digital-advertising-platform-company-with-zero-trust-vpn/",
+    "https://sycomp.com/resource/sycomp-leaders-recognized-on-crns-2026-women-of-the-channel-list/",
+    "https://sycomp.com/resource/why-your-ai-strategy-is-only-as-strong-as-your-oldest-vulnerabilities/",
+    "https://sycomp.com/resource/sycomp-named-to-crns-2026-tech-elite-list/",
+    "https://sycomp.com/resource/sycomp-swiftresponse-dynamic-task-blocks-program/",
+    "https://sycomp.com/resource/sycomp-delivers-strategic-global-it-sourcing-to-gilead-sciences/",
+    "https://sycomp.com/resource/sycomps-managed-security-services-program-strengthens-cyber-resilience-and-compliance-for-financial-services-administrator/",
+    "https://sycomp.com/resource/sycomp-recognized-on-crns-2026-msp-500-in-the-elite-150-category/",
+    "https://sycomp.com/resource/cloud-adoption-made-easy-intelligent-cloud-plus/",
+    "https://sycomp.com/resource/sycomp-provides-white-glove-logistics-services-for-global-communications-leader/",
+    "https://sycomp.com/resource/sycomp-delivers-global-it-advantage-logistics-for-leading-gaming-software-company/",
+    "https://sycomp.com/resource/sycomp-enhances-cloud-managed-services-program-with-new-customer-benefits/",
+    "https://sycomp.com/resource/responsible-ai-agents-cloud-operations-observability/",
+    "https://sycomp.com/resource/observability-foundation-aws-well-architected-cloud-infrastructure/",
+    "https://sycomp.com/resource/what-to-do-gpfs-cloud/",
+    "https://sycomp.com/resource/sycomp-intelligent-data-storage-platform-now-available-on-google-cloud-cluster-toolkit/",
+    "https://sycomp.com/resource/cut-complexity-and-costs-with-sycomp-network-as-a-service-naas/",
+    "https://sycomp.com/resource/hpcwire-features-sycomp-intelligent-data-storage-platform-at-sc25/",
+    "https://sycomp.com/resource/sycomp-participates-in-first-open-standard-for-exabyte-scale-data-interoperability/",
+    "https://sycomp.com/resource/single-namespace-forging-simplicity-out-of-the-complex/",
+    "https://sycomp.com/resource/sycomp-delivers-hpc-infrastructure-running-oracle-exadata-to-support-high-volume-payment-transactions/",
+    "https://sycomp.com/resource/sycomps-cian-walsh-recognized-as-a-crn-2025-next-gen-solution-provider-leader/",
+    "https://sycomp.com/resource/sycomp-intelligent-data-storage-platform-integrated-with-new-google-cloud-z3-virtual-machines/",
+    "https://sycomp.com/resource/sycomp-honored-as-a-crn-triple-crown-award-winner-for-2025/",
+    "https://sycomp.com/resource/achieving-97-gpu-utilization-on-google-cloud-with-sycomp-intelligent-data-storage-platform/",
+    "https://sycomp.com/resource/mlperf-and-fio-storage-benchmarking-with-sycomp-intelligent-data-storage-platform/",
+    "https://sycomp.com/resource/preparing-for-the-retirement-of-azure-hpc-cache-what-you-need-to-know/",
+    "https://sycomp.com/resource/sycomp-intelligent-data-storage-platform-data-access-financial-market-maker/",
+    "https://sycomp.com/resource/sycomp-ranks-on-crns-2025-fast-growth-150-list-for-outstanding-performance-and-growth/",
+    "https://sycomp.com/resource/crn-honors-allen-shahdadi-2025-inclusive-channel-leader/",
+    "https://sycomp.com/resource/sycomp-druva-horizon3-tackle-cybersecurity-challenges-aws-reinforce/",
+    "https://sycomp.com/resource/simplify-observability-stack-sycomp-intelligent-observability-for-aws/",
+    "https://sycomp.com/resource/cloud-based-ai-storage-at-1-2-terabyte-per-second/",
+    "https://sycomp.com/resource/sycomp-logistics-integration-centers-video/",
+    "https://sycomp.com/resource/sycomp-earns-spot-on-crns-2025-solution-provider-500-list/",
+    "https://sycomp.com/resource/sycomp-boosts-google-cloud-with-intelligent-data-storage-solution/",
+    "https://sycomp.com/resource/sycomp-optimizes-hr-benefits-communications-solutions-and-digital-technology-platform-provider-to-improve-performance-and-enhance-customer-experience/",
+    "https://sycomp.com/resource/sycomp-leaders-recognized-on-the-2025-crn-women-of-the-channel-list/",
+    "https://sycomp.com/resource/sycomp-expands-locations-and-warehouse-capacity-to-support-global-customers/",
+    "https://sycomp.com/resource/sycomp-builds-scalable-infrastructure-for-artificial-intelligence-ai-workloads/",
+    "https://sycomp.com/resource/sycomp-storage-optimizes-gpu-performance-ai/",
+    "https://sycomp.com/resource/accelerate-your-ai-roadmap-with-sycomp-ai-software-services/",
+    "https://sycomp.com/resource/endpoint-lifecycle-managed-services/",
+    "https://sycomp.com/resource/well-architected-framework-review-with-montycloud/",
+    "https://sycomp.com/resource/it-installation-implementation-consumer-electronics-stores/",
+    "https://sycomp.com/resource/infrastructure-lifecycle-management-services/",
+    "https://sycomp.com/resource/sycomp-named-crn-tech-elite-250-2025/",
+    "https://sycomp.com/resource/sycomp-recognized-crn-msp-500-elite-150/",
+    "https://sycomp.com/resource/sycomp-architects-solution-global-creative-management-platform/",
+    "https://sycomp.com/resource/sycomp-security-for-aws-environments/",
+    "https://sycomp.com/resource/sycomps-global-advantage/",
+    "https://sycomp.com/resource/intersection-observability-aiops/",
+    "https://sycomp.com/resource/value-aws-well-architected-framework-review/",
+    "https://sycomp.com/resource/sycomp-automotive-case-study-data-center-rollouts/",
+    "https://sycomp.com/resource/sycomp-canalys-innovation-award/",
+    "https://sycomp.com/resource/sycomp-data-center-rack-integration-implementation/",
+    "https://sycomp.com/resource/sycomp-security-solutions/",
+    "https://sycomp.com/resource/sycomp-orca-security-aws-environments/",
+    "https://sycomp.com/resource/sycomp-hpc-ai-storage/",
+    "https://sycomp.com/resource/sycomp-global-advantage/",
+    "https://sycomp.com/resource/sycomp-gilead-boss-magazine/",
+    "https://sycomp.com/resource/understanding-observability-aws/",
+    "https://sycomp.com/resource/crn-honors-allen-shahdadi-2024/",
+    "https://sycomp.com/resource/sycomp-warehousing-logistics/",
+    "https://sycomp.com/resource/sycomp-esg-report-2023/",
+    "https://sycomp.com/resource/protecting-identities-microsoft-entra-id/",
+    "https://sycomp.com/resource/sycomp-crn-solution-provider-2024/",
+    "https://sycomp.com/resource/sycomp-channel-leaders-2024/",
+    "https://sycomp.com/resource/sycomp-integration-logistics-centers/",
+    "https://sycomp.com/resource/sycomp-30th-anniversary-ireland/",
+    "https://sycomp.com/resource/sycomp-check-point-security-school/",
+    "https://sycomp.com/resource/third-party-maintenance-services/",
+    "https://sycomp.com/resource/sycomp-orca-security-cloud-assessment/",
+    "https://sycomp.com/resource/smart-hands-support-services/",
+    "https://sycomp.com/resource/sycomp-crn-msp-500-elite-150/",
+    "https://sycomp.com/resource/apple-management-security/",
+    "https://sycomp.com/resource/apple-trade-in-made-easy/",
+    "https://sycomp.com/resource/it-asset-disposition-services/",
+    "https://sycomp.com/resource/sycomp-canalys-sustainability-award/",
+    "https://sycomp.com/resource/sycomp-hpc-ai-storage-thecube/",
+    "https://sycomp.com/resource/sycomp-storage-ai-healthcare-azure/",
+    "https://sycomp.com/resource/sycomp-crn-fast-growth-2023/",
+    "https://sycomp.com/resource/sycomp-difenda-partnership/",
+    "https://sycomp.com/resource/disaster-recovery-amazon-s3/",
+    "https://sycomp.com/resource/sycomp-ibm-data-innovation/",
+    "https://sycomp.com/resource/ibm-storage-google-cloud/",
+    "https://sycomp.com/resource/well-architected-framework-review/",
+    "https://sycomp.com/resource/sandy-alexander-sycomp-druva-security/",
+    "https://sycomp.com/resource/sycomp-storage-google-cloud-marketplace/",
+    "https://sycomp.com/resource/sycomp-crn-triple-crown-award/",
+    "https://sycomp.com/resource/sycomp-tehama-financial-case-study/",
+    "https://sycomp.com/resource/sycomp-crn-fast-growth/",
+    "https://sycomp.com/resource/sycomp-crn-solution-provider-500/",
+    "https://sycomp.com/resource/sycomp-apple-endpoint-lifecycle/",
+    "https://sycomp.com/resource/sycomp-crn-triple-crown/",
+    "https://sycomp.com/resource/sycomp-prisma-cloud-specialization/",
+    "https://sycomp.com/resource/sycomp-crn-tech-elite-2021/",
+    "https://sycomp.com/resource/introducing-intelligent-cloud/",
+    "https://sycomp.com/resource/sycomp-storage-ibm-azure/",
+    "https://sycomp.com/resource/sycomp-palo-alto-regional-partner/",
+    "https://sycomp.com/resource/sycomp-netapp-partner-year/",
+    "https://sycomp.com/termsandconditions/",
+    "https://sycomp.com/privacy-policy/",
+    "https://sycomp.com/post-sitemap.xml",
+    "https://sycomp.com/page-sitemap.xml",
+    "https://sycomp.com/industry-sitemap.xml",
+    "https://sycomp.com/partner-sitemap.xml",
+    "https://sycomp.com/service-sitemap.xml",
+    "https://sycomp.com/solution-sitemap.xml",
+    "https://sycomp.com/category-sitemap.xml",
+    "https://sycomp.com/resource-type-sitemap.xml"
+  ],
+  "inventoryLimit": "Homepage links and top-level sitemap only; not a complete site census. Nested sitemap indexes not expanded.",
+  "resources": {
+    "/robots.txt": {
+      "status": 200,
+      "finalUrl": "https://sycomp.com/robots.txt",
+      "redirected": false,
+      "xRobots": "noindex, follow",
+      "contentType": "text/plain; charset=utf-8",
+      "elapsedMs": 170,
+      "bytes": 184,
+      "body": "Crawl-delay: 10\n# START YOAST BLOCK\n# ---------------------------\nUser-agent: *\nDisallow:\n\nSitemap: https://sycomp.com/sitemap_index.xml\n# ---------------------------\n# END YOAST BLOCK"
+    },
+    "/sitemap.xml": {
+      "status": 200,
+      "finalUrl": "https://sycomp.com/sitemap_index.xml",
+      "redirected": true,
+      "xRobots": "noindex, follow",
+      "contentType": "text/xml; charset=UTF-8",
+      "elapsedMs": 410,
+      "bytes": 1252,
+      "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><?xml-stylesheet type=\"text/css\" href=\"//sycomp.com/wp-content/plugins/wordpress-seo/css/main-sitemap.css\"?>\n<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n\t<sitemap>\n\t\t<loc>https://sycomp.com/post-sitemap.xml</loc>\n\t\t<lastmod>2026-12-10T20:26:17+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://sycomp.com/page-sitemap.xml</loc>\n\t\t<lastmod>2026-12-03T19:44:04+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://sycomp.com/industry-sitemap.xml</loc>\n\t\t<lastmod>2025-04-03T17:32:08+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://sycomp.com/partner-sitemap.xml</loc>\n\t\t<lastmod>2026-12-10T18:36:12+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://sycomp.com/service-sitemap.xml</loc>\n\t\t<lastmod>2026-09-03T16:23:22+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://sycomp.com/solution-sitemap.xml</loc>\n\t\t<lastmod>2026-10-13T16:26:11+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://sycomp.com/category-sitemap.xml</loc>\n\t\t<lastmod>2026-12-10T20:26:17+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://sycomp.com/resource-type-sitemap.xml</loc>\n\t\t<lastmod>2026-12-10T20:26:17+00:00</lastmod>\n\t</sitemap>\n</sitemapindex>\n<!-- XML Sitemap generated by Yoast SEO -->"
+    }
+  },
+  "unavailable": [
+    "Authenticated rankings",
+    "AI product recommendations",
+    "Backlink totals",
+    "Field CWV",
+    "Private registration verification"
+  ]
+}

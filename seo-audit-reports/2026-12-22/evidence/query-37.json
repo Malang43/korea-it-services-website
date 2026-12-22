@@ -1,0 +1,80 @@
+{
+  "query": "White-label IT support providers in South Korea",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "Tek CloudSoul Ltd. - White Label Service Provider End User Support Specialist — 서울, 대한민국 | LinkedIn 채용공고",
+        "url": "https://kr.linkedin.com/jobs/view/end-user-support-specialist-at-tek-cloudsoul-ltd-white-label-service-provider-4414042772"
+      },
+      {
+        "title": "Tek CloudSoul Ltd. - White Label Service Provider Deskside Technician – End User Computing (EUC) — 서울, 대한민국 | LinkedIn 채용공고",
+        "url": "https://kr.linkedin.com/jobs/view/deskside-technician-%E2%80%93-end-user-computing-euc-at-tek-cloudsoul-ltd-white-label-service-provider-4402862989"
+      },
+      {
+        "title": "Supportwave | IT Skills Partner for MSPs: Engineers & Helpdesk",
+        "url": "https://www.supportwave.com/"
+      },
+      {
+        "title": "Whitelabel Helpdesk | White Label Support | NK Support",
+        "url": "https://nksupport.com/whitelabel-support/"
+      },
+      {
+        "title": "About Us | YourIT - Your IT Partner for 11 Years",
+        "url": "https://yourit.co.kr/en/about"
+      },
+      {
+        "title": "IT Support and Managed IT Services in Korea | IT-Concept",
+        "url": "https://www.it-concept.kr/"
+      },
+      {
+        "title": "Your IT Partner | YourIT",
+        "url": "https://yourit.co.kr/en"
+      },
+      {
+        "title": "Cloudike - Business Cloud solution | tradekorea",
+        "url": "https://www.tradekorea.com/product/detail/P501268/Cloudike---Business-Cloud-solution.html"
+      },
+      {
+        "title": "Partners · PROJECT ELIV",
+        "url": "https://eliv.kr/en/partners"
+      },
+      {
+        "title": "IT-Concept",
+        "url": "https://www.it-concept.kr/index"
+      },
+      {
+        "title": "Offline IT Infrastructure Reseller South Korea: Build Your Business",
+        "url": "https://www.buzinessware.com/content/reseller/resell-infrastructure-south-korea"
+      },
+      {
+        "title": "IT-Concept",
+        "url": "https://it-concept.kr/"
+      },
+      {
+        "title": "New chapter, same partners: Keeping the channel aligned with change",
+        "url": "https://www.itpro.com/business/business-strategy/new-chapter-same-partners-keeping-the-channel-aligned-with-change"
+      },
+      {
+        "title": "VMware partners face more disruption with latest Broadcom changes",
+        "url": "https://www.itpro.com/cloud/cloud-computing/vmware-partners-face-more-disruption-with-latest-broadcom-changes"
+      },
+      {
+        "title": "How SMBs can DIY their IT implementation and support",
+        "url": "https://www.itpro.com/business/business-strategy/how-smbs-can-diy-their-it-implementation-and-support"
+      },
+      {
+        "title": "Best hosting for agencies in 2025",
+        "url": "https://www.techradar.com/pro/website-hosting/best-hosting-for-agencies-in-2025"
+      },
+      {
+        "title": "South Korea stresses need for fair treatment for Line chat app operator Naver",
+        "url": "https://apnews.com/article/8b78b9de97e7aa3b1a9318d0f9dd3174"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

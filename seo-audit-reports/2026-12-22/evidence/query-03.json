@@ -1,0 +1,64 @@
+{
+  "query": "Smart Hand Korea",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "스마트핸드레일",
+        "url": "https://bizno.net/article/2330118198"
+      },
+      {
+        "title": "REHA HOMECARE(홈케어·재활·복지전시회)",
+        "url": "https://www.rehahomecare.com/en/visitor/exhi_prodview.asp?idx=1690&ref_idx=1329"
+      },
+      {
+        "title": "Neofect makes rehab devices that look cool",
+        "url": "https://www.koreajoongangdaily.com/business/neofect-makes-rehab-devices-that-look-cool/11354236"
+      },
+      {
+        "title": "The Korean Society of Costume",
+        "url": "https://kjournal.co.kr/_common/do.php?a=full&aidx=8911&b=12&bidx=670"
+      },
+      {
+        "title": "Korea Smart Clothes Association",
+        "url": "https://smaclo.creatorlink.net/"
+      },
+      {
+        "title": "untitled",
+        "url": "https://www.jptrs.org/journal/download_pdf.php?doi=10.14474%2Fptrs.2020.9.3.171#page=3"
+      },
+      {
+        "title": "Korea Smart Clothes Association",
+        "url": "https://smaclo.creatorlink.net/BOARD"
+      },
+      {
+        "title": "Ohand AI Prosthetic Hand | Refind 리파인주식회사",
+        "url": "https://products.refind.kr/eng/products/prosthetic/ohand"
+      },
+      {
+        "title": "News",
+        "url": "https://www.etri.re.kr/webzine/eng/202404/sub04.html"
+      },
+      {
+        "title": "Revolutionizing Prosthetics: The Smart Prosthetic Hand | Design Radiant",
+        "url": "https://www.designradiant.com/46467"
+      },
+      {
+        "title": "\"Mand.ro - Robotic Hand Maker For All\"",
+        "url": "https://www.gu.mand.ro/"
+      },
+      {
+        "title": "NEOFECT develops ‘Smart Glove’ for easy and cheaper rehab home training - 매일경제 영문뉴스 펄스(Pulse)",
+        "url": "https://pulse.mk.co.kr/news/english/7574821"
+      },
+      {
+        "title": "손마비 손가락 손마비훈련 스마트글러브 기 기구 장갑 기계 [41 양손 지존 아이템] Hand Numbness Finger Rehabilitation Smart Glove Device [41 Both Hands Supreme Item] - IBSPOT",
+        "url": "https://ibspot.com/products/41-hand-numbness-finger-rehabilitation-smart-glove-device-41-both-hands-supreme-item"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

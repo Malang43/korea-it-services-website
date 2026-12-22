@@ -1,0 +1,96 @@
+{
+  "query": "IT support companies for international MSPs in Korea",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "Paessler targets partner growth with latest leadership hires",
+        "url": "https://www.itpro.com/it-leadership/paessler-targets-partner-growth-with-latest-leadership-hires"
+      },
+      {
+        "title": "IT Support and Managed IT Services in Korea | IT-Concept",
+        "url": "https://www.it-concept.kr/"
+      },
+      {
+        "title": "IT CONCEPT GROUP Co. Ltd. | Microsoft Marketplace",
+        "url": "https://marketplace.microsoft.com/en-us/partners/fbab81fb-f104-4a87-be4c-3ac3ad7966a7/overview"
+      },
+      {
+        "title": "BlueIT | IT Field Services & Data Center Support in Korea",
+        "url": "https://www.blueit.kr/"
+      },
+      {
+        "title": "IT-Concept",
+        "url": "https://www.it-concept.kr/index"
+      },
+      {
+        "title": "BlueIT | IT Helpdesk, IT Manager & IT Outsourcing · Data Center Support in Korea",
+        "url": "https://blueit.kr/"
+      },
+      {
+        "title": "SignalBlue - IT Solutions & Security: About Us",
+        "url": "https://www.signalblue-korea.com/en/about-us"
+      },
+      {
+        "title": "Our partners for IT Solutions & Security | Nowak & Partner",
+        "url": "https://www.nowak-partner.com/en/partner/it-solutions-und-security"
+      },
+      {
+        "title": "Onsite IT Support in 150+ Countries for MSPs | Supportwave",
+        "url": "https://www.supportwave.com/onsite-it-support"
+      },
+      {
+        "title": "IT-Concept",
+        "url": "https://it-concept.kr/"
+      },
+      {
+        "title": "CORAISE — IT Consulting & Managed IT in Korea (EN)",
+        "url": "https://coraise.kr/en/"
+      },
+      {
+        "title": "Supportwave | IT Skills Partner for MSPs: Engineers & Helpdesk",
+        "url": "https://www.supportwave.com/"
+      },
+      {
+        "title": "[Press] [AI Leaders] Cloocus Gears Up for IPO… Steve Hong: “Expanding the AI MSP Market by Targeting the U.S.” - Cloocus",
+        "url": "https://eng.cloocus.com/blog/2026/04/29/press-cloocus-ipo-ai-msp-us-expansion-steve-hong/"
+      },
+      {
+        "title": "Uptime NOC Brochure V7 11-Feb-2026 copy",
+        "url": "https://landing.uptimeglobal.tech/hubfs/Brochures/pdf/Uptime_NOC%20Brochure.pdf#page=29"
+      },
+      {
+        "title": "MEGAZONE is the sole official exclusive distributor of Alibaba Cloud in Korea.",
+        "url": "https://img.alibabacloud.co.kr/2020/09/Alibaba-Cloud_6p-leaflet-EN200918_page_compressed.pdf#page=5"
+      },
+      {
+        "title": "MEGAZONE is the sole official exclusive distributor of Alibaba Cloud in Korea.",
+        "url": "https://img.alibabacloud.co.kr/2021/04/CompressedAlibabaCloud_6pleaflet-EN210415_page-1.pdf#page=5"
+      },
+      {
+        "title": "Uptime Staff Augmentation Brochure 2025 - 13-Jan-26 copy",
+        "url": "https://landing.uptimeglobal.tech/hubfs/Brochures/pdf/Uptime%20Staff%20Augmentation.pdf#page=9"
+      },
+      {
+        "title": "What is an MSSP?",
+        "url": "https://www.itpro.com/security/28879/what-is-an-mssp"
+      },
+      {
+        "title": "GoTo launches new LogMeIn Partner Network to drive MSP growth",
+        "url": "https://www.itpro.com/business/business-strategy/goto-launches-new-logmein-partner-network-to-drive-msp-growth"
+      },
+      {
+        "title": "Integris makes first international move with Australian MSP acquisition",
+        "url": "https://www.itpro.com/business/acquisition/integris-makes-first-international-move-with-australian-msp-acquisition"
+      },
+      {
+        "title": "클라우드 No.1, 메가존클라우드를 소개합니다! - YouTube",
+        "url": "https://www.youtube.com/watch?v=2kOzHb8G4wc"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

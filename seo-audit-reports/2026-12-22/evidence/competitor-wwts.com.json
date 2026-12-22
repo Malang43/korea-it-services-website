@@ -1,0 +1,325 @@
+{
+  "domain": "wwts.com",
+  "checkedAt": "2026-12-21T20:21:33.525Z",
+  "pages": [
+    {
+      "status": 200,
+      "finalUrl": "https://wwts.com/",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html",
+      "elapsedMs": 1263,
+      "bytes": 17095,
+      "url": "https://wwts.com/",
+      "title": "Worldwide TechServices | IT Field Services in 100+ Countries",
+      "description": "WWTS delivers field IT services, managed services, and integration centers in 100+ countries. A proven partner since 1951.",
+      "canonical": "https://www.wwts.com/",
+      "h1": [
+        "IT field services in 100+ countries"
+      ],
+      "h2": [
+        "More People.",
+        "More Places.",
+        "More Possibilities.",
+        "IT field services and capabilities",
+        "From dispatch to completion",
+        "Results from client engagements",
+        "Security certifications and compliance",
+        "Clients",
+        "Technology partners",
+        "Tell us what you need running.",
+        "Capabilities",
+        "Industries",
+        "Company",
+        "Local time"
+      ],
+      "hreflang": [],
+      "links": [
+        {
+          "url": "https://wwts.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://wwts.com/capabilities",
+          "anchor": "Capabilities"
+        },
+        {
+          "url": "https://wwts.com/clients",
+          "anchor": "Industries"
+        },
+        {
+          "url": "https://wwts.com/about",
+          "anchor": "About"
+        },
+        {
+          "url": "https://wwts.com/contact",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://wwts.com/contact",
+          "anchor": "Talk to Us"
+        },
+        {
+          "url": "https://wwts.com/capabilities",
+          "anchor": "Capabilities"
+        },
+        {
+          "url": "https://wwts.com/clients",
+          "anchor": "Industries"
+        },
+        {
+          "url": "https://wwts.com/about",
+          "anchor": "About"
+        },
+        {
+          "url": "https://wwts.com/contact",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://wwts.com/contact",
+          "anchor": "Talk to Us"
+        },
+        {
+          "url": "https://wwts.com/contact",
+          "anchor": "Talk to Us"
+        },
+        {
+          "url": "https://wwts.com/capabilities",
+          "anchor": "See capabilities"
+        },
+        {
+          "url": "https://wwts.com/capabilities",
+          "anchor": "All capabilities"
+        },
+        {
+          "url": "https://wwts.com/onsite-it-support",
+          "anchor": "See this service"
+        },
+        {
+          "url": "https://wwts.com/clients#case-studies",
+          "anchor": "All case studies"
+        },
+        {
+          "url": "https://wwts.com/case-study-satellite",
+          "anchor": "450,000+ Locations served Nationwide field support for a satellite network provider"
+        },
+        {
+          "url": "https://wwts.com/case-study-agricultural",
+          "anchor": "150,000 Employees supported Global IT support for distributed agricultural operations"
+        },
+        {
+          "url": "https://wwts.com/case-study-life-sciences",
+          "anchor": "4.85 / 5 Customer satisfaction IT support standardization for a national diagnostics provider"
+        },
+        {
+          "url": "https://wwts.com/case-study-telecom",
+          "anchor": "$1.6M Cost savings (12 months) Nationwide IT support and cost reduction for an enterprise technology provider"
+        },
+        {
+          "url": "https://wwts.com/about#certifications",
+          "anchor": "About our certifications"
+        },
+        {
+          "url": "https://wwts.com/contact",
+          "anchor": "Start a conversation"
+        },
+        {
+          "url": "tel:+18009705206",
+          "anchor": "+1 800 970 5206"
+        },
+        {
+          "url": "https://www.linkedin.com/company/worldwidetechservices/",
+          "anchor": ""
+        },
+        {
+          "url": "https://x.com/WorldwideTechS",
+          "anchor": ""
+        },
+        {
+          "url": "https://wwts.com/capabilities#field",
+          "anchor": "Field Services"
+        },
+        {
+          "url": "https://wwts.com/onsite-it-support",
+          "anchor": "Onsite IT Support"
+        },
+        {
+          "url": "https://wwts.com/it-integration-services",
+          "anchor": "IT Integration Services"
+        },
+        {
+          "url": "https://wwts.com/it-staff-augmentation",
+          "anchor": "IT Staff Augmentation"
+        },
+        {
+          "url": "https://wwts.com/case-study-financial",
+          "anchor": "Financial Services"
+        },
+        {
+          "url": "https://wwts.com/case-study-life-sciences",
+          "anchor": "Life Sciences"
+        },
+        {
+          "url": "https://wwts.com/case-study-energy",
+          "anchor": "Energy"
+        },
+        {
+          "url": "https://wwts.com/case-study-retail",
+          "anchor": "Retail"
+        },
+        {
+          "url": "https://wwts.com/case-study-telecom",
+          "anchor": "Telecommunications"
+        },
+        {
+          "url": "https://wwts.com/case-study-outsourcing",
+          "anchor": "Outsourcing"
+        },
+        {
+          "url": "https://wwts.com/about",
+          "anchor": "About"
+        },
+        {
+          "url": "https://wwts.com/careers",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://wwts.com/about#offices",
+          "anchor": "Offices"
+        },
+        {
+          "url": "https://wwts.com/contact",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://wwts.com/terms",
+          "anchor": "Terms of Use"
+        },
+        {
+          "url": "https://wwts.com/privacy",
+          "anchor": "Privacy Policy"
+        },
+        {
+          "url": "https://wwts.com/messaging",
+          "anchor": "Messaging Terms"
+        },
+        {
+          "url": "https://wwts.com/privacy#choices",
+          "anchor": "Privacy Choices"
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "Worldwide TechServices",
+          "legalName": "Worldwide TechServices, LLC",
+          "url": "https://www.wwts.com/",
+          "logo": "https://www.wwts.com/assets/wordmark-full.png",
+          "telephone": "+1-800-970-5206",
+          "email": "info@wwts.com",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "250 Broadway, Suite 610",
+            "addressLocality": "New York",
+            "addressRegion": "NY",
+            "postalCode": "10007",
+            "addressCountry": "US"
+          },
+          "areaServed": "Worldwide",
+          "sameAs": [
+            "https://www.linkedin.com/company/worldwidetechservices/",
+            "https://x.com/WorldwideTechS"
+          ]
+        }
+      ],
+      "textLength": 2471,
+      "korean": false,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "smart hands",
+        "smart hand",
+        "field service",
+        "dispatch",
+        "rack"
+      ]
+    }
+  ],
+  "discoveredPublicUrls": [
+    "https://wwts.com/",
+    "https://wwts.com/capabilities",
+    "https://wwts.com/clients",
+    "https://wwts.com/about",
+    "https://wwts.com/contact",
+    "https://wwts.com/onsite-it-support",
+    "https://wwts.com/clients#case-studies",
+    "https://wwts.com/case-study-satellite",
+    "https://wwts.com/case-study-agricultural",
+    "https://wwts.com/case-study-life-sciences",
+    "https://wwts.com/case-study-telecom",
+    "https://wwts.com/about#certifications",
+    "https://wwts.com/capabilities#field",
+    "https://wwts.com/it-integration-services",
+    "https://wwts.com/it-staff-augmentation",
+    "https://wwts.com/case-study-financial",
+    "https://wwts.com/case-study-energy",
+    "https://wwts.com/case-study-retail",
+    "https://wwts.com/case-study-outsourcing",
+    "https://wwts.com/careers",
+    "https://wwts.com/about#offices",
+    "https://wwts.com/terms",
+    "https://wwts.com/privacy",
+    "https://wwts.com/messaging",
+    "https://wwts.com/privacy#choices",
+    "https://www.wwts.com/",
+    "https://www.wwts.com/capabilities",
+    "https://www.wwts.com/clients",
+    "https://www.wwts.com/about",
+    "https://www.wwts.com/contact",
+    "https://www.wwts.com/it-staff-augmentation",
+    "https://www.wwts.com/onsite-it-support",
+    "https://www.wwts.com/it-integration-services",
+    "https://www.wwts.com/privacy",
+    "https://www.wwts.com/terms",
+    "https://www.wwts.com/messaging",
+    "https://www.wwts.com/case-study-financial",
+    "https://www.wwts.com/case-study-satellite",
+    "https://www.wwts.com/case-study-agricultural",
+    "https://www.wwts.com/case-study-life-sciences",
+    "https://www.wwts.com/case-study-energy",
+    "https://www.wwts.com/case-study-retail",
+    "https://www.wwts.com/case-study-telecom",
+    "https://www.wwts.com/case-study-outsourcing",
+    "https://www.wwts.com/careers"
+  ],
+  "inventoryLimit": "Homepage links and top-level sitemap only; not a complete site census. Nested sitemap indexes not expanded.",
+  "resources": {
+    "/robots.txt": {
+      "status": 200,
+      "finalUrl": "https://wwts.com/robots.txt",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/plain",
+      "elapsedMs": 267,
+      "bytes": 66,
+      "body": "User-agent: *\nAllow: /\n\nSitemap: https://www.wwts.com/sitemap.xml\n"
+    },
+    "/sitemap.xml": {
+      "status": 200,
+      "finalUrl": "https://wwts.com/sitemap.xml",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/xml",
+      "elapsedMs": 343,
+      "bytes": 1311,
+      "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url><loc>https://www.wwts.com/</loc></url>\n  <url><loc>https://www.wwts.com/capabilities</loc></url>\n  <url><loc>https://www.wwts.com/clients</loc></url>\n  <url><loc>https://www.wwts.com/about</loc></url>\n  <url><loc>https://www.wwts.com/contact</loc></url>\n  <url><loc>https://www.wwts.com/it-staff-augmentation</loc></url>\n  <url><loc>https://www.wwts.com/onsite-it-support</loc></url>\n  <url><loc>https://www.wwts.com/it-integration-services</loc></url>\n  <url><loc>https://www.wwts.com/privacy</loc></url>\n  <url><loc>https://www.wwts.com/terms</loc></url>\n  <url><loc>https://www.wwts.com/messaging</loc></url>\n  <url><loc>https://www.wwts.com/case-study-financial</loc></url>\n  <url><loc>https://www.wwts.com/case-study-satellite</loc></url>\n  <url><loc>https://www.wwts.com/case-study-agricultural</loc></url>\n  <url><loc>https://www.wwts.com/case-study-life-sciences</loc></url>\n  <url><loc>https://www.wwts.com/case-study-energy</loc></url>\n  <url><loc>https://www.wwts.com/case-study-retail</loc></url>\n  <url><loc>https://www.wwts.com/case-study-telecom</loc></url>\n  <url><loc>https://www.wwts.com/case-study-outsourcing</loc></url>\n  <url><loc>https://www.wwts.com/careers</loc></url>\n</urlset>\n"
+    }
+  },
+  "unavailable": [
+    "Authenticated rankings",
+    "AI product recommendations",
+    "Backlink totals",
+    "Field CWV",
+    "Private registration verification"
+  ]
+}

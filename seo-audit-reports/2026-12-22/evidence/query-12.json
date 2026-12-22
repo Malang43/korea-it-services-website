@@ -1,0 +1,80 @@
+{
+  "query": "Data center Smart Hands Korea",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "About Smart Hands | Equinix Product Documentation",
+        "url": "https://docs.equinix.com/smart-hands/?trk=article-ssr-frontend-pulse_little-text-block"
+      },
+      {
+        "title": "SmartHands.Asia - Contact Us",
+        "url": "https://www.smarthands.asia/contact"
+      },
+      {
+        "title": "SL1",
+        "url": "https://www.equinix.com/data-centers/asia-pacific-colocation/korea-colocation/seoul-data-center/sl1"
+      },
+      {
+        "title": "Smart Hands & Data Center Support in Korea | BlueIT",
+        "url": "https://blueit.kr/services/smart-hands-data-center/"
+      },
+      {
+        "title": "Smart Hands South Korea | Layer 3+ Datacenter Support",
+        "url": "https://www.rebootmonkey.com/en/smart-hands/south-korea"
+      },
+      {
+        "title": "Remote Hands South Korea | 24/7 Datacenter Support Seoul",
+        "url": "https://www.rebootmonkey.com/en/remote-hands/south-korea"
+      },
+      {
+        "title": "Korea On-site IT Support & Smart Hands | SNS KOREA",
+        "url": "https://www.snskoreatech.com/"
+      },
+      {
+        "title": "Professional Smart Hands Services – 8 APAC Countries | Servcom",
+        "url": "https://www.servcom.my/smart-hands-services/"
+      },
+      {
+        "title": "GPU and AI Cluster Deployment in Seoul | Reboot Monkey",
+        "url": "https://www.rebootmonkey.com/en/south-korea/seoul/gpu-ai-cluster-deployment"
+      },
+      {
+        "title": "Korea On-site IT Support & Smart Hands | SNS KOREA",
+        "url": "https://snskoreatech.com/"
+      },
+      {
+        "title": "Smart Hands in Seoul, South Korea | Reboot Monkey",
+        "url": "https://www.rebootmonkey.com/en/south-korea/seoul/smart-hands"
+      },
+      {
+        "title": "Smart Hands South Korea | Layer 3+ Datacenter Support",
+        "url": "https://www.rebootmonkey.com/en/south-korea/smart-hands"
+      },
+      {
+        "title": "\"The AI data centers of 2036 won't be filled with GPUs\": FuriosaAI's CEO on the future of silicon",
+        "url": "https://www.techradar.com/pro/the-ai-data-centers-of-2036-wont-be-filled-with-gpus-furiosaais-ceo-on-the-future-of-silicon"
+      },
+      {
+        "title": "A South Korean startup captures workers' techniques to develop AI brains for robots",
+        "url": "https://apnews.com/article/c3e00f5264e109b8b767559e9e09c3dc"
+      },
+      {
+        "title": "OpenAI announces partnerships with South Korean chip giants over Stargate project",
+        "url": "https://apnews.com/article/a65fd1a21a8587c991cc30b94b1dfe89"
+      },
+      {
+        "title": "OpenAI signs series of AI data center deals with Samsung",
+        "url": "https://www.itpro.com/technology/artificial-intelligence/openai-signs-series-of-ai-data-center-deals-with-samsung"
+      },
+      {
+        "title": "Nvidia partners with South Korean government, companies to boost AI development",
+        "url": "https://apnews.com/article/ab6b67c6546223c67735693e684b0a17"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

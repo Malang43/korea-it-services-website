@@ -1,0 +1,88 @@
+{
+  "query": "Smart Hands IT support",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "Smart Hands IT Support | Kamloops, Kelowna, Vancouver BC",
+        "url": "https://support.atws.ca/smart-hands-services"
+      },
+      {
+        "title": "Business class I.T. at SmartHand I.T.",
+        "url": "https://www.smarthandit.com/business-it-support"
+      },
+      {
+        "title": "Smart Hands IT Services Canada | Data Center Support | TND",
+        "url": "https://tndcanada.com/smart-hands"
+      },
+      {
+        "title": "Smart Hands Support - Satio Business Solutions (Pty) Ltd",
+        "url": "https://satio.co.za/smart-hands-support/"
+      },
+      {
+        "title": "Smart Hands Services by Sycomp | Onsite Technical Support",
+        "url": "https://sycomp.com/service/managed-services/smart-hands/"
+      },
+      {
+        "title": "Nationwide Smart Hands IT Support | Techs In A Sec",
+        "url": "https://www.techsinasec.com/it-smart-hands-support/"
+      },
+      {
+        "title": "Smart Hands | 24x7 IT Business Support | PRO IT Pty Ltd",
+        "url": "https://proit.com/data-centre/smart-hands/"
+      },
+      {
+        "title": "Smart Hands - CTRL+V Inc.",
+        "url": "https://controlvsymphony.com/service/smart-hands/"
+      },
+      {
+        "title": "Smart Hands | Parallel Technologies",
+        "url": "https://ptnet.com/services/smart-hands"
+      },
+      {
+        "title": "Smart Hands Services - Gtech247 - IT Support. Anytime & Anywhere",
+        "url": "https://gtech247.com/services/smart-hands-services/"
+      },
+      {
+        "title": "NX-Generation IT services",
+        "url": "https://www.rm.com/-/media/PDFs/Clean-Sheet/2024/Services/NX-Gen-Manage---Smart-Hands-Data-sheet.pdf?hash=84A4F5C76B151881D7744FB9B9915A15BB2AEEC8&la=en#page=1"
+      },
+      {
+        "title": "Welcome",
+        "url": "https://www.smartithands.com/"
+      },
+      {
+        "title": "NX-Generation IT services Smart Hands Local support - Rapid resolutions - Delivered where needed most Our service desk delivers IT support directly to school staf.f Providing fast resolutions to common issues and requests getting staf fback to working in a single interaction, driving efcfiiency and improving user satisfaction. | --- | ---Service overview",
+        "url": "https://www.rm.com/hubfs/RM%20Refresh%2025/PDF/NXGen%20Datasheets/NX-GenManage-SmartHands-Datasheet.pdf#page=1"
+      },
+      {
+        "title": "Smart Hands | LinkedIn",
+        "url": "https://uk.linkedin.com/company/smarthandsuk"
+      },
+      {
+        "title": "NX-Generation IT services Smart Hands Local support - Rapid resolutions - Delivered where needed most Our service desk delivers IT support directly to school staf.f Providing fast resolutions to common issues and requests getting staf fback to working in a single interaction, driving efcfiiency and improving user satisfaction. | --- | ---Service overview",
+        "url": "https://www.rm.com/hubfs/RM%20Refresh%2025/PDF/NXGen%20Datasheets/NX-GenManage-SmartHands-Datasheet.pdf#page=2"
+      },
+      {
+        "title": "Business outcome Faster responses and resolutions to IT issues | Benefit Enables staff to get technology fixed quickly reducing the stress of working around issues while waiting for a resolution.",
+        "url": "https://www.rm.com/hubfs/RM%20Refresh%2025/PDF/RM-Technology/NXGen%20Datasheets/NX-GenManage-SmartHands-Datasheet.pdf?hsLang=en#page=2"
+      },
+      {
+        "title": "Smart Hands",
+        "url": "https://www.mobiledatacentre.com/wp-content/uploads/2021/05/Smart-Hands-Service-Quick-Guide-Rev1.2.pdf#page=1"
+      },
+      {
+        "title": "# Data Sheet",
+        "url": "https://www.volico.com/resource-center/datasheet/smart-hands-data-sheet.pdf#page=1"
+      },
+      {
+        "title": "From reactive support to smart services",
+        "url": "https://www.itpro.com/hardware/printers/from-reactive-support-to-smart-services"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

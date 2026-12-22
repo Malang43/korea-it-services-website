@@ -68,16 +68,16 @@ export function EnterpriseHome({
               )}
             </span>
             <h1>
-              {t("Enterprise IT Support.", "기업 IT 지원.")}
+              {t("Onsite IT Support.", "현장 IT 지원.")}
               <br />
               <em>
-                {t("On Demand in South Korea.", "대한민국에서, 필요한 순간.")}
+                {t("Smart Hands in South Korea.", "대한민국 스마트 핸즈.")}
               </em>
             </h1>
             <p>
               {t(
-                "Local Engineers. Global IT Support.",
-                "현지 엔지니어. 글로벌 IT 지원.",
+                "Local IT engineers for international MSPs and enterprise teams. Book Smart Hands, Remote Hands and field engineering with confirmed scope and availability.",
+                "해외 MSP와 기업 IT팀을 위한 국내 현장 엔지니어. 스마트 핸즈, 리모트 핸즈와 현장 기술 지원은 작업 범위와 가능 일정을 확인한 후 확정합니다.",
               )}
             </p>
             <div className="ep-actions">

@@ -1,0 +1,36 @@
+{
+  "query": "Which companies provide Smart Hands services in Korea?",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "Smart Hands Service in Korea | SNS KOREA",
+        "url": "https://www.snskoreatech.com/smart-hands.php"
+      },
+      {
+        "title": "Smart Hands South Korea | Layer 3+ Datacenter Support",
+        "url": "https://www.rebootmonkey.com/en/south-korea/smart-hands"
+      },
+      {
+        "title": "Smart Hands in Seoul, South Korea | Reboot Monkey",
+        "url": "https://www.rebootmonkey.com/en/south-korea/seoul/smart-hands"
+      },
+      {
+        "title": "IT Support Malaysia | Network Solutions | Servcom Solutions",
+        "url": "https://www.servcom.my/?trk=organization_guest_main-feed-card-text"
+      },
+      {
+        "title": "A South Korean startup captures workers' techniques to develop AI brains for robots",
+        "url": "https://apnews.com/article/c3e00f5264e109b8b767559e9e09c3dc"
+      },
+      {
+        "title": "'Other governments will be watching this closely' - South Korea starts testing free AI for the public",
+        "url": "https://www.techradar.com/ai-platforms-assistants/other-governments-will-be-watching-this-closely-south-korea-starts-testing-free-ai-for-the-public"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

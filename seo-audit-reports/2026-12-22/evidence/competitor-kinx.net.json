@@ -1,0 +1,3659 @@
+{
+  "domain": "kinx.net",
+  "checkedAt": "2026-12-21T20:21:44.648Z",
+  "pages": [
+    {
+      "status": 200,
+      "finalUrl": "https://www.kinx.net/",
+      "redirected": true,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 5153,
+      "bytes": 158170,
+      "url": "https://www.kinx.net/",
+      "title": "KINX - 멀티 클라우드 연결, KINX에서 시작",
+      "description": "KINX는 ISP 사업자 간 원활한 트래픽 연동을 위해 설립된 국내 유일의 중립적 IX로서 디지털 트랜스포메이션을 위한 최적의 커넥티비티를 제공합니다.",
+      "canonical": "https://www.kinx.net/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "h1": [
+        "",
+        ""
+      ],
+      "h2": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "hreflang": [
+        {
+          "rel": "alternate",
+          "hreflang": "ko",
+          "href": "http://www.kinx.net"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "http://www.kinx.net/?lang=en"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "x-default",
+          "href": "http://www.kinx.net"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://www.kinx.net/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.kinx.net/#",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.kinx.net/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.kinx.net/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/koreaix/",
+          "anchor": "KINX Story"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/dc/",
+          "anchor": "Infrastructure"
+        },
+        {
+          "url": "https://www.kinx.net/references/",
+          "anchor": "Reference"
+        },
+        {
+          "url": "https://www.kinx.net/resource/",
+          "anchor": "Resource"
+        },
+        {
+          "url": "https://www.kinx.net/contact/",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/dc/gwacheon/",
+          "anchor": "과천 IDC"
+        },
+        {
+          "url": "https://company.kinx.net/",
+          "anchor": "Company"
+        },
+        {
+          "url": "https://www.kinx.net/?lang=en",
+          "anchor": "English"
+        },
+        {
+          "url": "https://customer.kinx.net/",
+          "anchor": "KINX Portal(MY KINX)"
+        },
+        {
+          "url": "https://customer.kinx.net/",
+          "anchor": "CloudHub®"
+        },
+        {
+          "url": "https://console.ixcloud.net/login",
+          "anchor": "IXcloud® 콘솔"
+        },
+        {
+          "url": "https://midibus.kinxcdn.com/",
+          "anchor": "동영상 플랫폼 - midibus®"
+        },
+        {
+          "url": "https://console.kinxcdn.com/",
+          "anchor": "KINXCDN 콘솔"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/koreaix/",
+          "anchor": "한국의 IX"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/globalkinx/",
+          "anchor": "글로벌 KINX"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/kinxservice/",
+          "anchor": "KINX의 서비스"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/newconnect/",
+          "anchor": "더 새로운 커넥티비티"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/koreaix/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.kinx.net/service/ix/",
+          "anchor": "IX Peering"
+        },
+        {
+          "url": "https://www.kinx.net/service/ix/localpeering/",
+          "anchor": "로컬 피어링"
+        },
+        {
+          "url": "https://www.kinx.net/service/ix/remotepeering/",
+          "anchor": "리모트 피어링"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/",
+          "anchor": "Connectivity"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/crossconnect/",
+          "anchor": "크로스 커넥트"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/dci/",
+          "anchor": "데이터센터 인터커넥션"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/globalinterconnection/",
+          "anchor": "글로벌 인터커넥션(HK,JP)"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/chinadirectconnect/",
+          "anchor": "차이나 다이렉트 커넥트"
+        },
+        {
+          "url": "https://www.kinx.net/service/transit/",
+          "anchor": "Transit"
+        },
+        {
+          "url": "https://www.kinx.net/service/transit/domestictransit/",
+          "anchor": "국내 트랜짓"
+        },
+        {
+          "url": "https://www.kinx.net/service/transit/overseatransit/",
+          "anchor": "국제 트랜짓"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/",
+          "anchor": "Colocation"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/server/",
+          "anchor": "코로케이션/호스팅"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/security/firewall/",
+          "anchor": "- 방화벽"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/security/webfirewall/",
+          "anchor": "- 웹방화벽"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/security/ips/",
+          "anchor": "- IPS/IDS"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/security/vaccine/",
+          "anchor": "- 바이러스 차단"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/",
+          "anchor": "CloudHub® 소개"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/aws_direct_connect/",
+          "anchor": "- AWS"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/microsoft_azure_expressroute/",
+          "anchor": "- MS Azure"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/google_cloud_interconnect/",
+          "anchor": "- GCP"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/oracle_fastconnect/",
+          "anchor": "- Oracle"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/navercloud_cloud_connect/",
+          "anchor": "- NCP"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/nhn_cloud_connect/",
+          "anchor": "- NHN"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/ixcloud_kinx_direct_connect/",
+          "anchor": "- KINX IXcloud"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/ecosystem/",
+          "anchor": "글로벌 에코시스템"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/connect_scenario/",
+          "anchor": "사용 시나리오"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/user_portal/",
+          "anchor": "서비스포털"
+        },
+        {
+          "url": "https://www.kinx.net/service/midibus/",
+          "anchor": "midibus® / CDN"
+        },
+        {
+          "url": "https://www.kinx.net/service/midibus/midibus_intro/",
+          "anchor": "midibus® 동영상/라이브 스트리밍"
+        },
+        {
+          "url": "https://www.kinx.net/service/midibus/midibus_commerce/",
+          "anchor": "midibus commerce 숏폼/라이브 커머스"
+        },
+        {
+          "url": "https://www.kinx.net/service/midibus/cdn/",
+          "anchor": "CDN 웹/모바일 콘텐츠 전송"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/",
+          "anchor": "IXcloud®"
+        },
+        {
+          "url": "https://www.kinx.net/service/introduce/intro/",
+          "anchor": "- 서비스 소개"
+        },
+        {
+          "url": "https://www.kinx.net/service/introduce/multizone/",
+          "anchor": "- 멀티존"
+        },
+        {
+          "url": "https://www.kinx.net/service/introduce/openstack/",
+          "anchor": "- 오픈스택"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/container/kubernetes/",
+          "anchor": "- 쿠버네티스"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/container/containerRegistry/",
+          "anchor": "- 컨테이너 레지스트리"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/compute/instance/",
+          "anchor": "- 인스턴스"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/compute/ssdinstance/",
+          "anchor": "- SSD 인스턴스"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/compute/gpuinstance/",
+          "anchor": "- GPU 인스턴스"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/compute/autoscaling/",
+          "anchor": "- 오토 스케일링"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/storage/volume/",
+          "anchor": "- 볼륨"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/storage/nas/",
+          "anchor": "- NAS"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/storage/snapshot/",
+          "anchor": "- 스냅샷"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/storage/backup/",
+          "anchor": "- 백업"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/storage/filecloud/",
+          "anchor": "- 파일 클라우드"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/network/network/",
+          "anchor": "- 네트워크"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/network/loadbalance/",
+          "anchor": "- 로드밸런서"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/network/cdn/",
+          "anchor": "- CDN"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/network/kdx/",
+          "anchor": "- KDX"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/managed/intro/",
+          "anchor": "- 소개"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/managed/migration/",
+          "anchor": "- 마이그레이션"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/managed/monitoring/",
+          "anchor": "- 모니터링"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/managed/report/",
+          "anchor": "- 월간 리포트"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/managed/ha-solution/",
+          "anchor": "- HA 솔루션"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/firewall/",
+          "anchor": "- 방화벽"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/webfirewall/",
+          "anchor": "- 웹방화벽"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/ddos/",
+          "anchor": "- DDoS 방어"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/ssl/",
+          "anchor": "- SSL 인증서 관리"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/dbsecurity/",
+          "anchor": "- DB 보안"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/ipsec-vpn/",
+          "anchor": "- IPsec VPN"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/sslvpn/",
+          "anchor": "- SSL VPN"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/virusvaccine/",
+          "anchor": "- 바이러스 백신"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/ransomware/",
+          "anchor": "- 랜섬웨어 차단"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/webshell/",
+          "anchor": "- 웹쉘 탐지"
+        },
+        {
+          "url": "https://www.kinx.net/service/solution/private/",
+          "anchor": "- 프라이빗 클라우드"
+        },
+        {
+          "url": "https://www.kinx.net/service/solution/hybrid/",
+          "anchor": "- 하이브리드 클라우드"
+        },
+        {
+          "url": "https://www.kinx.net/service/solution/blockchain/",
+          "anchor": "- 블록체인 서비스"
+        },
+        {
+          "url": "https://www.kinx.net/service/price/",
+          "anchor": "요금"
+        },
+        {
+          "url": "https://manual.kinx.net/ixcloud",
+          "anchor": "사용자 매뉴얼"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/dc/",
+          "anchor": "데이터센터"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/globalpop/",
+          "anchor": "글로벌 PoP"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/topology/",
+          "anchor": "네트워크 토폴로지"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/traffic/",
+          "anchor": "IX 트래픽"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/dc/gwacheon",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.kinx.net/reference/twitch/",
+          "anchor": "트위치"
+        },
+        {
+          "url": "https://www.kinx.net/reference/limelight-networks/",
+          "anchor": "라임라이트"
+        },
+        {
+          "url": "https://www.kinx.net/reference/tig/",
+          "anchor": "True International Gateway"
+        },
+        {
+          "url": "https://www.kinx.net/reference/sds/",
+          "anchor": "삼성SDS"
+        },
+        {
+          "url": "https://www.kinx.net/reference/",
+          "anchor": "더 많은 이용사례 보기"
+        },
+        {
+          "url": "https://www.kinx.net/resource/news/",
+          "anchor": "뉴스"
+        },
+        {
+          "url": "https://www.kinx.net/resource/library/",
+          "anchor": "라이브러리"
+        },
+        {
+          "url": "https://www.kinx.net/resource/infopaper/",
+          "anchor": "인포페이퍼"
+        },
+        {
+          "url": "https://www.kinx.net/resource/faq/",
+          "anchor": "FAQ"
+        },
+        {
+          "url": "https://connect.kinx.net/",
+          "anchor": "Tech Blog"
+        },
+        {
+          "url": "https://www.kinx.net/contact/",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/koreaix/#networkhub",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/koreaix/#networkhub",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/koreaix/#networkhub",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/koreaix/#networkhub",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/koreaix/#networkhub",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/koreaix/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/koreaix/#neutral",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/newconnect/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/globalkinx/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/koreaix/",
+          "anchor": "스토리 읽기"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/koreaix/#neutral",
+          "anchor": "스토리 읽기"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/newconnect/",
+          "anchor": "스토리 읽기"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/globalkinx/",
+          "anchor": "스토리 읽기"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/",
+          "anchor": "CloudHub® 자세히 보기"
+        },
+        {
+          "url": "https://www.kinx.net/references/kia/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.kinx.net/references/cointong/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.kinx.net/references/teuniteuni/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.kinx.net/references/kia/",
+          "anchor": "기아자동차 하이브리드 클라우드로 신규 앱 서비스 인프라 구축 기아자동차는 대한민국을 대표하는 자동차 제조 기업입니다. IXcloud를 활용한 하이브리드 클라우드로 안정적으로 어플리케이션을 운영하고, 비용을 절감했습니다."
+        },
+        {
+          "url": "https://www.kinx.net/references/cointong/",
+          "anchor": "코인통 IXcloud®와 코로케이션으로 구현한 하이브리드 클라우드 코인통은 암호화폐거래소 앱입니다. 거래소 오픈을 위한 인프라로 IXcloud와 KINX IDC를 선택해 보안과 효율성을 동시에 달성했습니다."
+        },
+        {
+          "url": "https://www.kinx.net/references/teuniteuni/",
+          "anchor": "트니트니 OVP 솔루션 midibus®로 영상 서비스에 필요한 모든 것을 한 번에 이용 트니트니는 영유아 전문 교육 기업입니다. 모바일 교육 앱 제작에 midibus를 선택했고 뛰어난 신속한 기술지원으로 성공적으로 앱을 런칭했습니다."
+        },
+        {
+          "url": "https://www.kinx.net/service/transit/",
+          "anchor": "트랜짓"
+        },
+        {
+          "url": "https://www.kinx.net/service/transit/",
+          "anchor": "더보기"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/server/",
+          "anchor": "코로케이션/호스팅"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/server/",
+          "anchor": "더보기"
+        },
+        {
+          "url": "https://www.kinx.net/service/midibus/cdn/",
+          "anchor": "웹/모바일 콘텐츠 전송"
+        },
+        {
+          "url": "https://www.kinx.net/service/midibus/cdn/",
+          "anchor": "더보기"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/",
+          "anchor": "클라우드"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/",
+          "anchor": "더보기"
+        },
+        {
+          "url": "https://kpf.kinx.net/",
+          "anchor": "국내외 다양한 네트워크 행사에서 KINX와 만나요!"
+        },
+        {
+          "url": "https://kpf.kinx.net/",
+          "anchor": "더보기"
+        },
+        {
+          "url": "https://kpf.kinx.net/kinxstory/kinxnetwork/",
+          "anchor": "KINX의 IX 정보를 확인하고 KINX IX 멤버가 되세요."
+        },
+        {
+          "url": "https://kpf.kinx.net/pastforum/kpf2019/",
+          "anchor": "KINX Peering Forum 역대 행사를 살펴보세요."
+        },
+        {
+          "url": "https://kpf.kinx.net/social/foruminfo/",
+          "anchor": "세계의 피어링 포럼 소식을 한눈에 확인하세요."
+        },
+        {
+          "url": "https://www.kinx.net/resource/news/",
+          "anchor": "전체보기 +"
+        },
+        {
+          "url": "https://www.kinx.net/resource/news/?mod=document&uid=351",
+          "anchor": "IXcloud® 프라이빗 로드밸런서 추가 안내"
+        },
+        {
+          "url": "https://www.kinx.net/resource/news/?mod=document&uid=351",
+          "anchor": "인터넷 인프라 서비스 전문기업 ㈜케이아이엔엑스입니다. IXcloud 로드밸런서에 프라이빗 로드밸런싱 기능 추가 안내드립니다...."
+        },
+        {
+          "url": "https://www.kinx.net/resource/news/?mod=document&uid=349",
+          "anchor": "「개인정보처리방침」 개정 안내"
+        },
+        {
+          "url": "https://www.kinx.net/resource/news/?mod=document&uid=349",
+          "anchor": "「개인정보처리방침」을 다음과 같이 개정 적용합니다. 변경사항을 확인하시고 서비스 이용에 참고하시기 바랍니다...."
+        },
+        {
+          "url": "https://www.kinx.net/resource/news/?mod=document&uid=348",
+          "anchor": "IXcloud 쿠버네티스(v2)와 컨테이너 레지스트리(v2) 서비스 오픈"
+        },
+        {
+          "url": "https://www.kinx.net/resource/news/?mod=document&uid=348",
+          "anchor": "안녕하세요. 인터넷 인프라 서비스 전문기업 ㈜케이아이엔엑스입니다. IXcloud 쿠버네티스(v2)와 컨테이너 레지스트리(v2) 오픈을 안내해드립..."
+        },
+        {
+          "url": "https://www.kinx.net/resource/infopaper/",
+          "anchor": "전체보기 +"
+        },
+        {
+          "url": "https://www.kinx.net/resource/infopaper/?uid=189&mod=document&pageid=1",
+          "anchor": "암호화폐 거래소의 사례로 알아보는 하이브리드... 자세히 보기"
+        },
+        {
+          "url": "https://www.kinx.net/resource/infopaper/?uid=113&mod=document&pageid=1",
+          "anchor": "서비스 연속성과 가용성 을 위한 클라우드 설계 자세히 보기"
+        },
+        {
+          "url": "https://www.kinx.net/resource/library/",
+          "anchor": "전체보기 +"
+        },
+        {
+          "url": "https://www.kinx.net/resource/library/?mod=document&uid=361",
+          "anchor": "midibus commerce 브로슈어"
+        },
+        {
+          "url": "https://www.kinx.net/resource/library/?mod=document&uid=359",
+          "anchor": "midibus commerce 온라인 매뉴얼..."
+        },
+        {
+          "url": "https://www.kinx.net/resource/library/?mod=document&uid=357",
+          "anchor": "midibus® 브로슈어"
+        },
+        {
+          "url": "https://www.kinx.net/resource/library/?mod=document&uid=355",
+          "anchor": "KINX 프라이빗 클라우드 소개서..."
+        },
+        {
+          "url": "https://www.kinx.net/resource/library/?mod=document&uid=353",
+          "anchor": "KINX 프라이빗 클라우드 Case Study..."
+        },
+        {
+          "url": "https://www.kinx.net/agreements/agreements-3/",
+          "anchor": "자세히보기"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/",
+          "anchor": "KINX Story"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/koreaix/",
+          "anchor": "한국의 IX"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/globalkinx/",
+          "anchor": "글로벌 KINX"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/kinxservice/",
+          "anchor": "KINX의 서비스"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/newconnect/",
+          "anchor": "더 새로운 커넥티비티"
+        },
+        {
+          "url": "https://www.kinx.net/service/ix/",
+          "anchor": "IX Peering"
+        },
+        {
+          "url": "https://www.kinx.net/service/ix/localpeering/",
+          "anchor": "로컬 피어링"
+        },
+        {
+          "url": "https://www.kinx.net/service/ix/remotepeering/",
+          "anchor": "리모트 피어링"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/",
+          "anchor": "Connectivity"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/crossconnect/",
+          "anchor": "크로스 커넥트"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/dci/",
+          "anchor": "데이터센터 인터커넥션"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/globalinterconnection/",
+          "anchor": "글로벌 인터커넥션(홍콩,일본)"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/chinadirectconnect/",
+          "anchor": "차이나 다이렉트 커넥트"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/",
+          "anchor": "CloudHub®"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/intro/",
+          "anchor": "소개"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/ecosystem/",
+          "anchor": "글로벌 에코시스템"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/connect_scenario/",
+          "anchor": "사용 시나리오"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/user_portal/",
+          "anchor": "서비스포털"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/aws_direct_connect/",
+          "anchor": "AWS"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/microsoft_azure_expressroute/",
+          "anchor": "MS Azure"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/google_cloud_interconnect/",
+          "anchor": "GCP"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/oracle_fastconnect/",
+          "anchor": "Oracle"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/navercloud_cloud_connect/",
+          "anchor": "NCP"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/nhn_cloud_connect/",
+          "anchor": "NHN"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/ixcloud_kinx_direct_connect/",
+          "anchor": "KINX IXcloud"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/",
+          "anchor": "Colocation"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/server/",
+          "anchor": "코로케이션/호스팅"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/security/firewall/",
+          "anchor": "방화벽"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/security/webfirewall/",
+          "anchor": "웹방화벽"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/security/ips/",
+          "anchor": "IPS/IDS"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/security/vaccine/",
+          "anchor": "바이러스 차단"
+        },
+        {
+          "url": "https://www.kinx.net/service/midibus/",
+          "anchor": "midibus®/CDN"
+        },
+        {
+          "url": "https://www.kinx.net/service/midibus/midibus_intro/",
+          "anchor": "midibus® 동영상/라이브 스트리밍"
+        },
+        {
+          "url": "https://www.kinx.net/service/midibus/midibus_commerce/",
+          "anchor": "midibus commerce 숏폼/라이브 커머스"
+        },
+        {
+          "url": "https://www.kinx.net/service/midibus/cdn/",
+          "anchor": "CDN 웹/모바일 콘텐츠 전송"
+        },
+        {
+          "url": "https://www.kinx.net/service/transit/",
+          "anchor": "Transit"
+        },
+        {
+          "url": "https://www.kinx.net/service/transit/domestictransit/",
+          "anchor": "국내 트랜짓"
+        },
+        {
+          "url": "https://www.kinx.net/service/transit/overseatransit/",
+          "anchor": "국제 트랜짓"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/",
+          "anchor": "IXcloud®"
+        },
+        {
+          "url": "https://www.kinx.net/service/introduce/intro/",
+          "anchor": "서비스 소개"
+        },
+        {
+          "url": "https://www.kinx.net/service/introduce/multizone/",
+          "anchor": "멀티존"
+        },
+        {
+          "url": "https://www.kinx.net/service/introduce/openstack/",
+          "anchor": "오픈스택"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/container/kubernetes/",
+          "anchor": "쿠버네티스"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/container/containerRegistry/",
+          "anchor": "컨테이너 레지스트리"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/compute/instance/",
+          "anchor": "인스턴스"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/compute/ssdinstance/",
+          "anchor": "SSD 인스턴스"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/compute/gpuinstance/",
+          "anchor": "GPU 인스턴스"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/compute/autoscaling/",
+          "anchor": "오토 스케일링"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/storage/volume/",
+          "anchor": "볼륨"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/storage/nas/",
+          "anchor": "NAS"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/storage/snapshot/",
+          "anchor": "스냅샷"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/storage/backup/",
+          "anchor": "백업"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/storage/filecloud/",
+          "anchor": "파일 클라우드"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/network/network/",
+          "anchor": "네트워크"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/network/loadbalance/",
+          "anchor": "로드밸런서"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/network/cdn/",
+          "anchor": "CDN"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/network/kdx/",
+          "anchor": "KDX"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/managed/intro/",
+          "anchor": "소개"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/managed/migration/",
+          "anchor": "마이그레이션"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/managed/monitoring/",
+          "anchor": "모니터링"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/managed/report/",
+          "anchor": "월간 리포트"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/managed/ha-solution/",
+          "anchor": "HA 솔루션"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/firewall/",
+          "anchor": "방화벽"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/webfirewall/",
+          "anchor": "웹방화벽"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/ddos/",
+          "anchor": "DDoS 방어"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/ssl/",
+          "anchor": "SSL 인증서 관리"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/dbsecurity/",
+          "anchor": "DB 보안"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/ipsec-vpn/",
+          "anchor": "IPsec VPN"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/sslvpn/",
+          "anchor": "SSL VPN"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/virusvaccine/",
+          "anchor": "바이러스 백신"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/ransomware/",
+          "anchor": "랜섬웨어 차단"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/webshell/",
+          "anchor": "웹쉘 탐지"
+        },
+        {
+          "url": "https://www.kinx.net/service/solution/private/",
+          "anchor": "프라이빗 클라우드"
+        },
+        {
+          "url": "https://www.kinx.net/service/solution/hybrid/",
+          "anchor": "하이브리드 클라우드"
+        },
+        {
+          "url": "https://www.kinx.net/service/solution/blockchain/",
+          "anchor": "블록체인 서비스"
+        },
+        {
+          "url": "https://www.kinx.net/service/price/",
+          "anchor": "요금"
+        },
+        {
+          "url": "https://manual.kinx.net/ixcloud/",
+          "anchor": "사용자 매뉴얼"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/",
+          "anchor": "Infrastructure"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/dc/",
+          "anchor": "데이터센터"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/globalpop/",
+          "anchor": "글로벌 PoP"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/topology/",
+          "anchor": "네트워크 토폴로지"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/traffic/",
+          "anchor": "IX 트래픽"
+        },
+        {
+          "url": "https://www.kinx.net/reference/",
+          "anchor": "Reference"
+        },
+        {
+          "url": "https://www.kinx.net/resource/",
+          "anchor": "Resource"
+        },
+        {
+          "url": "https://www.kinx.net/resource/news/",
+          "anchor": "뉴스"
+        },
+        {
+          "url": "https://www.kinx.net/resource/library/",
+          "anchor": "라이브러리"
+        },
+        {
+          "url": "https://www.kinx.net/resource/infopaper/",
+          "anchor": "인포페이퍼"
+        },
+        {
+          "url": "https://www.kinx.net/resource/faq/",
+          "anchor": "FAQ"
+        },
+        {
+          "url": "https://www.kinx.net/contact/",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://company.kinx.net/",
+          "anchor": "Company"
+        },
+        {
+          "url": "https://company.kinx.net/",
+          "anchor": "회사소개"
+        },
+        {
+          "url": "https://company.kinx.net/ir/",
+          "anchor": "IR"
+        },
+        {
+          "url": "https://company.kinx.net/pr/",
+          "anchor": "PR"
+        },
+        {
+          "url": "https://company.kinx.net/ethics/",
+          "anchor": "ETHICS"
+        },
+        {
+          "url": "https://company.kinx.net/career/",
+          "anchor": "CAREER"
+        },
+        {
+          "url": "https://connect.kinx.net/",
+          "anchor": "Tech Blog"
+        },
+        {
+          "url": "https://connect.kinx.net/articles/tags/7",
+          "anchor": "#network"
+        },
+        {
+          "url": "https://connect.kinx.net/articles/tags/11",
+          "anchor": "#datacenter"
+        },
+        {
+          "url": "https://connect.kinx.net/articles/tags/15",
+          "anchor": "#cdn"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/dc/",
+          "anchor": "도곡센터"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/dc/",
+          "anchor": "가산센터"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/dc/",
+          "anchor": "평촌센터"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/dc/",
+          "anchor": "분당센터"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/dc/",
+          "anchor": "상암센터"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/dc/gwacheon/",
+          "anchor": "과천센터"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/globalinterconnection/",
+          "anchor": "홍콩 PoP"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/globalinterconnection/",
+          "anchor": "일본 PoP"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/aws-dx/",
+          "anchor": "AWS 다이렉트 커넥트"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/gcp-ci/",
+          "anchor": "GCP 클라우드 인터커넥트"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/ncp-cloudconnect/",
+          "anchor": "NCP 클라우드 커넥트"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/kdx/",
+          "anchor": "IXcloud KDX"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/ms-expressroute/",
+          "anchor": "MS 익스프레스 라우트"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/oracle-fc/",
+          "anchor": "Oracle 패스트커넥트"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/nhn-ncx/",
+          "anchor": "NHN 클라우드 커넥트"
+        },
+        {
+          "url": "mailto:sales@kinx.net",
+          "anchor": "sales@kinx.net"
+        },
+        {
+          "url": "mailto:tech@kinx.net",
+          "anchor": "tech@kinx.net"
+        },
+        {
+          "url": "https://company.kinx.net/",
+          "anchor": "회사소개"
+        },
+        {
+          "url": "https://company.kinx.net/ir/",
+          "anchor": "IR"
+        },
+        {
+          "url": "https://company.kinx.net/career/#s05",
+          "anchor": "채용 중"
+        },
+        {
+          "url": "https://www.kinx.net/agreements/",
+          "anchor": "약관"
+        },
+        {
+          "url": "https://www.kinx.net/agreements/agreements-3/",
+          "anchor": "개인정보처리방침"
+        },
+        {
+          "url": "https://www.kinx.net/agreements/cctv_policy/",
+          "anchor": "영상정보처리기기 운영/관리 방침"
+        },
+        {
+          "url": "https://goo.gl/1ZCn1w",
+          "anchor": ""
+        },
+        {
+          "url": "https://goo.gl/GvqxYZ",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.youtube.com/@KINX_official",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.instagram.com/kinxofficial_",
+          "anchor": ""
+        },
+        {
+          "url": "http://kcloud.or.kr/?p=15214",
+          "anchor": ""
+        },
+        {
+          "url": "https://kcloud.or.kr/",
+          "anchor": ""
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://www.kinx.net/",
+              "url": "https://www.kinx.net/",
+              "name": "- 멀티 클라우드 연결, KINX에서 시작",
+              "isPartOf": {
+                "@id": "https://www.kinx.net/#website"
+              },
+              "datePublished": "2016-07-10T05:13:48+00:00",
+              "dateModified": "2026-03-11T01:37:13+00:00",
+              "description": "KINX는 ISP 사업자 간 원활한 트래픽 연동을 위해 설립된 국내 유일의 중립적 IX로서 디지털 트랜스포메이션을 위한 최적의 커넥티비티를 제공합니다.",
+              "breadcrumb": {
+                "@id": "https://www.kinx.net/#breadcrumb"
+              },
+              "inLanguage": "ko-KR",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.kinx.net/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.kinx.net/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.kinx.net/#website",
+              "url": "https://www.kinx.net/",
+              "name": "KINX",
+              "description": "KINX",
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.kinx.net/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "ko-KR"
+            }
+          ]
+        }
+      ],
+      "textLength": 5416,
+      "korean": true,
+      "imagesMissingAlt": 3,
+      "terms": [
+        "English"
+      ]
+    },
+    {
+      "status": 200,
+      "finalUrl": "https://www.kinx.net/kinxstory/koreaix/",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 1333,
+      "bytes": 145405,
+      "url": "https://www.kinx.net/kinxstory/koreaix/",
+      "title": "KINX - 한국의 IX",
+      "description": "KINX는 중립적 IX로서 L2 스위치 기반으로 IX를 제공하고 있으며, 이러한 중립적 IX는 한국에서 KINX가 유일합니다.",
+      "canonical": "https://www.kinx.net/kinxstory/koreaix/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "h1": [
+        "",
+        ""
+      ],
+      "h2": [
+        "",
+        ""
+      ],
+      "hreflang": [
+        {
+          "rel": "alternate",
+          "hreflang": "ko",
+          "href": "https://www.kinx.net/kinxstory/koreaix/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "https://www.kinx.net/kinxstory/koreaix/?lang=en"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "x-default",
+          "href": "https://www.kinx.net/kinxstory/koreaix/"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://www.kinx.net/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/koreaix/#",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.kinx.net/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.kinx.net/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/koreaix/",
+          "anchor": "KINX Story"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/dc/",
+          "anchor": "Infrastructure"
+        },
+        {
+          "url": "https://www.kinx.net/references/",
+          "anchor": "Reference"
+        },
+        {
+          "url": "https://www.kinx.net/resource/",
+          "anchor": "Resource"
+        },
+        {
+          "url": "https://www.kinx.net/contact/",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/dc/gwacheon/",
+          "anchor": "과천 IDC"
+        },
+        {
+          "url": "https://company.kinx.net/",
+          "anchor": "Company"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/koreaix/?lang=en",
+          "anchor": "English"
+        },
+        {
+          "url": "https://customer.kinx.net/",
+          "anchor": "KINX Portal(MY KINX)"
+        },
+        {
+          "url": "https://customer.kinx.net/",
+          "anchor": "CloudHub®"
+        },
+        {
+          "url": "https://console.ixcloud.net/login",
+          "anchor": "IXcloud® 콘솔"
+        },
+        {
+          "url": "https://midibus.kinxcdn.com/",
+          "anchor": "동영상 플랫폼 - midibus®"
+        },
+        {
+          "url": "https://console.kinxcdn.com/",
+          "anchor": "KINXCDN 콘솔"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/koreaix/",
+          "anchor": "한국의 IX"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/globalkinx/",
+          "anchor": "글로벌 KINX"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/kinxservice/",
+          "anchor": "KINX의 서비스"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/newconnect/",
+          "anchor": "더 새로운 커넥티비티"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/koreaix/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.kinx.net/service/ix/",
+          "anchor": "IX Peering"
+        },
+        {
+          "url": "https://www.kinx.net/service/ix/localpeering/",
+          "anchor": "로컬 피어링"
+        },
+        {
+          "url": "https://www.kinx.net/service/ix/remotepeering/",
+          "anchor": "리모트 피어링"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/",
+          "anchor": "Connectivity"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/crossconnect/",
+          "anchor": "크로스 커넥트"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/dci/",
+          "anchor": "데이터센터 인터커넥션"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/globalinterconnection/",
+          "anchor": "글로벌 인터커넥션(HK,JP)"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/chinadirectconnect/",
+          "anchor": "차이나 다이렉트 커넥트"
+        },
+        {
+          "url": "https://www.kinx.net/service/transit/",
+          "anchor": "Transit"
+        },
+        {
+          "url": "https://www.kinx.net/service/transit/domestictransit/",
+          "anchor": "국내 트랜짓"
+        },
+        {
+          "url": "https://www.kinx.net/service/transit/overseatransit/",
+          "anchor": "국제 트랜짓"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/",
+          "anchor": "Colocation"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/server/",
+          "anchor": "코로케이션/호스팅"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/security/firewall/",
+          "anchor": "- 방화벽"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/security/webfirewall/",
+          "anchor": "- 웹방화벽"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/security/ips/",
+          "anchor": "- IPS/IDS"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/security/vaccine/",
+          "anchor": "- 바이러스 차단"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/",
+          "anchor": "CloudHub® 소개"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/aws_direct_connect/",
+          "anchor": "- AWS"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/microsoft_azure_expressroute/",
+          "anchor": "- MS Azure"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/google_cloud_interconnect/",
+          "anchor": "- GCP"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/oracle_fastconnect/",
+          "anchor": "- Oracle"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/navercloud_cloud_connect/",
+          "anchor": "- NCP"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/nhn_cloud_connect/",
+          "anchor": "- NHN"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/ixcloud_kinx_direct_connect/",
+          "anchor": "- KINX IXcloud"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/ecosystem/",
+          "anchor": "글로벌 에코시스템"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/connect_scenario/",
+          "anchor": "사용 시나리오"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/user_portal/",
+          "anchor": "서비스포털"
+        },
+        {
+          "url": "https://www.kinx.net/service/midibus/",
+          "anchor": "midibus® / CDN"
+        },
+        {
+          "url": "https://www.kinx.net/service/midibus/midibus_intro/",
+          "anchor": "midibus® 동영상/라이브 스트리밍"
+        },
+        {
+          "url": "https://www.kinx.net/service/midibus/midibus_commerce/",
+          "anchor": "midibus commerce 숏폼/라이브 커머스"
+        },
+        {
+          "url": "https://www.kinx.net/service/midibus/cdn/",
+          "anchor": "CDN 웹/모바일 콘텐츠 전송"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/",
+          "anchor": "IXcloud®"
+        },
+        {
+          "url": "https://www.kinx.net/service/introduce/intro/",
+          "anchor": "- 서비스 소개"
+        },
+        {
+          "url": "https://www.kinx.net/service/introduce/multizone/",
+          "anchor": "- 멀티존"
+        },
+        {
+          "url": "https://www.kinx.net/service/introduce/openstack/",
+          "anchor": "- 오픈스택"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/container/kubernetes/",
+          "anchor": "- 쿠버네티스"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/container/containerRegistry/",
+          "anchor": "- 컨테이너 레지스트리"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/compute/instance/",
+          "anchor": "- 인스턴스"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/compute/ssdinstance/",
+          "anchor": "- SSD 인스턴스"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/compute/gpuinstance/",
+          "anchor": "- GPU 인스턴스"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/compute/autoscaling/",
+          "anchor": "- 오토 스케일링"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/storage/volume/",
+          "anchor": "- 볼륨"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/storage/nas/",
+          "anchor": "- NAS"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/storage/snapshot/",
+          "anchor": "- 스냅샷"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/storage/backup/",
+          "anchor": "- 백업"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/storage/filecloud/",
+          "anchor": "- 파일 클라우드"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/network/network/",
+          "anchor": "- 네트워크"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/network/loadbalance/",
+          "anchor": "- 로드밸런서"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/network/cdn/",
+          "anchor": "- CDN"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/network/kdx/",
+          "anchor": "- KDX"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/managed/intro/",
+          "anchor": "- 소개"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/managed/migration/",
+          "anchor": "- 마이그레이션"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/managed/monitoring/",
+          "anchor": "- 모니터링"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/managed/report/",
+          "anchor": "- 월간 리포트"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/managed/ha-solution/",
+          "anchor": "- HA 솔루션"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/firewall/",
+          "anchor": "- 방화벽"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/webfirewall/",
+          "anchor": "- 웹방화벽"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/ddos/",
+          "anchor": "- DDoS 방어"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/ssl/",
+          "anchor": "- SSL 인증서 관리"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/dbsecurity/",
+          "anchor": "- DB 보안"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/ipsec-vpn/",
+          "anchor": "- IPsec VPN"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/sslvpn/",
+          "anchor": "- SSL VPN"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/virusvaccine/",
+          "anchor": "- 바이러스 백신"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/ransomware/",
+          "anchor": "- 랜섬웨어 차단"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/webshell/",
+          "anchor": "- 웹쉘 탐지"
+        },
+        {
+          "url": "https://www.kinx.net/service/solution/private/",
+          "anchor": "- 프라이빗 클라우드"
+        },
+        {
+          "url": "https://www.kinx.net/service/solution/hybrid/",
+          "anchor": "- 하이브리드 클라우드"
+        },
+        {
+          "url": "https://www.kinx.net/service/solution/blockchain/",
+          "anchor": "- 블록체인 서비스"
+        },
+        {
+          "url": "https://www.kinx.net/service/price/",
+          "anchor": "요금"
+        },
+        {
+          "url": "https://manual.kinx.net/ixcloud",
+          "anchor": "사용자 매뉴얼"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/dc/",
+          "anchor": "데이터센터"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/globalpop/",
+          "anchor": "글로벌 PoP"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/topology/",
+          "anchor": "네트워크 토폴로지"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/traffic/",
+          "anchor": "IX 트래픽"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/dc/gwacheon",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.kinx.net/reference/twitch/",
+          "anchor": "트위치"
+        },
+        {
+          "url": "https://www.kinx.net/reference/limelight-networks/",
+          "anchor": "라임라이트"
+        },
+        {
+          "url": "https://www.kinx.net/reference/tig/",
+          "anchor": "True International Gateway"
+        },
+        {
+          "url": "https://www.kinx.net/reference/sds/",
+          "anchor": "삼성SDS"
+        },
+        {
+          "url": "https://www.kinx.net/reference/",
+          "anchor": "더 많은 이용사례 보기"
+        },
+        {
+          "url": "https://www.kinx.net/resource/news/",
+          "anchor": "뉴스"
+        },
+        {
+          "url": "https://www.kinx.net/resource/library/",
+          "anchor": "라이브러리"
+        },
+        {
+          "url": "https://www.kinx.net/resource/infopaper/",
+          "anchor": "인포페이퍼"
+        },
+        {
+          "url": "https://www.kinx.net/resource/faq/",
+          "anchor": "FAQ"
+        },
+        {
+          "url": "https://connect.kinx.net/",
+          "anchor": "Tech Blog"
+        },
+        {
+          "url": "https://www.kinx.net/contact/",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://www.kinx.net/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/",
+          "anchor": "KINX Story"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/koreaix/",
+          "anchor": "한국의 IX"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/globalkinx/",
+          "anchor": "글로벌 KINX"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/kinxservice/",
+          "anchor": "KINX의 서비스"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/newconnect/",
+          "anchor": "더 새로운 커넥티비티"
+        },
+        {
+          "url": "https://kpf.kinx.net/",
+          "anchor": "KINX Peering Forum"
+        },
+        {
+          "url": "https://www.kinx.net/service/ix/",
+          "anchor": "IX Peering"
+        },
+        {
+          "url": "https://www.kinx.net/service/transit/",
+          "anchor": "Transit"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/",
+          "anchor": "Connectivity"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/",
+          "anchor": "Colocation"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/",
+          "anchor": "KINX Story"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/koreaix/",
+          "anchor": "한국의 IX"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/globalkinx/",
+          "anchor": "글로벌 KINX"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/kinxservice/",
+          "anchor": "KINX의 서비스"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/newconnect/",
+          "anchor": "더 새로운 커넥티비티"
+        },
+        {
+          "url": "https://www.kinx.net/service/ix/",
+          "anchor": "IX Peering"
+        },
+        {
+          "url": "https://www.kinx.net/service/ix/localpeering/",
+          "anchor": "로컬 피어링"
+        },
+        {
+          "url": "https://www.kinx.net/service/ix/remotepeering/",
+          "anchor": "리모트 피어링"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/",
+          "anchor": "Connectivity"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/crossconnect/",
+          "anchor": "크로스 커넥트"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/dci/",
+          "anchor": "데이터센터 인터커넥션"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/globalinterconnection/",
+          "anchor": "글로벌 인터커넥션(홍콩,일본)"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/chinadirectconnect/",
+          "anchor": "차이나 다이렉트 커넥트"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/",
+          "anchor": "CloudHub®"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/intro/",
+          "anchor": "소개"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/ecosystem/",
+          "anchor": "글로벌 에코시스템"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/connect_scenario/",
+          "anchor": "사용 시나리오"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/user_portal/",
+          "anchor": "서비스포털"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/aws_direct_connect/",
+          "anchor": "AWS"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/microsoft_azure_expressroute/",
+          "anchor": "MS Azure"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/google_cloud_interconnect/",
+          "anchor": "GCP"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/oracle_fastconnect/",
+          "anchor": "Oracle"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/navercloud_cloud_connect/",
+          "anchor": "NCP"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/nhn_cloud_connect/",
+          "anchor": "NHN"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/ixcloud_kinx_direct_connect/",
+          "anchor": "KINX IXcloud"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/",
+          "anchor": "Colocation"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/server/",
+          "anchor": "코로케이션/호스팅"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/security/firewall/",
+          "anchor": "방화벽"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/security/webfirewall/",
+          "anchor": "웹방화벽"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/security/ips/",
+          "anchor": "IPS/IDS"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/security/vaccine/",
+          "anchor": "바이러스 차단"
+        },
+        {
+          "url": "https://www.kinx.net/service/midibus/",
+          "anchor": "midibus®/CDN"
+        },
+        {
+          "url": "https://www.kinx.net/service/midibus/midibus_intro/",
+          "anchor": "midibus® 동영상/라이브 스트리밍"
+        },
+        {
+          "url": "https://www.kinx.net/service/midibus/midibus_commerce/",
+          "anchor": "midibus commerce 숏폼/라이브 커머스"
+        },
+        {
+          "url": "https://www.kinx.net/service/midibus/cdn/",
+          "anchor": "CDN 웹/모바일 콘텐츠 전송"
+        },
+        {
+          "url": "https://www.kinx.net/service/transit/",
+          "anchor": "Transit"
+        },
+        {
+          "url": "https://www.kinx.net/service/transit/domestictransit/",
+          "anchor": "국내 트랜짓"
+        },
+        {
+          "url": "https://www.kinx.net/service/transit/overseatransit/",
+          "anchor": "국제 트랜짓"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/",
+          "anchor": "IXcloud®"
+        },
+        {
+          "url": "https://www.kinx.net/service/introduce/intro/",
+          "anchor": "서비스 소개"
+        },
+        {
+          "url": "https://www.kinx.net/service/introduce/multizone/",
+          "anchor": "멀티존"
+        },
+        {
+          "url": "https://www.kinx.net/service/introduce/openstack/",
+          "anchor": "오픈스택"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/container/kubernetes/",
+          "anchor": "쿠버네티스"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/container/containerRegistry/",
+          "anchor": "컨테이너 레지스트리"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/compute/instance/",
+          "anchor": "인스턴스"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/compute/ssdinstance/",
+          "anchor": "SSD 인스턴스"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/compute/gpuinstance/",
+          "anchor": "GPU 인스턴스"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/compute/autoscaling/",
+          "anchor": "오토 스케일링"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/storage/volume/",
+          "anchor": "볼륨"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/storage/nas/",
+          "anchor": "NAS"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/storage/snapshot/",
+          "anchor": "스냅샷"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/storage/backup/",
+          "anchor": "백업"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/storage/filecloud/",
+          "anchor": "파일 클라우드"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/network/network/",
+          "anchor": "네트워크"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/network/loadbalance/",
+          "anchor": "로드밸런서"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/network/cdn/",
+          "anchor": "CDN"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/network/kdx/",
+          "anchor": "KDX"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/managed/intro/",
+          "anchor": "소개"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/managed/migration/",
+          "anchor": "마이그레이션"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/managed/monitoring/",
+          "anchor": "모니터링"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/managed/report/",
+          "anchor": "월간 리포트"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/managed/ha-solution/",
+          "anchor": "HA 솔루션"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/firewall/",
+          "anchor": "방화벽"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/webfirewall/",
+          "anchor": "웹방화벽"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/ddos/",
+          "anchor": "DDoS 방어"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/ssl/",
+          "anchor": "SSL 인증서 관리"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/dbsecurity/",
+          "anchor": "DB 보안"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/ipsec-vpn/",
+          "anchor": "IPsec VPN"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/sslvpn/",
+          "anchor": "SSL VPN"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/virusvaccine/",
+          "anchor": "바이러스 백신"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/ransomware/",
+          "anchor": "랜섬웨어 차단"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/webshell/",
+          "anchor": "웹쉘 탐지"
+        },
+        {
+          "url": "https://www.kinx.net/service/solution/private/",
+          "anchor": "프라이빗 클라우드"
+        },
+        {
+          "url": "https://www.kinx.net/service/solution/hybrid/",
+          "anchor": "하이브리드 클라우드"
+        },
+        {
+          "url": "https://www.kinx.net/service/solution/blockchain/",
+          "anchor": "블록체인 서비스"
+        },
+        {
+          "url": "https://www.kinx.net/service/price/",
+          "anchor": "요금"
+        },
+        {
+          "url": "https://manual.kinx.net/ixcloud/",
+          "anchor": "사용자 매뉴얼"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/",
+          "anchor": "Infrastructure"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/dc/",
+          "anchor": "데이터센터"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/globalpop/",
+          "anchor": "글로벌 PoP"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/topology/",
+          "anchor": "네트워크 토폴로지"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/traffic/",
+          "anchor": "IX 트래픽"
+        },
+        {
+          "url": "https://www.kinx.net/reference/",
+          "anchor": "Reference"
+        },
+        {
+          "url": "https://www.kinx.net/resource/",
+          "anchor": "Resource"
+        },
+        {
+          "url": "https://www.kinx.net/resource/news/",
+          "anchor": "뉴스"
+        },
+        {
+          "url": "https://www.kinx.net/resource/library/",
+          "anchor": "라이브러리"
+        },
+        {
+          "url": "https://www.kinx.net/resource/infopaper/",
+          "anchor": "인포페이퍼"
+        },
+        {
+          "url": "https://www.kinx.net/resource/faq/",
+          "anchor": "FAQ"
+        },
+        {
+          "url": "https://www.kinx.net/contact/",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://company.kinx.net/",
+          "anchor": "Company"
+        },
+        {
+          "url": "https://company.kinx.net/",
+          "anchor": "회사소개"
+        },
+        {
+          "url": "https://company.kinx.net/ir/",
+          "anchor": "IR"
+        },
+        {
+          "url": "https://company.kinx.net/pr/",
+          "anchor": "PR"
+        },
+        {
+          "url": "https://company.kinx.net/ethics/",
+          "anchor": "ETHICS"
+        },
+        {
+          "url": "https://company.kinx.net/career/",
+          "anchor": "CAREER"
+        },
+        {
+          "url": "https://connect.kinx.net/",
+          "anchor": "Tech Blog"
+        },
+        {
+          "url": "https://connect.kinx.net/articles/tags/7",
+          "anchor": "#network"
+        },
+        {
+          "url": "https://connect.kinx.net/articles/tags/11",
+          "anchor": "#datacenter"
+        },
+        {
+          "url": "https://connect.kinx.net/articles/tags/15",
+          "anchor": "#cdn"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/dc/",
+          "anchor": "도곡센터"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/dc/",
+          "anchor": "가산센터"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/dc/",
+          "anchor": "평촌센터"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/dc/",
+          "anchor": "분당센터"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/dc/",
+          "anchor": "상암센터"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/dc/gwacheon/",
+          "anchor": "과천센터"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/globalinterconnection/",
+          "anchor": "홍콩 PoP"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/globalinterconnection/",
+          "anchor": "일본 PoP"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/aws-dx/",
+          "anchor": "AWS 다이렉트 커넥트"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/gcp-ci/",
+          "anchor": "GCP 클라우드 인터커넥트"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/ncp-cloudconnect/",
+          "anchor": "NCP 클라우드 커넥트"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/kdx/",
+          "anchor": "IXcloud KDX"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/ms-expressroute/",
+          "anchor": "MS 익스프레스 라우트"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/oracle-fc/",
+          "anchor": "Oracle 패스트커넥트"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/nhn-ncx/",
+          "anchor": "NHN 클라우드 커넥트"
+        },
+        {
+          "url": "mailto:sales@kinx.net",
+          "anchor": "sales@kinx.net"
+        },
+        {
+          "url": "mailto:tech@kinx.net",
+          "anchor": "tech@kinx.net"
+        },
+        {
+          "url": "https://company.kinx.net/",
+          "anchor": "회사소개"
+        },
+        {
+          "url": "https://company.kinx.net/ir/",
+          "anchor": "IR"
+        },
+        {
+          "url": "https://company.kinx.net/career/#s05",
+          "anchor": "채용 중"
+        },
+        {
+          "url": "https://www.kinx.net/agreements/",
+          "anchor": "약관"
+        },
+        {
+          "url": "https://www.kinx.net/agreements/agreements-3/",
+          "anchor": "개인정보처리방침"
+        },
+        {
+          "url": "https://www.kinx.net/agreements/cctv_policy/",
+          "anchor": "영상정보처리기기 운영/관리 방침"
+        },
+        {
+          "url": "https://goo.gl/1ZCn1w",
+          "anchor": ""
+        },
+        {
+          "url": "https://goo.gl/GvqxYZ",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.youtube.com/@KINX_official",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.instagram.com/kinxofficial_",
+          "anchor": ""
+        },
+        {
+          "url": "http://kcloud.or.kr/?p=15214",
+          "anchor": ""
+        },
+        {
+          "url": "https://kcloud.or.kr/",
+          "anchor": ""
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://www.kinx.net/kinxstory/koreaix/",
+              "url": "https://www.kinx.net/kinxstory/koreaix/",
+              "name": "- 한국의 IX",
+              "isPartOf": {
+                "@id": "https://www.kinx.net/#website"
+              },
+              "datePublished": "2019-06-05T07:28:24+00:00",
+              "dateModified": "2026-09-10T04:33:08+00:00",
+              "description": "KINX는 중립적 IX로서 L2 스위치 기반으로 IX를 제공하고 있으며, 이러한 중립적 IX는 한국에서 KINX가 유일합니다.",
+              "breadcrumb": {
+                "@id": "https://www.kinx.net/kinxstory/koreaix/#breadcrumb"
+              },
+              "inLanguage": "ko-KR",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.kinx.net/kinxstory/koreaix/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.kinx.net/kinxstory/koreaix/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://www.kinx.net/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "KINX Story",
+                  "item": "https://www.kinx.net/kinxstory/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "한국의 IX"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.kinx.net/#website",
+              "url": "https://www.kinx.net/",
+              "name": "KINX",
+              "description": "KINX",
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.kinx.net/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "ko-KR"
+            }
+          ]
+        }
+      ],
+      "textLength": 5932,
+      "korean": true,
+      "imagesMissingAlt": 3,
+      "terms": [
+        "English"
+      ]
+    },
+    {
+      "status": 200,
+      "finalUrl": "https://www.kinx.net/kinxstory/koreaix/",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 1369,
+      "bytes": 145405,
+      "url": "https://www.kinx.net/kinxstory/koreaix/",
+      "title": "KINX - 한국의 IX",
+      "description": "KINX는 중립적 IX로서 L2 스위치 기반으로 IX를 제공하고 있으며, 이러한 중립적 IX는 한국에서 KINX가 유일합니다.",
+      "canonical": "https://www.kinx.net/kinxstory/koreaix/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "h1": [
+        "",
+        ""
+      ],
+      "h2": [
+        "",
+        ""
+      ],
+      "hreflang": [
+        {
+          "rel": "alternate",
+          "hreflang": "ko",
+          "href": "https://www.kinx.net/kinxstory/koreaix/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "https://www.kinx.net/kinxstory/koreaix/?lang=en"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "x-default",
+          "href": "https://www.kinx.net/kinxstory/koreaix/"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://www.kinx.net/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/koreaix/#",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.kinx.net/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.kinx.net/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/koreaix/",
+          "anchor": "KINX Story"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/dc/",
+          "anchor": "Infrastructure"
+        },
+        {
+          "url": "https://www.kinx.net/references/",
+          "anchor": "Reference"
+        },
+        {
+          "url": "https://www.kinx.net/resource/",
+          "anchor": "Resource"
+        },
+        {
+          "url": "https://www.kinx.net/contact/",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/dc/gwacheon/",
+          "anchor": "과천 IDC"
+        },
+        {
+          "url": "https://company.kinx.net/",
+          "anchor": "Company"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/koreaix/?lang=en",
+          "anchor": "English"
+        },
+        {
+          "url": "https://customer.kinx.net/",
+          "anchor": "KINX Portal(MY KINX)"
+        },
+        {
+          "url": "https://customer.kinx.net/",
+          "anchor": "CloudHub®"
+        },
+        {
+          "url": "https://console.ixcloud.net/login",
+          "anchor": "IXcloud® 콘솔"
+        },
+        {
+          "url": "https://midibus.kinxcdn.com/",
+          "anchor": "동영상 플랫폼 - midibus®"
+        },
+        {
+          "url": "https://console.kinxcdn.com/",
+          "anchor": "KINXCDN 콘솔"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/koreaix/",
+          "anchor": "한국의 IX"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/globalkinx/",
+          "anchor": "글로벌 KINX"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/kinxservice/",
+          "anchor": "KINX의 서비스"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/newconnect/",
+          "anchor": "더 새로운 커넥티비티"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/koreaix/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.kinx.net/service/ix/",
+          "anchor": "IX Peering"
+        },
+        {
+          "url": "https://www.kinx.net/service/ix/localpeering/",
+          "anchor": "로컬 피어링"
+        },
+        {
+          "url": "https://www.kinx.net/service/ix/remotepeering/",
+          "anchor": "리모트 피어링"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/",
+          "anchor": "Connectivity"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/crossconnect/",
+          "anchor": "크로스 커넥트"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/dci/",
+          "anchor": "데이터센터 인터커넥션"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/globalinterconnection/",
+          "anchor": "글로벌 인터커넥션(HK,JP)"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/chinadirectconnect/",
+          "anchor": "차이나 다이렉트 커넥트"
+        },
+        {
+          "url": "https://www.kinx.net/service/transit/",
+          "anchor": "Transit"
+        },
+        {
+          "url": "https://www.kinx.net/service/transit/domestictransit/",
+          "anchor": "국내 트랜짓"
+        },
+        {
+          "url": "https://www.kinx.net/service/transit/overseatransit/",
+          "anchor": "국제 트랜짓"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/",
+          "anchor": "Colocation"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/server/",
+          "anchor": "코로케이션/호스팅"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/security/firewall/",
+          "anchor": "- 방화벽"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/security/webfirewall/",
+          "anchor": "- 웹방화벽"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/security/ips/",
+          "anchor": "- IPS/IDS"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/security/vaccine/",
+          "anchor": "- 바이러스 차단"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/",
+          "anchor": "CloudHub® 소개"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/aws_direct_connect/",
+          "anchor": "- AWS"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/microsoft_azure_expressroute/",
+          "anchor": "- MS Azure"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/google_cloud_interconnect/",
+          "anchor": "- GCP"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/oracle_fastconnect/",
+          "anchor": "- Oracle"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/navercloud_cloud_connect/",
+          "anchor": "- NCP"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/nhn_cloud_connect/",
+          "anchor": "- NHN"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/ixcloud_kinx_direct_connect/",
+          "anchor": "- KINX IXcloud"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/ecosystem/",
+          "anchor": "글로벌 에코시스템"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/connect_scenario/",
+          "anchor": "사용 시나리오"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/user_portal/",
+          "anchor": "서비스포털"
+        },
+        {
+          "url": "https://www.kinx.net/service/midibus/",
+          "anchor": "midibus® / CDN"
+        },
+        {
+          "url": "https://www.kinx.net/service/midibus/midibus_intro/",
+          "anchor": "midibus® 동영상/라이브 스트리밍"
+        },
+        {
+          "url": "https://www.kinx.net/service/midibus/midibus_commerce/",
+          "anchor": "midibus commerce 숏폼/라이브 커머스"
+        },
+        {
+          "url": "https://www.kinx.net/service/midibus/cdn/",
+          "anchor": "CDN 웹/모바일 콘텐츠 전송"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/",
+          "anchor": "IXcloud®"
+        },
+        {
+          "url": "https://www.kinx.net/service/introduce/intro/",
+          "anchor": "- 서비스 소개"
+        },
+        {
+          "url": "https://www.kinx.net/service/introduce/multizone/",
+          "anchor": "- 멀티존"
+        },
+        {
+          "url": "https://www.kinx.net/service/introduce/openstack/",
+          "anchor": "- 오픈스택"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/container/kubernetes/",
+          "anchor": "- 쿠버네티스"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/container/containerRegistry/",
+          "anchor": "- 컨테이너 레지스트리"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/compute/instance/",
+          "anchor": "- 인스턴스"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/compute/ssdinstance/",
+          "anchor": "- SSD 인스턴스"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/compute/gpuinstance/",
+          "anchor": "- GPU 인스턴스"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/compute/autoscaling/",
+          "anchor": "- 오토 스케일링"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/storage/volume/",
+          "anchor": "- 볼륨"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/storage/nas/",
+          "anchor": "- NAS"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/storage/snapshot/",
+          "anchor": "- 스냅샷"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/storage/backup/",
+          "anchor": "- 백업"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/storage/filecloud/",
+          "anchor": "- 파일 클라우드"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/network/network/",
+          "anchor": "- 네트워크"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/network/loadbalance/",
+          "anchor": "- 로드밸런서"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/network/cdn/",
+          "anchor": "- CDN"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/network/kdx/",
+          "anchor": "- KDX"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/managed/intro/",
+          "anchor": "- 소개"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/managed/migration/",
+          "anchor": "- 마이그레이션"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/managed/monitoring/",
+          "anchor": "- 모니터링"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/managed/report/",
+          "anchor": "- 월간 리포트"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/managed/ha-solution/",
+          "anchor": "- HA 솔루션"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/firewall/",
+          "anchor": "- 방화벽"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/webfirewall/",
+          "anchor": "- 웹방화벽"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/ddos/",
+          "anchor": "- DDoS 방어"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/ssl/",
+          "anchor": "- SSL 인증서 관리"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/dbsecurity/",
+          "anchor": "- DB 보안"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/ipsec-vpn/",
+          "anchor": "- IPsec VPN"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/sslvpn/",
+          "anchor": "- SSL VPN"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/virusvaccine/",
+          "anchor": "- 바이러스 백신"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/ransomware/",
+          "anchor": "- 랜섬웨어 차단"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/webshell/",
+          "anchor": "- 웹쉘 탐지"
+        },
+        {
+          "url": "https://www.kinx.net/service/solution/private/",
+          "anchor": "- 프라이빗 클라우드"
+        },
+        {
+          "url": "https://www.kinx.net/service/solution/hybrid/",
+          "anchor": "- 하이브리드 클라우드"
+        },
+        {
+          "url": "https://www.kinx.net/service/solution/blockchain/",
+          "anchor": "- 블록체인 서비스"
+        },
+        {
+          "url": "https://www.kinx.net/service/price/",
+          "anchor": "요금"
+        },
+        {
+          "url": "https://manual.kinx.net/ixcloud",
+          "anchor": "사용자 매뉴얼"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/dc/",
+          "anchor": "데이터센터"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/globalpop/",
+          "anchor": "글로벌 PoP"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/topology/",
+          "anchor": "네트워크 토폴로지"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/traffic/",
+          "anchor": "IX 트래픽"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/dc/gwacheon",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.kinx.net/reference/twitch/",
+          "anchor": "트위치"
+        },
+        {
+          "url": "https://www.kinx.net/reference/limelight-networks/",
+          "anchor": "라임라이트"
+        },
+        {
+          "url": "https://www.kinx.net/reference/tig/",
+          "anchor": "True International Gateway"
+        },
+        {
+          "url": "https://www.kinx.net/reference/sds/",
+          "anchor": "삼성SDS"
+        },
+        {
+          "url": "https://www.kinx.net/reference/",
+          "anchor": "더 많은 이용사례 보기"
+        },
+        {
+          "url": "https://www.kinx.net/resource/news/",
+          "anchor": "뉴스"
+        },
+        {
+          "url": "https://www.kinx.net/resource/library/",
+          "anchor": "라이브러리"
+        },
+        {
+          "url": "https://www.kinx.net/resource/infopaper/",
+          "anchor": "인포페이퍼"
+        },
+        {
+          "url": "https://www.kinx.net/resource/faq/",
+          "anchor": "FAQ"
+        },
+        {
+          "url": "https://connect.kinx.net/",
+          "anchor": "Tech Blog"
+        },
+        {
+          "url": "https://www.kinx.net/contact/",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://www.kinx.net/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/",
+          "anchor": "KINX Story"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/koreaix/",
+          "anchor": "한국의 IX"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/globalkinx/",
+          "anchor": "글로벌 KINX"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/kinxservice/",
+          "anchor": "KINX의 서비스"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/newconnect/",
+          "anchor": "더 새로운 커넥티비티"
+        },
+        {
+          "url": "https://kpf.kinx.net/",
+          "anchor": "KINX Peering Forum"
+        },
+        {
+          "url": "https://www.kinx.net/service/ix/",
+          "anchor": "IX Peering"
+        },
+        {
+          "url": "https://www.kinx.net/service/transit/",
+          "anchor": "Transit"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/",
+          "anchor": "Connectivity"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/",
+          "anchor": "Colocation"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/",
+          "anchor": "KINX Story"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/koreaix/",
+          "anchor": "한국의 IX"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/globalkinx/",
+          "anchor": "글로벌 KINX"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/kinxservice/",
+          "anchor": "KINX의 서비스"
+        },
+        {
+          "url": "https://www.kinx.net/kinxstory/newconnect/",
+          "anchor": "더 새로운 커넥티비티"
+        },
+        {
+          "url": "https://www.kinx.net/service/ix/",
+          "anchor": "IX Peering"
+        },
+        {
+          "url": "https://www.kinx.net/service/ix/localpeering/",
+          "anchor": "로컬 피어링"
+        },
+        {
+          "url": "https://www.kinx.net/service/ix/remotepeering/",
+          "anchor": "리모트 피어링"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/",
+          "anchor": "Connectivity"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/crossconnect/",
+          "anchor": "크로스 커넥트"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/dci/",
+          "anchor": "데이터센터 인터커넥션"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/globalinterconnection/",
+          "anchor": "글로벌 인터커넥션(홍콩,일본)"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/chinadirectconnect/",
+          "anchor": "차이나 다이렉트 커넥트"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/",
+          "anchor": "CloudHub®"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/intro/",
+          "anchor": "소개"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/ecosystem/",
+          "anchor": "글로벌 에코시스템"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/connect_scenario/",
+          "anchor": "사용 시나리오"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/user_portal/",
+          "anchor": "서비스포털"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/aws_direct_connect/",
+          "anchor": "AWS"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/microsoft_azure_expressroute/",
+          "anchor": "MS Azure"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/google_cloud_interconnect/",
+          "anchor": "GCP"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/oracle_fastconnect/",
+          "anchor": "Oracle"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/navercloud_cloud_connect/",
+          "anchor": "NCP"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/nhn_cloud_connect/",
+          "anchor": "NHN"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/clouds/ixcloud_kinx_direct_connect/",
+          "anchor": "KINX IXcloud"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/",
+          "anchor": "Colocation"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/server/",
+          "anchor": "코로케이션/호스팅"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/security/firewall/",
+          "anchor": "방화벽"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/security/webfirewall/",
+          "anchor": "웹방화벽"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/security/ips/",
+          "anchor": "IPS/IDS"
+        },
+        {
+          "url": "https://www.kinx.net/service/colocation/security/vaccine/",
+          "anchor": "바이러스 차단"
+        },
+        {
+          "url": "https://www.kinx.net/service/midibus/",
+          "anchor": "midibus®/CDN"
+        },
+        {
+          "url": "https://www.kinx.net/service/midibus/midibus_intro/",
+          "anchor": "midibus® 동영상/라이브 스트리밍"
+        },
+        {
+          "url": "https://www.kinx.net/service/midibus/midibus_commerce/",
+          "anchor": "midibus commerce 숏폼/라이브 커머스"
+        },
+        {
+          "url": "https://www.kinx.net/service/midibus/cdn/",
+          "anchor": "CDN 웹/모바일 콘텐츠 전송"
+        },
+        {
+          "url": "https://www.kinx.net/service/transit/",
+          "anchor": "Transit"
+        },
+        {
+          "url": "https://www.kinx.net/service/transit/domestictransit/",
+          "anchor": "국내 트랜짓"
+        },
+        {
+          "url": "https://www.kinx.net/service/transit/overseatransit/",
+          "anchor": "국제 트랜짓"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/",
+          "anchor": "IXcloud®"
+        },
+        {
+          "url": "https://www.kinx.net/service/introduce/intro/",
+          "anchor": "서비스 소개"
+        },
+        {
+          "url": "https://www.kinx.net/service/introduce/multizone/",
+          "anchor": "멀티존"
+        },
+        {
+          "url": "https://www.kinx.net/service/introduce/openstack/",
+          "anchor": "오픈스택"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/container/kubernetes/",
+          "anchor": "쿠버네티스"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/container/containerRegistry/",
+          "anchor": "컨테이너 레지스트리"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/compute/instance/",
+          "anchor": "인스턴스"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/compute/ssdinstance/",
+          "anchor": "SSD 인스턴스"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/compute/gpuinstance/",
+          "anchor": "GPU 인스턴스"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/compute/autoscaling/",
+          "anchor": "오토 스케일링"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/storage/volume/",
+          "anchor": "볼륨"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/storage/nas/",
+          "anchor": "NAS"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/storage/snapshot/",
+          "anchor": "스냅샷"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/storage/backup/",
+          "anchor": "백업"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/storage/filecloud/",
+          "anchor": "파일 클라우드"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/network/network/",
+          "anchor": "네트워크"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/network/loadbalance/",
+          "anchor": "로드밸런서"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/network/cdn/",
+          "anchor": "CDN"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/network/kdx/",
+          "anchor": "KDX"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/managed/intro/",
+          "anchor": "소개"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/managed/migration/",
+          "anchor": "마이그레이션"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/managed/monitoring/",
+          "anchor": "모니터링"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/managed/report/",
+          "anchor": "월간 리포트"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/managed/ha-solution/",
+          "anchor": "HA 솔루션"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/firewall/",
+          "anchor": "방화벽"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/webfirewall/",
+          "anchor": "웹방화벽"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/ddos/",
+          "anchor": "DDoS 방어"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/ssl/",
+          "anchor": "SSL 인증서 관리"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/dbsecurity/",
+          "anchor": "DB 보안"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/ipsec-vpn/",
+          "anchor": "IPsec VPN"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/sslvpn/",
+          "anchor": "SSL VPN"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/virusvaccine/",
+          "anchor": "바이러스 백신"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/ransomware/",
+          "anchor": "랜섬웨어 차단"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloud/security/webshell/",
+          "anchor": "웹쉘 탐지"
+        },
+        {
+          "url": "https://www.kinx.net/service/solution/private/",
+          "anchor": "프라이빗 클라우드"
+        },
+        {
+          "url": "https://www.kinx.net/service/solution/hybrid/",
+          "anchor": "하이브리드 클라우드"
+        },
+        {
+          "url": "https://www.kinx.net/service/solution/blockchain/",
+          "anchor": "블록체인 서비스"
+        },
+        {
+          "url": "https://www.kinx.net/service/price/",
+          "anchor": "요금"
+        },
+        {
+          "url": "https://manual.kinx.net/ixcloud/",
+          "anchor": "사용자 매뉴얼"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/",
+          "anchor": "Infrastructure"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/dc/",
+          "anchor": "데이터센터"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/globalpop/",
+          "anchor": "글로벌 PoP"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/topology/",
+          "anchor": "네트워크 토폴로지"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/traffic/",
+          "anchor": "IX 트래픽"
+        },
+        {
+          "url": "https://www.kinx.net/reference/",
+          "anchor": "Reference"
+        },
+        {
+          "url": "https://www.kinx.net/resource/",
+          "anchor": "Resource"
+        },
+        {
+          "url": "https://www.kinx.net/resource/news/",
+          "anchor": "뉴스"
+        },
+        {
+          "url": "https://www.kinx.net/resource/library/",
+          "anchor": "라이브러리"
+        },
+        {
+          "url": "https://www.kinx.net/resource/infopaper/",
+          "anchor": "인포페이퍼"
+        },
+        {
+          "url": "https://www.kinx.net/resource/faq/",
+          "anchor": "FAQ"
+        },
+        {
+          "url": "https://www.kinx.net/contact/",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://company.kinx.net/",
+          "anchor": "Company"
+        },
+        {
+          "url": "https://company.kinx.net/",
+          "anchor": "회사소개"
+        },
+        {
+          "url": "https://company.kinx.net/ir/",
+          "anchor": "IR"
+        },
+        {
+          "url": "https://company.kinx.net/pr/",
+          "anchor": "PR"
+        },
+        {
+          "url": "https://company.kinx.net/ethics/",
+          "anchor": "ETHICS"
+        },
+        {
+          "url": "https://company.kinx.net/career/",
+          "anchor": "CAREER"
+        },
+        {
+          "url": "https://connect.kinx.net/",
+          "anchor": "Tech Blog"
+        },
+        {
+          "url": "https://connect.kinx.net/articles/tags/7",
+          "anchor": "#network"
+        },
+        {
+          "url": "https://connect.kinx.net/articles/tags/11",
+          "anchor": "#datacenter"
+        },
+        {
+          "url": "https://connect.kinx.net/articles/tags/15",
+          "anchor": "#cdn"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/dc/",
+          "anchor": "도곡센터"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/dc/",
+          "anchor": "가산센터"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/dc/",
+          "anchor": "평촌센터"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/dc/",
+          "anchor": "분당센터"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/dc/",
+          "anchor": "상암센터"
+        },
+        {
+          "url": "https://www.kinx.net/infrastructure/dc/gwacheon/",
+          "anchor": "과천센터"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/globalinterconnection/",
+          "anchor": "홍콩 PoP"
+        },
+        {
+          "url": "https://www.kinx.net/service/connectivity/globalinterconnection/",
+          "anchor": "일본 PoP"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/aws-dx/",
+          "anchor": "AWS 다이렉트 커넥트"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/gcp-ci/",
+          "anchor": "GCP 클라우드 인터커넥트"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/ncp-cloudconnect/",
+          "anchor": "NCP 클라우드 커넥트"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/kdx/",
+          "anchor": "IXcloud KDX"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/ms-expressroute/",
+          "anchor": "MS 익스프레스 라우트"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/oracle-fc/",
+          "anchor": "Oracle 패스트커넥트"
+        },
+        {
+          "url": "https://www.kinx.net/service/cloudhub/nhn-ncx/",
+          "anchor": "NHN 클라우드 커넥트"
+        },
+        {
+          "url": "mailto:sales@kinx.net",
+          "anchor": "sales@kinx.net"
+        },
+        {
+          "url": "mailto:tech@kinx.net",
+          "anchor": "tech@kinx.net"
+        },
+        {
+          "url": "https://company.kinx.net/",
+          "anchor": "회사소개"
+        },
+        {
+          "url": "https://company.kinx.net/ir/",
+          "anchor": "IR"
+        },
+        {
+          "url": "https://company.kinx.net/career/#s05",
+          "anchor": "채용 중"
+        },
+        {
+          "url": "https://www.kinx.net/agreements/",
+          "anchor": "약관"
+        },
+        {
+          "url": "https://www.kinx.net/agreements/agreements-3/",
+          "anchor": "개인정보처리방침"
+        },
+        {
+          "url": "https://www.kinx.net/agreements/cctv_policy/",
+          "anchor": "영상정보처리기기 운영/관리 방침"
+        },
+        {
+          "url": "https://goo.gl/1ZCn1w",
+          "anchor": ""
+        },
+        {
+          "url": "https://goo.gl/GvqxYZ",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.youtube.com/@KINX_official",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.instagram.com/kinxofficial_",
+          "anchor": ""
+        },
+        {
+          "url": "http://kcloud.or.kr/?p=15214",
+          "anchor": ""
+        },
+        {
+          "url": "https://kcloud.or.kr/",
+          "anchor": ""
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://www.kinx.net/kinxstory/koreaix/",
+              "url": "https://www.kinx.net/kinxstory/koreaix/",
+              "name": "- 한국의 IX",
+              "isPartOf": {
+                "@id": "https://www.kinx.net/#website"
+              },
+              "datePublished": "2019-06-05T07:28:24+00:00",
+              "dateModified": "2026-09-10T04:33:08+00:00",
+              "description": "KINX는 중립적 IX로서 L2 스위치 기반으로 IX를 제공하고 있으며, 이러한 중립적 IX는 한국에서 KINX가 유일합니다.",
+              "breadcrumb": {
+                "@id": "https://www.kinx.net/kinxstory/koreaix/#breadcrumb"
+              },
+              "inLanguage": "ko-KR",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.kinx.net/kinxstory/koreaix/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.kinx.net/kinxstory/koreaix/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://www.kinx.net/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "KINX Story",
+                  "item": "https://www.kinx.net/kinxstory/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "한국의 IX"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.kinx.net/#website",
+              "url": "https://www.kinx.net/",
+              "name": "KINX",
+              "description": "KINX",
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.kinx.net/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "ko-KR"
+            }
+          ]
+        }
+      ],
+      "textLength": 5932,
+      "korean": true,
+      "imagesMissingAlt": 3,
+      "terms": [
+        "English"
+      ]
+    }
+  ],
+  "discoveredPublicUrls": [
+    "https://www.kinx.net/",
+    "https://www.kinx.net/#",
+    "https://www.kinx.net/kinxstory/koreaix/",
+    "https://www.kinx.net/infrastructure/dc/",
+    "https://www.kinx.net/references/",
+    "https://www.kinx.net/resource/",
+    "https://www.kinx.net/contact/",
+    "https://www.kinx.net/infrastructure/dc/gwacheon/",
+    "https://www.kinx.net/?lang=en",
+    "https://www.kinx.net/kinxstory/globalkinx/",
+    "https://www.kinx.net/kinxstory/kinxservice/",
+    "https://www.kinx.net/kinxstory/newconnect/",
+    "https://www.kinx.net/service/ix/",
+    "https://www.kinx.net/service/ix/localpeering/",
+    "https://www.kinx.net/service/ix/remotepeering/",
+    "https://www.kinx.net/service/connectivity/",
+    "https://www.kinx.net/service/connectivity/crossconnect/",
+    "https://www.kinx.net/service/connectivity/dci/",
+    "https://www.kinx.net/service/connectivity/globalinterconnection/",
+    "https://www.kinx.net/service/connectivity/chinadirectconnect/",
+    "https://www.kinx.net/service/transit/",
+    "https://www.kinx.net/service/transit/domestictransit/",
+    "https://www.kinx.net/service/transit/overseatransit/",
+    "https://www.kinx.net/service/colocation/",
+    "https://www.kinx.net/service/colocation/server/",
+    "https://www.kinx.net/service/colocation/security/firewall/",
+    "https://www.kinx.net/service/colocation/security/webfirewall/",
+    "https://www.kinx.net/service/colocation/security/ips/",
+    "https://www.kinx.net/service/colocation/security/vaccine/",
+    "https://www.kinx.net/service/cloudhub/",
+    "https://www.kinx.net/service/cloudhub/clouds/aws_direct_connect/",
+    "https://www.kinx.net/service/cloudhub/clouds/microsoft_azure_expressroute/",
+    "https://www.kinx.net/service/cloudhub/clouds/google_cloud_interconnect/",
+    "https://www.kinx.net/service/cloudhub/clouds/oracle_fastconnect/",
+    "https://www.kinx.net/service/cloudhub/clouds/navercloud_cloud_connect/",
+    "https://www.kinx.net/service/cloudhub/clouds/nhn_cloud_connect/",
+    "https://www.kinx.net/service/cloudhub/clouds/ixcloud_kinx_direct_connect/",
+    "https://www.kinx.net/service/cloudhub/ecosystem/",
+    "https://www.kinx.net/service/cloudhub/connect_scenario/",
+    "https://www.kinx.net/service/cloudhub/user_portal/",
+    "https://www.kinx.net/service/midibus/",
+    "https://www.kinx.net/service/midibus/midibus_intro/",
+    "https://www.kinx.net/service/midibus/midibus_commerce/",
+    "https://www.kinx.net/service/midibus/cdn/",
+    "https://www.kinx.net/service/cloud/",
+    "https://www.kinx.net/service/introduce/intro/",
+    "https://www.kinx.net/service/introduce/multizone/",
+    "https://www.kinx.net/service/introduce/openstack/",
+    "https://www.kinx.net/service/cloud/container/kubernetes/",
+    "https://www.kinx.net/service/cloud/container/containerRegistry/",
+    "https://www.kinx.net/service/cloud/compute/instance/",
+    "https://www.kinx.net/service/cloud/compute/ssdinstance/",
+    "https://www.kinx.net/service/cloud/compute/gpuinstance/",
+    "https://www.kinx.net/service/cloud/compute/autoscaling/",
+    "https://www.kinx.net/service/cloud/storage/volume/",
+    "https://www.kinx.net/service/cloud/storage/nas/",
+    "https://www.kinx.net/service/cloud/storage/snapshot/",
+    "https://www.kinx.net/service/cloud/storage/backup/",
+    "https://www.kinx.net/service/cloud/storage/filecloud/",
+    "https://www.kinx.net/service/cloud/network/network/",
+    "https://www.kinx.net/service/cloud/network/loadbalance/",
+    "https://www.kinx.net/service/cloud/network/cdn/",
+    "https://www.kinx.net/service/cloud/network/kdx/",
+    "https://www.kinx.net/service/cloud/managed/intro/",
+    "https://www.kinx.net/service/cloud/managed/migration/",
+    "https://www.kinx.net/service/cloud/managed/monitoring/",
+    "https://www.kinx.net/service/cloud/managed/report/",
+    "https://www.kinx.net/service/cloud/managed/ha-solution/",
+    "https://www.kinx.net/service/cloud/security/firewall/",
+    "https://www.kinx.net/service/cloud/security/webfirewall/",
+    "https://www.kinx.net/service/cloud/security/ddos/",
+    "https://www.kinx.net/service/cloud/security/ssl/",
+    "https://www.kinx.net/service/cloud/security/dbsecurity/",
+    "https://www.kinx.net/service/cloud/security/ipsec-vpn/",
+    "https://www.kinx.net/service/cloud/security/sslvpn/",
+    "https://www.kinx.net/service/cloud/security/virusvaccine/",
+    "https://www.kinx.net/service/cloud/security/ransomware/",
+    "https://www.kinx.net/service/cloud/security/webshell/",
+    "https://www.kinx.net/service/solution/private/",
+    "https://www.kinx.net/service/solution/hybrid/",
+    "https://www.kinx.net/service/solution/blockchain/",
+    "https://www.kinx.net/service/price/",
+    "https://www.kinx.net/infrastructure/globalpop/",
+    "https://www.kinx.net/infrastructure/topology/",
+    "https://www.kinx.net/infrastructure/traffic/",
+    "https://www.kinx.net/infrastructure/dc/gwacheon",
+    "https://www.kinx.net/reference/twitch/",
+    "https://www.kinx.net/reference/limelight-networks/",
+    "https://www.kinx.net/reference/tig/",
+    "https://www.kinx.net/reference/sds/",
+    "https://www.kinx.net/reference/",
+    "https://www.kinx.net/resource/news/",
+    "https://www.kinx.net/resource/library/",
+    "https://www.kinx.net/resource/infopaper/",
+    "https://www.kinx.net/resource/faq/",
+    "https://www.kinx.net/kinxstory/koreaix/#networkhub",
+    "https://www.kinx.net/kinxstory/koreaix/#neutral",
+    "https://www.kinx.net/references/kia/",
+    "https://www.kinx.net/references/cointong/",
+    "https://www.kinx.net/references/teuniteuni/",
+    "https://www.kinx.net/resource/news/?mod=document&uid=351",
+    "https://www.kinx.net/resource/news/?mod=document&uid=349",
+    "https://www.kinx.net/resource/news/?mod=document&uid=348",
+    "https://www.kinx.net/resource/infopaper/?uid=189&mod=document&pageid=1",
+    "https://www.kinx.net/resource/infopaper/?uid=113&mod=document&pageid=1",
+    "https://www.kinx.net/resource/library/?mod=document&uid=361",
+    "https://www.kinx.net/resource/library/?mod=document&uid=359",
+    "https://www.kinx.net/resource/library/?mod=document&uid=357",
+    "https://www.kinx.net/resource/library/?mod=document&uid=355",
+    "https://www.kinx.net/resource/library/?mod=document&uid=353",
+    "https://www.kinx.net/agreements/agreements-3/",
+    "https://www.kinx.net/kinxstory/",
+    "https://www.kinx.net/service/cloudhub/intro/",
+    "https://www.kinx.net/infrastructure/",
+    "https://www.kinx.net/service/cloudhub/aws-dx/",
+    "https://www.kinx.net/service/cloudhub/gcp-ci/",
+    "https://www.kinx.net/service/cloudhub/ncp-cloudconnect/",
+    "https://www.kinx.net/service/cloudhub/kdx/",
+    "https://www.kinx.net/service/cloudhub/ms-expressroute/",
+    "https://www.kinx.net/service/cloudhub/oracle-fc/",
+    "https://www.kinx.net/service/cloudhub/nhn-ncx/",
+    "https://www.kinx.net/agreements/",
+    "https://www.kinx.net/agreements/cctv_policy/",
+    "http://www.kinx.net/page-sitemap.xml",
+    "http://www.kinx.net/kboard-sitemap.xml",
+    "http://www.kinx.net/server-product-sitemap.xml",
+    "http://www.kinx.net/usercases-sitemap.xml",
+    "http://www.kinx.net/report-sitemap.xml",
+    "http://www.kinx.net/reports-sitemap.xml"
+  ],
+  "inventoryLimit": "Homepage links and top-level sitemap only; not a complete site census. Nested sitemap indexes not expanded.",
+  "resources": {
+    "/robots.txt": {
+      "status": 200,
+      "finalUrl": "https://www.kinx.net/robots.txt",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/plain; charset=UTF-8",
+      "elapsedMs": 1301,
+      "bytes": 158,
+      "body": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-includes/js/\nAllow: /wp-includes/images/\nAllow: /wp-content/themes/kinx/images/\nAllow: /wp-admin/admin-ajax.php\n"
+    },
+    "/sitemap.xml": {
+      "status": 200,
+      "finalUrl": "https://www.kinx.net/sitemap_index.xml",
+      "redirected": true,
+      "xRobots": "noindex, follow",
+      "contentType": "text/xml; charset=UTF-8",
+      "elapsedMs": 1078,
+      "bytes": 974,
+      "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><?xml-stylesheet type=\"text/xsl\" href=\"//www.kinx.net/wp-content/plugins/wordpress-seo/css/main-sitemap.xsl\"?>\n<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n\t<sitemap>\n\t\t<loc>http://www.kinx.net/page-sitemap.xml</loc>\n\t\t<lastmod>2026-12-16T01:00:05+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>http://www.kinx.net/kboard-sitemap.xml</loc>\n\t\t<lastmod>2026-10-22T05:30:22+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>http://www.kinx.net/server-product-sitemap.xml</loc>\n\t\t<lastmod>2023-04-26T05:43:33+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>http://www.kinx.net/usercases-sitemap.xml</loc>\n\t\t<lastmod>2023-10-16T05:28:37+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>http://www.kinx.net/report-sitemap.xml</loc>\n\t\t<lastmod>2018-11-14T04:56:44+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>http://www.kinx.net/reports-sitemap.xml</loc>\n\t\t<lastmod>2023-11-07T02:38:07+00:00</lastmod>\n\t</sitemap>\n</sitemapindex>\n"
+    }
+  },
+  "unavailable": [
+    "Authenticated rankings",
+    "AI product recommendations",
+    "Backlink totals",
+    "Field CWV",
+    "Private registration verification"
+  ]
+}

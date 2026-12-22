@@ -1,0 +1,59 @@
+{
+  "queries": [
+    "Smart Hands South Korea",
+    "Smart Hands Seoul",
+    "Smart Hands services Korea",
+    "Smart Hands support Korea"
+  ],
+  "testDate": "2026-12-22",
+  "platform": "web search tool; underlying engine and egress undisclosed; not a Google or AI product rank test",
+  "result": {
+    "urls": [
+      {
+        "title": "Professional Smart Hands Services – 8 APAC Countries | Servcom",
+        "url": "https://www.servcom.my/smart-hands-services/"
+      },
+      {
+        "title": "Smart Hands Service in Korea | SNS KOREA",
+        "url": "https://www.snskoreatech.com/smart-hands.php"
+      },
+      {
+        "title": "Smart Hands South Korea | Layer 3+ Datacenter Support",
+        "url": "https://www.rebootmonkey.com/en/south-korea/smart-hands"
+      },
+      {
+        "title": "Smart Hands & Data Center Support in Korea | BlueIT",
+        "url": "https://blueit.kr/services/smart-hands-data-center/"
+      },
+      {
+        "title": "Smart Hands in Seoul, South Korea | Reboot Monkey",
+        "url": "https://www.rebootmonkey.com/en/south-korea/seoul/smart-hands"
+      },
+      {
+        "title": "에스엔에스코리아 | 현장 IT 지원·Smart Hands·네트워크 유지보수",
+        "url": "https://snskoreatech.com/ko/"
+      },
+      {
+        "title": "En Corée du Sud, des centres publics apprennent aux seniors comment apprivoiser les nouvelles technologies",
+        "url": "https://www.lemonde.fr/intimites/article/2026/04/12/en-coree-du-sud-des-centres-publics-apprennent-aux-seniors-comment-apprivoiser-les-nouvelles-technologies_6679527_6190330.html"
+      },
+      {
+        "title": "A South Korean startup captures workers' techniques to develop AI brains for robots",
+        "url": "https://apnews.com/article/c3e00f5264e109b8b767559e9e09c3dc"
+      },
+      {
+        "title": "Glasses and shirt buttons will be examined to stop cheating in South Korea's college entrance exams",
+        "url": "https://apnews.com/article/e25b5612dbf4bd09fdf9197254c4547e"
+      },
+      {
+        "title": "South Korean doctors' anger goes beyond medical student enrollment numbers",
+        "url": "https://www.lemonde.fr/en/international/article/2024/03/27/south-korean-doctors-anger-goes-beyond-medical-student-enrollment-numbers_6657627_4.html"
+      },
+      {
+        "title": "Hands",
+        "url": "https://www.handscorp.io/"
+      }
+    ],
+    "limitation": "Merged batch results cannot establish per-query appearances."
+  }
+}

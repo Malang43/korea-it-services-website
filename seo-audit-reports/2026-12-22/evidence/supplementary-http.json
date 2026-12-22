@@ -1,0 +1,54 @@
+[
+  {
+    "url": "https://clutch.co/profile/onsite-it-support",
+    "status": 403,
+    "finalUrl": "https://clutch.co/profile/onsite-it-support",
+    "title": "Just a moment...",
+    "contentType": "text/html; charset=UTF-8",
+    "hasOwnDomain": false,
+    "hasOwnBrand": false,
+    "h1": [],
+    "feedItems": 0
+  },
+  {
+    "url": "https://techbehemoths.com/company/onsiteitdeskcom",
+    "status": 403,
+    "finalUrl": "https://techbehemoths.com/company/onsiteitdeskcom",
+    "title": "Just a moment...",
+    "contentType": "text/html; charset=UTF-8",
+    "hasOwnDomain": false,
+    "hasOwnBrand": false,
+    "h1": [],
+    "feedItems": 0
+  },
+  {
+    "url": "https://onsiteitdesk.com/ko/blog/feed.xml",
+    "status": 200,
+    "finalUrl": "https://onsiteitdesk.com/ko/blog/feed.xml",
+    "title": "Onsite IT Desk 인사이트",
+    "contentType": "application/rss+xml; charset=utf-8",
+    "hasOwnDomain": true,
+    "hasOwnBrand": true,
+    "h1": [],
+    "feedItems": 5
+  },
+  {
+    "url": "https://onsiteitdesk.com/blog/feed.xml",
+    "status": 200,
+    "finalUrl": "https://onsiteitdesk.com/blog/feed.xml",
+    "title": "Onsite IT Desk Insights",
+    "contentType": "application/rss+xml; charset=utf-8",
+    "hasOwnDomain": true,
+    "hasOwnBrand": true,
+    "h1": [],
+    "feedItems": 5
+  },
+  {
+    "url": "https://www.kurotech.io/",
+    "error": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  {
+    "url": "http://kurotech.io/",
+    "error": "UND_ERR_CONNECT_TIMEOUT"
+  }
+]

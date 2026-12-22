@@ -8,13 +8,18 @@ export const platformSeo: Record<
     faq: readonly { q: ReturnType<typeof bi>; a: ReturnType<typeof bi> }[];
   }
 > = {
+  "onsite-it-field-engineering": {
+    title: bi("Onsite IT Support & Field Services in Korea | Onsite IT Desk", "한국 현장 IT 지원 · 엔지니어 파견 | Onsite IT Desk"),
+    description: bi("Request onsite IT support and IT engineer dispatch in South Korea for installations, hardware break/fix and planned maintenance. Scope and schedule confirmed manually.", "한국 현장 IT 지원과 엔지니어 파견을 요청하세요. 장비 설치, 하드웨어 장애 점검 및 정기 유지보수의 작업 범위와 일정을 담당자가 확인합니다."),
+    faq: [],
+  },
   "remote-smart-hands": {
     title: bi(
-      "Smart Hands & Remote Hands Korea | Onsite IT Desk",
+      "Smart Hands & Remote Hands in South Korea | Onsite IT Desk",
       "한국 스마트 핸즈 · 리모트 핸즈 | Onsite IT Desk",
     ),
     description: bi(
-      "Request smart hands in Seoul and South Korea: console connections, equipment checks, runbook assistance and documented handover for remote IT teams. Scope confirmed manually.",
+      "Book Smart Hands and Remote Hands in South Korea for data center checks, console connections and hardware replacement. Scope and availability confirmed manually.",
       "서울 및 한국 현장 스마트 핸즈를 요청하세요. 콘솔 연결, 장비 점검, 작업 지침 수행과 문서 인수인계를 원격 IT팀과 협의합니다. 범위는 담당자가 확인합니다.",
     ),
     faq: [
@@ -188,5 +193,6 @@ const categoryBySlug:Record<string,string>={'remote-smart-hands':'hands','server
 for(const [slug,id] of Object.entries(categoryBySlug)){
  const copy=serviceCommercialDetail[id];if(!platformSeo[slug]||!copy)continue;
  platformSeo[slug].faq=copy.faq;
- platformSeo[slug].description={en:copy.sections[0].body.en.split('. ')[0]+'.',ko:copy.sections[0].body.ko.split('. ')[0]+'.'};
+ // Keep the authored search description: a content excerpt can omit the service,
+ // country and booking conditions. FAQs still share the visible page copy.
 }

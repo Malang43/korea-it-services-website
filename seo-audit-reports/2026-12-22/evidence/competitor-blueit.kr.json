@@ -1,0 +1,552 @@
+{
+  "domain": "blueit.kr",
+  "checkedAt": "2026-12-21T20:20:44.709Z",
+  "pages": [
+    {
+      "status": 200,
+      "finalUrl": "https://blueit.kr/",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=utf-8",
+      "elapsedMs": 2413,
+      "bytes": 13685,
+      "url": "https://blueit.kr/",
+      "title": "BlueIT | IT Helpdesk, IT Manager &amp; IT Outsourcing · Data Center Support in Korea",
+      "description": "BlueIT is a Korean IT service company providing IT helpdesk, outsourced IT manager services, IT outsourcing, smart hands and data center support for global IT teams. We also run data center training and certification, and develop games and apps.",
+      "canonical": "https://www.blueit.kr/",
+      "robots": "index,follow",
+      "h1": [
+        "Your IT field service partner in South Korea."
+      ],
+      "h2": [
+        "On-site expertise. One local point of contact.",
+        "An accountable delivery process",
+        "Coverage across South Korea",
+        "Built for global service partners",
+        "Tell us about your project"
+      ],
+      "hreflang": [
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "https://www.blueit.kr/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ko",
+          "href": "https://www.blueit.kr/ko/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "x-default",
+          "href": "https://www.blueit.kr/"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://blueit.kr/",
+          "anchor": "B Blue IT"
+        },
+        {
+          "url": "https://blueit.kr/#services",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://blueit.kr/#process",
+          "anchor": "How we work"
+        },
+        {
+          "url": "https://blueit.kr/#coverage",
+          "anchor": "Coverage"
+        },
+        {
+          "url": "https://blueit.kr/#partners",
+          "anchor": "Partners"
+        },
+        {
+          "url": "https://blueit.kr/ko/",
+          "anchor": "한국어"
+        },
+        {
+          "url": "https://blueit.kr/#contact",
+          "anchor": "Request Support ↗"
+        },
+        {
+          "url": "https://blueit.kr/#services",
+          "anchor": "Explore services ↓"
+        },
+        {
+          "url": "https://blueit.kr/services/smart-hands-data-center/",
+          "anchor": "Service details →"
+        },
+        {
+          "url": "https://blueit.kr/services/desktop-workplace-support/",
+          "anchor": "Service details →"
+        },
+        {
+          "url": "https://blueit.kr/services/network-server-infrastructure/",
+          "anchor": "Service details →"
+        },
+        {
+          "url": "https://blueit.kr/services/it-procurement-logistics/",
+          "anchor": "Service details →"
+        },
+        {
+          "url": "https://blueit.kr/#contact",
+          "anchor": "Talk to us →"
+        },
+        {
+          "url": "https://dcci.co.kr/",
+          "anchor": "Visit DCCI →"
+        },
+        {
+          "url": "https://blueit.kr/#contact",
+          "anchor": "Request Support ↗"
+        },
+        {
+          "url": "https://blueit.kr/cdn-cgi/l/email-protection#5c3f39331c3e302939352872372e",
+          "anchor": "[email&#160;protected] ↗"
+        },
+        {
+          "url": "https://blueit.kr/services/smart-hands-data-center/",
+          "anchor": "Smart Hands &amp; Data Center Support in Korea"
+        },
+        {
+          "url": "https://blueit.kr/services/desktop-workplace-support/",
+          "anchor": "Desktop &amp; Workplace IT Support in Korea"
+        },
+        {
+          "url": "https://blueit.kr/services/network-server-infrastructure/",
+          "anchor": "Network &amp; Server Installation Support in Korea"
+        },
+        {
+          "url": "https://blueit.kr/services/it-procurement-logistics/",
+          "anchor": "IT Hardware Procurement &amp; Logistics Support in Korea"
+        },
+        {
+          "url": "https://blueit.kr/cdn-cgi/l/email-protection#95f6f0fad5f7f9e0f0fce1bbfee7",
+          "anchor": "[email&#160;protected]"
+        }
+      ],
+      "schemas": [
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "@id": "https://www.blueit.kr/#organization",
+            "name": "BlueIT",
+            "alternateName": "블루아이티",
+            "url": "https://www.blueit.kr/",
+            "email": "ceo@blueit.kr",
+            "logo": "https://www.blueit.kr/favicon.svg"
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "@id": "https://www.blueit.kr/#webpage",
+            "url": "https://www.blueit.kr/",
+            "name": "BlueIT | IT Field Services & Data Center Support in Korea",
+            "description": "BlueIT provides local IT field service coordination in South Korea: smart hands, data center, desktop, network and hardware procurement support for global IT teams.",
+            "inLanguage": "en",
+            "isPartOf": {
+              "@id": "https://www.blueit.kr/#website"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "@id": "https://www.blueit.kr/#website",
+            "url": "https://www.blueit.kr/",
+            "name": "BlueIT",
+            "inLanguage": [
+              "en",
+              "ko"
+            ],
+            "publisher": {
+              "@id": "https://www.blueit.kr/#organization"
+            }
+          }
+        ]
+      ],
+      "textLength": 2912,
+      "korean": true,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "smart hands",
+        "smart hand",
+        "field service",
+        "dispatch",
+        "rack",
+        "MSP",
+        "Korean"
+      ]
+    },
+    {
+      "status": 200,
+      "finalUrl": "https://blueit.kr/services/smart-hands-data-center/",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=utf-8",
+      "elapsedMs": 1008,
+      "bytes": 9375,
+      "url": "https://blueit.kr/services/smart-hands-data-center/",
+      "title": "Smart Hands &amp; Data Center Support in Korea | BlueIT",
+      "description": "On-site data center support in South Korea: rack and stack, hardware replacement, cabling coordination and remote-team assistance.",
+      "canonical": "https://www.blueit.kr/services/smart-hands-data-center/",
+      "robots": "index,follow",
+      "h1": [
+        "Smart Hands &amp; Data Center Support in Korea"
+      ],
+      "h2": [
+        "How we can help",
+        "What to include in your enquiry",
+        "Service coverage",
+        "Discuss your request"
+      ],
+      "hreflang": [
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "https://www.blueit.kr/services/smart-hands-data-center/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ko",
+          "href": "https://www.blueit.kr/ko/services/smart-hands-data-center/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "x-default",
+          "href": "https://www.blueit.kr/services/smart-hands-data-center/"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://blueit.kr/",
+          "anchor": "B Blue IT"
+        },
+        {
+          "url": "https://blueit.kr/#services",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://blueit.kr/#process",
+          "anchor": "How we work"
+        },
+        {
+          "url": "https://blueit.kr/#coverage",
+          "anchor": "Coverage"
+        },
+        {
+          "url": "https://blueit.kr/#partners",
+          "anchor": "Partners"
+        },
+        {
+          "url": "https://blueit.kr/ko/services/smart-hands-data-center/",
+          "anchor": "한국어"
+        },
+        {
+          "url": "https://blueit.kr/",
+          "anchor": "BlueIT"
+        },
+        {
+          "url": "https://blueit.kr/cdn-cgi/l/email-protection#95f6f0fad5f7f9e0f0fce1bbfee7",
+          "anchor": "[email&#160;protected] ↗"
+        },
+        {
+          "url": "https://blueit.kr/services/smart-hands-data-center/",
+          "anchor": "Smart Hands &amp; Data Center Support in Korea"
+        },
+        {
+          "url": "https://blueit.kr/services/desktop-workplace-support/",
+          "anchor": "Desktop &amp; Workplace IT Support in Korea"
+        },
+        {
+          "url": "https://blueit.kr/services/network-server-infrastructure/",
+          "anchor": "Network &amp; Server Installation Support in Korea"
+        },
+        {
+          "url": "https://blueit.kr/services/it-procurement-logistics/",
+          "anchor": "IT Hardware Procurement &amp; Logistics Support in Korea"
+        },
+        {
+          "url": "https://blueit.kr/cdn-cgi/l/email-protection#c8abada788aaa4bdada1bce6a3ba",
+          "anchor": "[email&#160;protected]"
+        }
+      ],
+      "schemas": [
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "@id": "https://www.blueit.kr/#organization",
+            "name": "BlueIT",
+            "alternateName": "블루아이티",
+            "url": "https://www.blueit.kr/",
+            "email": "ceo@blueit.kr",
+            "logo": "https://www.blueit.kr/favicon.svg"
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "@id": "https://www.blueit.kr/services/smart-hands-data-center/#webpage",
+            "url": "https://www.blueit.kr/services/smart-hands-data-center/",
+            "name": "Smart Hands & Data Center Support in Korea | BlueIT",
+            "description": "On-site data center support in South Korea: rack and stack, hardware replacement, cabling coordination and remote-team assistance.",
+            "inLanguage": "en",
+            "isPartOf": {
+              "@id": "https://www.blueit.kr/#website"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "@id": "https://www.blueit.kr/#website",
+            "url": "https://www.blueit.kr/",
+            "name": "BlueIT",
+            "inLanguage": [
+              "en",
+              "ko"
+            ],
+            "publisher": {
+              "@id": "https://www.blueit.kr/#organization"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "name": "Smart Hands & Data Center Support in Korea | BlueIT",
+            "description": "On-site data center support in South Korea: rack and stack, hardware replacement, cabling coordination and remote-team assistance.",
+            "url": "https://www.blueit.kr/services/smart-hands-data-center/",
+            "provider": {
+              "@id": "https://www.blueit.kr/#organization"
+            },
+            "areaServed": {
+              "@type": "Country",
+              "name": "South Korea"
+            }
+          }
+        ]
+      ],
+      "textLength": 1289,
+      "korean": true,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "smart hands",
+        "smart hand",
+        "rack"
+      ]
+    },
+    {
+      "status": 200,
+      "finalUrl": "https://www.blueit.kr/services/smart-hands-data-center/",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=utf-8",
+      "elapsedMs": 1777,
+      "bytes": 9375,
+      "url": "https://www.blueit.kr/services/smart-hands-data-center/",
+      "title": "Smart Hands &amp; Data Center Support in Korea | BlueIT",
+      "description": "On-site data center support in South Korea: rack and stack, hardware replacement, cabling coordination and remote-team assistance.",
+      "canonical": "https://www.blueit.kr/services/smart-hands-data-center/",
+      "robots": "index,follow",
+      "h1": [
+        "Smart Hands &amp; Data Center Support in Korea"
+      ],
+      "h2": [
+        "How we can help",
+        "What to include in your enquiry",
+        "Service coverage",
+        "Discuss your request"
+      ],
+      "hreflang": [
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "https://www.blueit.kr/services/smart-hands-data-center/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ko",
+          "href": "https://www.blueit.kr/ko/services/smart-hands-data-center/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "x-default",
+          "href": "https://www.blueit.kr/services/smart-hands-data-center/"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://www.blueit.kr/",
+          "anchor": "B Blue IT"
+        },
+        {
+          "url": "https://www.blueit.kr/#services",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://www.blueit.kr/#process",
+          "anchor": "How we work"
+        },
+        {
+          "url": "https://www.blueit.kr/#coverage",
+          "anchor": "Coverage"
+        },
+        {
+          "url": "https://www.blueit.kr/#partners",
+          "anchor": "Partners"
+        },
+        {
+          "url": "https://www.blueit.kr/ko/services/smart-hands-data-center/",
+          "anchor": "한국어"
+        },
+        {
+          "url": "https://www.blueit.kr/",
+          "anchor": "BlueIT"
+        },
+        {
+          "url": "https://www.blueit.kr/cdn-cgi/l/email-protection#a2c1c7cde2c0ced7c7cbd68cc9d0",
+          "anchor": "[email&#160;protected] ↗"
+        },
+        {
+          "url": "https://www.blueit.kr/services/smart-hands-data-center/",
+          "anchor": "Smart Hands &amp; Data Center Support in Korea"
+        },
+        {
+          "url": "https://www.blueit.kr/services/desktop-workplace-support/",
+          "anchor": "Desktop &amp; Workplace IT Support in Korea"
+        },
+        {
+          "url": "https://www.blueit.kr/services/network-server-infrastructure/",
+          "anchor": "Network &amp; Server Installation Support in Korea"
+        },
+        {
+          "url": "https://www.blueit.kr/services/it-procurement-logistics/",
+          "anchor": "IT Hardware Procurement &amp; Logistics Support in Korea"
+        },
+        {
+          "url": "https://www.blueit.kr/cdn-cgi/l/email-protection#7a191f153a18160f1f130e541108",
+          "anchor": "[email&#160;protected]"
+        }
+      ],
+      "schemas": [
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "@id": "https://www.blueit.kr/#organization",
+            "name": "BlueIT",
+            "alternateName": "블루아이티",
+            "url": "https://www.blueit.kr/",
+            "email": "ceo@blueit.kr",
+            "logo": "https://www.blueit.kr/favicon.svg"
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "@id": "https://www.blueit.kr/services/smart-hands-data-center/#webpage",
+            "url": "https://www.blueit.kr/services/smart-hands-data-center/",
+            "name": "Smart Hands & Data Center Support in Korea | BlueIT",
+            "description": "On-site data center support in South Korea: rack and stack, hardware replacement, cabling coordination and remote-team assistance.",
+            "inLanguage": "en",
+            "isPartOf": {
+              "@id": "https://www.blueit.kr/#website"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "@id": "https://www.blueit.kr/#website",
+            "url": "https://www.blueit.kr/",
+            "name": "BlueIT",
+            "inLanguage": [
+              "en",
+              "ko"
+            ],
+            "publisher": {
+              "@id": "https://www.blueit.kr/#organization"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "name": "Smart Hands & Data Center Support in Korea | BlueIT",
+            "description": "On-site data center support in South Korea: rack and stack, hardware replacement, cabling coordination and remote-team assistance.",
+            "url": "https://www.blueit.kr/services/smart-hands-data-center/",
+            "provider": {
+              "@id": "https://www.blueit.kr/#organization"
+            },
+            "areaServed": {
+              "@type": "Country",
+              "name": "South Korea"
+            }
+          }
+        ]
+      ],
+      "textLength": 1289,
+      "korean": true,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "smart hands",
+        "smart hand",
+        "rack"
+      ]
+    }
+  ],
+  "discoveredPublicUrls": [
+    "https://blueit.kr/",
+    "https://blueit.kr/#services",
+    "https://blueit.kr/#process",
+    "https://blueit.kr/#coverage",
+    "https://blueit.kr/#partners",
+    "https://blueit.kr/ko/",
+    "https://blueit.kr/#contact",
+    "https://blueit.kr/services/smart-hands-data-center/",
+    "https://blueit.kr/services/desktop-workplace-support/",
+    "https://blueit.kr/services/network-server-infrastructure/",
+    "https://blueit.kr/services/it-procurement-logistics/",
+    "https://blueit.kr/cdn-cgi/l/email-protection#5c3f39331c3e302939352872372e",
+    "https://blueit.kr/cdn-cgi/l/email-protection#95f6f0fad5f7f9e0f0fce1bbfee7",
+    "https://www.blueit.kr/",
+    "https://www.blueit.kr/services/smart-hands-data-center/",
+    "https://www.blueit.kr/services/desktop-workplace-support/",
+    "https://www.blueit.kr/services/network-server-infrastructure/",
+    "https://www.blueit.kr/services/it-procurement-logistics/",
+    "https://www.blueit.kr/ko/",
+    "https://www.blueit.kr/ko/services/smart-hands-data-center/",
+    "https://www.blueit.kr/ko/services/desktop-workplace-support/",
+    "https://www.blueit.kr/ko/services/network-server-infrastructure/",
+    "https://www.blueit.kr/ko/services/it-procurement-logistics/"
+  ],
+  "inventoryLimit": "Homepage links and top-level sitemap only; not a complete site census. Nested sitemap indexes not expanded.",
+  "resources": {
+    "/robots.txt": {
+      "status": 200,
+      "finalUrl": "https://blueit.kr/robots.txt",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/plain; charset=utf-8",
+      "elapsedMs": 306,
+      "bytes": 71,
+      "body": "User-agent: *\r\nAllow: /\r\n\r\nSitemap: https://www.blueit.kr/sitemap.xml\r\n"
+    },
+    "/sitemap.xml": {
+      "status": 200,
+      "finalUrl": "https://blueit.kr/sitemap.xml",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "application/xml",
+      "elapsedMs": 295,
+      "bytes": 846,
+      "body": "<?xml version='1.0' encoding='utf-8'?>\r\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://www.blueit.kr/</loc></url><url><loc>https://www.blueit.kr/services/smart-hands-data-center/</loc></url><url><loc>https://www.blueit.kr/services/desktop-workplace-support/</loc></url><url><loc>https://www.blueit.kr/services/network-server-infrastructure/</loc></url><url><loc>https://www.blueit.kr/services/it-procurement-logistics/</loc></url><url><loc>https://www.blueit.kr/ko/</loc></url><url><loc>https://www.blueit.kr/ko/services/smart-hands-data-center/</loc></url><url><loc>https://www.blueit.kr/ko/services/desktop-workplace-support/</loc></url><url><loc>https://www.blueit.kr/ko/services/network-server-infrastructure/</loc></url><url><loc>https://www.blueit.kr/ko/services/it-procurement-logistics/</loc></url></urlset>"
+    }
+  },
+  "unavailable": [
+    "Authenticated rankings",
+    "AI product recommendations",
+    "Backlink totals",
+    "Field CWV",
+    "Private registration verification"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "query": "IT 엔지니어 파견",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "도쿄 신주쿠구 파견 · 대형 게임 회사의 서버 사이드 엔지니어 | 일본 취업 살래",
+        "url": "https://sallae.com/jobs/goodman/1003812"
+      },
+      {
+        "title": "IT 아웃소싱 - systemsGo",
+        "url": "https://systemsgo.asia/kr/it-outsourcing/"
+      },
+      {
+        "title": "아즈넷코리아(유) 채용 - IT Helpdesk PC, 네트워크 파견 상주 엔지니어 채용 / 신입,경력(1년이상) | 잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50495900"
+      },
+      {
+        "title": "베트남 IT 엔지니어 채용 및 파견 서비스 | Hachinet",
+        "url": "https://kr.hachinet.com/service-of-human-resources"
+      },
+      {
+        "title": "아즈넷코리아(유) 채용 - IT Helpdesk PC, 네트워크 파견 상주 엔지니어 채용 / 신입,경력(1년이상) | 잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50495900?Oem_Code=C1&listno=19&logpath=1&sc=630&stext=%EC%83%81%EC%A3%BC+PC&traceId=c41d0e0ecbd15512fe07c6f96132e939"
+      },
+      {
+        "title": "아즈넷코리아(유) 채용 - IT Helpdesk PC, 네트워크 파견 상주 엔지니어 채용 / 신입,경력(1년이상) | 잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50495900?Oem_Code=C1&listno=18&logpath=1&sc=630&stext=IT+helpdesk&traceId=e07f610d27ae6e4bba6f60b3d107e89b"
+      },
+      {
+        "title": "[아즈넷코리아 유한회사] IT Helpdesk PC 파견 상주 엔지니어 / 신입, 경력(1년 이상) (D-30) - 사람인",
+        "url": "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55771239&referNonce=&t_category=ind_recruit&t_content=generic"
+      },
+      {
+        "title": "아즈넷코리아(유) 채용 - IT Helpdesk PC, 네트워크 파견 상주 엔지니어 채용 / 신입,경력(1년이상) | 잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50495900?Oem_Code=C1&listno=14&logpath=1&sc=630&stext=%EC%8B%9C%EC%8A%A4%ED%85%9C%EC%83%81%EC%A3%BC&traceId=5ca83fff12736b8f3301f5c19b0d62a9"
+      },
+      {
+        "title": "IT 인력을 파견으로 받을 것인가, 개발 전체를 맡길 것인가｜중소기업·제조업을 위한 IT·DX 인력 활용법[사이타마·도쿄·오키나와]｜タカコーホールディングス株式会社",
+        "url": "https://note.com/tkk_tech/n/ncf1063c01299?hl=ko"
+      },
+      {
+        "title": "엠토스솔루션스",
+        "url": "https://www.mtos.co.kr/m/business/ict.php"
+      },
+      {
+        "title": "아즈넷코리아(유) 채용 - IT Helpdesk PC, 네트워크 파견 상주 엔지니어 채용 / 신입,경력(1년이상) | 잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50495900?Oem_Code=C1&listno=73&logpath=1&sc=630&stext=%EC%8B%A0%EC%9E%85+%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC+%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4&traceId=85eea81fa5d793cc48216977e78dfdce"
+      },
+      {
+        "title": "[아즈넷코리아 유한회사] IT Helpdesk PC 파견 상주 엔지니어 / 신입, 경력 (D-29) - 사람인",
+        "url": "https://m.saramin.co.kr/job-search/view?cn=highschool&cns=list&rec_idx=55484369&referNonce=&t_category=highschool&t_content=generic"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

@@ -613,7 +613,9 @@ function InteriorHero({ locale, slug }: { locale: Locale; slug: string }) {
                   : "PRIOR PROFESSIONAL ENGINEERING EXPERIENCE"
                 : "ONSITE IT SUPPORT / SOUTH KOREA"}
             </span>
-            <h1>{page.title[locale]}</h1>
+            <h1>{slug === "services/onsite-it-field-engineering"
+              ? locale === "ko" ? "한국 현장 IT 지원 및 엔지니어 파견" : "Onsite IT Support and Field Engineering in South Korea"
+              : page.title[locale]}</h1>
             <p>{page.description[locale]}</p>
             {slug !== "contact" && (
               <Button locale={locale}>

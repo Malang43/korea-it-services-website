@@ -1,0 +1,60 @@
+{
+  "query": "Onsite Smart Hands Korea",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "Onsite It Support - to Seoul, South Korea | Kompass",
+        "url": "https://kr.kompass.com/c/onsite-it-support/kr103739/"
+      },
+      {
+        "title": "SmartHands & IMAC – XSi",
+        "url": "https://xsnet.com/smarthands-imac/"
+      },
+      {
+        "title": "Smart Hands Service in Korea | SNS KOREA",
+        "url": "https://www.snskoreatech.com/smart-hands.php"
+      },
+      {
+        "title": "Onsiteitdesk.com Company Profile - TechBehemoths",
+        "url": "https://techbehemoths.com/company/onsiteitdeskcom"
+      },
+      {
+        "title": "Smart Hands Services | Onsite IT & Data Center Support | ITDW Group",
+        "url": "https://www.itdwgroup.com/smart-hands"
+      },
+      {
+        "title": "Onsite IT Support Reviews & Services | Goodfirms",
+        "url": "https://www.goodfirms.co/company/onsite-it-support"
+      },
+      {
+        "title": "Supportwave | IT Skills Partner for MSPs: Engineers & Helpdesk",
+        "url": "https://www.supportwave.com/"
+      },
+      {
+        "title": "Naindeep Kour - DivinityLinx Tech | LinkedIn",
+        "url": "https://in.linkedin.com/in/naindeep-kour-64130a403"
+      },
+      {
+        "title": "문의하기 | 에스엔에스코리아",
+        "url": "https://snskoreatech.com/ko/contact.php"
+      },
+      {
+        "title": "Paramjit Kour - DivinityLinx Tech | LinkedIn",
+        "url": "https://in.linkedin.com/in/paramjit-kour-643313372"
+      },
+      {
+        "title": "IT, Internet, R&D Services in South Korea | Kompass",
+        "url": "https://kr.kompass.com/x/service/s/it-internet-r-d/12/"
+      },
+      {
+        "title": "Retailers | IT Remotehands Service",
+        "url": "https://retailersinternational.co.kr/"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

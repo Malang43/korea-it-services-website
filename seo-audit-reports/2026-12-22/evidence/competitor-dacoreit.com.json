@@ -1,0 +1,1481 @@
+{
+  "domain": "dacoreit.com",
+  "checkedAt": "2026-12-21T20:21:23.735Z",
+  "pages": [
+    {
+      "status": 200,
+      "finalUrl": "https://dacoreit.com/",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html;charset=utf-8",
+      "elapsedMs": 1828,
+      "bytes": 462572,
+      "url": "https://dacoreit.com/",
+      "title": "IT Field Services &amp; Infrastructure Support | DacoreIT",
+      "description": "DacoreIT supports IT teams and MSPs with on-site field services, Smart Hands, data center support, IMAC, network support and IT asset disposition.",
+      "canonical": "https://dacoreit.com",
+      "h1": [
+        "Global IT Field Services &amp; Infrastructure Support"
+      ],
+      "h2": [
+        "DacoreIT – Global IT Field Services, Delivered Locally",
+        "We are dedicated to serve you all time.",
+        "Keeping Your Infrastructure Running, Anywhere in the World",
+        "We serve a wide variety of industries",
+        "Reliable IT Support, Delivered by Local Engineers",
+        "Our Latest Blog",
+        "Looking for the Best IT Business Solutions?",
+        "How can we help you?",
+        "Let’s start now"
+      ],
+      "hreflang": [],
+      "links": [
+        {
+          "url": "https://dacoreit.com/#main",
+          "anchor": "Skip to content"
+        },
+        {
+          "url": "https://maps.app.goo.gl/XM3k1kuVoeGrzb1m9",
+          "anchor": "Krásova, 130 00 Praha 3-Žižkov, Czechia"
+        },
+        {
+          "url": "https://api.whatsapp.com/send?phone=998934021465",
+          "anchor": "WhatsApp"
+        },
+        {
+          "url": "tel:+420773109205",
+          "anchor": "+420 773 109 205"
+        },
+        {
+          "url": "mailto:info@dacoreit.com",
+          "anchor": "info@dacoreit.com"
+        },
+        {
+          "url": "https://dacoreit.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://dacoreit.com/services",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://dacoreit.com/services",
+          "anchor": "View all →"
+        },
+        {
+          "url": "https://dacoreit.com/service/field-services",
+          "anchor": "Field Services"
+        },
+        {
+          "url": "https://dacoreit.com/service/smart-hands",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://dacoreit.com/service/data-center-support",
+          "anchor": "Data Center Support"
+        },
+        {
+          "url": "https://dacoreit.com/service/imac-services",
+          "anchor": "IMAC Services"
+        },
+        {
+          "url": "https://dacoreit.com/service/network-support",
+          "anchor": "Network Support"
+        },
+        {
+          "url": "https://dacoreit.com/service/it-asset-disposition",
+          "anchor": "IT Asset Disposition"
+        },
+        {
+          "url": "https://dacoreit.com/service/managed-it-services",
+          "anchor": "Managed IT Services"
+        },
+        {
+          "url": "https://dacoreit.com/service/crm-development",
+          "anchor": "CRM Development"
+        },
+        {
+          "url": "https://dacoreit.com/service/erp-services",
+          "anchor": "ERP Services"
+        },
+        {
+          "url": "https://dacoreit.com/service/field-services",
+          "anchor": "Field Services Fast, on-site IT support worldwide — covering hardware, networking, and system issues with certified engineers. Read more"
+        },
+        {
+          "url": "https://dacoreit.com/about",
+          "anchor": "About Us"
+        },
+        {
+          "url": "https://dacoreit.com/case-studies",
+          "anchor": "Case Studies"
+        },
+        {
+          "url": "https://dacoreit.com/blog",
+          "anchor": "Blog"
+        },
+        {
+          "url": "https://dacoreit.com/careers",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://dacoreit.com/contact",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://dacoreit.com/join-us/engineer",
+          "anchor": "Join as an engineer Apply to work on projects worldwide."
+        },
+        {
+          "url": "https://dacoreit.com/join-us/partner",
+          "anchor": "Become a partner MSPs, integrators and service partners."
+        },
+        {
+          "url": "https://dacoreit.com/contact",
+          "anchor": "Request IT Support"
+        },
+        {
+          "url": "https://dacoreit.com/contact",
+          "anchor": "Book a Call"
+        },
+        {
+          "url": "https://dacoreit.com/contact",
+          "anchor": "Discuss a Project"
+        },
+        {
+          "url": "https://dacoreit.com/service/crm-development",
+          "anchor": "CRM Development"
+        },
+        {
+          "url": "https://dacoreit.com/service/erp-services",
+          "anchor": "ERP Services"
+        },
+        {
+          "url": "https://dacoreit.com/service/field-services",
+          "anchor": "Field Services"
+        },
+        {
+          "url": "https://dacoreit.com/service/smart-hands",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://dacoreit.com/service/data-center-support",
+          "anchor": "Data Center Support"
+        },
+        {
+          "url": "https://dacoreit.com/service/imac-services",
+          "anchor": "IMAC Services"
+        },
+        {
+          "url": "https://dacoreit.com/service/network-support",
+          "anchor": "Network Support"
+        },
+        {
+          "url": "https://dacoreit.com/service/it-asset-disposition",
+          "anchor": "IT Asset Disposition"
+        },
+        {
+          "url": "https://dacoreit.com/service/managed-it-services",
+          "anchor": "Managed IT Services"
+        },
+        {
+          "url": "https://dacoreit.com/service/crm-development",
+          "anchor": "CRM Development"
+        },
+        {
+          "url": "https://dacoreit.com/service/erp-services",
+          "anchor": "ERP Services"
+        },
+        {
+          "url": "https://dacoreit.com/service/field-services",
+          "anchor": "Field Services"
+        },
+        {
+          "url": "https://dacoreit.com/service/smart-hands",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://dacoreit.com/service/data-center-support",
+          "anchor": "Data Center Support"
+        },
+        {
+          "url": "https://dacoreit.com/service/imac-services",
+          "anchor": "IMAC Services"
+        },
+        {
+          "url": "https://dacoreit.com/service/network-support",
+          "anchor": "Network Support"
+        },
+        {
+          "url": "https://dacoreit.com/service/it-asset-disposition",
+          "anchor": "IT Asset Disposition"
+        },
+        {
+          "url": "https://dacoreit.com/service/managed-it-services",
+          "anchor": "Managed IT Services"
+        },
+        {
+          "url": "tel:+420773109205",
+          "anchor": "Call for help +420 773 109 205"
+        },
+        {
+          "url": "https://dacoreit.com/about",
+          "anchor": "More about us"
+        },
+        {
+          "url": "https://dacoreit.com/services",
+          "anchor": "All services"
+        },
+        {
+          "url": "https://dacoreit.com/service/field-services",
+          "anchor": "Field Services Fast, on-site IT support worldwide — covering hardware, networking, and system issues with certified engineers."
+        },
+        {
+          "url": "https://dacoreit.com/service/smart-hands",
+          "anchor": "Smart Hands Authorized on-site engineers who carry out defined physical tasks under your remote team&#39;s direction."
+        },
+        {
+          "url": "https://dacoreit.com/service/data-center-support",
+          "anchor": "Data Center Support Support for USB installations, cabling, power checks, and hardware integration in servers."
+        },
+        {
+          "url": "https://dacoreit.com/service/imac-services",
+          "anchor": "IMAC Services Efficient install, move, add, and change services for desktops, laptops, and network devices."
+        },
+        {
+          "url": "https://dacoreit.com/service/network-support",
+          "anchor": "Network Support End-to-end network setup, including switches, routers, cabling, and rack installations."
+        },
+        {
+          "url": "https://dacoreit.com/service/it-asset-disposition",
+          "anchor": "IT Asset Disposition Accountable retirement of laptops and IT equipment, from return to final disposition."
+        },
+        {
+          "url": "https://dacoreit.com/service/managed-it-services",
+          "anchor": "Managed IT Services Structured support desk triage with on-site field escalation for your customers."
+        },
+        {
+          "url": "https://dacoreit.com/case-studies",
+          "anchor": "All case studies"
+        },
+        {
+          "url": "https://dacoreit.com/case-studies/multi-site-retail-field-services",
+          "anchor": "01 · Field Services Coordinating a 12-Site Retail Hardware Refresh"
+        },
+        {
+          "url": "https://dacoreit.com/case-studies/colocation-smart-hands-rack-changes",
+          "anchor": "02 · Smart Hands Remote-Led Rack Changes in a Colocation Facility"
+        },
+        {
+          "url": "https://dacoreit.com/case-studies/data-center-server-hardware-refresh",
+          "anchor": "03 · Data Center Support Planned Server Hardware Replacement with Change Control"
+        },
+        {
+          "url": "https://dacoreit.com/case-studies/new-office-workstation-imac-rollout",
+          "anchor": "04 · IMAC Services Equipping a New Satellite Office for Day-One Readiness"
+        },
+        {
+          "url": "https://dacoreit.com/case-studies/warehouse-wireless-network-support",
+          "anchor": "05 · Network Support Wireless Refresh Across Four Logistics Depots"
+        },
+        {
+          "url": "https://dacoreit.com/case-studies/remote-laptop-retirement-itad",
+          "anchor": "06 · ITAD Accountable Retirement of 240 Remote-Work Laptops"
+        },
+        {
+          "url": "https://dacoreit.com/case-studies/managed-it-support-escalation-model",
+          "anchor": "07 · Managed IT Services Building a Repeatable Support Desk and Field Escalation Model"
+        },
+        {
+          "url": "https://dacoreit.com/blog",
+          "anchor": "All posts"
+        },
+        {
+          "url": "https://dacoreit.com/blog/the-hidden-cost-of-aging-it-hardware-repair-replace-or-retire",
+          "anchor": "Guide The Hidden Cost of Aging IT Hardware: Repair, Replace, or Retire? Read more"
+        },
+        {
+          "url": "https://dacoreit.com/blog/new-office-it-setup-checklist",
+          "anchor": "Guide New Office IT Setup Checklist: 10 Checks Before Opening Day Read more"
+        },
+        {
+          "url": "https://dacoreit.com/blog/dacoreit-successfully-completes-windows-11-migration-project-in-paris",
+          "anchor": "Windows Migration DacoreIT Successfully Completes Windows 11 Migration Project in Paris Read more"
+        },
+        {
+          "url": "https://dacoreit.com/blog/regional-manager-limited-time-management",
+          "anchor": "IT Support Mastering IT Support: How DacoreIT Keeps Businesses Ahead of the Curve Read more"
+        },
+        {
+          "url": "https://dacoreit.com/blog/organisational-teams-of-the-are-just-like-families",
+          "anchor": "Our Culture Organizational teams of DacoreIT are just like families Read more"
+        },
+        {
+          "url": "https://dacoreit.com/contact",
+          "anchor": "Get a quote"
+        },
+        {
+          "url": "tel:+420773109205",
+          "anchor": "+420 773 109 205"
+        },
+        {
+          "url": "https://dacoreit.com/contact#contact",
+          "anchor": "Service Support Request onsite or remote IT support, or get a quote for your project. Request IT Support"
+        },
+        {
+          "url": "https://dacoreit.com/join-us/engineer#apply",
+          "anchor": "Engineer Application Join DacoreIT as a field engineer and work on projects worldwide. Apply as an engineer"
+        },
+        {
+          "url": "https://dacoreit.com/join-us/partner#apply",
+          "anchor": "Partnership Work with DacoreIT as a partner or service provider. Become a partner"
+        },
+        {
+          "url": "tel:+420773109205",
+          "anchor": "Call us +420 773 109 205"
+        },
+        {
+          "url": "https://api.whatsapp.com/send?phone=998934021465",
+          "anchor": "WhatsApp Chat with us"
+        },
+        {
+          "url": "mailto:info@dacoreit.com",
+          "anchor": "Email info@dacoreit.com"
+        },
+        {
+          "url": "https://maps.app.goo.gl/XM3k1kuVoeGrzb1m9",
+          "anchor": "Office Krásova, 130 00 Praha 3-Žižkov, Czechia"
+        },
+        {
+          "url": "https://www.linkedin.com/company/dacoreit/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.facebook.com/dacoreit",
+          "anchor": ""
+        },
+        {
+          "url": "https://dacoreit.com/contact",
+          "anchor": "Get a quote now"
+        },
+        {
+          "url": "https://www.linkedin.com/company/dacoreit/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.facebook.com/dacoreit",
+          "anchor": ""
+        },
+        {
+          "url": "https://api.whatsapp.com/send?phone=998934021465",
+          "anchor": ""
+        },
+        {
+          "url": "https://dacoreit.com/service/crm-development",
+          "anchor": "CRM Development"
+        },
+        {
+          "url": "https://dacoreit.com/service/erp-services",
+          "anchor": "ERP Services"
+        },
+        {
+          "url": "https://dacoreit.com/service/field-services",
+          "anchor": "Field Services"
+        },
+        {
+          "url": "https://dacoreit.com/service/smart-hands",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://dacoreit.com/service/data-center-support",
+          "anchor": "Data Center Support"
+        },
+        {
+          "url": "https://dacoreit.com/service/imac-services",
+          "anchor": "IMAC Services"
+        },
+        {
+          "url": "https://dacoreit.com/service/network-support",
+          "anchor": "Network Support"
+        },
+        {
+          "url": "https://dacoreit.com/service/it-asset-disposition",
+          "anchor": "IT Asset Disposition"
+        },
+        {
+          "url": "https://dacoreit.com/service/managed-it-services",
+          "anchor": "Managed IT Services"
+        },
+        {
+          "url": "https://dacoreit.com/about",
+          "anchor": "About Us"
+        },
+        {
+          "url": "https://dacoreit.com/case-studies",
+          "anchor": "Case Studies"
+        },
+        {
+          "url": "https://dacoreit.com/blog",
+          "anchor": "Blog"
+        },
+        {
+          "url": "https://dacoreit.com/careers",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://dacoreit.com/join-us/engineer",
+          "anchor": "Engineer Application"
+        },
+        {
+          "url": "https://dacoreit.com/join-us/partner",
+          "anchor": "Partnership"
+        },
+        {
+          "url": "https://dacoreit.com/contact",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://dacoreit.com/feedback",
+          "anchor": "Feedback"
+        },
+        {
+          "url": "https://dacoreit.com/privacy-policy",
+          "anchor": "Privacy Policy"
+        },
+        {
+          "url": "https://maps.app.goo.gl/XM3k1kuVoeGrzb1m9",
+          "anchor": "Prague , Czech Republic Krásova, 130 00 Praha 3-Žižkov, Czechia"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=50.1396201,13.9647675",
+          "anchor": "Stochov , Czech Republic Petra Bezruče 126, 273 03 Stochov, Czech Republic"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Al+Salam+Tecom+Tower%2C+Dubai",
+          "anchor": "Dubai , United Arab Emirates Office 3108, Salam Tower Tecom, Dubai"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Zafar+Diyor+119A%2C+Mirzo+Ulugbek+district%2C+Tashkent",
+          "anchor": "Tashkent , Uzbekistan Zafar Diyor 119A, Mirzo Ulugbek district, Tashkent"
+        },
+        {
+          "url": "https://maps.app.goo.gl/x5ets9GDHHNV3qhGA",
+          "anchor": "Namangan , Uzbekistan Namangan Region, Namangan City, Obi-Hayot Street, Building 10, 160100"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=467+Block+G4+Johar+Town%2C+Lahore%2C+Pakistan",
+          "anchor": "Lahore , Pakistan House # 467, Block G-4, M A Johar Town, Lahore"
+        },
+        {
+          "url": "tel:+420773109205",
+          "anchor": "+420 773 109 205"
+        },
+        {
+          "url": "mailto:info@dacoreit.com",
+          "anchor": "info@dacoreit.com"
+        }
+      ],
+      "schemas": [
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "@id": "https://dacoreit.com/#organization",
+            "name": "DacoreIT",
+            "legalName": "DacoreIT – Digital Association IT Services",
+            "url": "https://dacoreit.com",
+            "logo": "https://dacoreit.com/brand/logo-dark.png",
+            "image": "https://dacoreit.com/og.jpg",
+            "description": "Since 2012, DacoreIT has provided onsite and remote IT support across 140+ countries, from Smart Hands and IMAC to data center support and ITAD. With offices in Czech Republic, Uzbekistan, Pakistan and UAE.",
+            "slogan": "With passion we work, beyond expectations we deliver.",
+            "email": "info@dacoreit.com",
+            "telephone": "+420 773 109 205",
+            "foundingDate": "2012",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Krásova",
+              "postalCode": "130 00",
+              "addressLocality": "Praha 3-Žižkov",
+              "addressCountry": "CZ"
+            },
+            "location": [
+              {
+                "@type": "Place",
+                "name": "DacoreIT Prague",
+                "address": "Krásova, 130 00 Praha 3-Žižkov, Czechia"
+              },
+              {
+                "@type": "Place",
+                "name": "DacoreIT Stochov",
+                "address": "Petra Bezruče 126, 273 03 Stochov, Czech Republic"
+              },
+              {
+                "@type": "Place",
+                "name": "DacoreIT Dubai",
+                "address": "Office 3108, Salam Tower Tecom, Dubai"
+              },
+              {
+                "@type": "Place",
+                "name": "DacoreIT Tashkent",
+                "address": "Zafar Diyor 119A, Mirzo Ulugbek district, Tashkent"
+              },
+              {
+                "@type": "Place",
+                "name": "DacoreIT Namangan",
+                "address": "Namangan Region, Namangan City, Obi-Hayot Street, Building 10, 160100"
+              },
+              {
+                "@type": "Place",
+                "name": "DacoreIT Lahore",
+                "address": "House # 467, Block G-4, M A Johar Town, Lahore"
+              }
+            ],
+            "areaServed": [
+              "Europe",
+              "Middle East",
+              "Africa",
+              "Asia-Pacific",
+              "Latin America",
+              "North America"
+            ],
+            "knowsAbout": [
+              "CRM Development",
+              "ERP Services",
+              "Field Services",
+              "Smart Hands",
+              "Data Center Support",
+              "IMAC Services",
+              "Network Support",
+              "IT Asset Disposition",
+              "Managed IT Services"
+            ],
+            "contactPoint": [
+              {
+                "@type": "ContactPoint",
+                "contactType": "customer support",
+                "email": "info@dacoreit.com",
+                "telephone": "+420 773 109 205",
+                "availableLanguage": [
+                  "English"
+                ]
+              }
+            ],
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "IT field services",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "CRM Development",
+                    "url": "https://dacoreit.com/service/crm-development"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "ERP Services",
+                    "url": "https://dacoreit.com/service/erp-services"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Field Services",
+                    "url": "https://dacoreit.com/service/field-services"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Smart Hands",
+                    "url": "https://dacoreit.com/service/smart-hands"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Data Center Support",
+                    "url": "https://dacoreit.com/service/data-center-support"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "IMAC Services",
+                    "url": "https://dacoreit.com/service/imac-services"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Network Support",
+                    "url": "https://dacoreit.com/service/network-support"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "IT Asset Disposition",
+                    "url": "https://dacoreit.com/service/it-asset-disposition"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Managed IT Services",
+                    "url": "https://dacoreit.com/service/managed-it-services"
+                  }
+                }
+              ]
+            },
+            "sameAs": [
+              "https://www.linkedin.com/company/dacoreit/",
+              "https://www.facebook.com/dacoreit"
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "@id": "https://dacoreit.com/#website",
+            "url": "https://dacoreit.com",
+            "name": "DacoreIT",
+            "publisher": {
+              "@id": "https://dacoreit.com/#organization"
+            }
+          }
+        ]
+      ],
+      "textLength": 6705,
+      "korean": false,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "smart hands",
+        "smart hand",
+        "field service",
+        "rack",
+        "MSP"
+      ]
+    },
+    {
+      "status": 200,
+      "finalUrl": "https://dacoreit.com/service/field-services",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html;charset=utf-8",
+      "elapsedMs": 422,
+      "bytes": 389080,
+      "url": "https://dacoreit.com/service/field-services",
+      "title": "On-Site IT Field Services for MSPs | DacoreIT",
+      "description": "Extend your IT delivery with on-site engineers for hardware installation, device support, and coordinated rollouts across customer locations.",
+      "canonical": "https://dacoreit.com/service/field-services",
+      "h1": [
+        "On-Site IT Field Services for MSPs and Integrators"
+      ],
+      "h2": [
+        "Field Services",
+        "Other services",
+        "Let’s start now"
+      ],
+      "hreflang": [],
+      "links": [
+        {
+          "url": "https://dacoreit.com/service/field-services#main",
+          "anchor": "Skip to content"
+        },
+        {
+          "url": "https://maps.app.goo.gl/XM3k1kuVoeGrzb1m9",
+          "anchor": "Krásova, 130 00 Praha 3-Žižkov, Czechia"
+        },
+        {
+          "url": "https://api.whatsapp.com/send?phone=998934021465",
+          "anchor": "WhatsApp"
+        },
+        {
+          "url": "tel:+420773109205",
+          "anchor": "+420 773 109 205"
+        },
+        {
+          "url": "mailto:info@dacoreit.com",
+          "anchor": "info@dacoreit.com"
+        },
+        {
+          "url": "https://dacoreit.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://dacoreit.com/services",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://dacoreit.com/services",
+          "anchor": "View all →"
+        },
+        {
+          "url": "https://dacoreit.com/service/field-services",
+          "anchor": "Field Services"
+        },
+        {
+          "url": "https://dacoreit.com/service/smart-hands",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://dacoreit.com/service/data-center-support",
+          "anchor": "Data Center Support"
+        },
+        {
+          "url": "https://dacoreit.com/service/imac-services",
+          "anchor": "IMAC Services"
+        },
+        {
+          "url": "https://dacoreit.com/service/network-support",
+          "anchor": "Network Support"
+        },
+        {
+          "url": "https://dacoreit.com/service/it-asset-disposition",
+          "anchor": "IT Asset Disposition"
+        },
+        {
+          "url": "https://dacoreit.com/service/managed-it-services",
+          "anchor": "Managed IT Services"
+        },
+        {
+          "url": "https://dacoreit.com/service/crm-development",
+          "anchor": "CRM Development"
+        },
+        {
+          "url": "https://dacoreit.com/service/erp-services",
+          "anchor": "ERP Services"
+        },
+        {
+          "url": "https://dacoreit.com/service/field-services",
+          "anchor": "Field Services Fast, on-site IT support worldwide — covering hardware, networking, and system issues with certified engineers. Read more"
+        },
+        {
+          "url": "https://dacoreit.com/about",
+          "anchor": "About Us"
+        },
+        {
+          "url": "https://dacoreit.com/case-studies",
+          "anchor": "Case Studies"
+        },
+        {
+          "url": "https://dacoreit.com/blog",
+          "anchor": "Blog"
+        },
+        {
+          "url": "https://dacoreit.com/careers",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://dacoreit.com/contact",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://dacoreit.com/join-us/engineer",
+          "anchor": "Join as an engineer Apply to work on projects worldwide."
+        },
+        {
+          "url": "https://dacoreit.com/join-us/partner",
+          "anchor": "Become a partner MSPs, integrators and service partners."
+        },
+        {
+          "url": "https://dacoreit.com/contact",
+          "anchor": "Request IT Support"
+        },
+        {
+          "url": "https://dacoreit.com/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://dacoreit.com/services",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://dacoreit.com/service/field-services#contact",
+          "anchor": "Let’s start now"
+        },
+        {
+          "url": "tel:+420773109205",
+          "anchor": "+420 773 109 205"
+        },
+        {
+          "url": "https://dacoreit.com/service/field-services#contact",
+          "anchor": "Contact us now +420 773 109 205"
+        },
+        {
+          "url": "https://dacoreit.com/service/smart-hands",
+          "anchor": "Smart Hands Authorized on-site engineers who carry out defined physical tasks under your remote team&#39;s direction."
+        },
+        {
+          "url": "https://dacoreit.com/service/data-center-support",
+          "anchor": "Data Center Support Support for USB installations, cabling, power checks, and hardware integration in servers."
+        },
+        {
+          "url": "https://dacoreit.com/service/imac-services",
+          "anchor": "IMAC Services Efficient install, move, add, and change services for desktops, laptops, and network devices."
+        },
+        {
+          "url": "https://dacoreit.com/service/network-support",
+          "anchor": "Network Support End-to-end network setup, including switches, routers, cabling, and rack installations."
+        },
+        {
+          "url": "tel:+420773109205",
+          "anchor": "Call us +420 773 109 205"
+        },
+        {
+          "url": "https://api.whatsapp.com/send?phone=998934021465",
+          "anchor": "WhatsApp Chat with us"
+        },
+        {
+          "url": "mailto:info@dacoreit.com",
+          "anchor": "Email info@dacoreit.com"
+        },
+        {
+          "url": "https://maps.app.goo.gl/XM3k1kuVoeGrzb1m9",
+          "anchor": "Office Krásova, 130 00 Praha 3-Žižkov, Czechia"
+        },
+        {
+          "url": "https://www.linkedin.com/company/dacoreit/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.facebook.com/dacoreit",
+          "anchor": ""
+        },
+        {
+          "url": "https://dacoreit.com/contact",
+          "anchor": "Get a quote now"
+        },
+        {
+          "url": "https://www.linkedin.com/company/dacoreit/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.facebook.com/dacoreit",
+          "anchor": ""
+        },
+        {
+          "url": "https://api.whatsapp.com/send?phone=998934021465",
+          "anchor": ""
+        },
+        {
+          "url": "https://dacoreit.com/service/crm-development",
+          "anchor": "CRM Development"
+        },
+        {
+          "url": "https://dacoreit.com/service/erp-services",
+          "anchor": "ERP Services"
+        },
+        {
+          "url": "https://dacoreit.com/service/field-services",
+          "anchor": "Field Services"
+        },
+        {
+          "url": "https://dacoreit.com/service/smart-hands",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://dacoreit.com/service/data-center-support",
+          "anchor": "Data Center Support"
+        },
+        {
+          "url": "https://dacoreit.com/service/imac-services",
+          "anchor": "IMAC Services"
+        },
+        {
+          "url": "https://dacoreit.com/service/network-support",
+          "anchor": "Network Support"
+        },
+        {
+          "url": "https://dacoreit.com/service/it-asset-disposition",
+          "anchor": "IT Asset Disposition"
+        },
+        {
+          "url": "https://dacoreit.com/service/managed-it-services",
+          "anchor": "Managed IT Services"
+        },
+        {
+          "url": "https://dacoreit.com/about",
+          "anchor": "About Us"
+        },
+        {
+          "url": "https://dacoreit.com/case-studies",
+          "anchor": "Case Studies"
+        },
+        {
+          "url": "https://dacoreit.com/blog",
+          "anchor": "Blog"
+        },
+        {
+          "url": "https://dacoreit.com/careers",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://dacoreit.com/join-us/engineer",
+          "anchor": "Engineer Application"
+        },
+        {
+          "url": "https://dacoreit.com/join-us/partner",
+          "anchor": "Partnership"
+        },
+        {
+          "url": "https://dacoreit.com/contact",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://dacoreit.com/feedback",
+          "anchor": "Feedback"
+        },
+        {
+          "url": "https://dacoreit.com/privacy-policy",
+          "anchor": "Privacy Policy"
+        },
+        {
+          "url": "https://maps.app.goo.gl/XM3k1kuVoeGrzb1m9",
+          "anchor": "Prague , Czech Republic Krásova, 130 00 Praha 3-Žižkov, Czechia"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=50.1396201,13.9647675",
+          "anchor": "Stochov , Czech Republic Petra Bezruče 126, 273 03 Stochov, Czech Republic"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Al+Salam+Tecom+Tower%2C+Dubai",
+          "anchor": "Dubai , United Arab Emirates Office 3108, Salam Tower Tecom, Dubai"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Zafar+Diyor+119A%2C+Mirzo+Ulugbek+district%2C+Tashkent",
+          "anchor": "Tashkent , Uzbekistan Zafar Diyor 119A, Mirzo Ulugbek district, Tashkent"
+        },
+        {
+          "url": "https://maps.app.goo.gl/x5ets9GDHHNV3qhGA",
+          "anchor": "Namangan , Uzbekistan Namangan Region, Namangan City, Obi-Hayot Street, Building 10, 160100"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=467+Block+G4+Johar+Town%2C+Lahore%2C+Pakistan",
+          "anchor": "Lahore , Pakistan House # 467, Block G-4, M A Johar Town, Lahore"
+        },
+        {
+          "url": "tel:+420773109205",
+          "anchor": "+420 773 109 205"
+        },
+        {
+          "url": "mailto:info@dacoreit.com",
+          "anchor": "info@dacoreit.com"
+        }
+      ],
+      "schemas": [
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "name": "Field Services",
+            "serviceType": "Field Services",
+            "description": "DacoreIT delivers fast, reliable on-site IT support across the globe. Whether it’s hardware installation, troubleshooting, or network upgrades, our certified field engineers are available 24/7 to support your business operations. With a strong presence across APAC, EMEA, and AMERICAS, we ensure timely response, consistent quality, and seamless service delivery — anywhere you need us.",
+            "url": "https://dacoreit.com/service/field-services",
+            "image": "https://erp.dacoreit.com/api/v1/website/public/media/website/22871e6c43dd486db43435fd330f9826.webp",
+            "provider": {
+              "@id": "https://dacoreit.com/#organization",
+              "@type": "Organization",
+              "name": "DacoreIT",
+              "url": "https://dacoreit.com"
+            },
+            "areaServed": [
+              "Europe",
+              "Middle East",
+              "Africa",
+              "Asia-Pacific",
+              "Latin America",
+              "North America"
+            ]
+          }
+        ],
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://dacoreit.com"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Services",
+              "item": "https://dacoreit.com/services"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "On-Site IT Field Services for MSPs and Integrators",
+              "item": "https://dacoreit.com/service/field-services"
+            }
+          ]
+        }
+      ],
+      "textLength": 3538,
+      "korean": false,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "smart hands",
+        "smart hand",
+        "field service",
+        "rack",
+        "MSP"
+      ]
+    },
+    {
+      "status": 200,
+      "finalUrl": "https://dacoreit.com/service/smart-hands",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html;charset=utf-8",
+      "elapsedMs": 859,
+      "bytes": 390368,
+      "url": "https://dacoreit.com/service/smart-hands",
+      "title": "Data Center Smart Hands Services | DacoreIT",
+      "description": "Smart Hands support for device checks, cable tracing and patching, rack and stack, approved hardware swaps, and closeout records for remote IT teams.",
+      "canonical": "https://dacoreit.com/service/smart-hands",
+      "h1": [
+        "Smart Hands for Data Centers and Colocation"
+      ],
+      "h2": [
+        "Smart Hands",
+        "Other services",
+        "Let’s start now"
+      ],
+      "hreflang": [],
+      "links": [
+        {
+          "url": "https://dacoreit.com/service/smart-hands#main",
+          "anchor": "Skip to content"
+        },
+        {
+          "url": "https://maps.app.goo.gl/XM3k1kuVoeGrzb1m9",
+          "anchor": "Krásova, 130 00 Praha 3-Žižkov, Czechia"
+        },
+        {
+          "url": "https://api.whatsapp.com/send?phone=998934021465",
+          "anchor": "WhatsApp"
+        },
+        {
+          "url": "tel:+420773109205",
+          "anchor": "+420 773 109 205"
+        },
+        {
+          "url": "mailto:info@dacoreit.com",
+          "anchor": "info@dacoreit.com"
+        },
+        {
+          "url": "https://dacoreit.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://dacoreit.com/services",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://dacoreit.com/services",
+          "anchor": "View all →"
+        },
+        {
+          "url": "https://dacoreit.com/service/field-services",
+          "anchor": "Field Services"
+        },
+        {
+          "url": "https://dacoreit.com/service/smart-hands",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://dacoreit.com/service/data-center-support",
+          "anchor": "Data Center Support"
+        },
+        {
+          "url": "https://dacoreit.com/service/imac-services",
+          "anchor": "IMAC Services"
+        },
+        {
+          "url": "https://dacoreit.com/service/network-support",
+          "anchor": "Network Support"
+        },
+        {
+          "url": "https://dacoreit.com/service/it-asset-disposition",
+          "anchor": "IT Asset Disposition"
+        },
+        {
+          "url": "https://dacoreit.com/service/managed-it-services",
+          "anchor": "Managed IT Services"
+        },
+        {
+          "url": "https://dacoreit.com/service/crm-development",
+          "anchor": "CRM Development"
+        },
+        {
+          "url": "https://dacoreit.com/service/erp-services",
+          "anchor": "ERP Services"
+        },
+        {
+          "url": "https://dacoreit.com/service/field-services",
+          "anchor": "Field Services Fast, on-site IT support worldwide — covering hardware, networking, and system issues with certified engineers. Read more"
+        },
+        {
+          "url": "https://dacoreit.com/about",
+          "anchor": "About Us"
+        },
+        {
+          "url": "https://dacoreit.com/case-studies",
+          "anchor": "Case Studies"
+        },
+        {
+          "url": "https://dacoreit.com/blog",
+          "anchor": "Blog"
+        },
+        {
+          "url": "https://dacoreit.com/careers",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://dacoreit.com/contact",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://dacoreit.com/join-us/engineer",
+          "anchor": "Join as an engineer Apply to work on projects worldwide."
+        },
+        {
+          "url": "https://dacoreit.com/join-us/partner",
+          "anchor": "Become a partner MSPs, integrators and service partners."
+        },
+        {
+          "url": "https://dacoreit.com/contact",
+          "anchor": "Request IT Support"
+        },
+        {
+          "url": "https://dacoreit.com/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://dacoreit.com/services",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://dacoreit.com/service/smart-hands#contact",
+          "anchor": "Let’s start now"
+        },
+        {
+          "url": "tel:+420773109205",
+          "anchor": "+420 773 109 205"
+        },
+        {
+          "url": "https://dacoreit.com/service/smart-hands#contact",
+          "anchor": "Contact us now +420 773 109 205"
+        },
+        {
+          "url": "https://dacoreit.com/service/data-center-support",
+          "anchor": "Data Center Support Support for USB installations, cabling, power checks, and hardware integration in servers."
+        },
+        {
+          "url": "https://dacoreit.com/service/imac-services",
+          "anchor": "IMAC Services Efficient install, move, add, and change services for desktops, laptops, and network devices."
+        },
+        {
+          "url": "https://dacoreit.com/service/network-support",
+          "anchor": "Network Support End-to-end network setup, including switches, routers, cabling, and rack installations."
+        },
+        {
+          "url": "https://dacoreit.com/service/it-asset-disposition",
+          "anchor": "IT Asset Disposition Accountable retirement of laptops and IT equipment, from return to final disposition."
+        },
+        {
+          "url": "tel:+420773109205",
+          "anchor": "Call us +420 773 109 205"
+        },
+        {
+          "url": "https://api.whatsapp.com/send?phone=998934021465",
+          "anchor": "WhatsApp Chat with us"
+        },
+        {
+          "url": "mailto:info@dacoreit.com",
+          "anchor": "Email info@dacoreit.com"
+        },
+        {
+          "url": "https://maps.app.goo.gl/XM3k1kuVoeGrzb1m9",
+          "anchor": "Office Krásova, 130 00 Praha 3-Žižkov, Czechia"
+        },
+        {
+          "url": "https://www.linkedin.com/company/dacoreit/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.facebook.com/dacoreit",
+          "anchor": ""
+        },
+        {
+          "url": "https://dacoreit.com/contact",
+          "anchor": "Get a quote now"
+        },
+        {
+          "url": "https://www.linkedin.com/company/dacoreit/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.facebook.com/dacoreit",
+          "anchor": ""
+        },
+        {
+          "url": "https://api.whatsapp.com/send?phone=998934021465",
+          "anchor": ""
+        },
+        {
+          "url": "https://dacoreit.com/service/crm-development",
+          "anchor": "CRM Development"
+        },
+        {
+          "url": "https://dacoreit.com/service/erp-services",
+          "anchor": "ERP Services"
+        },
+        {
+          "url": "https://dacoreit.com/service/field-services",
+          "anchor": "Field Services"
+        },
+        {
+          "url": "https://dacoreit.com/service/smart-hands",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://dacoreit.com/service/data-center-support",
+          "anchor": "Data Center Support"
+        },
+        {
+          "url": "https://dacoreit.com/service/imac-services",
+          "anchor": "IMAC Services"
+        },
+        {
+          "url": "https://dacoreit.com/service/network-support",
+          "anchor": "Network Support"
+        },
+        {
+          "url": "https://dacoreit.com/service/it-asset-disposition",
+          "anchor": "IT Asset Disposition"
+        },
+        {
+          "url": "https://dacoreit.com/service/managed-it-services",
+          "anchor": "Managed IT Services"
+        },
+        {
+          "url": "https://dacoreit.com/about",
+          "anchor": "About Us"
+        },
+        {
+          "url": "https://dacoreit.com/case-studies",
+          "anchor": "Case Studies"
+        },
+        {
+          "url": "https://dacoreit.com/blog",
+          "anchor": "Blog"
+        },
+        {
+          "url": "https://dacoreit.com/careers",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://dacoreit.com/join-us/engineer",
+          "anchor": "Engineer Application"
+        },
+        {
+          "url": "https://dacoreit.com/join-us/partner",
+          "anchor": "Partnership"
+        },
+        {
+          "url": "https://dacoreit.com/contact",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://dacoreit.com/feedback",
+          "anchor": "Feedback"
+        },
+        {
+          "url": "https://dacoreit.com/privacy-policy",
+          "anchor": "Privacy Policy"
+        },
+        {
+          "url": "https://maps.app.goo.gl/XM3k1kuVoeGrzb1m9",
+          "anchor": "Prague , Czech Republic Krásova, 130 00 Praha 3-Žižkov, Czechia"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=50.1396201,13.9647675",
+          "anchor": "Stochov , Czech Republic Petra Bezruče 126, 273 03 Stochov, Czech Republic"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Al+Salam+Tecom+Tower%2C+Dubai",
+          "anchor": "Dubai , United Arab Emirates Office 3108, Salam Tower Tecom, Dubai"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Zafar+Diyor+119A%2C+Mirzo+Ulugbek+district%2C+Tashkent",
+          "anchor": "Tashkent , Uzbekistan Zafar Diyor 119A, Mirzo Ulugbek district, Tashkent"
+        },
+        {
+          "url": "https://maps.app.goo.gl/x5ets9GDHHNV3qhGA",
+          "anchor": "Namangan , Uzbekistan Namangan Region, Namangan City, Obi-Hayot Street, Building 10, 160100"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=467+Block+G4+Johar+Town%2C+Lahore%2C+Pakistan",
+          "anchor": "Lahore , Pakistan House # 467, Block G-4, M A Johar Town, Lahore"
+        },
+        {
+          "url": "tel:+420773109205",
+          "anchor": "+420 773 109 205"
+        },
+        {
+          "url": "mailto:info@dacoreit.com",
+          "anchor": "info@dacoreit.com"
+        }
+      ],
+      "schemas": [
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "name": "Smart Hands",
+            "serviceType": "Smart Hands",
+            "description": "DacoreIT Smart Hands puts a qualified local engineer at your rack when your own team cannot be there. Working from your method of procedure and in contact with your remote lead, our engineers inspect equipment, trace and connect labeled cables, rack and replace hardware and capture permitted photographs. Your team keeps technical control and change approval; we confirm what we see on site, follow the agreed sequence and document every step.",
+            "url": "https://dacoreit.com/service/smart-hands",
+            "image": "https://erp.dacoreit.com/api/v1/website/public/media/website/890f259124d5459ba89bbc2e5610368e.webp",
+            "provider": {
+              "@id": "https://dacoreit.com/#organization",
+              "@type": "Organization",
+              "name": "DacoreIT",
+              "url": "https://dacoreit.com"
+            },
+            "areaServed": [
+              "Europe",
+              "Middle East",
+              "Africa",
+              "Asia-Pacific",
+              "Latin America",
+              "North America"
+            ]
+          }
+        ],
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://dacoreit.com"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Services",
+              "item": "https://dacoreit.com/services"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Smart Hands for Data Centers and Colocation",
+              "item": "https://dacoreit.com/service/smart-hands"
+            }
+          ]
+        }
+      ],
+      "textLength": 3664,
+      "korean": false,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "smart hands",
+        "smart hand",
+        "field service",
+        "rack",
+        "MSP"
+      ]
+    }
+  ],
+  "discoveredPublicUrls": [
+    "https://dacoreit.com/#main",
+    "https://dacoreit.com/",
+    "https://dacoreit.com/services",
+    "https://dacoreit.com/service/field-services",
+    "https://dacoreit.com/service/smart-hands",
+    "https://dacoreit.com/service/data-center-support",
+    "https://dacoreit.com/service/imac-services",
+    "https://dacoreit.com/service/network-support",
+    "https://dacoreit.com/service/it-asset-disposition",
+    "https://dacoreit.com/service/managed-it-services",
+    "https://dacoreit.com/service/crm-development",
+    "https://dacoreit.com/service/erp-services",
+    "https://dacoreit.com/about",
+    "https://dacoreit.com/case-studies",
+    "https://dacoreit.com/blog",
+    "https://dacoreit.com/careers",
+    "https://dacoreit.com/contact",
+    "https://dacoreit.com/join-us/engineer",
+    "https://dacoreit.com/join-us/partner",
+    "https://dacoreit.com/case-studies/multi-site-retail-field-services",
+    "https://dacoreit.com/case-studies/colocation-smart-hands-rack-changes",
+    "https://dacoreit.com/case-studies/data-center-server-hardware-refresh",
+    "https://dacoreit.com/case-studies/new-office-workstation-imac-rollout",
+    "https://dacoreit.com/case-studies/warehouse-wireless-network-support",
+    "https://dacoreit.com/case-studies/remote-laptop-retirement-itad",
+    "https://dacoreit.com/case-studies/managed-it-support-escalation-model",
+    "https://dacoreit.com/blog/the-hidden-cost-of-aging-it-hardware-repair-replace-or-retire",
+    "https://dacoreit.com/blog/new-office-it-setup-checklist",
+    "https://dacoreit.com/blog/dacoreit-successfully-completes-windows-11-migration-project-in-paris",
+    "https://dacoreit.com/blog/regional-manager-limited-time-management",
+    "https://dacoreit.com/blog/organisational-teams-of-the-are-just-like-families",
+    "https://dacoreit.com/contact#contact",
+    "https://dacoreit.com/join-us/engineer#apply",
+    "https://dacoreit.com/join-us/partner#apply",
+    "https://dacoreit.com/feedback",
+    "https://dacoreit.com/privacy-policy",
+    "https://dacoreit.com/jobs",
+    "https://dacoreit.com/jobs/er-34",
+    "https://dacoreit.com/jobs/er-45",
+    "https://dacoreit.com/jobs/er-35",
+    "https://dacoreit.com/jobs/er-31"
+  ],
+  "inventoryLimit": "Homepage links and top-level sitemap only; not a complete site census. Nested sitemap indexes not expanded.",
+  "resources": {
+    "/robots.txt": {
+      "status": 200,
+      "finalUrl": "https://dacoreit.com/robots.txt",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/plain; charset=utf-8",
+      "elapsedMs": 182,
+      "bytes": 623,
+      "body": "# DacoreIT - qidiruv tizimlari va AI agentlar uchun hamma ochiq sahifalar ochiq (2026-10-27).\nUser-agent: *\nAllow: /\nDisallow: /api/\n\n# AI qidiruv va yordamchilar - aniq ruxsat.\nUser-agent: GPTBot\nUser-agent: OAI-SearchBot\nUser-agent: ChatGPT-User\nUser-agent: ClaudeBot\nUser-agent: Claude-User\nUser-agent: Claude-SearchBot\nUser-agent: anthropic-ai\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nUser-agent: Google-Extended\nUser-agent: Applebot-Extended\nUser-agent: Bingbot\nUser-agent: CCBot\nUser-agent: Meta-ExternalAgent\nUser-agent: DuckAssistBot\nAllow: /\nDisallow: /api/\n\nSitemap: https://dacoreit.com/sitemap.xml\n"
+    },
+    "/sitemap.xml": {
+      "status": 200,
+      "finalUrl": "https://dacoreit.com/sitemap.xml",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "application/xml",
+      "elapsedMs": 487,
+      "bytes": 2907,
+      "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url><loc>https://dacoreit.com/</loc></url>\n  <url><loc>https://dacoreit.com/services</loc></url>\n  <url><loc>https://dacoreit.com/service/crm-development</loc></url>\n  <url><loc>https://dacoreit.com/service/erp-services</loc></url>\n  <url><loc>https://dacoreit.com/service/field-services</loc></url>\n  <url><loc>https://dacoreit.com/service/smart-hands</loc></url>\n  <url><loc>https://dacoreit.com/service/data-center-support</loc></url>\n  <url><loc>https://dacoreit.com/service/imac-services</loc></url>\n  <url><loc>https://dacoreit.com/service/network-support</loc></url>\n  <url><loc>https://dacoreit.com/service/it-asset-disposition</loc></url>\n  <url><loc>https://dacoreit.com/service/managed-it-services</loc></url>\n  <url><loc>https://dacoreit.com/about</loc></url>\n  <url><loc>https://dacoreit.com/case-studies</loc></url>\n  <url><loc>https://dacoreit.com/case-studies/multi-site-retail-field-services</loc></url>\n  <url><loc>https://dacoreit.com/case-studies/colocation-smart-hands-rack-changes</loc></url>\n  <url><loc>https://dacoreit.com/case-studies/data-center-server-hardware-refresh</loc></url>\n  <url><loc>https://dacoreit.com/case-studies/new-office-workstation-imac-rollout</loc></url>\n  <url><loc>https://dacoreit.com/case-studies/warehouse-wireless-network-support</loc></url>\n  <url><loc>https://dacoreit.com/case-studies/remote-laptop-retirement-itad</loc></url>\n  <url><loc>https://dacoreit.com/case-studies/managed-it-support-escalation-model</loc></url>\n  <url><loc>https://dacoreit.com/blog</loc></url>\n  <url><loc>https://dacoreit.com/blog/the-hidden-cost-of-aging-it-hardware-repair-replace-or-retire</loc><lastmod>2026-12-04</lastmod></url>\n  <url><loc>https://dacoreit.com/blog/new-office-it-setup-checklist</loc><lastmod>2026-11-19</lastmod></url>\n  <url><loc>https://dacoreit.com/blog/dacoreit-successfully-completes-windows-11-migration-project-in-paris</loc><lastmod>2025-03-24</lastmod></url>\n  <url><loc>https://dacoreit.com/blog/regional-manager-limited-time-management</loc><lastmod>2025-02-24</lastmod></url>\n  <url><loc>https://dacoreit.com/blog/organisational-teams-of-the-are-just-like-families</loc><lastmod>2025-02-20</lastmod></url>\n  <url><loc>https://dacoreit.com/jobs</loc></url>\n  <url><loc>https://dacoreit.com/jobs/er-34</loc></url>\n  <url><loc>https://dacoreit.com/jobs/er-45</loc></url>\n  <url><loc>https://dacoreit.com/jobs/er-35</loc></url>\n  <url><loc>https://dacoreit.com/jobs/er-31</loc></url>\n  <url><loc>https://dacoreit.com/careers</loc></url>\n  <url><loc>https://dacoreit.com/join-us/engineer</loc></url>\n  <url><loc>https://dacoreit.com/join-us/partner</loc></url>\n  <url><loc>https://dacoreit.com/contact</loc></url>\n  <url><loc>https://dacoreit.com/feedback</loc></url>\n  <url><loc>https://dacoreit.com/privacy-policy</loc></url>\n</urlset>\n"
+    }
+  },
+  "unavailable": [
+    "Authenticated rankings",
+    "AI product recommendations",
+    "Backlink totals",
+    "Field CWV",
+    "Private registration verification"
+  ]
+}

@@ -1,0 +1,780 @@
+{
+  "domain": "signalblue-korea.com",
+  "checkedAt": "2026-12-21T20:21:17.885Z",
+  "pages": [
+    {
+      "status": 200,
+      "finalUrl": "https://www.signalblue-korea.com/",
+      "redirected": true,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 4843,
+      "bytes": 29478,
+      "url": "https://www.signalblue-korea.com/",
+      "title": "SignalBlue - IT-Sicherheit & Lösungen in Korea (IT Services)",
+      "description": "SignalBlue bietet IT-bezogene Beratung, Cybersicherheit, Netzwerkinfrastruktur- und Systemeinrichtung sowie Audit für Ihr Unternehmen in Korea an.",
+      "h1": [
+        "IT-Sicherheit und Lösungen",
+        "SignalBlue"
+      ],
+      "h2": [
+        "IT-Sicherheit und Lösungen",
+        "IT-Beratung",
+        "IT-Sicherheit",
+        "Wartung & Reparatur",
+        "IT-Audit",
+        "Netzwerk",
+        "Wussten Sie schon?",
+        "Kontaktieren Sie uns jetzt"
+      ],
+      "hreflang": [],
+      "links": [
+        {
+          "url": "https://www.signalblue-korea.com/en",
+          "anchor": "EN"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen",
+          "anchor": "Leistungen"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen",
+          "anchor": "Leistungen"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen/it-beratung",
+          "anchor": "IT-Beratung"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen/it-sicherheit",
+          "anchor": "IT-Sicherheit"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen/wartung-und-reparatur",
+          "anchor": "Wartung & Reparatur"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen/it-audit",
+          "anchor": "IT-Audit"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen/netzwerk",
+          "anchor": "Netzwerk"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen/schulungen-und-unterweisungen",
+          "anchor": "Schulungen & Unterweisungen"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen/remote-support",
+          "anchor": "Remote Support"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen/leasing",
+          "anchor": "Leasing"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen/telefonie",
+          "anchor": "Telefonie"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/referenzen",
+          "anchor": "Referenzen"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/partner",
+          "anchor": "Partner"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/ueber-uns",
+          "anchor": "Über Uns"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/kontakt",
+          "anchor": "Kontakt"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen",
+          "anchor": "Mehr"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen/it-beratung",
+          "anchor": "IT-Beratung"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen/it-sicherheit",
+          "anchor": "IT-Sicherheit"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen/wartung-und-reparatur",
+          "anchor": "Wartung & Reparatur"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen/it-audit",
+          "anchor": "IT-Audit"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen/netzwerk",
+          "anchor": "Netzwerk"
+        },
+        {
+          "url": "https://enterprise.verizon.com/resources/reports/2020-data-breach-investigations-report.pdf",
+          "anchor": "Data Breach Report 2020"
+        },
+        {
+          "url": "https://meta.wikimedia.org/wiki/Cunningham%27s_Law",
+          "anchor": "Cunningham'sches Gesetz"
+        },
+        {
+          "url": "https://enterprise.verizon.com/resources/reports/DBIR_2018_Report.pdf",
+          "anchor": "Data Breach Report 2018"
+        },
+        {
+          "url": "https://www.proofpoint.com/us/resources/threat-reports/human-factor",
+          "anchor": "The Human Factor 2019 Report"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/www.symantec.com/security-center/threat-report",
+          "anchor": "Symantec Threat Report"
+        },
+        {
+          "url": "https://www.accenture.com/t00010101T000000Z__w__/gb-en/_acnmedia/PDF-71/Accenture-Phishing-As-Service.pdf",
+          "anchor": "Phishing as a Service: The Phishing landscape"
+        },
+        {
+          "url": "https://www.otalliance.org/system/files/files/initiative/documents/ota_cyber_incident_trends_report_jan2018.pdf",
+          "anchor": "Online Trust Alliance"
+        },
+        {
+          "url": "https://www.ciosummits.com/PhishMe-Phishing-Defense-Guide_2017.pdf",
+          "anchor": "Phishme - PHISHING DEFENSE GUIDE 2017"
+        },
+        {
+          "url": "https://www.bka.de/SharedDocs/Downloads/DE/Publikationen/JahresberichteUndLagebilder/Cybercrime/cybercrimeBundeslagebild2018.pdf?__blob=publicationFile&v=3",
+          "anchor": "5%"
+        },
+        {
+          "url": "https://www.bka.de/SharedDocs/Downloads/DE/Publikationen/JahresberichteUndLagebilder/Cybercrime/cybercrimeBundeslagebild2018.pdf?__blob=publicationFile&v=3",
+          "anchor": "BKA"
+        },
+        {
+          "url": "https://www.coordinated.com/blog/improve-your-cyber-security",
+          "anchor": "coordinated.com"
+        },
+        {
+          "url": "https://twitter.com/chrispirillo/status/175304562?lang=en",
+          "anchor": "Tipp"
+        },
+        {
+          "url": "https://twitter.com/chrispirillo/status/175304562?lang=en",
+          "anchor": "Chris Pirillo"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bangladesh_Bank_robbery",
+          "anchor": "wikipedia.org"
+        },
+        {
+          "url": "mailto:info@signalblue-korea.com",
+          "anchor": "info@signalblue-korea.com"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/datenschutz",
+          "anchor": "Datenschutzerklärung"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.signalblue-korea.com/upload/document/signalblue-korea_logo.jpg",
+          "anchor": ""
+        },
+        {
+          "url": "https://signalblue-korea.com/",
+          "anchor": ""
+        },
+        {
+          "url": "mailto:info@signalblue-korea.com",
+          "anchor": "info@signalblue-korea.com"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/",
+          "anchor": "SignalBlue - Startseite"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen",
+          "anchor": "Leistungen"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/referenzen",
+          "anchor": "Referenzen"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/partner",
+          "anchor": "Partner"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/ueber-uns",
+          "anchor": "Über Uns"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/kontakt",
+          "anchor": "Kontakt"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/impressum",
+          "anchor": "Impressum"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/datenschutz",
+          "anchor": "Datenschutz"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/kontakt",
+          "anchor": "Kontakt"
+        }
+      ],
+      "schemas": [],
+      "textLength": 3976,
+      "korean": false,
+      "imagesMissingAlt": 0,
+      "terms": []
+    },
+    {
+      "status": 200,
+      "finalUrl": "https://www.signalblue-korea.com/en",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 350,
+      "bytes": 28466,
+      "url": "https://www.signalblue-korea.com/en",
+      "title": "SignalBlue - IT Solutions & Security in Korea",
+      "description": "SignalBlue - IT Solutions & Security provides IT related consultation, cybersecurity, network infrastructure and system setup, and audit for your company.",
+      "h1": [
+        "IT Solutions & Security",
+        "SignalBlue"
+      ],
+      "h2": [
+        "IT Solutions &amp; Security",
+        "IT Consulting",
+        "IT Security",
+        "Maintenance & Repair",
+        "Network",
+        "Training & Coaching",
+        "Did you know?...",
+        "Contact us now"
+      ],
+      "hreflang": [],
+      "links": [
+        {
+          "url": "https://www.signalblue-korea.com/en",
+          "anchor": "EN"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/en",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.signalblue-korea.com/en/service",
+          "anchor": "Service"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/en/service",
+          "anchor": "Service"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/en/service/it-consulting",
+          "anchor": "IT Consulting"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/en/service/it-security",
+          "anchor": "IT Security"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/en/service/maintenance-und-repair",
+          "anchor": "Maintenance & Repair"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/en/service/it-audit",
+          "anchor": "IT Audit"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/en/service/network",
+          "anchor": "Network"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/en/service/training-und-coaching",
+          "anchor": "Training & Coaching"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/en/service/remote-support",
+          "anchor": "Remote Support"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/en/service/leasing",
+          "anchor": "Leasing"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/en/service/telephone-systems",
+          "anchor": "Telephone Systems"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/en/references",
+          "anchor": "References"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/en/partner",
+          "anchor": "Partner"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/en/about-us",
+          "anchor": "About Us"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/en/contact",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/en/service",
+          "anchor": "More"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/en/service/it-consulting",
+          "anchor": "IT Consulting"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/en/service/it-security",
+          "anchor": "IT Security"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/en/service/maintenance-und-repair",
+          "anchor": "Maintenance & Repair"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/en/service/network",
+          "anchor": "Network"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/en/service/training-und-coaching",
+          "anchor": "Training & Coaching"
+        },
+        {
+          "url": "https://twitter.com/chrispirillo/status/175304562?lang=en",
+          "anchor": "piece of advise"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/Cunningham",
+          "anchor": "Cunningham's Law"
+        },
+        {
+          "url": "https://enterprise.verizon.com/resources/reports/2020-data-breach-investigations-report.pdf",
+          "anchor": "30%"
+        },
+        {
+          "url": "https://enterprise.verizon.com/resources/reports/DBIR_2018_Report.pdf",
+          "anchor": "29.2%"
+        },
+        {
+          "url": "https://enterprise.verizon.com/resources/reports/DBIR_2018_Report.pdf",
+          "anchor": "58%"
+        },
+        {
+          "url": "https://www.proofpoint.com/us/resources/threat-reports/human-factor",
+          "anchor": "99%"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/www.symantec.com/security-center/threat-report",
+          "anchor": "Symantec Threat Report"
+        },
+        {
+          "url": "https://www.accenture.com/t00010101T000000Z__w__/gb-en/_acnmedia/PDF-71/Accenture-Phishing-As-Service.pdf",
+          "anchor": "Phishing as a Service: The Phishing landscape"
+        },
+        {
+          "url": "https://www.coordinated.com/blog/improve-your-cyber-security",
+          "anchor": "3.8 million records"
+        },
+        {
+          "url": "https://www.otalliance.org/system/files/files/initiative/documents/ota_cyber_incident_trends_report_jan2018.pdf",
+          "anchor": "93%"
+        },
+        {
+          "url": "https://www.inspiringquotes.us/author/9743-kevin-mitnick/about-security",
+          "anchor": "Kevin Mitnick"
+        },
+        {
+          "url": "https://www.ciosummits.com/PhishMe-Phishing-Defense-Guide_2017.pdf",
+          "anchor": "91%"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bangladesh_Bank_robbery",
+          "anchor": "wikipedia.org"
+        },
+        {
+          "url": "mailto:info@signalblue-korea.com",
+          "anchor": "info@signalblue-korea.com"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/en/privacy-policy",
+          "anchor": "Privacy Policy"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/en",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.signalblue-korea.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://signalblue-korea.com/",
+          "anchor": ""
+        },
+        {
+          "url": "mailto:info@signalblue-korea.com",
+          "anchor": "info@signalblue-korea.com"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/en",
+          "anchor": "Welcome"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/en/service",
+          "anchor": "Service"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/en/references",
+          "anchor": "References"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/en/partner",
+          "anchor": "Partner"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/en/about-us",
+          "anchor": "About Us"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/en/contact",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/en/imprint",
+          "anchor": "Imprint"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/en/privacy-policy",
+          "anchor": "Privacy Policy"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/en/contact",
+          "anchor": "Contact"
+        }
+      ],
+      "schemas": [],
+      "textLength": 3503,
+      "korean": false,
+      "imagesMissingAlt": 0,
+      "terms": []
+    },
+    {
+      "status": 200,
+      "finalUrl": "https://www.signalblue-korea.com/",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 497,
+      "bytes": 29478,
+      "url": "https://www.signalblue-korea.com/",
+      "title": "SignalBlue - IT-Sicherheit & Lösungen in Korea (IT Services)",
+      "description": "SignalBlue bietet IT-bezogene Beratung, Cybersicherheit, Netzwerkinfrastruktur- und Systemeinrichtung sowie Audit für Ihr Unternehmen in Korea an.",
+      "h1": [
+        "IT-Sicherheit und Lösungen",
+        "SignalBlue"
+      ],
+      "h2": [
+        "IT-Sicherheit und Lösungen",
+        "IT-Beratung",
+        "IT-Sicherheit",
+        "Wartung & Reparatur",
+        "IT-Audit",
+        "Netzwerk",
+        "Wussten Sie schon?",
+        "Kontaktieren Sie uns jetzt"
+      ],
+      "hreflang": [],
+      "links": [
+        {
+          "url": "https://www.signalblue-korea.com/en",
+          "anchor": "EN"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen",
+          "anchor": "Leistungen"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen",
+          "anchor": "Leistungen"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen/it-beratung",
+          "anchor": "IT-Beratung"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen/it-sicherheit",
+          "anchor": "IT-Sicherheit"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen/wartung-und-reparatur",
+          "anchor": "Wartung & Reparatur"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen/it-audit",
+          "anchor": "IT-Audit"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen/netzwerk",
+          "anchor": "Netzwerk"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen/schulungen-und-unterweisungen",
+          "anchor": "Schulungen & Unterweisungen"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen/remote-support",
+          "anchor": "Remote Support"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen/leasing",
+          "anchor": "Leasing"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen/telefonie",
+          "anchor": "Telefonie"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/referenzen",
+          "anchor": "Referenzen"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/partner",
+          "anchor": "Partner"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/ueber-uns",
+          "anchor": "Über Uns"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/kontakt",
+          "anchor": "Kontakt"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen",
+          "anchor": "Mehr"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen/it-beratung",
+          "anchor": "IT-Beratung"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen/it-sicherheit",
+          "anchor": "IT-Sicherheit"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen/wartung-und-reparatur",
+          "anchor": "Wartung & Reparatur"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen/it-audit",
+          "anchor": "IT-Audit"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen/netzwerk",
+          "anchor": "Netzwerk"
+        },
+        {
+          "url": "https://enterprise.verizon.com/resources/reports/2020-data-breach-investigations-report.pdf",
+          "anchor": "Data Breach Report 2020"
+        },
+        {
+          "url": "https://meta.wikimedia.org/wiki/Cunningham%27s_Law",
+          "anchor": "Cunningham'sches Gesetz"
+        },
+        {
+          "url": "https://enterprise.verizon.com/resources/reports/DBIR_2018_Report.pdf",
+          "anchor": "Data Breach Report 2018"
+        },
+        {
+          "url": "https://www.proofpoint.com/us/resources/threat-reports/human-factor",
+          "anchor": "The Human Factor 2019 Report"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/www.symantec.com/security-center/threat-report",
+          "anchor": "Symantec Threat Report"
+        },
+        {
+          "url": "https://www.accenture.com/t00010101T000000Z__w__/gb-en/_acnmedia/PDF-71/Accenture-Phishing-As-Service.pdf",
+          "anchor": "Phishing as a Service: The Phishing landscape"
+        },
+        {
+          "url": "https://www.otalliance.org/system/files/files/initiative/documents/ota_cyber_incident_trends_report_jan2018.pdf",
+          "anchor": "Online Trust Alliance"
+        },
+        {
+          "url": "https://www.ciosummits.com/PhishMe-Phishing-Defense-Guide_2017.pdf",
+          "anchor": "Phishme - PHISHING DEFENSE GUIDE 2017"
+        },
+        {
+          "url": "https://www.bka.de/SharedDocs/Downloads/DE/Publikationen/JahresberichteUndLagebilder/Cybercrime/cybercrimeBundeslagebild2018.pdf?__blob=publicationFile&v=3",
+          "anchor": "5%"
+        },
+        {
+          "url": "https://www.bka.de/SharedDocs/Downloads/DE/Publikationen/JahresberichteUndLagebilder/Cybercrime/cybercrimeBundeslagebild2018.pdf?__blob=publicationFile&v=3",
+          "anchor": "BKA"
+        },
+        {
+          "url": "https://www.coordinated.com/blog/improve-your-cyber-security",
+          "anchor": "coordinated.com"
+        },
+        {
+          "url": "https://twitter.com/chrispirillo/status/175304562?lang=en",
+          "anchor": "Tipp"
+        },
+        {
+          "url": "https://twitter.com/chrispirillo/status/175304562?lang=en",
+          "anchor": "Chris Pirillo"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bangladesh_Bank_robbery",
+          "anchor": "wikipedia.org"
+        },
+        {
+          "url": "mailto:info@signalblue-korea.com",
+          "anchor": "info@signalblue-korea.com"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/datenschutz",
+          "anchor": "Datenschutzerklärung"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.signalblue-korea.com/upload/document/signalblue-korea_logo.jpg",
+          "anchor": ""
+        },
+        {
+          "url": "https://signalblue-korea.com/",
+          "anchor": ""
+        },
+        {
+          "url": "mailto:info@signalblue-korea.com",
+          "anchor": "info@signalblue-korea.com"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/",
+          "anchor": "SignalBlue - Startseite"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/leistungen",
+          "anchor": "Leistungen"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/referenzen",
+          "anchor": "Referenzen"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/partner",
+          "anchor": "Partner"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/ueber-uns",
+          "anchor": "Über Uns"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/kontakt",
+          "anchor": "Kontakt"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/impressum",
+          "anchor": "Impressum"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/datenschutz",
+          "anchor": "Datenschutz"
+        },
+        {
+          "url": "https://www.signalblue-korea.com/kontakt",
+          "anchor": "Kontakt"
+        }
+      ],
+      "schemas": [],
+      "textLength": 3976,
+      "korean": false,
+      "imagesMissingAlt": 0,
+      "terms": []
+    }
+  ],
+  "discoveredPublicUrls": [
+    "https://www.signalblue-korea.com/en",
+    "https://www.signalblue-korea.com/",
+    "https://www.signalblue-korea.com/leistungen",
+    "https://www.signalblue-korea.com/leistungen/it-beratung",
+    "https://www.signalblue-korea.com/leistungen/it-sicherheit",
+    "https://www.signalblue-korea.com/leistungen/wartung-und-reparatur",
+    "https://www.signalblue-korea.com/leistungen/it-audit",
+    "https://www.signalblue-korea.com/leistungen/netzwerk",
+    "https://www.signalblue-korea.com/leistungen/schulungen-und-unterweisungen",
+    "https://www.signalblue-korea.com/leistungen/remote-support",
+    "https://www.signalblue-korea.com/leistungen/leasing",
+    "https://www.signalblue-korea.com/leistungen/telefonie",
+    "https://www.signalblue-korea.com/referenzen",
+    "https://www.signalblue-korea.com/partner",
+    "https://www.signalblue-korea.com/ueber-uns",
+    "https://www.signalblue-korea.com/kontakt",
+    "https://www.signalblue-korea.com/www.symantec.com/security-center/threat-report",
+    "https://www.signalblue-korea.com/datenschutz",
+    "https://www.signalblue-korea.com/upload/document/signalblue-korea_logo.jpg",
+    "https://www.signalblue-korea.com/impressum"
+  ],
+  "inventoryLimit": "Homepage links and top-level sitemap only; not a complete site census. Nested sitemap indexes not expanded.",
+  "resources": {
+    "/robots.txt": {
+      "status": 200,
+      "finalUrl": "https://www.signalblue-korea.com/robots.txt",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/plain",
+      "elapsedMs": 556,
+      "bytes": 22,
+      "body": "User-agent: *\nAllow: /"
+    },
+    "/sitemap.xml": {
+      "status": 404,
+      "finalUrl": "https://www.signalblue-korea.com/sitemap.xml",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 514,
+      "bytes": 29397,
+      "body": "<!DOCTYPE html>\n<html lang=\"de\">\n\t<head>\n\n\t\t<meta charset=\"utf-8\" />\n\n\t\t<title>Seite nicht gefunden</title>\n\n\t\t<meta name=\"description\" content=\"SignalBlue bietet IT-bezogene Beratung, Cybersicherheit, Netzwerkinfrastruktur- und Systemeinrichtung sowie Audit für Ihr Unternehmen in Korea an.\" />\t\t\t\t<meta name=\"title\" content=\"Seite nicht gefunden\" />\t\t<meta name=\"publisher\" content=\"Deitron Digitalagentur GmbH - Werbeagentur - www.deitron.de\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\n\t\t<base href=\"https://www.signalblue-korea.com/\" />\n\t\t<script type=\"text/javascript\">\n    // create dataLayer\n    window.dataLayer = window.dataLayer || [];\n    function gtag() {\n        dataLayer.push(arguments);\n    }\n\n    // set „denied\" as default for both ad and analytics storage, as well as ad_user_data and ad_personalization,\n    gtag(\"consent\", \"default\", {\n        ad_user_data: \"denied\",\n        ad_personalization: \"denied\",\n        ad_storage: \"denied\",\n        analytics_storage: \"denied\",\n        wait_for_update: 2000 // milliseconds to wait for update\n    });\n\n    // Enable ads data redaction by default [optional]\n    gtag(\"set\", \"ads_data_redaction\", true);\n</script>\n\n\n<!-- Usercentrics V2 -->\n<script id=\"usercentrics-cmp\" async data-eu-mode=\"true\" data-settings-id=\"kaJey3T4g22Iou\" src=\"https://app.eu.usercentrics.eu/browser-ui/latest/loader.js\"></script>\n<script type=\"application/javascript\" src=\"https://sdp.eu.usercentrics.eu/latest/uc-block.bundle.js\"></script>\n\n\n<style type=\"text/css\">\n\n    #uc-btn-deny-banner{\n        font-size: 14px !important;\n        line-height: 20px !important;\n        opacity: .8;\n    }\n\n    #uc-btn-more-info-banner{\n        line-height: 20px;\n    }\n\n    .uc-embedding-container .uc-embedding-wrapper{\n        color: black;\n    }\n\n    .uc-embedding-container .uc-embedding-wrapper a {\n        color: #0096ff;\n    }\n\n</style>\n\t\t<!-- styles -->\n        <link rel=\"preconnect\" href=\"https://gfonts.deitron.de\" crossorigin>\n\t\t<link href=\"https://gfonts.deitron.de/css?family=Open+Sans:400,300,300italic,400italic,600,600italic|Source+Sans+Pro:400,200,200italic,300,300italic,400italic,600,600italic|Montserrat|Droid+Sans:400,700|Droid+Serif:400,700\" rel=\"stylesheet\" type=\"text/css\">\n\t\t<link href=\"https://gfonts.deitron.de/css?family=Roboto:300,400,700\" rel=\"stylesheet\">\n\t\t<link href=\"https://gfonts.deitron.de/css2?family=Lato:wght@400;600;700&display=swap\" rel=\"stylesheet\"> \n\t\t<link rel=\"icon\" href=\"application/module/front/view/assets/images/icon.png\" />\n\t\t<link rel=\"stylesheet\" href=\"application/module/front/view/assets/styles/styles.css?v=05d2d40a0c0e13a3195d3daaa62e231d\" />\n\n\t\t<script type=\"text/javascript\" src=\"application/module/front/view/assets/scripts/import/libraries/modernizr.custom.88505.js\"></script>\n\t\t<!-- IE compatibility -->\n\n\t\t<!--[if lt IE 9]>\n\t\t<link rel=\"stylesheet\" href=\"application/module/front/view/assets/styles/ie.css\" />\n\t\t<![endif]-->\n\n\t</head>\n\t<body>\n\t\t\n    <!-- Google Analytics  -->\n    <script type=\"text/javascript\" async src=\"https://www.googletagmanager.com/gtag/js?id=G-6GDTS74LX7\"></script>\n    <script type=\"text/javascript\">\n    window.dataLayer = window.dataLayer || [];\n    function gtag(){dataLayer.push(arguments);}\n    gtag('js', new Date());\n            gtag('config', 'G-6GDTS74LX7', { 'anonymize_ip': true });\n            </script>\n    <!-- End Google Analytics  -->\n\n\t\t\t<div class=\"header-wrapper\">\n\t\t\t<div class=\"header-inner-wrapper\">\n\n\t\t\t\t<div class=\"lang-buttons\" >\n\t\t\t\t<a href=\"\"><div class=\"lang-btn\">DE</div></a>\n\t\t\t\t<a href=\"en\"><div class=\"lang-btn\">EN</div></a>\n\t\t\t\t</div>\n\n\t\t\t\t<header class=\"header\">\n\n\t\t\t\t\t<div class=\"logo no-element\"><a href=\"./\" title=\"SignalBlue - Startseite\"><img class=\"logo-image\" src=\"application/module/front/view/assets/images/logo.svg\" alt=\"Nowak & Partner Co. Ltd.\" /></a></div>\n\t\t\t\t\t<nav id=\"navi-main\" class=\"navi-main\">\n\n\n\n\t\t\t\t\t\t<ul class=\"navi-main-ul\">\n\t\t\t\t\t<li\n\t\t\t\t\t\t\t\t class=\"navi-item navi-main-item\">\n\t\t\t\t\t\t\t\t \t<span class=\"navi-item-wrapper \">\n\t\t\t\t\t\t\t\t\t\t<a class=\"navi-main-link\" href=\"leistungen\" title=\"Leistungen\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"navi-main-text\">Leistungen</span>\n\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"navi-folding\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"plus-bar\"></span>\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"minus-bar\"></span>\n\t\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"navi-sub-ul navi-sub-wrapper\">\n\t\t\t\t\t\t\t\t\t\t\t\t<h3 class=\"navi-sub-heading\"><a href=\"leistungen\" title=\"Leistungen\">Leistungen</a></h3>\n\t\t\t\t\t\t\t\t\t\t\t\t<ul>\n\t\t\t\t\t\t\t\t\t\t\t\t\t<li\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t class=\"navi-sub-item navi-item\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"navi-sub-link\" href=\"leistungen/it-beratung\" title=\"IT-Beratung\">IT-Beratung</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</li><li\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t class=\"navi-sub-item navi-item\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"navi-sub-link\" href=\"leistungen/it-sicherheit\" title=\"IT-Sicherheit\">IT-Sicherheit</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</li><li\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t class=\"navi-sub-item navi-item\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"navi-sub-link\" href=\"leistungen/wartung-und-reparatur\" title=\"Wartung & Reparatur\">Wartung & Reparatur</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</li><li\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t class=\"navi-sub-item navi-item\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"navi-sub-link\" href=\"leistungen/it-audit\" title=\"IT-Audit\">IT-Audit</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</li><li\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t class=\"navi-sub-item navi-item\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"navi-sub-link\" href=\"leistungen/netzwerk\" title=\"Netzwerk\">Netzwerk</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</li><li\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t class=\"navi-sub-item navi-item\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"navi-sub-link\" href=\"leistungen/schulungen-und-unterweisungen\" title=\"Schulungen & Unterweisungen\">Schulungen & Unterweisungen</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</li><li\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t class=\"navi-sub-item navi-item\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"navi-sub-link\" href=\"leistungen/remote-support\" title=\"Remote Support\">Remote Support</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</li><li\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t class=\"navi-sub-item navi-item\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"navi-sub-link\" href=\"leistungen/leasing\" title=\"Leasing\">Leasing</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</li><li\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t class=\"navi-sub-item navi-item\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"navi-sub-link\" href=\"leistungen/telefonie\" title=\"Telefonie\">Telefonie</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</li>\t\t\t\t\t\t\t\t\t\t\t\t</ul>\n\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t</li><li\n\t\t\t\t\t\t\t\t class=\"navi-item navi-main-item\">\n\t\t\t\t\t\t\t\t \t<span class=\"navi-item-wrapper \">\n\t\t\t\t\t\t\t\t\t\t<a class=\"navi-main-link\" href=\"referenzen\" title=\"Referenzen\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"navi-main-text\">Referenzen</span>\n\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t</li><li\n\t\t\t\t\t\t\t\t class=\"navi-item navi-main-item\">\n\t\t\t\t\t\t\t\t \t<span class=\"navi-item-wrapper \">\n\t\t\t\t\t\t\t\t\t\t<a class=\"navi-main-link\" href=\"partner\" title=\"Partner\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"navi-main-text\">Partner</span>\n\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t</li><li\n\t\t\t\t\t\t\t\t class=\"navi-item navi-main-item\">\n\t\t\t\t\t\t\t\t \t<span class=\"navi-item-wrapper \">\n\t\t\t\t\t\t\t\t\t\t<a class=\"navi-main-link\" href=\"ueber-uns\" title=\"Über Uns\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"navi-main-text\">Über Uns</span>\n\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t</li><li\n\t\t\t\t\t\t\t\t class=\"navi-item navi-main-item\">\n\t\t\t\t\t\t\t\t \t<span class=\"navi-item-wrapper \">\n\t\t\t\t\t\t\t\t\t\t<a class=\"navi-main-link\" href=\"kontakt\" title=\"Kontakt\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"navi-main-text\">Kontakt</span>\n\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t</li>\t\t\t\t\t\t</ul>\n\t\t\t\t\t</nav>\n\t\t\t\t\t<div id=\"navi-main-btn\" class=\"navi-main-btn\"><i class=\"icon navi-main-icon\"></i></div>\n\t\t\t\t</header>\n\t\t\t</div>\n\t\t\t</div>\n\t\t\t<div class=\"header-whitespace\"></div>\n\n    \n\n    <section class=\"showcase-wrapper\">\n        <div class=\"showcase-bg\"><div class=\"bg-absolute\"></div></div>\n        <ul class=\"showcase\">\n                                 <li class=\"showcase-item\">\n                        <img class=\"showcase-image\" src=\"image/crop/2250/570/signalblue-it-solutions-security-korea-slideshow.jpg\" alt=\"SignalBlue IT Solutions & Security in Korea - Slideshow\" data-small-image=\"upload/image/signalblue-it-solutions-security-korea-slideshow.jpg\" data-medium-image=\"upload/image/signalblue-it-solutions-security-korea-slideshow.jpg\" />\n                                                     <div class=\"content-area-wrapper\">\n                                <div class=\"content-area\">\n                                    <div class=\"offset-content-area\">\n                                                                                    <h1>IT-Sicherheit und Lösungen</h1>\n                                            \n                                        <div class=\"description\">\n                                            <p>Ihr zuverlässiger IT-Partner in Korea</p>                                        </div>\n\n                                                                                                                                    <a class=\"button-on-light\" target=\"_self\" href=\"leistungen\">Mehr</a>\n                                                                                                                        </div>\n                                </div>\n                            </div>\n                                            </li>\n            \n      </ul>\n        <!-- <nav class=\"showcase-nav\">\n            <div class=\"showcase-nav-link showcase-nav-left\">\n                <i class=\"icon showcase-nav-left-icon\"></i>\n            </div>\n            <div class=\"showcase-nav-link showcase-nav-right\">\n                <i class=\"icon showcase-nav-right-icon\"></i>\n            </div>\n        </nav> -->\n        <!--<p class=\"hrs-plugin\">\n          <iframe class=\"hrs\"src=\"https://hotelservice.hrs.com/widgetCreator/consignWidget.do?widgetId=38269&amp;lang=de&amp;w=\" width=\"163\" height=\"190\" frameborder=\"0\" scrolling=\"no\"></iframe>\n        </p>-->\n    </section>\n\n\n\n    <div class=\"wrapper\">\n<section class=\"plugin-card inner-wrapper\">\n    <div class=\"default-content\">\n        <h1>SignalBlue</h1>\r\n<h2>IT-Sicherheit und Lösungen</h2>\r\n<p style=\"text-align: justify;\">SignalBlue unterstützt international agierende Unternehmen in Korea mit einer breiten Palette von IT-Dienstleistungen. Angefangen von der Ersteinrichtung über die Wartung und Stärkung der Infrastruktur und Sicherheit bis hin zu Schulungen und Seminaren.</p>\r\n<p style=\"text-align: justify;\">SignalBlue kennt die Herausforderungen und Probleme von Tochterunternehmen in Korea und passt sich sowohl den Bedürfnissen als auch dem Budget des Kunden bzw. des jeweiligen Projekts an. Oftmals stellen wir aus diesem Grund nicht nur IT-Lösungen bereit, sondern unterstützen auch den kompletten Prozess des Brückenaufbaus zwischen der Zentrale und ihrer Tochtergesellschaft in Korea.</p>    </div>\n</section>\n</div>\n\n\n<div class=\"wrapper\">\n<section class=\"content-wrapper home-template\">\n        <section class=\"left\">\n                                                <section class=\"plugin-card kachel\">\r\n\r\n\r\n        <a class=\"kachel-link-wrapper\" target=\"_self\" href=\"leistungen/it-beratung\">\r\n        \r\n\r\n                <div class=\"kachel-img-wrapper center\">\r\n            <img src=\"image/scale/150/signalblue-itsolutions-security-it-beratung.png\" alt=\"\" />\r\n        </div>\r\n        \r\n        <div class=\"default-content no-pt no-pb\">\r\n                        <h2 class=\"heading center\">IT-Beratung</h2>\r\n                    </div>\r\n\r\n            </a>\r\n    </section>                                                                                                                                                                                                                                                            <section class=\"plugin-card kachel\">\r\n\r\n\r\n        <a class=\"kachel-link-wrapper\" target=\"_self\" href=\"leistungen/it-sicherheit\">\r\n        \r\n\r\n                <div class=\"kachel-img-wrapper center\">\r\n            <img src=\"image/scale/150/signalblue-it-solutions-it-security.png\" alt=\"\" />\r\n        </div>\r\n        \r\n        <div class=\"default-content no-pt no-pb\">\r\n                        <h2 class=\"heading center\">IT-Sicherheit</h2>\r\n                    </div>\r\n\r\n            </a>\r\n    </section>                                                                                                                                                                                                                                </section>\n\n        <section class=\"middle\">\n                                                                                                                                                    <!-- <section class=\"plugin-card\">\r\n            <img src=\"image/scale/650/signalblue-it-solutions-security-visualisierung.jpg\" alt=\"SignalBlue IT Solutions & Security - Visualisierung\" />\r\n        <div class=\"default-content\">\r\n            </div>\r\n</section> -->\r\n<section class=\"plugin-card kachel\">\r\n            <!-- <div class=\"kachel-img-wrapper center\"> -->\r\n            <div class=\"kachel-img\" style=\"background-image: url('image/scale/650/signalblue-it-solutions-security-visualisierung.jpg')\">\r\n                <!-- <img src=\"image/scale/650/signalblue-it-solutions-security-visualisierung.jpg\" alt=\"SignalBlue IT Solutions & Security - Visualisierung\" /> -->\r\n            </div>\r\n        <!-- </div> -->\r\n        \r\n</section>                                                                                                                                                                                                                                                                                                                <section class=\"plugin-card kachel\">\r\n\r\n\r\n        <a class=\"kachel-link-wrapper\" target=\"_self\" href=\"leistungen/wartung-und-reparatur\">\r\n        \r\n\r\n                <div class=\"kachel-img-wrapper center\">\r\n            <img src=\"image/scale/150/signalblue-it-solutions-security-maintenance-repair.png\" alt=\"\" />\r\n        </div>\r\n        \r\n        <div class=\"default-content no-pt no-pb\">\r\n                        <h2 class=\"heading center\">Wartung & Reparatur</h2>\r\n                    </div>\r\n\r\n            </a>\r\n    </section>                                                                                                                                                                                                    </section>\n\n        <section class=\"right\">\n                                                                                                                                                                                                                            <section class=\"plugin-card kachel\">\r\n\r\n\r\n        <a class=\"kachel-link-wrapper\" target=\"_self\" href=\"leistungen/it-audit\">\r\n        \r\n\r\n                <div class=\"kachel-img-wrapper center\">\r\n            <img src=\"image/scale/150/signalblue-it-solutions-it-audit.png\" alt=\"\" />\r\n        </div>\r\n        \r\n        <div class=\"default-content no-pt no-pb\">\r\n                        <h2 class=\"heading center\">IT-Audit</h2>\r\n                    </div>\r\n\r\n            </a>\r\n    </section>                                                                                                                                                                                                                                                                                                                <section class=\"plugin-card kachel\">\r\n\r\n\r\n        <a class=\"kachel-link-wrapper\" target=\"_self\" href=\"leistungen/netzwerk\">\r\n        \r\n\r\n                <div class=\"kachel-img-wrapper center\">\r\n            <img src=\"image/scale/150/signalblue-it-solutions-network.png\" alt=\"\" />\r\n        </div>\r\n        \r\n        <div class=\"default-content no-pt no-pb\">\r\n                        <h2 class=\"heading center\">Netzwerk</h2>\r\n                    </div>\r\n\r\n            </a>\r\n    </section>                                                                                                                            </section>\n</section>\n\n<section class=\"content-wrapper home-template-second\">\n    <section class=\"full\">\n            </section>\n</section>\n</div>\n\n<div class=\"wrapper\">\n    <section class=\"full\">\n                    <div class=\"content-wrapper\">\r\n\r\n<section class=\"showcase-report-wrapper\">\r\n\t<div class=\"showcase-report-nav-wrapper\">\r\n\t\t<div class=\"showcase-report\">\r\n\t\t\t<h2 class=\"showcase-mainheading center\">Wussten Sie schon?</h2>\r\n\t\t\t<ul class=\"showcase-theme-items\">\r\n\t\t    \t<li class=\"showcase-theme-item\">\r\n\r\n\t\t\t\t\t\r\n\r\n\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"theme-content\">\r\n\t\t\t\t\t\t\t<p>30% aller IT-Sicherheitslücken sind auf interne Akteuren zurückzuführen.</p>\r\n<p>Quelle: <a href=\"https://enterprise.verizon.com/resources/reports/2020-data-breach-investigations-report.pdf\" target=\"_blank\" rel=\"noopener\">Data Breach Report 2020</a></p>\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\r\n\t\t\t\t\t\r\n\t\t\t\t</li><li class=\"showcase-theme-item\">\r\n\r\n\t\t\t\t\t\r\n\r\n\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"theme-content\">\r\n\t\t\t\t\t\t\t<p><em><span class=\"bold\">„Die einfachste Art die richtige Antwort im Internet zu erhalten, ist nicht eine Frage zu stellen; man muss eine falsche Antwort posten.“</span></em><br /><br />Quelle: <a href=\"https://meta.wikimedia.org/wiki/Cunningham%27s_Law\">Cunningham'sches Gesetz</a></p>\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\r\n\t\t\t\t\t\r\n\t\t\t\t</li><li class=\"showcase-theme-item\">\r\n\r\n\t\t\t\t\t\r\n\r\n\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"theme-content\">\r\n\t\t\t\t\t\t\t<p>Laut Statistik sind 58% der Opfer von Cyberkriminalität Kleinunternehmen.</p>\r\n<p>Quelle: <a href=\"https://enterprise.verizon.com/resources/reports/DBIR_2018_Report.pdf\">Data Breach Report 2018</a></p>\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\r\n\t\t\t\t\t\r\n\t\t\t\t</li><li class=\"showcase-theme-item\">\r\n\r\n\t\t\t\t\t\r\n\r\n\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"theme-content\">\r\n\t\t\t\t\t\t\t<p>Mehr als 99% aller IT-Angriffe benötigen menschliche Interaktion um erfolgreich zu sein.</p>\r\n<p>Quelle: <a href=\"https://www.proofpoint.com/us/resources/threat-reports/human-factor\" target=\"_blank\" rel=\"noopener\">The Human Factor 2019 Report</a></p>\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\r\n\t\t\t\t\t\r\n\t\t\t\t</li><li class=\"showcase-theme-item\">\r\n\r\n\t\t\t\t\t\r\n\r\n\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"theme-content\">\r\n\t\t\t\t\t\t\t<p>Der Schaden für Unternehmen durch Phishing-Betrug summierte sich auf $3 Milliarden in den letzten drei Jahren.</p>\r\n<p>Quelle: <a href=\"https:/www.symantec.com/security-center/threat-report\" target=\"_blank\" rel=\"noopener\">Symantec Threat Report</a></p>\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\r\n\t\t\t\t\t\r\n\t\t\t\t</li><li class=\"showcase-theme-item\">\r\n\r\n\t\t\t\t\t\r\n\r\n\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"theme-content\">\r\n\t\t\t\t\t\t\t<p>Die meisten Sicherheitslecks in IT-Systemen werden durch Social Engineering verursacht.</p>\r\n<p>Quelle: <a href=\"https://www.accenture.com/t00010101T000000Z__w__/gb-en/_acnmedia/PDF-71/Accenture-Phishing-As-Service.pdf\" target=\"_blank\" rel=\"noopener\">Phishing as a Service: The Phishing landscape</a></p>\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\r\n\t\t\t\t\t\r\n\t\t\t\t</li><li class=\"showcase-theme-item\">\r\n\r\n\t\t\t\t\t\r\n\r\n\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"theme-content\">\r\n\t\t\t\t\t\t\t<p>93% aller IT-Sicherheitsvorfälle hätten durch simple Maßnahmen wie der Zwei-Faktor-Authentifizierung verhindert werden können.</p>\r\n<p>Quelle: <a href=\"https://www.otalliance.org/system/files/files/initiative/documents/ota_cyber_incident_trends_report_jan2018.pdf\" target=\"_blank\" rel=\"noopener\">Online Trust Alliance</a></p>\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\r\n\t\t\t\t\t\r\n\t\t\t\t</li><li class=\"showcase-theme-item\">\r\n\r\n\t\t\t\t\t\r\n\r\n\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"theme-content\">\r\n\t\t\t\t\t\t\t<p><em>„Der Computer wurde zur Lösung von Problemen erfunden, die es früher nicht gab.“</em></p>\r\n<p><em>Bill Gates</em></p>\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\r\n\t\t\t\t\t\r\n\t\t\t\t</li><li class=\"showcase-theme-item\">\r\n\r\n\t\t\t\t\t\r\n\r\n\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"theme-content\">\r\n\t\t\t\t\t\t\t<p>2017 wurden 91% aller Cyberangriffe durch eine phishing E-Mail ermöglicht.</p>\r\n<p>Quelle: <a href=\"https://www.ciosummits.com/PhishMe-Phishing-Defense-Guide_2017.pdf\" target=\"_blank\" rel=\"noopener\">Phishme - PHISHING DEFENSE GUIDE 2017</a></p>\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\r\n\t\t\t\t\t\r\n\t\t\t\t</li><li class=\"showcase-theme-item\">\r\n\r\n\t\t\t\t\t\r\n\r\n\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"theme-content\">\r\n\t\t\t\t\t\t\t<p>Fast <a href=\"https://www.bka.de/SharedDocs/Downloads/DE/Publikationen/JahresberichteUndLagebilder/Cybercrime/cybercrimeBundeslagebild2018.pdf?__blob=publicationFile&amp;v=3\" target=\"_blank\" rel=\"noopener\">5%</a> aller polizeilich erfassten Straftaten sind der Cybercrime zuzuordnen.</p>\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\r\n\t\t\t\t\t\r\n\t\t\t\t</li><li class=\"showcase-theme-item\">\r\n\r\n\t\t\t\t\t\r\n\r\n\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"theme-content\">\r\n\t\t\t\t\t\t\t<p>60,7 Mio Euro Schaden wurde durch Computerbetrug 2018 in Deutschland verursacht.</p>\r\n<p>Quelle: <a href=\"https://www.bka.de/SharedDocs/Downloads/DE/Publikationen/JahresberichteUndLagebilder/Cybercrime/cybercrimeBundeslagebild2018.pdf?__blob=publicationFile&amp;v=3\" target=\"_blank\" rel=\"noopener\">BKA</a></p>\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\r\n\t\t\t\t\t\r\n\t\t\t\t</li><li class=\"showcase-theme-item\">\r\n\r\n\t\t\t\t\t\r\n\r\n\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"theme-content\">\r\n\t\t\t\t\t\t\t<p>Täglich werden 3,8 Millionen Datensätze von Unternehmen gestohlen.</p>\r\n<p>Quelle: <a href=\"https://www.coordinated.com/blog/improve-your-cyber-security\" target=\"_blank\" rel=\"noopener\">coordinated.com</a></p>\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\r\n\t\t\t\t\t\r\n\t\t\t\t</li><li class=\"showcase-theme-item\">\r\n\r\n\t\t\t\t\t\r\n\r\n\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"theme-content\">\r\n\t\t\t\t\t\t\t<p><em><span class=\"bold\">„Passwörter sind wie Unterwäsche. Du darfst sie keinen sehen lassen, musst sie regelmäßig wechseln und solltest sie nicht mit Fremden tauschen.“</span></em><br /><br />Eine <a href=\"https://twitter.com/chrispirillo/status/175304562?lang=en\" target=\"_blank\" rel=\"noopener\">Tipp</a> von Technik-Experten <a href=\"https://twitter.com/chrispirillo/status/175304562?lang=en\" target=\"_blank\" rel=\"noopener\">Chris Pirillo</a>.</p>\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\r\n\t\t\t\t\t\r\n\t\t\t\t</li><li class=\"showcase-theme-item\">\r\n\r\n\t\t\t\t\t\r\n\r\n\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"theme-content\">\r\n\t\t\t\t\t\t\t<p style=\"text-align: justify; text-justify: inter-ideograph;\">Einer der größten Bankraube der Geschichte wurde elektronisch durchgeführt. 2016 wurden $101 Million von der Federal Reserve Bank, New York auf private Konten nach Sri Lanka und die Philippinen unrechtmäßig überwiesen. Der „Bankräuber“ bekam Zugang über eine infizierte Word-Datei.</p>\r\n<p style=\"text-align: justify; text-justify: inter-ideograph;\">Source: <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Bank_robbery\" target=\"_blank\" rel=\"noopener\">wikipedia.org</a></p>\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\r\n\t\t\t\t\t\r\n\t\t\t\t</li>\t\t\t</ul>\r\n\t\t</div>\r\n\r\n\t</div>\r\n</section>\r\n\r\n</div>            </section>\n</div>\n\n<div class=\"wrapper\">\n<section class=\"contact-wrapper\">\n            <section class=\"form-form-contact-wrapper\">\n<a class=\"contact-anchor-for-fixed-header\" id=\"anfrage\"></a>\n    <div class=\"contact-content\">\n\n                <h2 class=\"content-headline center\">\n\n                      Kontaktieren Sie uns jetzt\n          \n\n        </h2>\n        <form class=\"form\" method=\"post\" action=\"404#anfrage\">\n            <div class=\"col-wrapper\">\n                                                            <input class=\"input \" name=\"fieldsForm[name]\" placeholder=\"Name*\" type=\"text\" value=\"\"/>\n                                                                                <input class=\"input \" name=\"fieldsForm[email]\" placeholder=\"E-Mail*\" type=\"text\" value=\"\"/>\n                                                                                <input class=\"input \" name=\"fieldsForm[telephone]\" placeholder=\"Telefon*\" type=\"text\" value=\"\"/>\n                                                                                                                                                                                                                                            <textarea class=\"textarea-abs \" name=\"fieldsForm[message]\" placeholder=\"Nachricht*\"></textarea>\n                                </div>\n            <input class=\"r6fjzy9orjw7\" name=\"fieldsForm[r6fjzy9orjw7]\" type=\"text\" placeholder=\"Name\" value=\"\" />\n            <input name=\"fieldsForm[hash]\" type=\"hidden\" value=\"5287b540545050680e98914aff2c1ff8ad5e736d\" />\n            <label class=\"checkboxFont\"><input  name=\"fieldsForm[checkbox]\" value=\"1\" type=\"checkbox\">\n\n                            Ich stimme zu, dass meine Angaben aus dem Kontaktformular zur Beantwortung meiner Anfrage erhoben und verarbeitet werden. Die Daten werden nach abgeschlossener Bearbeitung Ihrer Anfrage gelöscht.\n              Hinweis: Sie können Ihre Einwilligung jederzeit für die Zukunft per E-Mail unter <a href=\"mailto:info@signalblue-korea.com\">info@signalblue-korea.com</a> widerrufen.\n              Detaillierte Informationen zum Umgang mit Nutzerdaten finden Sie in unserer <a href=\"datenschutz\" target=\"_blank\" title=\"Datenschutzbestimmungen\">Datenschutzerklärung</a>.\n              \n\n            </label>\n                                    <br>\n            <p class=\"center\">\n              <!-- <button class=\"button-on-light\" name=\"action[submitForm]\" type=\"submit\" value=\"Abschicken\" >NACHRICHT SENDEN</button> -->\n                              <button class=\"button-on-light\" name=\"action[submitForm]\" type=\"submit\" value=\"NACHRICHT SENDEN\" >NACHRICHT SENDEN</button>\n                          </p>\n        </form>\n        </div>\n</section>\n    </section>\n\n\n<div class=\"static-content-wrapper\">\n    <!-- <div class=\"footer-logo\">\n        <a href=\"./\" title=\"SignalBlue - Startseite\">\n        <img class=\"logo-image\" src=\"application/module/front/view/assets/images/logo.svg\" alt=\"Nowak & Partner Co. Ltd.\" />\n    </a>\n    </div> -->\n\n    <section class=\"static-content\">\n                    <div class=\"plugin-bottom contact\">\r\n    <p style=\"text-align: center;\"><a title=\"SignalBlue-Korea_Logo\" href=\"upload/document/signalblue-korea_logo.jpg\"><img class=\"logo-image\" style=\"float: center; display: block; margin-left: auto; margin-right: auto;\" title=\"SignalBlue-Korea\" src=\"image/scale/500/signalblue-korea_logo.jpg\" alt=\"SignalBlue\" width=\"371\" height=\"186\" /></a> A<strong> Nowak &amp; Partner Co. Ltd. </strong>brand<strong><br /></strong></p>\r\n<p><span style=\"color: #4374b9;\"><span style=\"font-size: xx-small;\">SignalBlue bietet IT-bezogene Beratung, Cybersicherheit, Netzwerkinfrastruktur- und Systemeinrichtung sowie Audit für Ihr Unternehmen in Korea an.</span></span></p></div>                    <div class=\"plugin-bottom contact\">\r\n    <p><a title=\"Anfahrt\" href=\"https://signalblue-korea.com\"><img style=\"float: right; display: block; margin-left: auto; margin-right: auto;\" title=\"Signalblue Korea\" src=\"image/scale/500/signalblue_korea_map_seoul.svg\" alt=\"\" /></a></p>\r\n<p> </p>\r\n<p><strong>7Fl., 130 Hannam-daero, Yongsan-gu<br />Seoul 04417, Südkorea</strong><br /><br />Telefon: +82-(0)2-701-4707<br />E-Mail: <a href=\"mailto:info@signalblue-korea.com\">info@signalblue-korea.com</a>                          </p></div>            </section>\n</div>\n\n        <footer class=\"footer-wrapper\">\n            <div class=\"footer\">\n                <!--<nav class=\"footer-nav\">\n                    <ul>\n                        <li class=\"footer-nav-item\"><a href=\"./\" title=\"SignalBlue - Startseite\">SignalBlue - Startseite</a></li>\n                                                    <li class=\"footer-nav-item\"><a href=\"leistungen\" title=\"Leistungen\">Leistungen</a></li>\n                                                    <li class=\"footer-nav-item\"><a href=\"referenzen\" title=\"Referenzen\">Referenzen</a></li>\n                                                    <li class=\"footer-nav-item\"><a href=\"partner\" title=\"Partner\">Partner</a></li>\n                                                    <li class=\"footer-nav-item\"><a href=\"ueber-uns\" title=\"Über Uns\">Über Uns</a></li>\n                                                    <li class=\"footer-nav-item\"><a href=\"kontakt\" title=\"Kontakt\">Kontakt</a></li>\n                                            </ul>\n                </nav>-->\n                <div class=\"footer-copyright\">\n                    <span class=\"copyright-text\">© 2019 - 2026 Nowak & Partner Co. Ltd.                                          Alle Rechte vorbehalten.\n                                        </span>\n                    <span class=\"imprint-wrapper\">\n\n                                              <a class=\"imprint-text\" href=\"impressum\" title=\"Impressum\">Impressum</a>\n                      \n                                              <a class=\"datenschutz-text\" href=\"datenschutz\" title=\"Datenschutz\">Datenschutz</a>\n                      \n                                              <a class=\"kontakt-text\" href=\"kontakt\" title=\"Kontakt\">Kontakt</a>\n                      \n\n\n\n                    </span>\n                </div>\n            </div>\n        </footer>\n\n    </div>\n\t<!-- scripts -->\n\t<script src=\"application/module/front/view/assets/scripts/scripts.js?v=c0cfcb47a95766168a56cedac7465957\"></script>\n  <script>\n    $( document ).ready(function() {\n        // Privacy Button on privacy page\n        $( \".dsgvo-privacy-settings\" ).click(function() {\n\t\t\t// UC_UI.showSecondLayer();\n                        \tUC_UI.showSecondLayer();\n\t\t\t        });\n\n    });\n    $(window).load(function(){\n        // Hide Privacy Button bottom left\n        //usercentrics.updatePrivacyButtonIsVisible(false);\n    });\n</script>\n\n\n</body>\n</html>\n"
+    }
+  },
+  "unavailable": [
+    "Authenticated rankings",
+    "AI product recommendations",
+    "Backlink totals",
+    "Field CWV",
+    "Private registration verification"
+  ]
+}

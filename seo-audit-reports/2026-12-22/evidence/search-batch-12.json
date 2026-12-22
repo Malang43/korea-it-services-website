@@ -1,0 +1,95 @@
+{
+  "queries": [
+    "기업 PC 유지보수 서울",
+    "서버 유지보수 한국",
+    "데이터센터 랙 설치",
+    "네트워크 장비 설치 한국"
+  ],
+  "testDate": "2026-12-22",
+  "platform": "web search tool; underlying engine and egress undisclosed; not a Google or AI product rank test",
+  "result": {
+    "urls": [
+      {
+        "title": "서버유지보수-방화벽서버,서버관리,보안관제,서버보안",
+        "url": "https://vivoldi.com/server/maintenance/"
+      },
+      {
+        "title": "컴퓨터 119",
+        "url": "https://www.computer119.net/"
+      },
+      {
+        "title": "시스템 유지보수 전문기업 프로시스템",
+        "url": "https://www.prosystem.co.kr/"
+      },
+      {
+        "title": "서버 운영·유지보수 — 서버관리·웹사이트 유지보수 대행 | 워프로랩",
+        "url": "https://wor-pro.com/managed-server/"
+      },
+      {
+        "title": "유지보수 서비스 | 데이터퓨처테크놀로지",
+        "url": "https://www.datafuture.co.kr/maintenance"
+      },
+      {
+        "title": "전문 유지보수 서비스",
+        "url": "https://www.kclkorea.kr/services.html?service=server"
+      },
+      {
+        "title": "CS이노베이션(주)",
+        "url": "https://csinnovation.co.kr/pages/bizmaintenance"
+      },
+      {
+        "title": "서버 유지보수 — 서버 구축·이전·관리 대행·장애 대응 | 넥스트티",
+        "url": "https://www.next-t.co.kr/ai-cloud/managed"
+      },
+      {
+        "title": "RACK (데이터센터 랙 시스템) | HNiC DC Infra",
+        "url": "https://www.hnicorp.co.kr/dc-infra/rack"
+      },
+      {
+        "title": "데이터센터 | (주)장광",
+        "url": "https://www.jknet.co.kr/business/datacenter/"
+      },
+      {
+        "title": "IT 인프라 통합 유지보수 서비스(MA) | 아이티켓",
+        "url": "https://www.itket.com/maint/maint_intro.php"
+      },
+      {
+        "title": "기업 IT솔루션 | PC 유지보수업체 - PROPC",
+        "url": "https://www.propc.co.kr/it"
+      },
+      {
+        "title": "DATA CENTER SOLUTION",
+        "url": "https://www.defog.co.kr/kor/images/support/download/CATALOGUE9.pdf#page=61"
+      },
+      {
+        "title": "IDC 운용대행",
+        "url": "https://m.biz.kt.com/attach/prod/3CCCB0/160462266418400030.pdf#page=5"
+      },
+      {
+        "title": "AI 데이터센터용 광프레임 'XFrame' 설치 방법 - YouTube",
+        "url": "https://www.youtube.com/watch?v=1Q-bpeoRqvs"
+      },
+      {
+        "title": "# DATA CENTER SOLUTION",
+        "url": "https://www.defog.co.kr/kor/datasheet/DATA_Center_Solution_ECO_PLATFORM_E.pdf#page=2"
+      },
+      {
+        "title": "PowerPoint 프레젠테이션",
+        "url": "https://www.defog.co.kr/kor/datasheet/DATA_Center_Solution_Euro_X_Network%20Rack%20Series_rev.pdf#page=5"
+      },
+      {
+        "title": "데이터센터 시스템랙 지진방지 면진테이블, 블랭크 판넬 시공영상 - YouTube",
+        "url": "https://www.youtube.com/watch?v=69MXj2NKyNY"
+      },
+      {
+        "title": "PC Rent",
+        "url": "https://asset-fb.fujifilm.com/www/fbkr/files/2026-01/02ce7aae59c532d583e76d299b1bf632/fbkr_readytowork_brochure.pdf.pdf#page=2"
+      },
+      {
+        "title": "PowerPoint 프레젠테이션",
+        "url": "https://www.defog.co.kr/pdf/002.pdf#page=1"
+      }
+    ],
+    "limitation": "Merged batch results cannot establish per-query appearances."
+  }
+}

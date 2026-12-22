@@ -1,0 +1,76 @@
+{
+  "query": "On-site IT Support Korea",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "(IT) Job Onsite Technology Support Specialist | Cheonan-si, Republic of Korea | Hitachi Energy",
+        "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-231807"
+      },
+      {
+        "title": "MegaTech Live IT Services Hiring: IT Support Engineer – South Korea — 서울, 대한민국 | LinkedIn 채용공고",
+        "url": "https://kr.linkedin.com/jobs/view/hiring-it-support-engineer-%E2%80%93-south-korea-at-megatech-live-it-services-4497963050"
+      },
+      {
+        "title": "SmartField Tech DESKTOP SUPPORT ENGINEER / TECHNICIAN — 서울 | LinkedIn 채용공고",
+        "url": "https://kr.linkedin.com/jobs/view/desktop-support-engineer-technician-at-smartfield-tech-4499934851"
+      },
+      {
+        "title": "Onsite It Support - to Seoul, South Korea | Kompass",
+        "url": "https://kr.kompass.com/c/onsite-it-support/kr103739/"
+      },
+      {
+        "title": "IT Desktop Support Engineer – Anseong, South Korea – Axiom Technologies Group",
+        "url": "https://axiomtechnologies.com/jobs/it-desktop-support-engineer-seoul-south-korea-5/"
+      },
+      {
+        "title": "Korea On-site IT Support & Smart Hands | SNS KOREA",
+        "url": "https://www.snskoreatech.com/"
+      },
+      {
+        "title": "IT and AV Services & Solutions in South Korea | systemsGo",
+        "url": "https://systemsgo.asia/seoul/"
+      },
+      {
+        "title": "Korea On-site IT Support & Smart Hands | SNS KOREA",
+        "url": "https://snskoreatech.com/"
+      },
+      {
+        "title": "Onsite IT Support Reviews & Services | Goodfirms",
+        "url": "https://www.goodfirms.co/company/onsite-it-support"
+      },
+      {
+        "title": "[Samsonite Korea] MIS Specialist(대리)_계약직 - Samsonite Careers",
+        "url": "https://ekkf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/10168"
+      },
+      {
+        "title": "IT Support and Managed IT Services in Korea | IT-Concept",
+        "url": "https://www.it-concept.kr/"
+      },
+      {
+        "title": "About SNS KOREA | On-site IT Support Partner in Korea",
+        "url": "https://www.snskoreatech.com/about.php"
+      },
+      {
+        "title": "Freelance tech pros beware: North Korean cyber criminals are targeting gig workers in a new malware campaign",
+        "url": "https://www.itpro.com/security/cyber-attacks/freelance-tech-pros-beware-north-korean-cyber-criminals-are-targeting-gig-workers-in-a-new-malware-campaign"
+      },
+      {
+        "title": "Starbucks Korea pleads with customers to stop bringing desktop PCs into its cafés - issues a countrywide ban on printers, power strips, and desk partitions",
+        "url": "https://www.tomshardware.com/software/social-media/korean-starbucks-bans-desktop-pcs-printers-and-office-partitions-power-strips-also-forbidden-in-crackdown-on-industrious-customers"
+      },
+      {
+        "title": "'Just a tap water, please': Starbucks Korea asks customers to stop bringing desktop PCs, printers, and pop-up dividers into its coffee shops for a cheeky work session",
+        "url": "https://www.pcgamer.com/hardware/gaming-pcs/just-a-tap-water-please-starbucks-korea-asks-customers-to-stop-bringing-desktop-pcs-printers-and-pop-up-dividers-into-its-coffee-shops-for-a-cheeky-work-session/"
+      },
+      {
+        "title": "후지필름BI만의 IT 문제 해결 및 운영 관리 서비스 – IT Expert Services - YouTube",
+        "url": "https://www.youtube.com/watch?v=Dd3L13PkvrU"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

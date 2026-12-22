@@ -1,0 +1,1219 @@
+{
+  "domain": "getronics.com",
+  "checkedAt": "2026-12-21T20:21:32.860Z",
+  "pages": [
+    {
+      "status": 200,
+      "finalUrl": "https://www.getronics.com/",
+      "redirected": true,
+      "xRobots": null,
+      "contentType": "text/html; charset=utf-8",
+      "elapsedMs": 3034,
+      "bytes": 396267,
+      "url": "https://www.getronics.com/",
+      "title": "Getronics | Enterprise IT Services &amp; Digital Solutions",
+      "description": "Enterprise IT services for cloud, cybersecurity, workplace, applications, and field &amp; on-site support, ensuring resilient, AI-ready digital operations.",
+      "canonical": "https://www.getronics.com",
+      "h1": [
+        "Global scale. Personal accountability."
+      ],
+      "h2": [
+        "Industry Solutions",
+        "Insights &amp; Research",
+        "About",
+        "End-to-End Technology Services. Built to Keep Your Business Moving.",
+        "Trusted Technology Support for Complex, Critical Operations",
+        "How Ford Keeps Global Network Services Running at Scale",
+        "Facts &amp; Figures",
+        "Get Enterprise IT Insights in Your Inbox",
+        "Practical Insights for Enterprise IT Leaders",
+        "Global scale, local touch",
+        "Talk to us about your IT priorities",
+        "You have questions. We have answers."
+      ],
+      "hreflang": [
+        {
+          "href": "https://www.getronics.com",
+          "hreflang": "en",
+          "rel": "alternate"
+        },
+        {
+          "href": "https://www.getronics.com/pt-br",
+          "hreflang": "pt-br",
+          "rel": "alternate"
+        },
+        {
+          "href": "https://www.getronics.com/fr",
+          "hreflang": "fr",
+          "rel": "alternate"
+        },
+        {
+          "href": "https://www.getronics.com/de",
+          "hreflang": "de",
+          "rel": "alternate"
+        },
+        {
+          "href": "https://www.getronics.com/es",
+          "hreflang": "es",
+          "rel": "alternate"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://www.getronics.com/#main-content",
+          "anchor": "Skip to main content"
+        },
+        {
+          "url": "https://www.getronics.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/contact",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://www.getronics.com/solutions/business-it-solutions/artificial-intelligence",
+          "anchor": "Artificial Intelligence"
+        },
+        {
+          "url": "https://www.getronics.com/articles/ai-security-risks-threat-scaling",
+          "anchor": "Learn more"
+        },
+        {
+          "url": "https://www.getronics.com/industry",
+          "anchor": "All Industries"
+        },
+        {
+          "url": "https://www.getronics.com/industry/manufacturing",
+          "anchor": "Manufacturing"
+        },
+        {
+          "url": "https://www.getronics.com/industry/finance",
+          "anchor": "Finance"
+        },
+        {
+          "url": "https://www.getronics.com/industry/insurance",
+          "anchor": "Insurance"
+        },
+        {
+          "url": "https://www.getronics.com/industry/education",
+          "anchor": "Education"
+        },
+        {
+          "url": "https://www.getronics.com/industry/hospitality-tourism",
+          "anchor": "Hospitality &amp; Tourism"
+        },
+        {
+          "url": "https://www.getronics.com/industry/public-sector",
+          "anchor": "Public Sector &amp; Government"
+        },
+        {
+          "url": "https://www.getronics.com/industry/healthcare",
+          "anchor": "Healthcare"
+        },
+        {
+          "url": "https://www.getronics.com/industry/retail",
+          "anchor": "Retail"
+        },
+        {
+          "url": "https://www.getronics.com/industry/transport",
+          "anchor": "Transport"
+        },
+        {
+          "url": "https://www.getronics.com/industry/logistics",
+          "anchor": "Logistics"
+        },
+        {
+          "url": "https://www.getronics.com/solutions",
+          "anchor": "Learn more"
+        },
+        {
+          "url": "https://www.getronics.com/articles",
+          "anchor": "Articles"
+        },
+        {
+          "url": "https://www.getronics.com/research",
+          "anchor": "Research &amp; Reports"
+        },
+        {
+          "url": "https://www.getronics.com/case-studies",
+          "anchor": "Case Studies"
+        },
+        {
+          "url": "https://www.getronics.com/events",
+          "anchor": "Events &amp; Webinars"
+        },
+        {
+          "url": "https://www.getronics.com/newsroom",
+          "anchor": "Newsroom"
+        },
+        {
+          "url": "https://www.getronics.com/it-leaders-podcasts",
+          "anchor": "IT Leaders&#x27; Podcast"
+        },
+        {
+          "url": "https://www.getronics.com/research/gartner-magic-quadrant-digital-workplace-services-2025",
+          "anchor": "Learn more"
+        },
+        {
+          "url": "https://www.getronics.com/about",
+          "anchor": "About Us"
+        },
+        {
+          "url": "https://www.getronics.com/about/our-values",
+          "anchor": "Our Values"
+        },
+        {
+          "url": "https://www.getronics.com/about/leadership",
+          "anchor": "Leadership"
+        },
+        {
+          "url": "https://www.getronics.com/about/global-workspace-alliance",
+          "anchor": "Global Workspace Alliance"
+        },
+        {
+          "url": "https://www.getronics.com/about/strategic-technology-partners",
+          "anchor": "Strategic Technology Partners"
+        },
+        {
+          "url": "https://www.getronics.com/about/environmental-social-governance",
+          "anchor": "Environmental, Social &amp; Governance"
+        },
+        {
+          "url": "https://www.getronics.com/careers",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://www.getronics.com/about/locations",
+          "anchor": "Office Locations"
+        },
+        {
+          "url": "https://www.linkedin.com/company/getronics",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/contact",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://www.getronics.com/solutions",
+          "anchor": "Explore solutions"
+        },
+        {
+          "url": "https://www.getronics.com/solutions/business-apps",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/solutions/cybersecurity",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/solutions/cloud-infrastructure",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/solutions/digital-workplace",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/solutions/digital-workplace/it-service-desk",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/solutions/digital-workplace/field-services",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/solutions/digital-workplace/onsite-it-services",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/solutions/cloud-infrastructure/managed-network-services",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/solutions/business-apps",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/solutions/cloud-infrastructure",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/solutions/digital-workplace/it-service-desk",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/solutions/digital-workplace/onsite-it-services",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/solutions/cybersecurity",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/solutions/digital-workplace",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/solutions/digital-workplace/field-services",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/solutions/cloud-infrastructure/managed-network-services",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/industry/manufacturing",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/industry/finance",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/industry/insurance",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/industry/hospitality-tourism",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/industry/public-sector",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/industry/education",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/industry/healthcare",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/industry/retail",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/industry/transport",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/industry/logistics",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/case-studies/keeping-fords-critical-global-network-operations-moving",
+          "anchor": "View the study"
+        },
+        {
+          "url": "https://www.getronics.com/newsletter",
+          "anchor": "Sign up"
+        },
+        {
+          "url": "https://www.getronics.com/insights",
+          "anchor": "View all insights"
+        },
+        {
+          "url": "https://www.getronics.com/articles/making-better-decisions-with-ai-2026",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/case-studies/consolidating-credit-agricole-vitas-core-it-services-into-a-secure-private-cloud",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/articles/recover-business-rules-legacy-application",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/about",
+          "anchor": "Our story"
+        },
+        {
+          "url": "https://www.getronics.com/contact",
+          "anchor": "Contact us"
+        },
+        {
+          "url": "https://www.getronics.com/about/global-workspace-alliance",
+          "anchor": "Global Workspace Alliance"
+        },
+        {
+          "url": "https://www.getronics.com/solutions/business-it-solutions/artificial-intelligence",
+          "anchor": "Artificial Intelligence"
+        },
+        {
+          "url": "https://www.getronics.com/solutions/digital-workplace",
+          "anchor": "Digital Workplace"
+        },
+        {
+          "url": "https://www.getronics.com/solutions/business-apps",
+          "anchor": "Business Applications"
+        },
+        {
+          "url": "https://www.getronics.com/solutions/cloud-infrastructure",
+          "anchor": "Cloud &amp; Infrastructure"
+        },
+        {
+          "url": "https://www.getronics.com/solutions/cybersecurity",
+          "anchor": "Cybersecurity"
+        },
+        {
+          "url": "https://www.getronics.com/solutions/digital-workplace/it-service-desk",
+          "anchor": "IT Service Desk"
+        },
+        {
+          "url": "https://www.getronics.com/solutions/digital-workplace/field-services",
+          "anchor": "Field Services"
+        },
+        {
+          "url": "https://www.getronics.com/solutions/digital-workplace/onsite-it-services",
+          "anchor": "Onsite IT Services"
+        },
+        {
+          "url": "https://www.getronics.com/industry/manufacturing",
+          "anchor": "Manufacturing"
+        },
+        {
+          "url": "https://www.getronics.com/industry/finance",
+          "anchor": "Finance"
+        },
+        {
+          "url": "https://www.getronics.com/industry/insurance",
+          "anchor": "Insurance"
+        },
+        {
+          "url": "https://www.getronics.com/industry/education",
+          "anchor": "Education"
+        },
+        {
+          "url": "https://www.getronics.com/industry/hospitality-tourism",
+          "anchor": "Hospitality &amp; Tourism"
+        },
+        {
+          "url": "https://www.getronics.com/industry/public-sector",
+          "anchor": "Public Sector &amp; Government"
+        },
+        {
+          "url": "https://www.getronics.com/industry/healthcare",
+          "anchor": "Healthcare"
+        },
+        {
+          "url": "https://www.getronics.com/industry/retail",
+          "anchor": "Retail"
+        },
+        {
+          "url": "https://www.getronics.com/industry/transport",
+          "anchor": "Transport"
+        },
+        {
+          "url": "https://www.getronics.com/industry/logistics",
+          "anchor": "Logistics"
+        },
+        {
+          "url": "https://www.getronics.com/insights",
+          "anchor": "All Insights"
+        },
+        {
+          "url": "https://www.getronics.com/articles",
+          "anchor": "Articles"
+        },
+        {
+          "url": "https://www.getronics.com/research",
+          "anchor": "Research &amp; Reports"
+        },
+        {
+          "url": "https://www.getronics.com/case-studies",
+          "anchor": "Case Studies"
+        },
+        {
+          "url": "https://www.getronics.com/events",
+          "anchor": "Events &amp; Webinars"
+        },
+        {
+          "url": "https://www.getronics.com/about",
+          "anchor": "About Us"
+        },
+        {
+          "url": "https://www.getronics.com/about/our-values",
+          "anchor": "Our Values"
+        },
+        {
+          "url": "https://www.getronics.com/about/leadership",
+          "anchor": "Leadership"
+        },
+        {
+          "url": "https://www.getronics.com/about/global-workspace-alliance",
+          "anchor": "Global Workspace Alliance"
+        },
+        {
+          "url": "https://www.getronics.com/about/strategic-technology-partners",
+          "anchor": "Strategic Technology Partners"
+        },
+        {
+          "url": "https://www.getronics.com/about/environmental-social-governance",
+          "anchor": "ESG"
+        },
+        {
+          "url": "https://www.getronics.com/careers",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://www.getronics.com/about/locations",
+          "anchor": "Office Locations"
+        },
+        {
+          "url": "https://www.getronics.com/contact",
+          "anchor": "Contact Us"
+        },
+        {
+          "url": "https://www.getronics.com/policy/privacy-policy",
+          "anchor": "Privacy Policy"
+        },
+        {
+          "url": "https://www.linkedin.com/company/getronics",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/policy/privacy-policy",
+          "anchor": "Privacy Policy"
+        },
+        {
+          "url": "https://www.getronics.com/policy/iso-itil",
+          "anchor": "Certifications"
+        },
+        {
+          "url": "https://www.getronics.com/policy/terms-conditions-professional-services",
+          "anchor": "Terms &amp; Conditions"
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "author": {
+                "@id": "https://www.getronics.com/#identity"
+              },
+              "copyrightHolder": {
+                "@id": "https://www.getronics.com/#identity"
+              },
+              "copyrightYear": "2026",
+              "creator": {
+                "@id": "https://www.getronics.com/#identity"
+              },
+              "dateCreated": "2026-06-09T13:54:28-07:00",
+              "dateModified": "2026-11-09T19:55:37-08:00",
+              "datePublished": "2026-06-24T00:00:00-07:00",
+              "description": "Enterprise IT services for cloud, cybersecurity, workplace, applications, and field & on-site support, ensuring resilient, AI-ready digital operations.",
+              "headline": "Enterprise IT Services & Digital Solutions",
+              "image": {
+                "@type": "ImageObject",
+                "url": "https://gtnwebsitestagingstorage.blob.core.windows.net/cms-assets-staging/_1200x630_crop_center-center_82_none/Getronics_Logo_Green_RGB.png?v=1791210634"
+              },
+              "inLanguage": "en",
+              "mainEntityOfPage": "https://www.getronics.com/",
+              "name": "Getronics",
+              "publisher": {
+                "@id": "https://www.getronics.com/#identity"
+              },
+              "url": "https://www.getronics.com/",
+              "@id": "https://www.getronics.com/#webpage"
+            },
+            {
+              "@id": "https://www.getronics.com/#identity",
+              "@type": "Organization",
+              "address": {
+                "@type": "PostalAddress",
+                "addressCountry": "NL",
+                "addressLocality": "Amsterdam",
+                "addressRegion": "North Holland",
+                "postalCode": "1114 AN",
+                "streetAddress": "Joan Muyskenweg 30, 3rd floor"
+              },
+              "description": "Getronics is a global IT services provider delivering digital workplace, business applications, cloud infrastructure and cybersecurity services to enterprise and public-sector organisations in over 185 countries.",
+              "foundingDate": "1887-09-01",
+              "foundingLocation": "Amsterdam, Netherlands",
+              "image": {
+                "@type": "ImageObject",
+                "height": "1772",
+                "url": "https://gtnwebsitestagingstorage.blob.core.windows.net/cms-assets-staging/Media/Getronics_Logo_Green_RGB.png?v=1783582069",
+                "width": "3899"
+              },
+              "logo": {
+                "@type": "ImageObject",
+                "height": "273",
+                "url": "https://gtnwebsitestagingstorage.blob.core.windows.net/cms-assets-staging/_600x600_fit_center-center_82_none/Getronics_Logo_Green_RGB.png?v=1791210568",
+                "width": "600"
+              },
+              "name": "Getronics",
+              "url": "https://www.getronics.com/",
+              "sameAs": [
+                "https://www.wikidata.org/wiki/Q1520065"
+              ]
+            }
+          ]
+        }
+      ],
+      "textLength": 11899,
+      "korean": false,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "smart hands",
+        "smart hand",
+        "field service"
+      ]
+    },
+    {
+      "status": 200,
+      "finalUrl": "https://www.getronics.com/solutions/digital-workplace/field-services",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=utf-8",
+      "elapsedMs": 576,
+      "bytes": 273144,
+      "url": "https://www.getronics.com/solutions/digital-workplace/field-services",
+      "title": "Getronics | IT Field Services | Getronics",
+      "description": "IT field services across distributed sites, IMAC, break-fix, smart hands, rollouts by 38,000 engineers, one work-order model via Global Workspace Alliance",
+      "canonical": "https://www.getronics.com/solutions/digital-workplace/field-services",
+      "h1": [
+        "IT Field Services For Distributed Enterprises"
+      ],
+      "h2": [
+        "Industry Solutions",
+        "Insights &amp; Research",
+        "About",
+        "Field Services",
+        "One Physical Support Model. Two Delivery Modes.",
+        "Consistent Hands-On Coverage, Everywhere You Operate",
+        "Field Services, From Everyday Support to Global Rollouts",
+        "Consistent hardware support across EMEA, North America and APAC",
+        "Keeping stores running and supporting retail expansion",
+        "Keeping Ford’s critical operations connected worldwide",
+        "One Field Force. Any Site. Any Country.",
+        "Platforms Behind the Support Experience",
+        "Field Services Insights",
+        "Explore Our Digital Workplace Solutions",
+        "You have questions. We have answers."
+      ],
+      "hreflang": [
+        {
+          "href": "https://www.getronics.com/solutions/digital-workplace/field-services",
+          "hreflang": "en",
+          "rel": "alternate"
+        },
+        {
+          "href": "https://www.getronics.com/pt-br/solutions/digital-workplace/field-services",
+          "hreflang": "pt-br",
+          "rel": "alternate"
+        },
+        {
+          "href": "https://www.getronics.com/fr/solutions/digital-workplace/field-services",
+          "hreflang": "fr",
+          "rel": "alternate"
+        },
+        {
+          "href": "https://www.getronics.com/de/solutions/digital-workplace/field-services",
+          "hreflang": "de",
+          "rel": "alternate"
+        },
+        {
+          "href": "https://www.getronics.com/es/solutions/digital-workplace/field-services",
+          "hreflang": "es",
+          "rel": "alternate"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://www.getronics.com/solutions/digital-workplace/field-services#main-content",
+          "anchor": "Skip to main content"
+        },
+        {
+          "url": "https://www.getronics.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/contact",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://www.getronics.com/solutions/business-it-solutions/artificial-intelligence",
+          "anchor": "Artificial Intelligence"
+        },
+        {
+          "url": "https://www.getronics.com/articles/ai-security-risks-threat-scaling",
+          "anchor": "Learn more"
+        },
+        {
+          "url": "https://www.getronics.com/industry",
+          "anchor": "All Industries"
+        },
+        {
+          "url": "https://www.getronics.com/industry/manufacturing",
+          "anchor": "Manufacturing"
+        },
+        {
+          "url": "https://www.getronics.com/industry/finance",
+          "anchor": "Finance"
+        },
+        {
+          "url": "https://www.getronics.com/industry/insurance",
+          "anchor": "Insurance"
+        },
+        {
+          "url": "https://www.getronics.com/industry/education",
+          "anchor": "Education"
+        },
+        {
+          "url": "https://www.getronics.com/industry/hospitality-tourism",
+          "anchor": "Hospitality &amp; Tourism"
+        },
+        {
+          "url": "https://www.getronics.com/industry/public-sector",
+          "anchor": "Public Sector &amp; Government"
+        },
+        {
+          "url": "https://www.getronics.com/industry/healthcare",
+          "anchor": "Healthcare"
+        },
+        {
+          "url": "https://www.getronics.com/industry/retail",
+          "anchor": "Retail"
+        },
+        {
+          "url": "https://www.getronics.com/industry/transport",
+          "anchor": "Transport"
+        },
+        {
+          "url": "https://www.getronics.com/industry/logistics",
+          "anchor": "Logistics"
+        },
+        {
+          "url": "https://www.getronics.com/solutions",
+          "anchor": "Learn more"
+        },
+        {
+          "url": "https://www.getronics.com/articles",
+          "anchor": "Articles"
+        },
+        {
+          "url": "https://www.getronics.com/research",
+          "anchor": "Research &amp; Reports"
+        },
+        {
+          "url": "https://www.getronics.com/case-studies",
+          "anchor": "Case Studies"
+        },
+        {
+          "url": "https://www.getronics.com/events",
+          "anchor": "Events &amp; Webinars"
+        },
+        {
+          "url": "https://www.getronics.com/newsroom",
+          "anchor": "Newsroom"
+        },
+        {
+          "url": "https://www.getronics.com/it-leaders-podcasts",
+          "anchor": "IT Leaders&#x27; Podcast"
+        },
+        {
+          "url": "https://www.getronics.com/research/gartner-magic-quadrant-digital-workplace-services-2025",
+          "anchor": "Learn more"
+        },
+        {
+          "url": "https://www.getronics.com/about",
+          "anchor": "About Us"
+        },
+        {
+          "url": "https://www.getronics.com/about/our-values",
+          "anchor": "Our Values"
+        },
+        {
+          "url": "https://www.getronics.com/about/leadership",
+          "anchor": "Leadership"
+        },
+        {
+          "url": "https://www.getronics.com/about/global-workspace-alliance",
+          "anchor": "Global Workspace Alliance"
+        },
+        {
+          "url": "https://www.getronics.com/about/strategic-technology-partners",
+          "anchor": "Strategic Technology Partners"
+        },
+        {
+          "url": "https://www.getronics.com/about/environmental-social-governance",
+          "anchor": "Environmental, Social &amp; Governance"
+        },
+        {
+          "url": "https://www.getronics.com/careers",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://www.getronics.com/about/locations",
+          "anchor": "Office Locations"
+        },
+        {
+          "url": "https://www.linkedin.com/company/getronics",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/contact",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://www.getronics.com/solutions",
+          "anchor": "Solutions"
+        },
+        {
+          "url": "https://www.getronics.com/solutions/digital-workplace",
+          "anchor": "Digital Workplace"
+        },
+        {
+          "url": "https://www.getronics.com/contact",
+          "anchor": "Get started"
+        },
+        {
+          "url": "https://www.getronics.com/solutions/digital-workplace/field-services#overview",
+          "anchor": "Overview"
+        },
+        {
+          "url": "https://www.getronics.com/solutions/digital-workplace/field-services#solutions",
+          "anchor": "Solutions"
+        },
+        {
+          "url": "https://www.getronics.com/solutions/digital-workplace/field-services#case-study",
+          "anchor": "Case Study"
+        },
+        {
+          "url": "https://www.getronics.com/solutions/digital-workplace/field-services#why-getronics",
+          "anchor": "Why Getronics"
+        },
+        {
+          "url": "https://www.getronics.com/solutions/digital-workplace/field-services#insights",
+          "anchor": "Insights"
+        },
+        {
+          "url": "https://www.getronics.com/solutions/digital-workplace/field-services#faqs",
+          "anchor": "FAQs"
+        },
+        {
+          "url": "https://www.getronics.com/contact",
+          "anchor": "Get Started"
+        },
+        {
+          "url": "https://www.getronics.com/about/global-workspace-alliance",
+          "anchor": "Global Workspace Alliance"
+        },
+        {
+          "url": "https://www.getronics.com/case-studies/global-field-services-for-a-leading-hardware-manufacturer",
+          "anchor": "View the study"
+        },
+        {
+          "url": "https://www.getronics.com/case-studies/on-site-it-support-across-europe-and-the-americas",
+          "anchor": "View the study"
+        },
+        {
+          "url": "https://www.getronics.com/case-studies/on-site-it-support-across-europe-and-the-americas",
+          "anchor": "View the study"
+        },
+        {
+          "url": "https://www.getronics.com/insights",
+          "anchor": "View all insights"
+        },
+        {
+          "url": "https://www.getronics.com/case-studies/field-onsite-it-support-food-beverage-enterprise",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/articles/ai-it-support-service-desk",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/research/transforming-support-for-the-digital-workplace",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/contact",
+          "anchor": "Talk to an expert"
+        },
+        {
+          "url": "https://www.getronics.com/solutions/digital-workplace/onsite-it-services",
+          "anchor": "Onsite IT Services"
+        },
+        {
+          "url": "https://www.getronics.com/solutions/digital-workplace/it-service-desk",
+          "anchor": "Service Desk"
+        },
+        {
+          "url": "https://www.getronics.com/solutions/digital-workplace/employee-experience-intelligence",
+          "anchor": "Digital Employee Experience &amp; Workplace Intelligence"
+        },
+        {
+          "url": "https://www.getronics.com/solutions/digital-workplace/ai-workspace-transformation",
+          "anchor": "AI Workplace Transformation &amp; Change Management"
+        },
+        {
+          "url": "https://www.getronics.com/solutions/digital-workplace/secure-modern-workspace",
+          "anchor": "Secure Modern Workspace"
+        },
+        {
+          "url": "https://www.getronics.com/solutions/digital-workplace/smart-collaboration-communication",
+          "anchor": "Collaboration, Communication &amp; Smart Workplace"
+        },
+        {
+          "url": "https://www.getronics.com/solutions/business-it-solutions/artificial-intelligence",
+          "anchor": "Artificial Intelligence"
+        },
+        {
+          "url": "https://www.getronics.com/solutions/digital-workplace",
+          "anchor": "Digital Workplace"
+        },
+        {
+          "url": "https://www.getronics.com/solutions/business-apps",
+          "anchor": "Business Applications"
+        },
+        {
+          "url": "https://www.getronics.com/solutions/cloud-infrastructure",
+          "anchor": "Cloud &amp; Infrastructure"
+        },
+        {
+          "url": "https://www.getronics.com/solutions/cybersecurity",
+          "anchor": "Cybersecurity"
+        },
+        {
+          "url": "https://www.getronics.com/solutions/digital-workplace/it-service-desk",
+          "anchor": "IT Service Desk"
+        },
+        {
+          "url": "https://www.getronics.com/solutions/digital-workplace/field-services",
+          "anchor": "Field Services"
+        },
+        {
+          "url": "https://www.getronics.com/solutions/digital-workplace/onsite-it-services",
+          "anchor": "Onsite IT Services"
+        },
+        {
+          "url": "https://www.getronics.com/industry/manufacturing",
+          "anchor": "Manufacturing"
+        },
+        {
+          "url": "https://www.getronics.com/industry/finance",
+          "anchor": "Finance"
+        },
+        {
+          "url": "https://www.getronics.com/industry/insurance",
+          "anchor": "Insurance"
+        },
+        {
+          "url": "https://www.getronics.com/industry/education",
+          "anchor": "Education"
+        },
+        {
+          "url": "https://www.getronics.com/industry/hospitality-tourism",
+          "anchor": "Hospitality &amp; Tourism"
+        },
+        {
+          "url": "https://www.getronics.com/industry/public-sector",
+          "anchor": "Public Sector &amp; Government"
+        },
+        {
+          "url": "https://www.getronics.com/industry/healthcare",
+          "anchor": "Healthcare"
+        },
+        {
+          "url": "https://www.getronics.com/industry/retail",
+          "anchor": "Retail"
+        },
+        {
+          "url": "https://www.getronics.com/industry/transport",
+          "anchor": "Transport"
+        },
+        {
+          "url": "https://www.getronics.com/industry/logistics",
+          "anchor": "Logistics"
+        },
+        {
+          "url": "https://www.getronics.com/insights",
+          "anchor": "All Insights"
+        },
+        {
+          "url": "https://www.getronics.com/articles",
+          "anchor": "Articles"
+        },
+        {
+          "url": "https://www.getronics.com/research",
+          "anchor": "Research &amp; Reports"
+        },
+        {
+          "url": "https://www.getronics.com/case-studies",
+          "anchor": "Case Studies"
+        },
+        {
+          "url": "https://www.getronics.com/events",
+          "anchor": "Events &amp; Webinars"
+        },
+        {
+          "url": "https://www.getronics.com/about",
+          "anchor": "About Us"
+        },
+        {
+          "url": "https://www.getronics.com/about/our-values",
+          "anchor": "Our Values"
+        },
+        {
+          "url": "https://www.getronics.com/about/leadership",
+          "anchor": "Leadership"
+        },
+        {
+          "url": "https://www.getronics.com/about/global-workspace-alliance",
+          "anchor": "Global Workspace Alliance"
+        },
+        {
+          "url": "https://www.getronics.com/about/strategic-technology-partners",
+          "anchor": "Strategic Technology Partners"
+        },
+        {
+          "url": "https://www.getronics.com/about/environmental-social-governance",
+          "anchor": "ESG"
+        },
+        {
+          "url": "https://www.getronics.com/careers",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://www.getronics.com/about/locations",
+          "anchor": "Office Locations"
+        },
+        {
+          "url": "https://www.getronics.com/contact",
+          "anchor": "Contact Us"
+        },
+        {
+          "url": "https://www.getronics.com/policy/privacy-policy",
+          "anchor": "Privacy Policy"
+        },
+        {
+          "url": "https://www.linkedin.com/company/getronics",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.getronics.com/policy/privacy-policy",
+          "anchor": "Privacy Policy"
+        },
+        {
+          "url": "https://www.getronics.com/policy/iso-itil",
+          "anchor": "Certifications"
+        },
+        {
+          "url": "https://www.getronics.com/policy/terms-conditions-professional-services",
+          "anchor": "Terms &amp; Conditions"
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "author": {
+                "@id": "https://www.getronics.com/#identity"
+              },
+              "copyrightHolder": {
+                "@id": "https://www.getronics.com/#identity"
+              },
+              "copyrightYear": "2026",
+              "creator": {
+                "@id": "https://www.getronics.com/#identity"
+              },
+              "dateCreated": "2026-09-02T20:25:26-07:00",
+              "dateModified": "2026-10-13T22:40:34-07:00",
+              "datePublished": "2026-09-02T00:00:00-07:00",
+              "description": "IT field services across distributed sites, IMAC, break-fix, smart hands, rollouts by 38,000 engineers, one work-order model via Global Workspace Alliance",
+              "headline": "IT Field Services | Getronics",
+              "image": {
+                "@type": "ImageObject",
+                "url": "https://gtnwebsitestagingstorage.blob.core.windows.net/cms-assets-staging/MainAssets/_1200x630_crop_center-center_82_none/field-service-engineer-network-full.jpg?v=1791213669"
+              },
+              "inLanguage": "en",
+              "mainEntityOfPage": "https://www.getronics.com/solutions/digital-workplace/field-services",
+              "name": "IT Field Services | Getronics",
+              "publisher": {
+                "@id": "https://www.getronics.com/#identity"
+              },
+              "url": "https://www.getronics.com/solutions/digital-workplace/field-services",
+              "@id": "https://www.getronics.com/solutions/digital-workplace/field-services#webpage",
+              "breadcrumb": {
+                "@id": "https://www.getronics.com/solutions/digital-workplace/field-services#breadcrumb"
+              }
+            },
+            {
+              "@id": "https://www.getronics.com/#identity",
+              "@type": "Organization",
+              "address": {
+                "@type": "PostalAddress",
+                "addressCountry": "NL",
+                "addressLocality": "Amsterdam",
+                "addressRegion": "North Holland",
+                "postalCode": "1114 AN",
+                "streetAddress": "Joan Muyskenweg 30, 3rd floor"
+              },
+              "description": "Getronics is a global IT services provider delivering digital workplace, business applications, cloud infrastructure and cybersecurity services to enterprise and public-sector organisations in over 185 countries.",
+              "foundingDate": "1887-09-01",
+              "foundingLocation": "Amsterdam, Netherlands",
+              "image": {
+                "@type": "ImageObject",
+                "height": "1772",
+                "url": "https://gtnwebsitestagingstorage.blob.core.windows.net/cms-assets-staging/Media/Getronics_Logo_Green_RGB.png?v=1783582069",
+                "width": "3899"
+              },
+              "logo": {
+                "@type": "ImageObject",
+                "height": "273",
+                "url": "https://gtnwebsitestagingstorage.blob.core.windows.net/cms-assets-staging/_600x600_fit_center-center_82_none/Getronics_Logo_Green_RGB.png?v=1791210568",
+                "width": "600"
+              },
+              "name": "Getronics",
+              "url": "https://www.getronics.com/",
+              "sameAs": [
+                "https://www.wikidata.org/wiki/Q1520065"
+              ]
+            },
+            {
+              "@type": "BreadcrumbList",
+              "description": "Breadcrumbs list",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "item": "https://www.getronics.com/",
+                  "name": "Home",
+                  "position": 1
+                },
+                {
+                  "@type": "ListItem",
+                  "item": "https://www.getronics.com/solutions",
+                  "name": "Solutions",
+                  "position": 2
+                },
+                {
+                  "@type": "ListItem",
+                  "item": "https://www.getronics.com/solutions/digital-workplace",
+                  "name": "Digital Workplace",
+                  "position": 3
+                },
+                {
+                  "@type": "ListItem",
+                  "item": "https://www.getronics.com/solutions/digital-workplace/field-services",
+                  "name": "Field Services",
+                  "position": 4
+                }
+              ],
+              "name": "Breadcrumbs",
+              "@id": "https://www.getronics.com/solutions/digital-workplace/field-services#breadcrumb"
+            }
+          ]
+        }
+      ],
+      "textLength": 11978,
+      "korean": false,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "smart hands",
+        "smart hand",
+        "field service",
+        "dispatch",
+        "rack"
+      ]
+    }
+  ],
+  "discoveredPublicUrls": [
+    "https://www.getronics.com/#main-content",
+    "https://www.getronics.com/",
+    "https://www.getronics.com/contact",
+    "https://www.getronics.com/solutions/business-it-solutions/artificial-intelligence",
+    "https://www.getronics.com/articles/ai-security-risks-threat-scaling",
+    "https://www.getronics.com/industry",
+    "https://www.getronics.com/industry/manufacturing",
+    "https://www.getronics.com/industry/finance",
+    "https://www.getronics.com/industry/insurance",
+    "https://www.getronics.com/industry/education",
+    "https://www.getronics.com/industry/hospitality-tourism",
+    "https://www.getronics.com/industry/public-sector",
+    "https://www.getronics.com/industry/healthcare",
+    "https://www.getronics.com/industry/retail",
+    "https://www.getronics.com/industry/transport",
+    "https://www.getronics.com/industry/logistics",
+    "https://www.getronics.com/solutions",
+    "https://www.getronics.com/articles",
+    "https://www.getronics.com/research",
+    "https://www.getronics.com/case-studies",
+    "https://www.getronics.com/events",
+    "https://www.getronics.com/newsroom",
+    "https://www.getronics.com/it-leaders-podcasts",
+    "https://www.getronics.com/research/gartner-magic-quadrant-digital-workplace-services-2025",
+    "https://www.getronics.com/about",
+    "https://www.getronics.com/about/our-values",
+    "https://www.getronics.com/about/leadership",
+    "https://www.getronics.com/about/global-workspace-alliance",
+    "https://www.getronics.com/about/strategic-technology-partners",
+    "https://www.getronics.com/about/environmental-social-governance",
+    "https://www.getronics.com/careers",
+    "https://www.getronics.com/about/locations",
+    "https://www.getronics.com/solutions/business-apps",
+    "https://www.getronics.com/solutions/cybersecurity",
+    "https://www.getronics.com/solutions/cloud-infrastructure",
+    "https://www.getronics.com/solutions/digital-workplace",
+    "https://www.getronics.com/solutions/digital-workplace/it-service-desk",
+    "https://www.getronics.com/solutions/digital-workplace/field-services",
+    "https://www.getronics.com/solutions/digital-workplace/onsite-it-services",
+    "https://www.getronics.com/solutions/cloud-infrastructure/managed-network-services",
+    "https://www.getronics.com/case-studies/keeping-fords-critical-global-network-operations-moving",
+    "https://www.getronics.com/newsletter",
+    "https://www.getronics.com/insights",
+    "https://www.getronics.com/articles/making-better-decisions-with-ai-2026",
+    "https://www.getronics.com/case-studies/consolidating-credit-agricole-vitas-core-it-services-into-a-secure-private-cloud",
+    "https://www.getronics.com/articles/recover-business-rules-legacy-application",
+    "https://www.getronics.com/policy/privacy-policy",
+    "https://www.getronics.com/policy/iso-itil",
+    "https://www.getronics.com/policy/terms-conditions-professional-services",
+    "https://www.getronics.com/sitemaps-1-section-channelArticles-1-sitemap.xml",
+    "https://www.getronics.com/sitemaps-1-section-channelCaseStudies-1-sitemap.xml",
+    "https://www.getronics.com/sitemaps-1-section-channelEvents-1-sitemap.xml",
+    "https://www.getronics.com/sitemaps-1-section-structureInsightPages-1-sitemap.xml",
+    "https://www.getronics.com/sitemaps-1-section-channelNews-1-sitemap.xml",
+    "https://www.getronics.com/sitemaps-1-section-structurePages-1-sitemap.xml",
+    "https://www.getronics.com/sitemaps-1-section-channelResearch-1-sitemap.xml",
+    "https://www.getronics.com/sitemaps-1-section-channelVideoInterviews-1-sitemap.xml"
+  ],
+  "inventoryLimit": "Homepage links and top-level sitemap only; not a complete site census. Nested sitemap indexes not expanded.",
+  "resources": {
+    "/robots.txt": {
+      "status": 200,
+      "finalUrl": "https://www.getronics.com/robots.txt",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/plain; charset=utf-8",
+      "elapsedMs": 478,
+      "bytes": 265,
+      "body": "# robots.txt for https://www.getronics.com/\n\nsitemap: https://www.getronics.com/sitemaps-1-sitemap.xml\n\n\n# live - don't allow web crawlers to index cpresources/ or vendor/\n\nUser-agent: *\nDisallow: /cpresources/\nDisallow: /vendor/\nDisallow: /cache/\nDisallow: /api/\n\n"
+    },
+    "/sitemap.xml": {
+      "status": 200,
+      "finalUrl": "https://www.getronics.com/sitemap.xml",
+      "redirected": false,
+      "xRobots": "noindex",
+      "contentType": "text/xml; charset=utf-8",
+      "elapsedMs": 597,
+      "bytes": 1365,
+      "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><?xml-stylesheet type=\"text/xsl\" href=\"sitemap.xsl\"?><sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><sitemap><loc>https://www.getronics.com/sitemaps-1-section-channelArticles-1-sitemap.xml</loc><lastmod>2026-12-16T23:28:50-08:00</lastmod></sitemap><sitemap><loc>https://www.getronics.com/sitemaps-1-section-channelCaseStudies-1-sitemap.xml</loc><lastmod>2026-11-27T00:38:37-08:00</lastmod></sitemap><sitemap><loc>https://www.getronics.com/sitemaps-1-section-channelEvents-1-sitemap.xml</loc><lastmod>2026-10-09T00:03:20-07:00</lastmod></sitemap><sitemap><loc>https://www.getronics.com/sitemaps-1-section-structureInsightPages-1-sitemap.xml</loc><lastmod>2026-12-09T23:02:01-08:00</lastmod></sitemap><sitemap><loc>https://www.getronics.com/sitemaps-1-section-channelNews-1-sitemap.xml</loc><lastmod>2026-12-20T22:56:14-08:00</lastmod></sitemap><sitemap><loc>https://www.getronics.com/sitemaps-1-section-structurePages-1-sitemap.xml</loc><lastmod>2026-12-21T01:37:44-08:00</lastmod></sitemap><sitemap><loc>https://www.getronics.com/sitemaps-1-section-channelResearch-1-sitemap.xml</loc><lastmod>2026-12-15T00:18:01-08:00</lastmod></sitemap><sitemap><loc>https://www.getronics.com/sitemaps-1-section-channelVideoInterviews-1-sitemap.xml</loc><lastmod>2026-11-26T18:17:26-08:00</lastmod></sitemap></sitemapindex>"
+    }
+  },
+  "unavailable": [
+    "Authenticated rankings",
+    "AI product recommendations",
+    "Backlink totals",
+    "Field CWV",
+    "Private registration verification"
+  ]
+}

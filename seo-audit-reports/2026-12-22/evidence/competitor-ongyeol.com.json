@@ -1,0 +1,286 @@
+{
+  "domain": "ongyeol.com",
+  "checkedAt": "2026-12-22T02:24:41.840Z",
+  "pages": [
+    {
+      "status": 200,
+      "finalUrl": "https://www.ongyeol.com/",
+      "redirected": true,
+      "xRobots": null,
+      "contentType": "text/html",
+      "elapsedMs": 2294,
+      "bytes": 11592,
+      "url": "https://www.ongyeol.com/",
+      "title": "온결 ONGYEOL — 공간 경험과 기기 제어를 위한 Atrilume, 대화를 기록·공유하는 Heylog",
+      "description": "새로운 공간 경험과 기기 제어를 위한 Atrilume, 대화를 기록하고 공유하는 Heylog를 개발합니다.",
+      "canonical": "https://www.ongyeol.com/",
+      "robots": "index, follow",
+      "h1": [
+        "머무는 공간부터, 나누는 대화까지."
+      ],
+      "h2": [
+        "기업 IT를 구축하고 운영해 온 회사가 만듭니다",
+        "제품 도입과 사업 협력을 문의해 주세요"
+      ],
+      "hreflang": [
+        {
+          "rel": "alternate",
+          "hreflang": "ko",
+          "href": "https://www.ongyeol.com/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "https://www.ongyeol.com/en"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "vi",
+          "href": "https://www.ongyeol.com/vi"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "x-default",
+          "href": "https://www.ongyeol.com/"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://www.ongyeol.com/#main-content",
+          "anchor": "본문 바로가기"
+        },
+        {
+          "url": "https://www.ongyeol.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.ongyeol.com/atrilume",
+          "anchor": "Atrilume"
+        },
+        {
+          "url": "https://www.ongyeol.com/heylog",
+          "anchor": "Heylog"
+        },
+        {
+          "url": "https://www.ongyeol.com/about",
+          "anchor": "회사 소개"
+        },
+        {
+          "url": "https://www.ongyeol.com/onyoai",
+          "anchor": "ONYOAI"
+        },
+        {
+          "url": "https://www.ongyeol.com/infrastructure",
+          "anchor": "IT 인프라·운영"
+        },
+        {
+          "url": "https://www.ongyeol.com/contact",
+          "anchor": "도입·협력 문의"
+        },
+        {
+          "url": "https://www.ongyeol.com/",
+          "anchor": "한국어 KR"
+        },
+        {
+          "url": "https://www.ongyeol.com/en",
+          "anchor": "English EN"
+        },
+        {
+          "url": "https://www.ongyeol.com/vi",
+          "anchor": "Tiếng Việt VI"
+        },
+        {
+          "url": "https://www.ongyeol.com/atrilume",
+          "anchor": "Atrilume 공간 경험·기기 제어 공간 경험과 생활 속 기기를 연결하는 AI 시스템 거실 Atrilume 자세히 보기"
+        },
+        {
+          "url": "https://www.ongyeol.com/heylog",
+          "anchor": "Heylog 대화 기록·회의록 공유 대화를 회의록으로 정리하고, 원문과 음원으로 확인해 공유하는 AI 서비스 Heylog 자세히 보기"
+        },
+        {
+          "url": "https://www.ongyeol.com/about",
+          "anchor": "회사 소개 보기"
+        },
+        {
+          "url": "https://www.ongyeol.com/contact",
+          "anchor": "도입·협력 문의"
+        },
+        {
+          "url": "https://www.ongyeol.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.ongyeol.com/atrilume",
+          "anchor": "Atrilume"
+        },
+        {
+          "url": "https://www.ongyeol.com/heylog",
+          "anchor": "Heylog"
+        },
+        {
+          "url": "https://www.ongyeol.com/about",
+          "anchor": "회사 소개"
+        },
+        {
+          "url": "https://www.ongyeol.com/onyoai",
+          "anchor": "ONYOAI"
+        },
+        {
+          "url": "https://www.ongyeol.com/infrastructure",
+          "anchor": "IT 인프라·운영"
+        },
+        {
+          "url": "https://www.ongyeol.com/contact",
+          "anchor": "도입·협력 문의"
+        },
+        {
+          "url": "https://www.ongyeol.com/contact#privacy",
+          "anchor": "개인정보 수집·이용 안내"
+        },
+        {
+          "url": "mailto:contact@ongyeol.com",
+          "anchor": "contact@ongyeol.com"
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Organization",
+              "@id": "https://www.ongyeol.com/#organization",
+              "name": "주식회사 온결",
+              "legalName": "주식회사 온결",
+              "alternateName": [
+                "온결",
+                "ONGYEOL",
+                "ONGYEOL Inc."
+              ],
+              "url": "https://www.ongyeol.com/",
+              "email": "contact@ongyeol.com",
+              "address": {
+                "@type": "PostalAddress",
+                "addressCountry": "KR",
+                "streetAddress": "성수일로10길 26 하우스디 세종타워 1108호",
+                "addressLocality": "성동구",
+                "addressRegion": "서울특별시"
+              },
+              "brand": [
+                {
+                  "@type": "Brand",
+                  "name": "Atrilume",
+                  "alternateName": "아트리룸",
+                  "url": "https://atrilume.ai"
+                },
+                {
+                  "@type": "Brand",
+                  "name": "Heylog",
+                  "alternateName": "헤이로그",
+                  "url": "https://heylog.ai"
+                },
+                {
+                  "@type": "Brand",
+                  "name": "ONYOAI",
+                  "url": "https://onyoai.ai"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.ongyeol.com/#website",
+              "name": "온결 ONGYEOL",
+              "alternateName": [
+                "온결",
+                "ONGYEOL"
+              ],
+              "url": "https://www.ongyeol.com/",
+              "inLanguage": [
+                "ko",
+                "en",
+                "vi"
+              ],
+              "publisher": {
+                "@id": "https://www.ongyeol.com/#organization"
+              }
+            },
+            {
+              "@type": "WebPage",
+              "@id": "https://www.ongyeol.com/#webpage",
+              "url": "https://www.ongyeol.com/",
+              "name": "온결 ONGYEOL — 공간 경험과 기기 제어를 위한 Atrilume, 대화를 기록·공유하는 Heylog",
+              "description": "새로운 공간 경험과 기기 제어를 위한 Atrilume, 대화를 기록하고 공유하는 Heylog를 개발합니다.",
+              "inLanguage": "ko",
+              "isPartOf": {
+                "@id": "https://www.ongyeol.com/#website"
+              },
+              "about": {
+                "@id": "https://www.ongyeol.com/#organization"
+              }
+            }
+          ]
+        }
+      ],
+      "textLength": 953,
+      "korean": true,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "English"
+      ]
+    }
+  ],
+  "discoveredPublicUrls": [
+    "https://www.ongyeol.com/#main-content",
+    "https://www.ongyeol.com/",
+    "https://www.ongyeol.com/atrilume",
+    "https://www.ongyeol.com/heylog",
+    "https://www.ongyeol.com/about",
+    "https://www.ongyeol.com/onyoai",
+    "https://www.ongyeol.com/infrastructure",
+    "https://www.ongyeol.com/contact",
+    "https://www.ongyeol.com/en",
+    "https://www.ongyeol.com/vi",
+    "https://www.ongyeol.com/contact#privacy",
+    "https://www.ongyeol.com/en/atrilume",
+    "https://www.ongyeol.com/vi/atrilume",
+    "https://www.ongyeol.com/en/heylog",
+    "https://www.ongyeol.com/vi/heylog",
+    "https://www.ongyeol.com/en/onyoai",
+    "https://www.ongyeol.com/vi/onyoai",
+    "https://www.ongyeol.com/en/infrastructure",
+    "https://www.ongyeol.com/vi/infrastructure",
+    "https://www.ongyeol.com/en/about",
+    "https://www.ongyeol.com/vi/about",
+    "https://www.ongyeol.com/en/contact",
+    "https://www.ongyeol.com/vi/contact"
+  ],
+  "inventoryLimit": "Homepage links and top-level sitemap only; not a complete site census. Nested sitemap indexes not expanded.",
+  "resources": {
+    "/robots.txt": {
+      "status": 200,
+      "finalUrl": "https://www.ongyeol.com/robots.txt",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/plain",
+      "elapsedMs": 880,
+      "bytes": 69,
+      "body": "User-agent: *\nAllow: /\n\nSitemap: https://www.ongyeol.com/sitemap.xml\n"
+    },
+    "/sitemap.xml": {
+      "status": 200,
+      "finalUrl": "https://www.ongyeol.com/sitemap.xml",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "application/xml",
+      "elapsedMs": 991,
+      "bytes": 7816,
+      "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\">\n  <url>\n    <loc>https://www.ongyeol.com/</loc>\n    <lastmod>2026-11-10</lastmod>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://www.ongyeol.com/\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://www.ongyeol.com/en\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"vi\" href=\"https://www.ongyeol.com/vi\"/>\n  </url>\n  <url>\n    <loc>https://www.ongyeol.com/en</loc>\n    <lastmod>2026-11-10</lastmod>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://www.ongyeol.com/\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://www.ongyeol.com/en\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"vi\" href=\"https://www.ongyeol.com/vi\"/>\n  </url>\n  <url>\n    <loc>https://www.ongyeol.com/vi</loc>\n    <lastmod>2026-11-10</lastmod>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://www.ongyeol.com/\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://www.ongyeol.com/en\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"vi\" href=\"https://www.ongyeol.com/vi\"/>\n  </url>\n  <url>\n    <loc>https://www.ongyeol.com/atrilume</loc>\n    <lastmod>2026-11-12</lastmod>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://www.ongyeol.com/atrilume\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://www.ongyeol.com/en/atrilume\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"vi\" href=\"https://www.ongyeol.com/vi/atrilume\"/>\n  </url>\n  <url>\n    <loc>https://www.ongyeol.com/en/atrilume</loc>\n    <lastmod>2026-11-12</lastmod>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://www.ongyeol.com/atrilume\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://www.ongyeol.com/en/atrilume\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"vi\" href=\"https://www.ongyeol.com/vi/atrilume\"/>\n  </url>\n  <url>\n    <loc>https://www.ongyeol.com/vi/atrilume</loc>\n    <lastmod>2026-11-12</lastmod>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://www.ongyeol.com/atrilume\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://www.ongyeol.com/en/atrilume\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"vi\" href=\"https://www.ongyeol.com/vi/atrilume\"/>\n  </url>\n  <url>\n    <loc>https://www.ongyeol.com/heylog</loc>\n    <lastmod>2026-11-12</lastmod>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://www.ongyeol.com/heylog\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://www.ongyeol.com/en/heylog\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"vi\" href=\"https://www.ongyeol.com/vi/heylog\"/>\n  </url>\n  <url>\n    <loc>https://www.ongyeol.com/en/heylog</loc>\n    <lastmod>2026-11-12</lastmod>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://www.ongyeol.com/heylog\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://www.ongyeol.com/en/heylog\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"vi\" href=\"https://www.ongyeol.com/vi/heylog\"/>\n  </url>\n  <url>\n    <loc>https://www.ongyeol.com/vi/heylog</loc>\n    <lastmod>2026-11-12</lastmod>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://www.ongyeol.com/heylog\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://www.ongyeol.com/en/heylog\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"vi\" href=\"https://www.ongyeol.com/vi/heylog\"/>\n  </url>\n  <url>\n    <loc>https://www.ongyeol.com/onyoai</loc>\n    <lastmod>2026-11-09</lastmod>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://www.ongyeol.com/onyoai\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://www.ongyeol.com/en/onyoai\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"vi\" href=\"https://www.ongyeol.com/vi/onyoai\"/>\n  </url>\n  <url>\n    <loc>https://www.ongyeol.com/en/onyoai</loc>\n    <lastmod>2026-11-09</lastmod>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://www.ongyeol.com/onyoai\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://www.ongyeol.com/en/onyoai\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"vi\" href=\"https://www.ongyeol.com/vi/onyoai\"/>\n  </url>\n  <url>\n    <loc>https://www.ongyeol.com/vi/onyoai</loc>\n    <lastmod>2026-11-09</lastmod>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://www.ongyeol.com/onyoai\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://www.ongyeol.com/en/onyoai\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"vi\" href=\"https://www.ongyeol.com/vi/onyoai\"/>\n  </url>\n  <url>\n    <loc>https://www.ongyeol.com/infrastructure</loc>\n    <lastmod>2026-11-09</lastmod>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://www.ongyeol.com/infrastructure\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://www.ongyeol.com/en/infrastructure\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"vi\" href=\"https://www.ongyeol.com/vi/infrastructure\"/>\n  </url>\n  <url>\n    <loc>https://www.ongyeol.com/en/infrastructure</loc>\n    <lastmod>2026-11-09</lastmod>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://www.ongyeol.com/infrastructure\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://www.ongyeol.com/en/infrastructure\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"vi\" href=\"https://www.ongyeol.com/vi/infrastructure\"/>\n  </url>\n  <url>\n    <loc>https://www.ongyeol.com/vi/infrastructure</loc>\n    <lastmod>2026-11-09</lastmod>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://www.ongyeol.com/infrastructure\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://www.ongyeol.com/en/infrastructure\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"vi\" href=\"https://www.ongyeol.com/vi/infrastructure\"/>\n  </url>\n  <url>\n    <loc>https://www.ongyeol.com/about</loc>\n    <lastmod>2026-11-04</lastmod>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://www.ongyeol.com/about\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://www.ongyeol.com/en/about\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"vi\" href=\"https://www.ongyeol.com/vi/about\"/>\n  </url>\n  <url>\n    <loc>https://www.ongyeol.com/en/about</loc>\n    <lastmod>2026-11-04</lastmod>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://www.ongyeol.com/about\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://www.ongyeol.com/en/about\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"vi\" href=\"https://www.ongyeol.com/vi/about\"/>\n  </url>\n  <url>\n    <loc>https://www.ongyeol.com/vi/about</loc>\n    <lastmod>2026-11-04</lastmod>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://www.ongyeol.com/about\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://www.ongyeol.com/en/about\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"vi\" href=\"https://www.ongyeol.com/vi/about\"/>\n  </url>\n  <url>\n    <loc>https://www.ongyeol.com/contact</loc>\n    <lastmod>2026-11-10</lastmod>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://www.ongyeol.com/contact\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://www.ongyeol.com/en/contact\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"vi\" href=\"https://www.ongyeol.com/vi/contact\"/>\n  </url>\n  <url>\n    <loc>https://www.ongyeol.com/en/contact</loc>\n    <lastmod>2026-11-10</lastmod>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://www.ongyeol.com/contact\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://www.ongyeol.com/en/contact\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"vi\" href=\"https://www.ongyeol.com/vi/contact\"/>\n  </url>\n  <url>\n    <loc>https://www.ongyeol.com/vi/contact</loc>\n    <lastmod>2026-11-10</lastmod>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://www.ongyeol.com/contact\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://www.ongyeol.com/en/contact\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"vi\" href=\"https://www.ongyeol.com/vi/contact\"/>\n  </url>\n</urlset>\n"
+    }
+  },
+  "unavailable": [
+    "Authenticated rankings",
+    "AI product recommendations",
+    "Backlink totals",
+    "Field CWV",
+    "Private registration verification"
+  ]
+}

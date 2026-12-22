@@ -1,0 +1,44 @@
+{
+  "query": "Remote Hands Seoul",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "Remote Hands in Seoul, South Korea | Reboot Monkey",
+        "url": "https://www.rebootmonkey.com/en/south-korea/seoul/remote-hands"
+      },
+      {
+        "title": "A South Korean startup captures workers' techniques to develop AI brains for robots",
+        "url": "https://apnews.com/article/c3e00f5264e109b8b767559e9e09c3dc"
+      },
+      {
+        "title": "REMOTE — Branding studio in Seoul · Longlist",
+        "url": "https://longlist.design/studio/studio-remote"
+      },
+      {
+        "title": "REMOTE",
+        "url": "https://www.studio-remote.kr/old-home-2"
+      },
+      {
+        "title": "REMOTE",
+        "url": "https://www.remote.dog/"
+      },
+      {
+        "title": "Remote Jobs | Work from Home jobs",
+        "url": "https://lazyapply.com/jobs/city/seoul?locationCity=Seoul&slug=seoul"
+      },
+      {
+        "title": "Studio Remote - HIGH FIVE",
+        "url": "https://www.studio-remote.kr/projects/high-five-2"
+      },
+      {
+        "title": "NEMONE PACE | 리웍스120(reworks120)",
+        "url": "https://now.nemoneai.com/posts/5652"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

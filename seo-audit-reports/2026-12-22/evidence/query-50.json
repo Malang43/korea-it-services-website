@@ -1,0 +1,64 @@
+{
+  "query": "외국계 기업 IT 지원",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "엔터웨이 파트너스",
+        "url": "https://www.nterway.com/job/job_view.asp?Gotopage=1&c_kind=&c_level=&c_location=&idx=51548&s_key=1"
+      },
+      {
+        "title": "[종로역] 외국계 금융 기업 IT Helpdesk (2Y, 월 2일) | (주)맨파워그룹코리아",
+        "url": "https://manpowergroupkorea.ninehire.site/job_posting/CM7Idm5r"
+      },
+      {
+        "title": "[삼성역] 외국계 IT기업 영업지원 담당자 (1Y) | (주)맨파워그룹코리아",
+        "url": "https://manpowergroupkorea.ninehire.site/job_posting/5oxQg69R"
+      },
+      {
+        "title": "[삼성역] 포르쉐코리아 IT Assistant (1Y) | (주)맨파워그룹코리아",
+        "url": "https://manpowergroupkorea.ninehire.site/job_posting/Cqrn8ZXe"
+      },
+      {
+        "title": "외국계 기업 IT 소속 Helpdesk 신입 및 경력직 채용",
+        "url": "https://kowork.kr/post/1320"
+      },
+      {
+        "title": "[압구정로데오역] 외국계 패션 기업 IT 포지션 (1Y/ 전환 가능성有) | (주)맨파워그룹코리아",
+        "url": "https://manpowergroupkorea.ninehire.site/job_posting/33a1cRRL"
+      },
+      {
+        "title": "Local Site Support (End user 직접 지원, IT Helpdesk) - 송파구 외국계 회사 - 크레돈컨설팅, CredOne Consulting Inc. - 피플앤잡",
+        "url": "https://www.peoplenjob.com/jobs/6199406"
+      },
+      {
+        "title": "점핏 | [외국계/강남] IT technician (Helpdesk)",
+        "url": "https://jumpit.saramin.co.kr/position/44454548"
+      },
+      {
+        "title": "[외국계] 프리미엄 리빙 브랜드 IT Specialist - HRagent, (주)에이치알에이전트 - 피플앤잡",
+        "url": "https://www.peoplenjob.com/jobs/6305150"
+      },
+      {
+        "title": "외국계 IT 채용공고 25+건, 채용, 2026년 12월 21일| Indeed",
+        "url": "https://kr.indeed.com/q-%EC%99%B8%EA%B5%AD%EA%B3%84-it-%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0.html?vjk=ae4918fe4ebaca05"
+      },
+      {
+        "title": "[종로역] 외국계 금융 기업 IT Helpdesk (2Y, 월 2일) - (주)맨파워그룹코리아, ManpowerGroup Korea, Inc - 피플앤잡",
+        "url": "https://www.peoplenjob.com/jobfairs/recruit.manpower.com/jobs/6295467?field=scope.workLocationTag&page=8&q=SAP"
+      },
+      {
+        "title": "통합검색 | 잡코리아",
+        "url": "https://www.jobkorea.co.kr/Search/?stext=it+%EC%99%B8%EA%B5%AD%EA%B3%84"
+      },
+      {
+        "title": "#",
+        "url": "https://cmsguide.ewha.ac.kr/cms/etcResourceDown.do?key=%24cms%24EwBmDYH1gAgSQLIAUCCBhAKpJAnA9gOY4CGAtgHQAOAJgGZA&site=%24cms%24FYewRkA#page=3"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

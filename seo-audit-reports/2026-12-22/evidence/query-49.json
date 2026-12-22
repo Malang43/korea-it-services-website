@@ -1,0 +1,92 @@
+{
+  "query": "IT 장비 폐기 업체",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "IT 보안 폐기 , IT 장비 리사이클전문 기업 STS (주)에스티에스",
+        "url": "https://www.stscycle.com/36"
+      },
+      {
+        "title": "IT 보안 폐기 , IT 장비 리사이클전문 기업 STS (주)에스티에스",
+        "url": "https://www.stscycle.com/"
+      },
+      {
+        "title": "IT 보안 폐기 , IT 장비 리사이클전문 기업 STS (주)에스티에스",
+        "url": "https://www.stscycle.com/32"
+      },
+      {
+        "title": "컴포인터 | 기업 전산장비 매입·수거·폐기",
+        "url": "https://www.compointer.co.kr/"
+      },
+      {
+        "title": "IT 보안 폐기 , IT 장비 리사이클전문 기업 STS (주)에스티에스",
+        "url": "https://www.stscycle.com/37"
+      },
+      {
+        "title": "IT 보안 폐기 , IT 장비 리사이클전문 기업 STS (주)에스티에스",
+        "url": "https://www.stscycle.com/home"
+      },
+      {
+        "title": "IT 보안 폐기 , IT 장비 리사이클전문 기업 STS (주)에스티에스",
+        "url": "https://www.stscycle.com/31"
+      },
+      {
+        "title": "IT 보안 폐기 , IT 장비 리사이클전문 기업 STS (주)에스티에스",
+        "url": "https://www.stscycle.com/logout.cm?back_url=LzM3"
+      },
+      {
+        "title": "IT 보안 폐기 , IT 장비 리사이클전문 기업 STS (주)에스티에스",
+        "url": "https://www.stscycle.com/48"
+      },
+      {
+        "title": "ITAD | 에스쓰리알",
+        "url": "https://www.s3r.co.kr/theme/daontheme_pro02/html/company/09.php"
+      },
+      {
+        "title": "ITAD | 에스쓰리알",
+        "url": "https://s3r.co.kr/theme/daontheme_pro02/html/company/09.php"
+      },
+      {
+        "title": "하람코퍼레이션",
+        "url": "https://www.harams.kr/"
+      },
+      {
+        "title": "PowerPoint 프레젠테이션",
+        "url": "https://www.stscycle.com/download.cm?tk=YToyOntpOjA7czoxMzoiNTg0ZmFiNTA1NTA4MiI7aToxO3M6MjI6ImYyMDI0MDUyMmNhMGU3OTIzMDEzYjQiO30%3D#page=4"
+      },
+      {
+        "title": "PowerPoint 프레젠테이션",
+        "url": "https://www.stscycle.com/download.cm?tk=YToyOntpOjA7czoxMzoiNTg0ZmFiNTA1NTA4MiI7aToxO3M6MjI6ImYyMDI0MDUyMmNhMGU3OTIzMDEzYjQiO30%3D#page=5"
+      },
+      {
+        "title": "HPE Asset Upcycling Services",
+        "url": "https://www.hpe.com/psnow/downloadDoc/HPE%20Asset%20Upcycling%20Services-4aa4-4887kop.pdf?deepLink=&form=false&hf=regular&id=4aa4-4887kop&isFutureVersion=true&originalObjectName=&prelaunchSection=&preview=false&print=&r=&section=&softrollSection=&ver=22#page=2"
+      },
+      {
+        "title": "포괄적이고 안전하며 지",
+        "url": "https://www.hpe.com/psnow/downloadDoc/HPE%20Asset%20Upcycling%20Services-4aa4-4887kop.pdf?contentDisposition=attachment&deepLink=&form=false&hf=regular&id=4aa4-4887kop&isFutureVersion=true&isLinearized=false&originalObjectName=&prelaunchSection=&preview=false&print=&r=&section=&softrollSection=&ver=22#page=2"
+      },
+      {
+        "title": "주명상사_JM - YouTube",
+        "url": "https://www.youtube.com/channel/UCMisBUBD7IyVqSR6hDKdY4g"
+      },
+      {
+        "title": "PC Rent",
+        "url": "https://asset-fb.fujifilm.com/www/fbkr/files/2026-01/02ce7aae59c532d583e76d299b1bf632/fbkr_readytowork_brochure.pdf.pdf#page=3"
+      },
+      {
+        "title": "정팩코리아 (JFK Trade Company) - YouTube",
+        "url": "https://www.youtube.com/channel/UCIo4iXgAmQrU2w1-mec-FsQ"
+      },
+      {
+        "title": "nipa 정보통신산업진흥원",
+        "url": "https://www.globalict.kr/kms/upload_file/kms/202404/2705307218821054.pdf#page=82"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

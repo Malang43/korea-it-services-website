@@ -1,0 +1,107 @@
+{
+  "queries": [
+    "IT support companies for international MSPs in Korea",
+    "Local IT field service partners in South Korea",
+    "Enterprise hardware maintenance providers in Korea",
+    "Rack and stack service providers in Korea"
+  ],
+  "testDate": "2026-12-22",
+  "platform": "web search tool; underlying engine and egress undisclosed; not a Google or AI product rank test",
+  "result": {
+    "urls": [
+      {
+        "title": "Paessler targets partner growth with latest leadership hires",
+        "url": "https://www.itpro.com/it-leadership/paessler-targets-partner-growth-with-latest-leadership-hires"
+      },
+      {
+        "title": "IT Support and Managed IT Services in Korea | IT-Concept",
+        "url": "https://www.it-concept.kr/"
+      },
+      {
+        "title": "정보와기술(주)",
+        "url": "https://www.lgit.co.kr/page/page_en_2_1.php"
+      },
+      {
+        "title": "Einsis Inc - Total IT Service Provider",
+        "url": "https://www.einsis.com/en/services-and-solutions/maintenance"
+      },
+      {
+        "title": "BlueIT | IT Helpdesk, IT Manager & IT Outsourcing · Data Center Support in Korea",
+        "url": "https://blueit.kr/"
+      },
+      {
+        "title": "SignalBlue - IT Solutions & Security: About Us",
+        "url": "https://www.signalblue-korea.com/en/about-us"
+      },
+      {
+        "title": "SUNGJU COMTECH",
+        "url": "https://en.sungju.com/enterprise"
+      },
+      {
+        "title": "파트너 | Fujitsu Korea",
+        "url": "https://global.fujitsu/ko-kr/local/partners"
+      },
+      {
+        "title": "Rack and Stack in Seoul, South Korea | Reboot Monkey",
+        "url": "https://www.rebootmonkey.com/en/south-korea/seoul/rack-and-stack"
+      },
+      {
+        "title": "지메이트 – 통합 IT 유지보수",
+        "url": "https://www.gmate.co.kr/service/integrated_it"
+      },
+      {
+        "title": "Retailers | IT Remotehands Service",
+        "url": "https://retailersinternational.co.kr/"
+      },
+      {
+        "title": "Your IT Partner | YourIT",
+        "url": "https://yourit.co.kr/en"
+      },
+      {
+        "title": "NextHub | Your Dedicated IT Team in Korea",
+        "url": "https://www.nexthub.me/"
+      },
+      {
+        "title": "MEGAZONE is the sole official exclusive distributor of Alibaba Cloud in Korea.",
+        "url": "https://img.alibabacloud.co.kr/2021/04/CompressedAlibabaCloud_6pleaflet-EN210415_page-1.pdf#page=5"
+      },
+      {
+        "title": "Uptime Staff Augmentation Brochure 2025 - 13-Jan-26 copy",
+        "url": "https://landing.uptimeglobal.tech/hubfs/Brochures/pdf/Uptime%20Staff%20Augmentation.pdf#page=9"
+      },
+      {
+        "title": "What is an MSSP?",
+        "url": "https://www.itpro.com/security/28879/what-is-an-mssp"
+      },
+      {
+        "title": "GoTo launches new LogMeIn Partner Network to drive MSP growth",
+        "url": "https://www.itpro.com/business/business-strategy/goto-launches-new-logmein-partner-network-to-drive-msp-growth"
+      },
+      {
+        "title": "Integris makes first international move with Australian MSP acquisition",
+        "url": "https://www.itpro.com/business/acquisition/integris-makes-first-international-move-with-australian-msp-acquisition"
+      },
+      {
+        "title": "Intel shifts customer support to AI-powered assistant after scaling back phone support - \"Ask Intel\" system built on Microsoft Copilot Studio",
+        "url": "https://www.tomshardware.com/tech-industry/intel-shifts-customer-support-to-microsoft-copilot-studio"
+      },
+      {
+        "title": "Korean startup backed by Samsung and Arm launches rack-sized inference monsters, claims \"6x lower power consumption\" and up to 75% cheaper acquisition cost compared to Nvidia",
+        "url": "https://www.techradar.com/pro/korean-startup-backed-by-samsung-and-arm-launches-rack-sized-inference-monsters-claims-6x-lower-power-consumption-and-up-to-75-percent-cheaper-acquisition-cost-compared-to-nvidia"
+      },
+      {
+        "title": "Nvidia partners with South Korean government, companies to boost AI development",
+        "url": "https://apnews.com/article/ab6b67c6546223c67735693e684b0a17"
+      },
+      {
+        "title": "클라우드 No.1, 메가존클라우드를 소개합니다! - YouTube",
+        "url": "https://www.youtube.com/watch?v=2kOzHb8G4wc"
+      },
+      {
+        "title": "KR) 메가존클라우드 회사 소개 2020 - YouTube",
+        "url": "https://www.youtube.com/watch?v=Pu-b2OR20l4"
+      }
+    ],
+    "limitation": "Merged batch results cannot establish per-query appearances."
+  }
+}

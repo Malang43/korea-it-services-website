@@ -1,0 +1,52 @@
+{
+  "query": "Best Smart Hands service providers in Seoul",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "실로바이오닉 | 실리콘 의수·의족 맞춤 제작 — 손가락·손·발·귀, 기능 의족·전자의수",
+        "url": "https://silobionic.com/"
+      },
+      {
+        "title": "실리콘 손 의수 · 부분 의수 · 미용 의수 맞춤 제작 상담 | 실로바이오닉",
+        "url": "https://www.silobionic.com/lp-hand.html"
+      },
+      {
+        "title": "From PDRN Eye Drops to 3D Skin Scans-These Are the Innovations that Wowed Me as a Beauty Editor in Seoul",
+        "url": "https://www.marieclaire.co.uk/beauty/beauty-editor-guide-to-seoul"
+      },
+      {
+        "title": "En Corée du Sud, des centres publics apprennent aux seniors comment apprivoiser les nouvelles technologies",
+        "url": "https://www.lemonde.fr/intimites/article/2026/04/12/en-coree-du-sud-des-centres-publics-apprennent-aux-seniors-comment-apprivoiser-les-nouvelles-technologies_6679527_6190330.html"
+      },
+      {
+        "title": "Straight From Seoul, These Are the 7 Best Korean Skincare Treatments for Firmer, Glowing Skin",
+        "url": "https://www.marieclaire.com/beauty/skincare/best-korean-skincare-treatments-for-firmer-glowing-skin/"
+      },
+      {
+        "title": "A South Korean startup captures workers' techniques to develop AI brains for robots",
+        "url": "https://apnews.com/article/c3e00f5264e109b8b767559e9e09c3dc"
+      },
+      {
+        "title": "Refuss Gangnam | Gangnam Samseong Branch, Gangnam Seolleung Branch, Gangnam Sinsa Branch",
+        "url": "https://hellorefuss.kr/en/main-page-english/"
+      },
+      {
+        "title": "Hands",
+        "url": "https://www.handscorp.io/"
+      },
+      {
+        "title": "TOP 9 Best Hand surgery Clinics in Seoul 2026",
+        "url": "https://us-uk.bookimed.com/clinics/country%3Drepublic-of-korea/city%3Dseoul/direction%3Dhand-surgery/best/"
+      },
+      {
+        "title": "실로바이오닉 | 실리콘 의수·의족 맞춤 제작 — 손가락·손·발·귀, 기능 의족·전자의수",
+        "url": "https://silobionic.com/index.html"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

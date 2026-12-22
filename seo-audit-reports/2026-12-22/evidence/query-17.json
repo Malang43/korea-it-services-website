@@ -1,0 +1,60 @@
+{
+  "query": "Onsite IT Support Korea",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "Onsite IT Support - Services & Company Info",
+        "url": "https://clutch.co/profile/onsite-it-support"
+      },
+      {
+        "title": "DXC Technology IT Support Engineer — 서울, 대한민국 | LinkedIn 채용공고",
+        "url": "https://kr.linkedin.com/jobs/view/it-support-engineer-at-dxc-technology-4493611794"
+      },
+      {
+        "title": "(IT) Job Onsite Technology Support Specialist | Cheonan-Si, Chungcheongnam-Do | Hitachi",
+        "url": "https://careers.hitachi.com/it-job-onsite-technology-support-specialist/job/R0142223"
+      },
+      {
+        "title": "(IT) Job Onsite Technology Support Specialist | Cheonan-si, Republic of Korea | Hitachi Energy",
+        "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-231807"
+      },
+      {
+        "title": "Onsite It Support - to Seoul, South Korea | Kompass",
+        "url": "https://kr.kompass.com/c/onsite-it-support/kr103739/"
+      },
+      {
+        "title": "MegaTech Live IT Services WE’RE HIRING: IT SUPPORT ENGINEER – SEOUL, SOUTH KOREA — 서울 | LinkedIn 채용공고",
+        "url": "https://kr.linkedin.com/jobs/view/we%E2%80%99re-hiring-it-support-engineer-%E2%80%93-seoul-south-korea-at-megatech-live-it-services-4501181202"
+      },
+      {
+        "title": "Onsite Support Engineer - Logo shared by marketing on Jan 27-2026",
+        "url": "https://dxctechnology.wd1.myworkdayjobs.com/en-US/DXCJobs/job/Onsite-Support-Engineer_51583240"
+      },
+      {
+        "title": "MegaTech Live IT Services Hiring: IT Support Engineer – South Korea — 서울, 대한민국 | LinkedIn 채용공고",
+        "url": "https://kr.linkedin.com/jobs/view/hiring-it-support-engineer-%E2%80%93-south-korea-at-megatech-live-it-services-4497963050"
+      },
+      {
+        "title": "MegaTech Live IT Services WE’RE HIRING: IT SUPPORT ENGINEER — 서울 | LinkedIn 채용공고",
+        "url": "https://kr.linkedin.com/jobs/view/we%E2%80%99re-hiring-it-support-engineer-at-megatech-live-it-services-4497997578"
+      },
+      {
+        "title": "SmartField Tech DESKTOP SUPPORT ENGINEER / TECHNICIAN — 서울 | LinkedIn 채용공고",
+        "url": "https://kr.linkedin.com/jobs/view/desktop-support-engineer-technician-at-smartfield-tech-4499934851"
+      },
+      {
+        "title": "Onsite Support Engineer @ DXC Technology | Simplify Jobs",
+        "url": "https://simplify.jobs/p/f4409aa1-16ad-458a-b749-51181f57eec3/Onsite-Support-Engineer"
+      },
+      {
+        "title": "Millennium Technology Services Desktop Support Engineer — 서울, 대한민국 | LinkedIn 채용공고",
+        "url": "https://kr.linkedin.com/jobs/view/desktop-support-engineer-at-millennium-technology-services-4502367105"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

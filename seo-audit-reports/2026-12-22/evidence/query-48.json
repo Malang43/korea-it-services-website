@@ -1,0 +1,64 @@
+{
+  "query": "네트워크 장비 설치 한국",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "네트워크 장비 및 구축 상담 | 아이피119정보통신",
+        "url": "https://ip119.kr/products/network"
+      },
+      {
+        "title": "네트워크 공사·구축 - DIO-SYSTEM",
+        "url": "https://shop.dio-system.com/product_detail.php?id=15"
+      },
+      {
+        "title": "IT 지원 서비스 | 에스엔에스코리아",
+        "url": "https://snskoreatech.com/ko/services.php"
+      },
+      {
+        "title": "전국 랜공사·네트워크공사·키폰공사 전문 | 아이피119정보통신",
+        "url": "https://ip119.kr/"
+      },
+      {
+        "title": "인프라 구축·이전 | 이앤피정보기술(주)",
+        "url": "https://enpit.co.kr/infrastructure-migration"
+      },
+      {
+        "title": "랜공사 | 사무실 랜공사·기업 네트워크 공사·UTP 케이블 포설 | KT Sales Agent",
+        "url": "https://kt-sales.co.kr/network"
+      },
+      {
+        "title": "샵다나와 : 컴퓨터의 모든 것",
+        "url": "https://shop.danawa.com/main/?controller=install&methods=installMethodInfo"
+      },
+      {
+        "title": "네트워크 설계 및 구축 | REDREDGROUP",
+        "url": "https://redredgroup.com/network"
+      },
+      {
+        "title": "사무실 네트워크 구축 가이드 | 스위치·PoE·서버랙·Wi-Fi 총정리 - 현대하이텍",
+        "url": "https://hdhshop.co.kr/it/blog/network-build-guide.html"
+      },
+      {
+        "title": "전기 공사 및 네트워크 장비 설치 안내 > 공지사항 | 용산 전기",
+        "url": "https://hdd.yspc.kr/bbs/board.php?bo_table=notice&stx=%ED%95%9C%EA%B5%AD%EC%99%B8%EA%B5%AD%EC%9D%B8%EB%A0%A5%EC%A7%80%EC%9B%90%EC%84%BC%ED%84%B0&wr_id=5"
+      },
+      {
+        "title": "사무실 네트워크 공사·랜공사 무료 시공 | 세인엔에스",
+        "url": "https://www.seinns.co.kr/comm-work"
+      },
+      {
+        "title": "전국 랜공사·네트워크공사·키폰공사 전문 | 아이피119정보통신",
+        "url": "https://ip119.kr/?device=pc"
+      },
+      {
+        "title": "기업 통합유지보수｜사무실 네트워크, NAS, UPS, PC 구축 현장 - YouTube",
+        "url": "https://www.youtube.com/watch?v=T2OdXJK7ZwQ"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

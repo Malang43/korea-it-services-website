@@ -1,0 +1,44 @@
+{
+  "query": "Remote Hands Korea",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "Reboot Monkey",
+        "url": "https://www.rebootmonkey.com/fr/remote-hands/seoul"
+      },
+      {
+        "title": "Smart Hands South Korea | Layer 3+ Datacenter Support",
+        "url": "https://www.rebootmonkey.com/en/south-korea/smart-hands"
+      },
+      {
+        "title": "대한민국에서 최고의 remote 채용공고 20개(지금 채용 중!) | SimplyHired",
+        "url": "https://www.simplyhired.kr/search?cursor=ABQAA%2F%2F%2FAAAAAAAAAAAAAAACZKdz7QAAAQ%3D%3D&l=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD&q=remote"
+      },
+      {
+        "title": "A South Korean startup captures workers' techniques to develop AI brains for robots",
+        "url": "https://apnews.com/article/c3e00f5264e109b8b767559e9e09c3dc"
+      },
+      {
+        "title": "In South Korea, the return of 'helicopter' parents",
+        "url": "https://www.lemonde.fr/en/intimacy/article/2025/05/02/in-south-korea-the-return-of-helicopter-parents_6740819_310.html"
+      },
+      {
+        "title": "아시아/태평양 지역의 글로벌 인재 채용 및 인사 관리의 미래 동향",
+        "url": "https://assets.ctfassets.net/dlbjkw4rng8s/4VYHySgftYenk5acUxuycg/297b7b5ae1c98e5bc470f52f083b8a5c/KO_2024_Remote_Asia_Pacific_Report___________________________________________________________________________.pdf#page=17"
+      },
+      {
+        "title": "Remote Outbound Sales Development Representative - South Korea(대한민국) 채용중 | LinkedIn",
+        "url": "https://kr.linkedin.com/jobs/view/outbound-sales-development-representative-apac-at-remote-3867835401"
+      },
+      {
+        "title": "Sales Development Representative - South Korea (Korean Speaking) - Remote in South Korea | Jobstore",
+        "url": "https://alpha.jobstore.com/kr/job/l14104674/sales-development-representative-south-korea-korean-speaking-job"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

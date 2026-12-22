@@ -1,0 +1,854 @@
+{
+  "domain": "aoitgroup.com",
+  "checkedAt": "2026-12-21T20:21:27.733Z",
+  "pages": [
+    {
+      "status": 200,
+      "finalUrl": "https://aoitgroup.com/",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 2447,
+      "bytes": 143234,
+      "url": "https://aoitgroup.com/",
+      "title": "A&amp;O IT Group | Global IT Support Services &amp; Cyber Security",
+      "description": "A&amp;O IT Group can rapidly remove all your IT services and cyber security headaches. See how we can help your business today.",
+      "canonical": "https://www.aoitgroup.com/",
+      "h1": [
+        "Global IT Services",
+        "Delivering IT support solutions to a wide range of businesses"
+      ],
+      "h2": [
+        "IT Services",
+        "Cyber Security",
+        "Providing IT services & solutions to industries across the globe",
+        "A Global IT security & support partner you can rely on"
+      ],
+      "hreflang": [],
+      "links": [
+        {
+          "url": "https://aoitgroup.com/#main",
+          "anchor": "Skip to main content"
+        },
+        {
+          "url": "https://aoitgroup.com/about-a-and-o",
+          "anchor": "About"
+        },
+        {
+          "url": "https://aoitgroup.com/about-a-and-o/careers",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://aoitgroup.com/contact",
+          "anchor": "Contact Us"
+        },
+        {
+          "url": "tel: +441753768800",
+          "anchor": "+44 (0)1753 76 8800"
+        },
+        {
+          "url": "tel: +441753768800",
+          "anchor": ""
+        },
+        {
+          "url": "tel:+4401344948888",
+          "anchor": "Call link"
+        },
+        {
+          "url": "https://aoitgroup.com/",
+          "anchor": ""
+        },
+        {
+          "url": "https://aoitgroup.com/contact",
+          "anchor": "Speak to an expert"
+        },
+        {
+          "url": "https://www.aoitgroup.com/it-services",
+          "anchor": "Who we are"
+        },
+        {
+          "url": "https://www.aoitgroup.com/it-services",
+          "anchor": "Who we are"
+        },
+        {
+          "url": "https://www.aoitgroup.com/a-and-o-corsaire",
+          "anchor": "A&O Corsaire"
+        },
+        {
+          "url": "https://www.aoitgroup.com/a-and-o-corsaire",
+          "anchor": "Shaping a secure and innovative future"
+        },
+        {
+          "url": "https://www.aoitgroup.com/it-services",
+          "anchor": "A&O IT Services"
+        },
+        {
+          "url": "https://www.aoitgroup.com/it-services",
+          "anchor": "Global IT Services & support"
+        },
+        {
+          "url": "https://www.aoitgroup.com/our-customers",
+          "anchor": "Our Customers"
+        },
+        {
+          "url": "https://www.aoitgroup.com/our-customers",
+          "anchor": "A network of global brands"
+        },
+        {
+          "url": "https://www.aoitgroup.com/our-technology-partners",
+          "anchor": "Our Technology Partners"
+        },
+        {
+          "url": "https://www.aoitgroup.com/our-technology-partners",
+          "anchor": "Industry-leading technology"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cyber-security",
+          "anchor": "What we do"
+        },
+        {
+          "url": "https://aoitgroup.com/#",
+          "anchor": "IT Managed Services"
+        },
+        {
+          "url": "https://aoitgroup.com/#",
+          "anchor": "IT Project Services"
+        },
+        {
+          "url": "https://aoitgroup.com/#",
+          "anchor": "Cyber Consultancy"
+        },
+        {
+          "url": "https://aoitgroup.com/#",
+          "anchor": "Cyber Assurance"
+        },
+        {
+          "url": "https://aoitgroup.com/#",
+          "anchor": "Cyber Operations"
+        },
+        {
+          "url": "https://aoitgroup.com/#",
+          "anchor": "Modern Work"
+        },
+        {
+          "url": "https://aoitgroup.com/#",
+          "anchor": "AI Solutions"
+        },
+        {
+          "url": "https://aoitgroup.com/#",
+          "anchor": "Cloud Platforms"
+        },
+        {
+          "url": "https://www.aoitgroup.com/it-services/managed-services",
+          "anchor": "IT Managed Services"
+        },
+        {
+          "url": "https://www.aoitgroup.com/it-services/managed-services/engineering-services",
+          "anchor": "Global IT Engineering Services"
+        },
+        {
+          "url": "https://www.aoitgroup.com/it-services/it-project-services/it-breakfix-services",
+          "anchor": "IT Break/fix Services"
+        },
+        {
+          "url": "https://www.aoitgroup.com/it-services/managed-services/it-lifecycle",
+          "anchor": "IT Lifecycle Management"
+        },
+        {
+          "url": "https://www.aoitgroup.com/it-services/managed-services/service-desk",
+          "anchor": "Service Desk"
+        },
+        {
+          "url": "https://www.aoitgroup.com/it-services/managed-services/global-it-warehousing-staging-and-logistics-services",
+          "anchor": "Global IT Warehousing, Staging &amp; Logistics"
+        },
+        {
+          "url": "https://www.aoitgroup.com/it-services/it-project-services",
+          "anchor": "IT Project Services"
+        },
+        {
+          "url": "https://www.aoitgroup.com/it-services/it-project-services/it-audits",
+          "anchor": "IT Audits"
+        },
+        {
+          "url": "https://www.aoitgroup.com/it-services/it-project-services/deployments",
+          "anchor": "Deployments"
+        },
+        {
+          "url": "https://www.aoitgroup.com/it-services/it-project-services/it-service-transition",
+          "anchor": "IT Service Transition"
+        },
+        {
+          "url": "https://www.aoitgroup.com/it-services/it-project-services/wi-fi-lifecycle-services",
+          "anchor": "Wi-Fi Lifecycle Services"
+        },
+        {
+          "url": "https://www.aoitgroup.com/it-services/it-project-services/network-solutions",
+          "anchor": "Network Solutions"
+        },
+        {
+          "url": "https://www.aoitgroup.com/it-services/it-project-services/decommission-and-disposal",
+          "anchor": "Secure IT Disposal"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cyber-security/cyber-consultancy-services",
+          "anchor": "Cyber Consultancy"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cyber-security/cyber-consultancy-services/cyber-security-strategy-development",
+          "anchor": "Cybersecurity Strategy Development"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cyber-security/cyber-consultancy-services/cyber-incident-response",
+          "anchor": "Cyber Incident Response Planning"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cyber-security/cyber-consultancy/m-a-cybersecurity-due-diligence",
+          "anchor": "M&amp;A Cybersecurity Due Diligence"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cyber-security/cyber-consultancy/virtual-ciso",
+          "anchor": "Virtual CISO"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cyber-security/cyber-assurance",
+          "anchor": "Cyber Assurance"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cyber-security/cyber-assurance/penetration-testing",
+          "anchor": "Penetration Testing"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cyber-security/cyber-assurance/red-teaming",
+          "anchor": "Red Teaming"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cyber-security/cyber-assurance/social-engineering",
+          "anchor": "Social Engineering"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cyber-security/cyber-assurance/vulnerability-assessments",
+          "anchor": "Vulnerability Assessments"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cyber-security/cyber-assurance/cyber-security-awareness-training",
+          "anchor": "Cybersecurity Awareness Training &amp; Phishing Simulation"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cyber-security-services/cyber-assurance/third-party-risk-management",
+          "anchor": "Third Party Risk Management"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cyber-security/cyber-assurance/iot-device-security-assessments",
+          "anchor": "IoT Device Security Assessments"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cyber-security/cyber-assurance/ics-scada-assessments",
+          "anchor": "ICS / SCADA / IIOT Assessments"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cyber-security/cyber-assurance/cyber-essentials",
+          "anchor": "Cyber Essentials &amp; Cyber Essentials Plus"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cyber-security/cyber-operations",
+          "anchor": "Cyber Operations"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cyber-security/cyber-operations/managed-soc-services",
+          "anchor": "Managed SOC Services"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cyber-security/cyber-operations/risk-assessment",
+          "anchor": "Risk Assessment"
+        },
+        {
+          "url": "https://www.aoitgroup.com/modern-work",
+          "anchor": "Modern Work"
+        },
+        {
+          "url": "https://www.aoitgroup.com/modern-work/device-lifecycle-and-endpoint-management",
+          "anchor": "Device Lifecycle and Endpoint Management"
+        },
+        {
+          "url": "https://www.aoitgroup.com/modern-work/cloud-telephony",
+          "anchor": "Cloud Telephony"
+        },
+        {
+          "url": "https://www.aoitgroup.com/modern-work/microsoft-365-implementation-migration",
+          "anchor": "Microsoft 365 Implementation &amp; Migration"
+        },
+        {
+          "url": "https://www.aoitgroup.com/ai-solutions",
+          "anchor": "AI Solutions"
+        },
+        {
+          "url": "https://www.aoitgroup.com/ai-solutions/ai-strategy-and-roadmap-development",
+          "anchor": "AI Strategy &amp; Roadmap Development"
+        },
+        {
+          "url": "https://www.aoitgroup.com/ai-solutions/conversational-ai-and-chatbot-development",
+          "anchor": "Conversational AI &amp; Chatbot Development"
+        },
+        {
+          "url": "https://www.aoitgroup.com/ai-solutions/agentic-ai-development",
+          "anchor": "Agentic AI Development"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cloud-platforms",
+          "anchor": "Cloud Platforms"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cloud-platforms/cloud-managed-services-247-monitoring-and-operations",
+          "anchor": "Cloud Managed Services (24/7 Monitoring and Operations)"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cloud-platforms/finops-cloud-cost-management",
+          "anchor": "FinOps Cloud Cost Management"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cloud-platforms/cloud-backup-and-disaster-recovery",
+          "anchor": "Cloud Backup &amp; Disaster Recovery"
+        },
+        {
+          "url": "https://www.aoitgroup.com/knowledge-hub",
+          "anchor": "What we think"
+        },
+        {
+          "url": "https://www.aoitgroup.com/knowledge-hub",
+          "anchor": "What we think"
+        },
+        {
+          "url": "https://www.aoitgroup.com/knowledge-hub",
+          "anchor": "View latest news"
+        },
+        {
+          "url": "https://www.aoitgroup.com/knowledge-hub/company-news",
+          "anchor": "Company News"
+        },
+        {
+          "url": "https://www.aoitgroup.com/knowledge-hub/company-news",
+          "anchor": "News from A&O"
+        },
+        {
+          "url": "https://www.aoitgroup.com/knowledge-hub/blog",
+          "anchor": "Blogs"
+        },
+        {
+          "url": "https://www.aoitgroup.com/knowledge-hub/blog",
+          "anchor": "Latest insights from A&O"
+        },
+        {
+          "url": "https://www.aoitgroup.com/knowledge-hub/case-study",
+          "anchor": "Case Studies"
+        },
+        {
+          "url": "https://www.aoitgroup.com/knowledge-hub/case-study",
+          "anchor": "Helping our customers succeed"
+        },
+        {
+          "url": "https://www.aoitgroup.com/knowledge-hub/press-and-media",
+          "anchor": "Press & Media"
+        },
+        {
+          "url": "https://www.aoitgroup.com/knowledge-hub/press-and-media",
+          "anchor": "Our featured news"
+        },
+        {
+          "url": "https://www.aoitgroup.com/about-a-and-o/licensee-opportunities",
+          "anchor": "Licensee Opportunities"
+        },
+        {
+          "url": "https://www.aoitgroup.com/about-a-and-o",
+          "anchor": "About"
+        },
+        {
+          "url": "https://www.aoitgroup.com/about-a-and-o/jobs",
+          "anchor": "Jobs"
+        },
+        {
+          "url": "https://aoitgroup.com/contact",
+          "anchor": "Speak to an expert"
+        },
+        {
+          "url": "tel:+4401344948888",
+          "anchor": "+44 (0) 1344 948 888"
+        },
+        {
+          "url": "https://www.aoitgroup.com/terms-conditions",
+          "anchor": "Terms & Conditions"
+        },
+        {
+          "url": "https://www.aoitgroup.com/privacy-policy",
+          "anchor": "Privacy Policy"
+        },
+        {
+          "url": "https://www.aoitgroup.com/modern-slavery-act",
+          "anchor": "Modern Slavery Statement"
+        },
+        {
+          "url": "https://www.aoitgroup.com/contact",
+          "anchor": "Contact the Team"
+        },
+        {
+          "url": "https://www.aoitgroup.com/it-services/managed-services",
+          "anchor": "IT Managed Services"
+        },
+        {
+          "url": "https://www.aoitgroup.com/it-services/it-project-services",
+          "anchor": "IT Project Services"
+        },
+        {
+          "url": "https://www.aoitgroup.com/it-services/managed-services/engineering-services",
+          "anchor": "Global IT Engineering Services"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cyber-security-solutions",
+          "anchor": "Cyber Security Solutions"
+        },
+        {
+          "url": "https://www.aoitgroup.com/about-a-and-o",
+          "anchor": "Why choose A&O"
+        },
+        {
+          "url": "https://www.aoitgroup.com/it-services",
+          "anchor": "Find out more"
+        },
+        {
+          "url": "https://www.aoitgroup.com/it-services/managed-services/engineering-services",
+          "anchor": "Global IT Engineering Services"
+        },
+        {
+          "url": "https://www.aoitgroup.com/it-services/managed-services/it-lifecycle",
+          "anchor": "IT Lifecycle Management"
+        },
+        {
+          "url": "https://www.aoitgroup.com/it-services/managed-services/service-desk",
+          "anchor": "Service Desk"
+        },
+        {
+          "url": "https://www.aoitgroup.com/it-services/it-project-services/it-audits",
+          "anchor": "IT Audits"
+        },
+        {
+          "url": "https://www.aoitgroup.com/it-services/it-project-services/deployments",
+          "anchor": "Deployments"
+        },
+        {
+          "url": "https://www.aoitgroup.com/it-services/it-project-services/it-service-transition",
+          "anchor": "IT Service Transition"
+        },
+        {
+          "url": "https://www.aoitgroup.com/it-services/it-project-services/decommission-and-disposal",
+          "anchor": "Secure IT Disposal"
+        },
+        {
+          "url": "https://www.aoitgroup.com/it-services/it-project-services/network-solutions",
+          "anchor": "Network Solutions"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cyber-security",
+          "anchor": "Find out more"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cyber-security/cyber-assurance/penetration-testing",
+          "anchor": "Penetration Testing"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cyber-security/cyber-assurance/social-engineering",
+          "anchor": "Social Engineering"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cyber-security/cyber-assurance/red-teaming",
+          "anchor": "Red Teaming"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cyber-security/cyber-assurance/vulnerability-assessments",
+          "anchor": "Vulnerability Assessments"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cyber-security/cyber-assurance/ics-scada-assessments",
+          "anchor": "ICS / SCADA / IIOT Assessments"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cyber-security/cyber-assurance/iot-device-security-assessments",
+          "anchor": "IoT Device Security Assessments"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cyber-security/cyber-assurance/compliance-advisory",
+          "anchor": "Compliance & Advisory"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cyber-security/cyber-consultancy/managed-detection-response",
+          "anchor": "Managed Detection & Response"
+        },
+        {
+          "url": "https://www.aoitgroup.com/who-we-support",
+          "anchor": "View all industry sectors"
+        },
+        {
+          "url": "https://www.aoitgroup.com/who-we-support/public-sector",
+          "anchor": "Public Sector"
+        },
+        {
+          "url": "https://www.aoitgroup.com/who-we-support/pharmaceutical",
+          "anchor": "Pharmaceutical"
+        },
+        {
+          "url": "https://www.aoitgroup.com/who-we-support/finance",
+          "anchor": "Finance"
+        },
+        {
+          "url": "https://www.aoitgroup.com/who-we-support/utilities",
+          "anchor": "Energy & Utilities"
+        },
+        {
+          "url": "https://www.aoitgroup.com/who-we-support/global-retail-it-services",
+          "anchor": "Retail"
+        },
+        {
+          "url": "https://www.aoitgroup.com/who-we-support/outsourcing-partners",
+          "anchor": "Outsourcing Partners"
+        },
+        {
+          "url": "https://www.aoitgroup.com/contact",
+          "anchor": "Contact the Team"
+        },
+        {
+          "url": "tel:+441753768800",
+          "anchor": "+44 (0)1753 76 8800"
+        },
+        {
+          "url": "https://aoitgroup.com/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://www.aoitgroup.com/about-a-and-o/licensee-opportunities",
+          "anchor": "Licensee Opportunities"
+        },
+        {
+          "url": "https://www.aoitgroup.com/about-a-and-o",
+          "anchor": "About"
+        },
+        {
+          "url": "https://www.aoitgroup.com/about-a-and-o/jobs",
+          "anchor": "Jobs"
+        },
+        {
+          "url": "https://www.aoitgroup.com/contact",
+          "anchor": "Contact Us"
+        },
+        {
+          "url": "https://www.aoitgroup.com/terms-conditions",
+          "anchor": "Terms & Conditions"
+        },
+        {
+          "url": "https://www.aoitgroup.com/privacy-policy",
+          "anchor": "Privacy Policy"
+        },
+        {
+          "url": "https://www.aoitgroup.com/modern-slavery-act",
+          "anchor": "Modern Slavery Statement"
+        },
+        {
+          "url": "https://www.aoitgroup.com/it-services",
+          "anchor": "IT Services"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cyber-security-solutions",
+          "anchor": "Cyber Security Solutions"
+        },
+        {
+          "url": "https://www.aoitgroup.com/it-services/managed-services/engineering-services",
+          "anchor": "Global IT Engineering Services"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cyber-security/cyber-assurance/penetration-testing",
+          "anchor": "Penetration Testing"
+        },
+        {
+          "url": "https://www.aoitgroup.com/cyber-security/cyber-assurance/red-teaming",
+          "anchor": "Red Teaming"
+        },
+        {
+          "url": "https://twitter.com/aoitgroup",
+          "anchor": "Twitter"
+        },
+        {
+          "url": "https://www.linkedin.com/company/a&o-it-services",
+          "anchor": "Linked In"
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.aoitgroup.com/"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "A&O IT Group",
+          "url": "https://www.aoitgroup.com/",
+          "logo": "https://www.aoitgroup.com/application/themes/rawnet/app/images/sprite.svg#logo",
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": null,
+            "contactType": null,
+            "areaServed": "GB",
+            "availableLanguage": "en"
+          }
+        }
+      ],
+      "textLength": 5371,
+      "korean": false,
+      "imagesMissingAlt": 0,
+      "terms": []
+    }
+  ],
+  "discoveredPublicUrls": [
+    "https://aoitgroup.com/#main",
+    "https://aoitgroup.com/about-a-and-o",
+    "https://aoitgroup.com/about-a-and-o/careers",
+    "https://aoitgroup.com/contact",
+    "https://aoitgroup.com/",
+    "https://aoitgroup.com/#",
+    "https://www.aoitgroup.com/",
+    "https://www.aoitgroup.com/page_not_found",
+    "https://www.aoitgroup.com/it-services",
+    "https://www.aoitgroup.com/cyber-security-solutions",
+    "https://www.aoitgroup.com/who-we-support",
+    "https://www.aoitgroup.com/knowledge-hub",
+    "https://www.aoitgroup.com/about-a-and-o",
+    "https://www.aoitgroup.com/contact",
+    "https://www.aoitgroup.com/modern-slavery-act",
+    "https://www.aoitgroup.com/terms-conditions",
+    "https://www.aoitgroup.com/privacy-policy",
+    "https://www.aoitgroup.com/it-services/managed-services",
+    "https://www.aoitgroup.com/it-services/it-project-services",
+    "https://www.aoitgroup.com/cyber-security/cyber-assurance/penetration-testing",
+    "https://www.aoitgroup.com/cyber-security/cyber-assurance/social-engineering",
+    "https://www.aoitgroup.com/cyber-security/cyber-assurance/red-teaming",
+    "https://www.aoitgroup.com/cyber-security/cyber-assurance/vulnerability-assessments",
+    "https://www.aoitgroup.com/cyber-security/cyber-assurance/ics-scada-assessments",
+    "https://www.aoitgroup.com/cyber-security/cyber-assurance/compliance-advisory",
+    "https://www.aoitgroup.com/cyber-security/cyber-consultancy/managed-detection-response",
+    "https://www.aoitgroup.com/who-we-support/pharmaceutical",
+    "https://www.aoitgroup.com/who-we-support/utilities",
+    "https://www.aoitgroup.com/who-we-support/retail",
+    "https://www.aoitgroup.com/who-we-support/small-medium-business",
+    "https://www.aoitgroup.com/who-we-support/outsourcing-partners",
+    "https://www.aoitgroup.com/about-a-and-o/jobs",
+    "https://www.aoitgroup.com/about-a-and-o/licensee-opportunities",
+    "https://www.aoitgroup.com/about-a-and-o/franchisee-opportunities",
+    "https://www.aoitgroup.com/it-services/managed-services/engineering-services",
+    "https://www.aoitgroup.com/it-services/managed-services/it-lifecycle",
+    "https://www.aoitgroup.com/it-services/managed-services/service-desk",
+    "https://www.aoitgroup.com/it-services/it-project-services/deployments",
+    "https://www.aoitgroup.com/it-services/it-project-services/it-audits",
+    "https://www.aoitgroup.com/it-services/it-project-services/it-service-transition",
+    "https://www.aoitgroup.com/it-services/it-project-services/decommission-and-disposal",
+    "https://www.aoitgroup.com/it-services/managed-services/engineering-services/fieldview",
+    "https://www.aoitgroup.com/it-services/managed-services/engineering-services/trainview",
+    "https://www.aoitgroup.com/knowledge-hub/the-evolution-of-cyber-security",
+    "https://www.aoitgroup.com/knowledge-hub/the-smart-plug-threat-continued",
+    "https://www.aoitgroup.com/knowledge-hub/smart-plugs-sold-for-just-over-a-tenner-give-hackers-access-to-your-home-network",
+    "https://www.aoitgroup.com/knowledge-hub/ao-it-group-proud-to-be-awarded-iso-45001-certification",
+    "https://www.aoitgroup.com/knowledge-hub/windows-10-migration",
+    "https://www.aoitgroup.com/knowledge-hub/2020-outlook",
+    "https://www.aoitgroup.com/knowledge-hub/covid-19-update",
+    "https://www.aoitgroup.com/knowledge-hub/how-has-the-coronavirus-led-to-an-increase-in-business-related-cybersecurity-threats-and-what-can-you-do-to-combat-them",
+    "https://www.aoitgroup.com/knowledge-hub/lets-get-physical-why-it-isnt-always-just-about-the-online-threats",
+    "https://www.aoitgroup.com/knowledge-hub/cni-organisations-are-you-aware-of-the-43000-unprotected-scada-devices-making-you-vulnerable",
+    "https://www.aoitgroup.com/knowledge-hub/where-should-the-responsibility-lie-when-securing-iot-devices",
+    "https://www.aoitgroup.com/knowledge-hub/10-essential-questions-you-must-ask-your-prospective-managed-it-service-provider",
+    "https://www.aoitgroup.com/knowledge-hub/top-cyber-security-trends-for-2021-part-one-losses-and-attacks",
+    "https://www.aoitgroup.com/knowledge-hub/top-cyber-security-trends-for-2021-part-two-defence",
+    "https://www.aoitgroup.com/knowledge-hub/how-can-you-improve-productivity-and-reduce-risk-with-an-outsourced-it-solution",
+    "https://www.aoitgroup.com/knowledge-hub/xlas-why-we-need-to-be-more-focused-on-the-customer-experience-not-just-whether-were-providing-a-service",
+    "https://www.aoitgroup.com/knowledge-hub/the-most-important-questions-you-should-be-asking-your-pen-tester-part-1",
+    "https://www.aoitgroup.com/knowledge-hub/the-most-important-questions-you-should-be-asking-your-pen-tester-part-2",
+    "https://www.aoitgroup.com/knowledge-hub/sopra-steria-confirms-new-strain-of-ryuk-ransomware-behind-cyberattack",
+    "https://www.aoitgroup.com/knowledge-hub/smes-risk-failing-cyber-security-assessments-if-they-dont-protect-home-networks",
+    "https://www.aoitgroup.com/knowledge-hub/employees-home-networks-could-lead-to-smes-failing-security-assessments",
+    "https://www.aoitgroup.com/knowledge-hub/organizations-risk-failing-cyber-security-assessments-on-home-networks-protection",
+    "https://www.aoitgroup.com/knowledge-hub/smes-failing-security-assessments-by-not-protecting-home-networks",
+    "https://www.aoitgroup.com/knowledge-hub/the-weaponization-of-pen-testing-tools",
+    "https://www.aoitgroup.com/knowledge-hub/combating-the-virtual-and-physical-threats-banks-face",
+    "https://www.aoitgroup.com/knowledge-hub/cyberattack-on-package-delivery-lockers-in-moscow",
+    "https://www.aoitgroup.com/knowledge-hub/iot-gadgets-dominate-the-holiday-sales-and-so-do-their-security-risks",
+    "https://www.aoitgroup.com/knowledge-hub/critical-infrastructure-at-risk-researchers-identify-over-43000-unprotected-scada-devices",
+    "https://www.aoitgroup.com/knowledge-hub/critical-infrastructure-at-risk",
+    "https://www.aoitgroup.com/knowledge-hub/critical-infrastructure-at-risk-1",
+    "https://www.aoitgroup.com/knowledge-hub/will-the-national-cyber-force-make-the-uk-safer",
+    "https://www.aoitgroup.com/knowledge-hub/bidens-peloton-could-pose-cyber-security-risk-in-white-house-experts-warn",
+    "https://www.aoitgroup.com/knowledge-hub/data-protection-day-experts-comment",
+    "https://www.aoitgroup.com/knowledge-hub/predictions-for-data-and-privacy-in-2021-what-the-experts-say",
+    "https://www.aoitgroup.com/knowledge-hub/physical-cyber-threats-what-do-criminals-leave-when-they-break-in",
+    "https://www.aoitgroup.com/knowledge-hub/securing-the-devices-that-underpin-our-critical-infrastructure",
+    "https://www.aoitgroup.com/knowledge-hub/thousands-of-devices-used-in-critical-national-infrastructure-are-vulnerable-how-can-they-be-secured",
+    "https://www.aoitgroup.com/knowledge-hub/navigating-a-career-path-in-tech-as-a-woman-challenges-and-opportunities",
+    "https://www.aoitgroup.com/knowledge-hub/iwd2021-women-in-tech-discuss-success-setbacks-and-the-future-of-diversity",
+    "https://www.aoitgroup.com/knowledge-hub/on-international-womens-day-5-women-tech-leaders-describe-their-journeys",
+    "https://www.aoitgroup.com/knowledge-hub/getting-your-voice-heard-in-the-tech-industry-stories-of-women-leaders",
+    "https://www.aoitgroup.com/knowledge-hub/attack-on-surveillance-cameras-a-warning-over-security-ethics",
+    "https://www.aoitgroup.com/knowledge-hub/dearcry-ransomware-targets-vulnerable-exchange-servers",
+    "https://www.aoitgroup.com/knowledge-hub/becoming-a-woman-in-tech-leaders-tell-their-stories",
+    "https://www.aoitgroup.com/knowledge-hub/50m-ransomware-demand-on-acer-is-highest-ever",
+    "https://www.aoitgroup.com/knowledge-hub/experts-reaction-on-computer-giant-acer-hit-by-50-million-ransomware-attack",
+    "https://www.aoitgroup.com/knowledge-hub/ransomware-gang-to-acer-give-us-50m-or-youll-never-see-your-data-again",
+    "https://www.aoitgroup.com/knowledge-hub/ncsc-update-guidance-for-education-sector-after-rise-of-attacks",
+    "https://www.aoitgroup.com/knowledge-hub/acer-faces-50-million-demand-after-ransomware-attack-report",
+    "https://www.aoitgroup.com/knowledge-hub/comment-whistle-blower-claims-ubiquiti-networks-data-breach-was-catastrophic",
+    "https://www.aoitgroup.com/knowledge-hub/ubiquiti-downplayed-massive-data-breach-to-preserve-its-reputation-claims-whistleblower",
+    "https://www.aoitgroup.com/knowledge-hub/why-banks-need-to-look-at-both-physical-and-virtual-cyber-defences",
+    "https://www.aoitgroup.com/knowledge-hub/ask-the-expert-securing-smes-and-cybersecurity-certification",
+    "https://www.aoitgroup.com/knowledge-hub/colgate-palmolive",
+    "https://www.aoitgroup.com/who-we-support/finance",
+    "https://www.aoitgroup.com/who-we-support/public-sector",
+    "https://www.aoitgroup.com/cyber-security/cyber-assurance/iot-device-security-assessments",
+    "https://www.aoitgroup.com/it-services/it-project-services/network-solutions",
+    "https://www.aoitgroup.com/knowledge-hub/special-report-red-teams",
+    "https://www.aoitgroup.com/knowledge-hub/gas-and-oil-sector",
+    "https://www.aoitgroup.com/knowledge-hub/safeguarding-nats-mainframe-against-costly-failures",
+    "https://www.aoitgroup.com/contact/thank-you",
+    "https://www.aoitgroup.com/knowledge-hub/windows-10-migration-what-you-must-do-now-prepare",
+    "https://www.aoitgroup.com/knowledge-hub/sonoff-tuya-smart-plugs-found-transmit-unencrypted-passwords",
+    "https://www.aoitgroup.com/knowledge-hub/smart-plugs-act-window-home-network-expert-warns",
+    "https://www.aoitgroup.com/knowledge-hub/were-right-behind-computer-misuse-act-reforms-busting-ransomware-gangs-says-uk-infosec-industry",
+    "https://www.aoitgroup.com/knowledge-hub/academia-case-study",
+    "https://www.aoitgroup.com/knowledge-hub/have-you-seen-our-new-website-we-designed-it-you",
+    "https://www.aoitgroup.com/knowledge-hub/new-o-it-group-apprenticeship-scheme-2021",
+    "https://www.aoitgroup.com/knowledge-hub/recruiting-ethical-hackers-what-hr-should-be-looking",
+    "https://www.aoitgroup.com/knowledge-hub/are-you-ready-red-teaming",
+    "https://www.aoitgroup.com/knowledge-hub/next-level-security-o-it-groups-new-managed-detection-response-service",
+    "https://www.aoitgroup.com/knowledge-hub/red-teaming-getting-prepared-inevitable",
+    "https://www.aoitgroup.com/about-a-and-o/careers",
+    "https://www.aoitgroup.com/linkedin-competition-terms-conditions",
+    "https://www.aoitgroup.com/knowledge-hub/why-outsource-your-it-services-managed-service-provider-msp",
+    "https://www.aoitgroup.com/it-services/managed-services/it-engineering-solutions",
+    "https://www.aoitgroup.com/knowledge-hub/penetration-testing-guide",
+    "https://www.aoitgroup.com/knowledge-hub/co-managed-it-programme-keep-gate-mation-running-and-growing",
+    "https://www.aoitgroup.com/it-services/health-check-assessment",
+    "https://www.aoitgroup.com/knowledge-hub/our-service-delivery-team-are-now-itil-4-qualified",
+    "https://www.aoitgroup.com/knowledge-hub/uk-and-india-partners-innovation",
+    "https://www.aoitgroup.com/about-a-and-o/it-support-engineer-careers",
+    "https://www.aoitgroup.com/knowledge-hub/cyber-essentials-guide",
+    "https://www.aoitgroup.com/knowledge-hub/dcms-proposes-strengthen-uks-cyber-resilience",
+    "https://www.aoitgroup.com/cyber-security/cyber-assurance/cyber-essentials",
+    "https://www.aoitgroup.com/knowledge-hub/uk-businesses-warned-strengthen-defences-russia-ukraine-conflict-escalates-cyber-risk",
+    "https://www.aoitgroup.com/knowledge-hub/know-your-data-now",
+    "https://www.aoitgroup.com/about-a-and-o/apprenticeship-scheme",
+    "https://www.aoitgroup.com/graduate-scheme",
+    "https://www.aoitgroup.com/knowledge-hub/cyber-essentials-webinar",
+    "https://www.aoitgroup.com/knowledge-hub/penetration-testing-vs-red-teaming-whats-difference",
+    "https://www.aoitgroup.com/cyber-security/cyber-assurance/mobile-application-security-testing",
+    "https://www.aoitgroup.com/cyber-security/cyber-assurance/physical-penetration-testing",
+    "https://www.aoitgroup.com/cyber-security/cyber-assurance/cyber-security-awareness-training",
+    "https://www.aoitgroup.com/knowledge-hub/iso-27001-certification-renewal-quality-assurance-security",
+    "https://www.aoitgroup.com/cyber-security/fully-funded-cyber-essentials-programme",
+    "https://www.aoitgroup.com/knowledge-hub/AO-it-group-deliver-fully-funded-cyber-essentials-certification-uk-businesses",
+    "https://www.aoitgroup.com/cyber-security-services/cyber-assurance/third-party-risk-management",
+    "https://www.aoitgroup.com/cyber-security/third-party-risk-management/free-security-rating",
+    "https://www.aoitgroup.com/knowledge-hub/what-third-party-risk-management",
+    "https://www.aoitgroup.com/cyber-security/cyber-assurance/network-penetration-testing",
+    "https://www.aoitgroup.com/knowledge-hub/what-techniques-are-used-red-team-testing",
+    "https://www.aoitgroup.com/knowledge-hub/benefits-physical-penetration-testing",
+    "https://www.aoitgroup.com/cyber-security/cyber-assurance/cloud-penetration-testing",
+    "https://www.aoitgroup.com/thank-you-lead",
+    "https://www.aoitgroup.com/it-services/managed-services/it-breakfix-services",
+    "https://www.aoitgroup.com/cyber-security/get-a-vulnerability-assessment-today",
+    "https://www.aoitgroup.com/knowledge-hub/what-cyber-security",
+    "https://www.aoitgroup.com/knowledge-hub/do-i-need-regular-red-team-assessments",
+    "https://www.aoitgroup.com/knowledge-hub/money-nothing",
+    "https://www.aoitgroup.com/knowledge-hub/operational-technology-large-manufacturing-facility-germany",
+    "https://www.aoitgroup.com/knowledge-hub/enhancing-customer-experience-through-digital-transformation",
+    "https://www.aoitgroup.com/knowledge-hub/our-commitment-excellence-a-o-it-groups-iso-recertification",
+    "https://www.aoitgroup.com/knowledge-hub/revolutionising-retail",
+    "https://www.aoitgroup.com/knowledge-hub/a-o-it-group-renews-iso-45001-certification",
+    "https://www.aoitgroup.com/knowledge-hub/a-o-it-group-awarded-top-growth-company-berkshire",
+    "https://www.aoitgroup.com/knowledge-hub/safeguarding-debra-uks-digital-mission",
+    "https://www.aoitgroup.com/knowledge-hub/flipper-zero-and-swiss-army-knives",
+    "https://www.aoitgroup.com/knowledge-hub/how-ai-shaping-future-cyber-security",
+    "https://www.aoitgroup.com/knowledge-hub/how-sophisticated-deepfake-scams-aim-extract-millions-construction-companies",
+    "https://www.aoitgroup.com/knowledge-hub/elevating-global-it-support-power-fieldview-o-it-group",
+    "https://www.aoitgroup.com/knowledge-hub/cyberattacks-healthcare-russias-tool-mass-disruption",
+    "https://www.aoitgroup.com/knowledge-hub/are-smart-home-security-systems-more-security-risk-benefit",
+    "https://www.aoitgroup.com/it-services/managed-services/global-it-warehousing-staging-and-logistics-services",
+    "https://www.aoitgroup.com/knowledge-hub/our-commitment-resilience-o-it-group-achieves-iso-22301-certification",
+    "https://www.aoitgroup.com/it-services/it-project-services/wi-fi-lifecycle-services",
+    "https://www.aoitgroup.com/knowledge-hub/o-it-group-featured-it-europas-top-100-msp-growth-report",
+    "https://www.aoitgroup.com/knowledge-hub/elevating-end-user-experience-high-quality-wi-fi-service",
+    "https://www.aoitgroup.com/who-we-support/global-retail-it-services",
+    "https://www.aoitgroup.com/knowledge-hub/navigating-deepfake-dilemma-how-businesses-can-protect-themselves",
+    "https://www.aoitgroup.com/knowledge-hub/what-dark-web",
+    "https://www.aoitgroup.com/knowledge-hub/charity-cyber-essentials-awareness-month",
+    "https://www.aoitgroup.com/cyber-security",
+    "https://www.aoitgroup.com/cyber-security/cyber-assurance",
+    "https://www.aoitgroup.com/cyber-security/cyber-operations",
+    "https://www.aoitgroup.com/cyber-security/cyber-consultancy-services",
+    "https://www.aoitgroup.com/cyber-security/cyber-operations/managed-soc-services",
+    "https://www.aoitgroup.com/cyber-security/cyber-operations/risk-assessment",
+    "https://www.aoitgroup.com/cyber-security/cyber-consultancy-services/cyber-security-strategy-development",
+    "https://www.aoitgroup.com/cyber-security/cyber-consultancy-services/cyber-incident-response",
+    "https://www.aoitgroup.com/knowledge-hub/why-cloud-computing-losing-favour",
+    "https://www.aoitgroup.com/knowledge-hub/future-cyber-security-2025-top-trends-shaping-enterprise-security",
+    "https://www.aoitgroup.com/knowledge-hub/overcoming-digital-transformation-challenges",
+    "https://www.aoitgroup.com/it-services/and-o-corsaire",
+    "https://www.aoitgroup.com/it-services/our-technology-partners",
+    "https://www.aoitgroup.com/it-services/our-customers",
+    "https://www.aoitgroup.com/cyber-security/cyber-consultancy/m-a-cybersecurity-due-diligence",
+    "https://www.aoitgroup.com/cyber-security/cyber-consultancy/virtual-ciso",
+    "https://www.aoitgroup.com/modern-work",
+    "https://www.aoitgroup.com/cloud-platforms",
+    "https://www.aoitgroup.com/modern-work/device-lifecycle-and-endpoint-management",
+    "https://www.aoitgroup.com/cloud-platforms/cloud-managed-services-247-monitoring-and-operations",
+    "https://www.aoitgroup.com/modern-work/cloud-telephony",
+    "https://www.aoitgroup.com/modern-work/microsoft-365-implementation-migration",
+    "https://www.aoitgroup.com/cloud-platforms/finops-cloud-cost-management",
+    "https://www.aoitgroup.com/cloud-platforms/cloud-backup-and-disaster-recovery",
+    "https://www.aoitgroup.com/ai-solutions",
+    "https://www.aoitgroup.com/ai-solutions/ai-strategy-and-roadmap-development",
+    "https://www.aoitgroup.com/ai-solutions/conversational-ai-and-chatbot-development",
+    "https://www.aoitgroup.com/ai-solutions/agentic-ai-development",
+    "https://www.aoitgroup.com/knowledge-hub/power-technology-new-ideas-leaders-growing-businesses",
+    "https://www.aoitgroup.com/knowledge-hub/top-10-technology-mistakes-ctos-make-threaten-business-future"
+  ],
+  "inventoryLimit": "Homepage links and top-level sitemap only; not a complete site census. Nested sitemap indexes not expanded.",
+  "resources": {
+    "/robots.txt": {
+      "status": 200,
+      "finalUrl": "https://aoitgroup.com/robots.txt",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/plain",
+      "elapsedMs": 225,
+      "bytes": 595,
+      "body": "User-agent: *\nDisallow: /application/attributes\nDisallow: /application/authentication\nDisallow: /application/bootstrap\nDisallow: /application/config\nDisallow: /application/controllers\nDisallow: /application/elements\nDisallow: /application/helpers\nDisallow: /application/jobs\nDisallow: /application/languages\nDisallow: /application/mail\nDisallow: /application/models\nDisallow: /application/page_types\nDisallow: /application/single_pages\nDisallow: /application/tools\nDisallow: /application/views\nDisallow: /ccm/system/captcha/picture\nDisallow: /login\nSitemap: https://www.aoitgroup.com/sitemap.xml"
+    },
+    "/sitemap.xml": {
+      "status": 200,
+      "finalUrl": "https://aoitgroup.com/sitemap.xml",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "application/xml",
+      "elapsedMs": 244,
+      "bytes": 45728,
+      "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url>\n    <loc>https://www.aoitgroup.com/</loc>\n    <lastmod>2025-09-29T16:51:25+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/page_not_found</loc>\n    <lastmod>2022-02-16T11:08:54+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/it-services</loc>\n    <lastmod>2024-12-11T16:50:05+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/cyber-security-solutions</loc>\n    <lastmod>2025-09-29T15:54:25+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/who-we-support</loc>\n    <lastmod>2024-12-11T17:17:20+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub</loc>\n    <lastmod>2024-07-04T11:23:11+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/about-a-and-o</loc>\n    <lastmod>2024-12-05T15:35:42+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/contact</loc>\n    <lastmod>2025-09-29T16:54:12+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/modern-slavery-act</loc>\n    <lastmod>2024-03-18T16:00:25+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/terms-conditions</loc>\n    <lastmod>2022-03-28T11:23:06+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/privacy-policy</loc>\n    <lastmod>2021-08-24T09:23:15+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/it-services/managed-services</loc>\n    <lastmod>2024-12-11T16:56:31+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/it-services/it-project-services</loc>\n    <lastmod>2024-12-11T16:57:06+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/cyber-security/cyber-assurance/penetration-testing</loc>\n    <lastmod>2025-09-21T22:38:09+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/cyber-security/cyber-assurance/social-engineering</loc>\n    <lastmod>2024-12-11T17:11:29+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/cyber-security/cyber-assurance/red-teaming</loc>\n    <lastmod>2024-12-11T17:10:04+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/cyber-security/cyber-assurance/vulnerability-assessments</loc>\n    <lastmod>2025-08-06T15:24:38+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/cyber-security/cyber-assurance/ics-scada-assessments</loc>\n    <lastmod>2025-02-19T15:10:33+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/cyber-security/cyber-assurance/compliance-advisory</loc>\n    <lastmod>2025-08-14T10:04:32+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/cyber-security/cyber-consultancy/managed-detection-response</loc>\n    <lastmod>2025-08-27T08:32:55+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/who-we-support/pharmaceutical</loc>\n    <lastmod>2024-12-11T17:20:49+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/who-we-support/utilities</loc>\n    <lastmod>2024-12-11T17:19:31+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/who-we-support/retail</loc>\n    <lastmod>2024-09-24T17:06:11+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/who-we-support/small-medium-business</loc>\n    <lastmod>2024-12-11T17:22:22+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/who-we-support/outsourcing-partners</loc>\n    <lastmod>2024-12-11T17:21:36+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/about-a-and-o/jobs</loc>\n    <lastmod>2024-03-26T16:08:21+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/about-a-and-o/licensee-opportunities</loc>\n    <lastmod>2024-11-20T10:32:49+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/about-a-and-o/franchisee-opportunities</loc>\n    <lastmod>2022-10-20T15:42:53+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/it-services/managed-services/engineering-services</loc>\n    <lastmod>2024-12-11T16:58:20+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/it-services/managed-services/it-lifecycle</loc>\n    <lastmod>2025-07-24T11:44:16+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/it-services/managed-services/service-desk</loc>\n    <lastmod>2024-12-11T17:03:20+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/it-services/it-project-services/deployments</loc>\n    <lastmod>2024-12-11T17:05:49+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/it-services/it-project-services/it-audits</loc>\n    <lastmod>2025-08-06T15:34:58+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/it-services/it-project-services/it-service-transition</loc>\n    <lastmod>2024-12-11T17:06:29+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/it-services/it-project-services/decommission-and-disposal</loc>\n    <lastmod>2024-12-11T17:08:35+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/it-services/managed-services/engineering-services/fieldview</loc>\n    <lastmod>2024-12-11T16:58:57+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/it-services/managed-services/engineering-services/trainview</loc>\n    <lastmod>2024-12-11T17:00:02+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/the-evolution-of-cyber-security</loc>\n    <lastmod>2024-03-26T10:10:32+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/the-smart-plug-threat-continued</loc>\n    <lastmod>2024-03-26T12:27:06+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/smart-plugs-sold-for-just-over-a-tenner-give-hackers-access-to-your-home-network</loc>\n    <lastmod>2024-03-26T12:24:37+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/ao-it-group-proud-to-be-awarded-iso-45001-certification</loc>\n    <lastmod>2024-03-26T12:21:28+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/windows-10-migration</loc>\n    <lastmod>2024-03-26T10:19:57+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/2020-outlook</loc>\n    <lastmod>2024-03-26T10:22:45+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/covid-19-update</loc>\n    <lastmod>2024-03-26T10:28:47+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/how-has-the-coronavirus-led-to-an-increase-in-business-related-cybersecurity-threats-and-what-can-you-do-to-combat-them</loc>\n    <lastmod>2024-03-26T11:36:30+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/lets-get-physical-why-it-isnt-always-just-about-the-online-threats</loc>\n    <lastmod>2024-03-26T11:38:17+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/cni-organisations-are-you-aware-of-the-43000-unprotected-scada-devices-making-you-vulnerable</loc>\n    <lastmod>2024-05-15T17:41:31+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/where-should-the-responsibility-lie-when-securing-iot-devices</loc>\n    <lastmod>2024-03-26T11:42:44+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/10-essential-questions-you-must-ask-your-prospective-managed-it-service-provider</loc>\n    <lastmod>2024-05-15T17:09:17+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/top-cyber-security-trends-for-2021-part-one-losses-and-attacks</loc>\n    <lastmod>2024-03-26T11:44:40+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/top-cyber-security-trends-for-2021-part-two-defence</loc>\n    <lastmod>2024-03-26T11:46:58+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/how-can-you-improve-productivity-and-reduce-risk-with-an-outsourced-it-solution</loc>\n    <lastmod>2024-03-26T11:48:42+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/xlas-why-we-need-to-be-more-focused-on-the-customer-experience-not-just-whether-were-providing-a-service</loc>\n    <lastmod>2024-03-26T11:57:44+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/the-most-important-questions-you-should-be-asking-your-pen-tester-part-1</loc>\n    <lastmod>2024-05-15T17:27:13+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/the-most-important-questions-you-should-be-asking-your-pen-tester-part-2</loc>\n    <lastmod>2024-05-15T17:22:29+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/sopra-steria-confirms-new-strain-of-ryuk-ransomware-behind-cyberattack</loc>\n    <lastmod>2021-06-13T21:04:25+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/smes-risk-failing-cyber-security-assessments-if-they-dont-protect-home-networks</loc>\n    <lastmod>2021-06-13T21:16:48+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/employees-home-networks-could-lead-to-smes-failing-security-assessments</loc>\n    <lastmod>2021-06-13T21:24:16+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/organizations-risk-failing-cyber-security-assessments-on-home-networks-protection</loc>\n    <lastmod>2024-03-26T13:28:42+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/smes-failing-security-assessments-by-not-protecting-home-networks</loc>\n    <lastmod>2021-06-13T21:35:34+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/the-weaponization-of-pen-testing-tools</loc>\n    <lastmod>2021-06-13T21:38:59+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/combating-the-virtual-and-physical-threats-banks-face</loc>\n    <lastmod>2021-06-13T21:46:37+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/cyberattack-on-package-delivery-lockers-in-moscow</loc>\n    <lastmod>2021-06-13T21:49:09+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/iot-gadgets-dominate-the-holiday-sales-and-so-do-their-security-risks</loc>\n    <lastmod>2021-06-13T20:44:14+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/critical-infrastructure-at-risk-researchers-identify-over-43000-unprotected-scada-devices</loc>\n    <lastmod>2021-06-13T21:14:25+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/critical-infrastructure-at-risk</loc>\n    <lastmod>2021-06-13T21:55:11+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/critical-infrastructure-at-risk-1</loc>\n    <lastmod>2021-06-13T21:52:27+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/will-the-national-cyber-force-make-the-uk-safer</loc>\n    <lastmod>2024-03-21T15:43:07+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/bidens-peloton-could-pose-cyber-security-risk-in-white-house-experts-warn</loc>\n    <lastmod>2021-06-13T21:58:23+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/data-protection-day-experts-comment</loc>\n    <lastmod>2021-06-13T22:00:29+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/predictions-for-data-and-privacy-in-2021-what-the-experts-say</loc>\n    <lastmod>2024-03-21T13:00:16+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/physical-cyber-threats-what-do-criminals-leave-when-they-break-in</loc>\n    <lastmod>2021-06-15T16:17:11+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/securing-the-devices-that-underpin-our-critical-infrastructure</loc>\n    <lastmod>2021-06-13T22:06:44+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/thousands-of-devices-used-in-critical-national-infrastructure-are-vulnerable-how-can-they-be-secured</loc>\n    <lastmod>2021-06-13T22:09:36+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/navigating-a-career-path-in-tech-as-a-woman-challenges-and-opportunities</loc>\n    <lastmod>2024-03-21T12:55:27+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/iwd2021-women-in-tech-discuss-success-setbacks-and-the-future-of-diversity</loc>\n    <lastmod>2024-03-21T12:55:35+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/on-international-womens-day-5-women-tech-leaders-describe-their-journeys</loc>\n    <lastmod>2024-03-21T12:56:01+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/getting-your-voice-heard-in-the-tech-industry-stories-of-women-leaders</loc>\n    <lastmod>2024-03-21T12:55:07+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/attack-on-surveillance-cameras-a-warning-over-security-ethics</loc>\n    <lastmod>2021-06-13T22:17:42+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/dearcry-ransomware-targets-vulnerable-exchange-servers</loc>\n    <lastmod>2021-06-13T22:18:32+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/becoming-a-woman-in-tech-leaders-tell-their-stories</loc>\n    <lastmod>2024-03-21T12:48:30+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/50m-ransomware-demand-on-acer-is-highest-ever</loc>\n    <lastmod>2021-06-15T16:22:08+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/experts-reaction-on-computer-giant-acer-hit-by-50-million-ransomware-attack</loc>\n    <lastmod>2021-06-13T21:59:30+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/ransomware-gang-to-acer-give-us-50m-or-youll-never-see-your-data-again</loc>\n    <lastmod>2021-06-13T21:09:16+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/ncsc-update-guidance-for-education-sector-after-rise-of-attacks</loc>\n    <lastmod>2021-06-13T21:18:22+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/acer-faces-50-million-demand-after-ransomware-attack-report</loc>\n    <lastmod>2021-06-13T22:21:58+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/comment-whistle-blower-claims-ubiquiti-networks-data-breach-was-catastrophic</loc>\n    <lastmod>2021-06-13T21:19:45+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/ubiquiti-downplayed-massive-data-breach-to-preserve-its-reputation-claims-whistleblower</loc>\n    <lastmod>2021-06-13T22:23:59+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/why-banks-need-to-look-at-both-physical-and-virtual-cyber-defences</loc>\n    <lastmod>2021-06-13T22:28:59+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/ask-the-expert-securing-smes-and-cybersecurity-certification</loc>\n    <lastmod>2022-03-10T14:37:54+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/colgate-palmolive</loc>\n    <lastmod>2024-05-09T10:12:54+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/who-we-support/finance</loc>\n    <lastmod>2025-06-11T10:27:23+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/who-we-support/public-sector</loc>\n    <lastmod>2024-12-11T17:20:04+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/cyber-security/cyber-assurance/iot-device-security-assessments</loc>\n    <lastmod>2025-08-06T16:16:51+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/it-services/it-project-services/network-solutions</loc>\n    <lastmod>2024-12-11T17:07:31+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/special-report-red-teams</loc>\n    <lastmod>2021-12-17T08:31:49+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/gas-and-oil-sector</loc>\n    <lastmod>2024-03-26T11:34:35+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/safeguarding-nats-mainframe-against-costly-failures</loc>\n    <lastmod>2024-03-26T13:23:46+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/contact/thank-you</loc>\n    <lastmod>2021-06-07T11:46:54+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/windows-10-migration-what-you-must-do-now-prepare</loc>\n    <lastmod>2024-03-26T13:46:04+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/sonoff-tuya-smart-plugs-found-transmit-unencrypted-passwords</loc>\n    <lastmod>2021-06-13T22:32:39+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/smart-plugs-act-window-home-network-expert-warns</loc>\n    <lastmod>2021-06-13T22:38:40+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/were-right-behind-computer-misuse-act-reforms-busting-ransomware-gangs-says-uk-infosec-industry</loc>\n    <lastmod>2021-06-13T22:37:26+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/academia-case-study</loc>\n    <lastmod>2024-03-26T10:12:03+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/have-you-seen-our-new-website-we-designed-it-you</loc>\n    <lastmod>2024-03-26T15:09:43+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/new-o-it-group-apprenticeship-scheme-2021</loc>\n    <lastmod>2024-03-26T15:28:05+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/recruiting-ethical-hackers-what-hr-should-be-looking</loc>\n    <lastmod>2024-03-26T15:33:33+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/are-you-ready-red-teaming</loc>\n    <lastmod>2024-03-26T15:34:48+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/next-level-security-o-it-groups-new-managed-detection-response-service</loc>\n    <lastmod>2024-03-26T15:26:27+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/red-teaming-getting-prepared-inevitable</loc>\n    <lastmod>2024-06-10T15:02:32+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/about-a-and-o/careers</loc>\n    <lastmod>2024-07-23T15:21:58+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/linkedin-competition-terms-conditions</loc>\n    <lastmod>2021-08-24T12:46:29+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/why-outsource-your-it-services-managed-service-provider-msp</loc>\n    <lastmod>2024-05-15T17:17:14+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/it-services/managed-services/it-engineering-solutions</loc>\n    <lastmod>2021-08-10T10:53:47+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/penetration-testing-guide</loc>\n    <lastmod>2024-03-26T15:36:42+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/co-managed-it-programme-keep-gate-mation-running-and-growing</loc>\n    <lastmod>2024-03-26T15:37:23+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/it-services/health-check-assessment</loc>\n    <lastmod>2024-09-13T10:55:28+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/our-service-delivery-team-are-now-itil-4-qualified</loc>\n    <lastmod>2024-03-26T15:38:22+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/uk-and-india-partners-innovation</loc>\n    <lastmod>2024-03-26T15:39:57+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/about-a-and-o/it-support-engineer-careers</loc>\n    <lastmod>2024-07-04T11:25:25+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/cyber-essentials-guide</loc>\n    <lastmod>2024-03-26T15:41:39+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/dcms-proposes-strengthen-uks-cyber-resilience</loc>\n    <lastmod>2024-03-26T15:40:45+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/cyber-security/cyber-assurance/cyber-essentials</loc>\n    <lastmod>2025-08-14T09:57:47+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/uk-businesses-warned-strengthen-defences-russia-ukraine-conflict-escalates-cyber-risk</loc>\n    <lastmod>2024-03-26T15:43:00+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/know-your-data-now</loc>\n    <lastmod>2024-03-26T15:43:51+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/about-a-and-o/apprenticeship-scheme</loc>\n    <lastmod>2024-07-04T11:23:46+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/graduate-scheme</loc>\n    <lastmod>2024-04-18T10:40:57+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/cyber-essentials-webinar</loc>\n    <lastmod>2024-03-26T15:44:24+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/penetration-testing-vs-red-teaming-whats-difference</loc>\n    <lastmod>2024-09-13T14:59:44+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/cyber-security/cyber-assurance/mobile-application-security-testing</loc>\n    <lastmod>2024-11-20T16:11:35+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/cyber-security/cyber-assurance/physical-penetration-testing</loc>\n    <lastmod>2024-11-20T16:11:39+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/cyber-security/cyber-assurance/cyber-security-awareness-training</loc>\n    <lastmod>2025-08-11T17:15:28+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/iso-27001-certification-renewal-quality-assurance-security</loc>\n    <lastmod>2024-03-26T15:45:35+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/cyber-security/fully-funded-cyber-essentials-programme</loc>\n    <lastmod>2024-11-20T16:11:46+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/AO-it-group-deliver-fully-funded-cyber-essentials-certification-uk-businesses</loc>\n    <lastmod>2024-03-26T15:46:18+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/cyber-security-services/cyber-assurance/third-party-risk-management</loc>\n    <lastmod>2025-08-06T15:59:42+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/cyber-security/third-party-risk-management/free-security-rating</loc>\n    <lastmod>2024-12-02T11:58:51+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/what-third-party-risk-management</loc>\n    <lastmod>2024-03-26T15:47:09+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/cyber-security/cyber-assurance/network-penetration-testing</loc>\n    <lastmod>2024-11-20T16:12:00+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/what-techniques-are-used-red-team-testing</loc>\n    <lastmod>2024-05-15T16:15:40+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/benefits-physical-penetration-testing</loc>\n    <lastmod>2024-03-26T15:47:36+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/cyber-security/cyber-assurance/cloud-penetration-testing</loc>\n    <lastmod>2025-08-06T14:42:57+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/thank-you-lead</loc>\n    <lastmod>2023-09-14T14:19:42+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/it-services/managed-services/it-breakfix-services</loc>\n    <lastmod>2024-12-11T17:01:34+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/cyber-security/get-a-vulnerability-assessment-today</loc>\n    <lastmod>2024-11-20T16:12:03+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/what-cyber-security</loc>\n    <lastmod>2024-07-04T11:46:49+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/do-i-need-regular-red-team-assessments</loc>\n    <lastmod>2024-03-26T15:49:09+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/money-nothing</loc>\n    <lastmod>2024-03-26T15:48:27+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/operational-technology-large-manufacturing-facility-germany</loc>\n    <lastmod>2024-03-26T15:48:49+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/enhancing-customer-experience-through-digital-transformation</loc>\n    <lastmod>2024-03-26T15:50:15+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/our-commitment-excellence-a-o-it-groups-iso-recertification</loc>\n    <lastmod>2024-06-17T14:53:57+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/revolutionising-retail</loc>\n    <lastmod>2024-10-11T17:19:09+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/a-o-it-group-renews-iso-45001-certification</loc>\n    <lastmod>2024-04-16T17:10:44+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/a-o-it-group-awarded-top-growth-company-berkshire</loc>\n    <lastmod>2024-06-18T15:36:34+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/safeguarding-debra-uks-digital-mission</loc>\n    <lastmod>2024-04-29T13:05:50+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/flipper-zero-and-swiss-army-knives</loc>\n    <lastmod>2024-05-30T16:05:24+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/how-ai-shaping-future-cyber-security</loc>\n    <lastmod>2024-06-17T09:56:23+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/how-sophisticated-deepfake-scams-aim-extract-millions-construction-companies</loc>\n    <lastmod>2024-06-27T10:52:52+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/elevating-global-it-support-power-fieldview-o-it-group</loc>\n    <lastmod>2024-06-18T14:55:17+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/cyberattacks-healthcare-russias-tool-mass-disruption</loc>\n    <lastmod>2024-06-27T10:55:21+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/are-smart-home-security-systems-more-security-risk-benefit</loc>\n    <lastmod>2024-07-01T11:57:27+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/it-services/managed-services/global-it-warehousing-staging-and-logistics-services</loc>\n    <lastmod>2024-12-11T17:03:52+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/our-commitment-resilience-o-it-group-achieves-iso-22301-certification</loc>\n    <lastmod>2024-09-25T13:19:41+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/it-services/it-project-services/wi-fi-lifecycle-services</loc>\n    <lastmod>2025-08-06T14:16:12+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/o-it-group-featured-it-europas-top-100-msp-growth-report</loc>\n    <lastmod>2024-10-01T13:40:55+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/elevating-end-user-experience-high-quality-wi-fi-service</loc>\n    <lastmod>2024-09-25T13:22:27+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/who-we-support/global-retail-it-services</loc>\n    <lastmod>2025-06-11T12:57:43+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/navigating-deepfake-dilemma-how-businesses-can-protect-themselves</loc>\n    <lastmod>2024-10-01T13:30:30+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/what-dark-web</loc>\n    <lastmod>2024-09-25T13:22:02+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/charity-cyber-essentials-awareness-month</loc>\n    <lastmod>2024-10-02T11:20:28+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/cyber-security</loc>\n    <lastmod>2025-07-23T17:34:20+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/cyber-security/cyber-assurance</loc>\n    <lastmod>2024-12-11T16:51:34+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/cyber-security/cyber-operations</loc>\n    <lastmod>2025-07-30T14:00:23+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/cyber-security/cyber-consultancy-services</loc>\n    <lastmod>2025-07-30T13:59:44+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/cyber-security/cyber-operations/managed-soc-services</loc>\n    <lastmod>2025-08-12T12:07:26+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/cyber-security/cyber-operations/risk-assessment</loc>\n    <lastmod>2025-08-06T13:00:38+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/cyber-security/cyber-consultancy-services/cyber-security-strategy-development</loc>\n    <lastmod>2025-08-14T09:59:14+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/cyber-security/cyber-consultancy-services/cyber-incident-response</loc>\n    <lastmod>2025-08-14T09:59:55+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/why-cloud-computing-losing-favour</loc>\n    <lastmod>2024-11-11T09:34:15+00:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/future-cyber-security-2025-top-trends-shaping-enterprise-security</loc>\n    <lastmod>2025-07-09T09:24:15+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/overcoming-digital-transformation-challenges</loc>\n    <lastmod>2025-04-01T11:51:56+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/it-services/and-o-corsaire</loc>\n    <lastmod>2025-07-30T14:15:11+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/it-services/our-technology-partners</loc>\n    <lastmod>2025-07-30T14:17:10+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/it-services/our-customers</loc>\n    <lastmod>2025-07-30T14:01:30+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/cyber-security/cyber-consultancy/m-a-cybersecurity-due-diligence</loc>\n    <lastmod>2025-08-27T08:23:27+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/cyber-security/cyber-consultancy/virtual-ciso</loc>\n    <lastmod>2025-08-14T10:43:36+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/modern-work</loc>\n    <lastmod>2025-09-02T11:48:45+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/cloud-platforms</loc>\n    <lastmod>2025-09-02T11:49:03+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/modern-work/device-lifecycle-and-endpoint-management</loc>\n    <lastmod>2025-09-02T10:14:23+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/cloud-platforms/cloud-managed-services-247-monitoring-and-operations</loc>\n    <lastmod>2025-09-02T10:18:05+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/modern-work/cloud-telephony</loc>\n    <lastmod>2025-09-02T10:15:13+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/modern-work/microsoft-365-implementation-migration</loc>\n    <lastmod>2025-09-02T10:15:32+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/cloud-platforms/finops-cloud-cost-management</loc>\n    <lastmod>2025-09-02T10:18:01+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/cloud-platforms/cloud-backup-and-disaster-recovery</loc>\n    <lastmod>2025-09-02T10:18:20+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/ai-solutions</loc>\n    <lastmod>2025-09-02T11:48:55+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/ai-solutions/ai-strategy-and-roadmap-development</loc>\n    <lastmod>2025-09-02T10:16:36+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/ai-solutions/conversational-ai-and-chatbot-development</loc>\n    <lastmod>2025-09-02T10:16:52+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/ai-solutions/agentic-ai-development</loc>\n    <lastmod>2025-09-02T10:17:02+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/power-technology-new-ideas-leaders-growing-businesses</loc>\n    <lastmod>2025-10-05T19:09:09+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n  <url>\n    <loc>https://www.aoitgroup.com/knowledge-hub/top-10-technology-mistakes-ctos-make-threaten-business-future</loc>\n    <lastmod>2025-10-05T19:10:02+01:00</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>\n</urlset>\n"
+    }
+  },
+  "unavailable": [
+    "Authenticated rankings",
+    "AI product recommendations",
+    "Backlink totals",
+    "Field CWV",
+    "Private registration verification"
+  ]
+}

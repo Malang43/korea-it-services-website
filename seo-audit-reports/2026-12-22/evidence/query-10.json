@@ -1,0 +1,40 @@
+{
+  "query": "Smart Hands engineer Korea",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "[쿠시먼앤드웨이크필드] Smart Hands Technician 채용 | 엔지니어링_연구_RND",
+        "url": "https://zighang.com/recruitment/ca7cbf35-5b5c-498a-8c0f-40c08a012b9c"
+      },
+      {
+        "title": "Application Engineer - 슈말츠코리아 in Anyang | Jobstore",
+        "url": "https://api.jobstore.com/kr/job/l14611077/application-engineer-job"
+      },
+      {
+        "title": "A South Korean startup captures workers' techniques to develop AI brains for robots",
+        "url": "https://apnews.com/article/c3e00f5264e109b8b767559e9e09c3dc"
+      },
+      {
+        "title": "[하드웨어팀] Humanoid Robotics Engineer – Dexterous Hands - 로브로스 | Mirimo",
+        "url": "https://mirimo.ai/jobs/humanoid-robotics-engineer-dexterous-hands-cmxpdf7zb3s1a07rraae27iyf"
+      },
+      {
+        "title": "News",
+        "url": "https://www.etri.re.kr/webzine/eng/202404/sub04.html"
+      },
+      {
+        "title": "로봇 핸드 임베디드 엔지니어 at CMES Robotics, 씨메스로보틱스 주식회사 · South Korea | Banseog Physical AI",
+        "url": "https://banseog.com/physical-ai/jobs/1610544"
+      },
+      {
+        "title": "Machine Learning Engineer (Computer Vision) I AIsight, Seoul, Korea – Jobs South Korea",
+        "url": "https://southkorea.mimusjobs.com/job/machine-learning-engineer-computer-vision-i-aisight-seoul-korea/"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

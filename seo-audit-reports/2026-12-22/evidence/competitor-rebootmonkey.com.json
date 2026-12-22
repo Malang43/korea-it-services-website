@@ -1,0 +1,5011 @@
+{
+  "domain": "rebootmonkey.com",
+  "checkedAt": "2026-12-21T20:20:59.823Z",
+  "pages": [
+    {
+      "status": 200,
+      "finalUrl": "https://www.rebootmonkey.com/en",
+      "redirected": true,
+      "xRobots": null,
+      "contentType": "text/html; charset=utf-8",
+      "elapsedMs": 3351,
+      "bytes": 218560,
+      "url": "https://www.rebootmonkey.com/en",
+      "title": "Reboot Monkey | Third-Party Data Center Services",
+      "description": "Remote hands, smart hands, migrations and decommissioning in the data centers you choose, by vetted engineers in 190 countries and more than 400 locations.",
+      "canonical": "https://www.rebootmonkey.com/en",
+      "h1": [
+        "Your Global Engineers Inside the Data Centers You Choose"
+      ],
+      "h2": [
+        "LET BE YOUR HANDS ON SITE",
+        "Our engineers work on Dell, HP, Cisco, Juniper and Arista hardware, and they work for you, not for the facility operator.",
+        "What our engineers do inside the data centers you use",
+        "Our services",
+        "Many Sites, One Contract",
+        "Where we work",
+        "Engineers on site, 24/7 NOC monitoring of your hardware.",
+        "Get In Touch",
+        "LATEST ARTICLES",
+        "Leave a message"
+      ],
+      "hreflang": [
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "https://www.rebootmonkey.com/en"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "x-default",
+          "href": "https://www.rebootmonkey.com/en"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://www.rebootmonkey.com/en#main-content",
+          "anchor": "Skip to content"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/solutions",
+          "anchor": "Solutions"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/solutions/ip-transit",
+          "anchor": "IP Transit"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/solutions/sla",
+          "anchor": "S.L.A"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/services",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/colocation",
+          "anchor": "Colocation"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/remote-hands",
+          "anchor": "Remote Hands"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/smart-hands",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/rack-and-stack",
+          "anchor": "Rack and Stack"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/data-center-migration",
+          "anchor": "Data Center Migration"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/server-migration",
+          "anchor": "Server Migration"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/data-center-decommissioning",
+          "anchor": "Data Center Decommissioning"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/itad",
+          "anchor": "IT Asset Disposition (ITAD)"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/services",
+          "anchor": "All services"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/regions",
+          "anchor": "Locations"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/about-us",
+          "anchor": "About us"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/about-us/careers",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/regions",
+          "anchor": "Our locations"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/contact-us",
+          "anchor": "Contact us"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/resources/case-study",
+          "anchor": "Resources"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/blog/",
+          "anchor": "Blog"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/resources/case-study",
+          "anchor": "Case Study"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/book",
+          "anchor": "Book a Call"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/solutions",
+          "anchor": "Solutions"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/solutions/ip-transit",
+          "anchor": "IP Transit"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/solutions/sla",
+          "anchor": "S.L.A"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/services",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/colocation",
+          "anchor": "Colocation"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/remote-hands",
+          "anchor": "Remote Hands"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/smart-hands",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/rack-and-stack",
+          "anchor": "Rack and Stack"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/data-center-migration",
+          "anchor": "Data Center Migration"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/server-migration",
+          "anchor": "Server Migration"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/data-center-decommissioning",
+          "anchor": "Data Center Decommissioning"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/itad",
+          "anchor": "IT Asset Disposition (ITAD)"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/services",
+          "anchor": "All services"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/regions",
+          "anchor": "Locations"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/about-us",
+          "anchor": "About us"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/about-us/careers",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/regions",
+          "anchor": "Our locations"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/contact-us",
+          "anchor": "Contact us"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/resources/case-study",
+          "anchor": "Resources"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/blog/",
+          "anchor": "Blog"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/resources/case-study",
+          "anchor": "Case Study"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/book",
+          "anchor": "Book a Call"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/contact-us",
+          "anchor": "Support"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/contact-us?form-type=form",
+          "anchor": "CONTACT SUPPORT"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/contact-us?form-type=calendly",
+          "anchor": "BOOK A CONSULTATION"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/about-us",
+          "anchor": "Learn more"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/smart-hands",
+          "anchor": "Smart Hands Skilled on-site work on servers, storage and network equipment, such as diagnostics, part replacements and configuration, by vendor-neutral engineers."
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/remote-hands",
+          "anchor": "Remote Hands Routine tasks at your rack, such as power cycles, cable checks, visual inspections and labelling, carried out by an engineer on site."
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/rack-and-stack",
+          "anchor": "Rack and Stack Unpacking, mounting, cabling and labelling new equipment in the rack, following your rack plan."
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/data-center-migration",
+          "anchor": "Data Center Migration Moving equipment between data centers, from planning and de-racking to re-racking and power-on. For a hosting provider we moved 35 racks in the Seattle area in February 2026."
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/data-center-decommissioning",
+          "anchor": "Data Center Decommissioning Clearing out a site you are leaving: de-installing equipment, destroying data and recycling hardware."
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/services/rack-and-network-design",
+          "anchor": "Rack and Network Design Rack layouts and cabling plans prepared before the hardware arrives on site."
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/server-migration",
+          "anchor": "Server Migration Moving servers between racks, rooms or data centers, with shutdown and power-on agreed with your team."
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/colocation",
+          "anchor": "Colocation Rack space in a partner facility that fits your requirements, with delivery, installation and support under one agreement."
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/solutions/ip-transit",
+          "anchor": "IP Transit IP transit for your equipment, arranged through the same contract and point of contact as your on-site services."
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/solutions/sla",
+          "anchor": "Response SLA Incidents and unplanned requests are covered by a 1-hour, around-the-clock incident response SLA. On-site times are agreed per site."
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/colocation",
+          "anchor": "Colocation"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/remote-hands",
+          "anchor": "Remote Hands"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/smart-hands",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/rack-and-stack",
+          "anchor": "Rack and Stack"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/data-center-migration",
+          "anchor": "Data Center Migration"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/server-migration",
+          "anchor": "Server Migration"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/data-center-decommissioning",
+          "anchor": "Data Center Decommissioning"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/itad",
+          "anchor": "IT Asset Disposition (ITAD)"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/colocation",
+          "anchor": "Colocation in the United States"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/cross-connects-and-carrier-circuits",
+          "anchor": "Cross Connects and Carrier Circuits in the United States"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/data-center-decommissioning",
+          "anchor": "Data Center Decommissioning in the United States"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/data-center-migration",
+          "anchor": "Data Center Migration in the United States"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/gpu-ai-cluster-deployment",
+          "anchor": "Gpu Ai Cluster Deployment in the United States"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/ip-transit",
+          "anchor": "Ip Transit in the United States"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/itad",
+          "anchor": "ITAD in the United States"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/rack-and-network-design",
+          "anchor": "Rack and Network Design in the United States"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/rack-and-stack",
+          "anchor": "Rack and Stack in the United States"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/remote-hands",
+          "anchor": "Remote Hands in the United States"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/server-migration",
+          "anchor": "Server Migration in the United States"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/smart-hands",
+          "anchor": "Smart Hands in the United States"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/structured-cabling",
+          "anchor": "Structured Cabling in the United States"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/australia/asset-audits-and-inventory",
+          "anchor": "Asset Audits and Inventory in Australia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/australia/colocation",
+          "anchor": "Colocation in Australia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/australia/cross-connects-and-carrier-circuits",
+          "anchor": "Cross Connects and Carrier Circuits in Australia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/australia/data-center-decommissioning",
+          "anchor": "Data Center Decommissioning in Australia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/australia/data-center-migration",
+          "anchor": "Data Center Migration in Australia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/australia/gpu-ai-cluster-deployment",
+          "anchor": "Gpu Ai Cluster Deployment in Australia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/australia/ip-transit",
+          "anchor": "Ip Transit in Australia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/australia/itad",
+          "anchor": "ITAD in Australia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/australia/rack-and-network-design",
+          "anchor": "Rack and Network Design in Australia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/australia/rack-and-stack",
+          "anchor": "Rack and Stack in Australia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/australia/remote-hands",
+          "anchor": "Remote Hands in Australia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/australia/server-migration",
+          "anchor": "Server Migration in Australia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/australia/smart-hands",
+          "anchor": "Smart Hands in Australia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/australia/structured-cabling",
+          "anchor": "Structured Cabling in Australia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/india/asset-audits-and-inventory",
+          "anchor": "Asset Audits and Inventory in India"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/india/colocation",
+          "anchor": "Colocation in India"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/india/cross-connects-and-carrier-circuits",
+          "anchor": "Cross Connects and Carrier Circuits in India"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/india/data-center-decommissioning",
+          "anchor": "Data Center Decommissioning in India"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/india/data-center-migration",
+          "anchor": "Data Center Migration in India"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/india/gpu-ai-cluster-deployment",
+          "anchor": "Gpu Ai Cluster Deployment in India"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/india/ip-transit",
+          "anchor": "Ip Transit in India"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/india/itad",
+          "anchor": "ITAD in India"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/india/rack-and-network-design",
+          "anchor": "Rack and Network Design in India"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/india/rack-and-stack",
+          "anchor": "Rack and Stack in India"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/india/remote-hands",
+          "anchor": "Remote Hands in India"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/india/server-migration",
+          "anchor": "Server Migration in India"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/india/smart-hands",
+          "anchor": "Smart Hands in India"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/india/structured-cabling",
+          "anchor": "Structured Cabling in India"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/germany/colocation",
+          "anchor": "Colocation in Germany"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/germany/cross-connects-and-carrier-circuits",
+          "anchor": "Cross Connects and Carrier Circuits in Germany"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/germany/data-center-decommissioning",
+          "anchor": "Data Center Decommissioning in Germany"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/germany/data-center-migration",
+          "anchor": "Data Center Migration in Germany"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/germany/gpu-ai-cluster-deployment",
+          "anchor": "Gpu Ai Cluster Deployment in Germany"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/germany/ip-transit",
+          "anchor": "Ip Transit in Germany"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/germany/itad",
+          "anchor": "ITAD in Germany"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/germany/rack-and-network-design",
+          "anchor": "Rack and Network Design in Germany"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/germany/rack-and-stack",
+          "anchor": "Rack and Stack in Germany"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/germany/remote-hands",
+          "anchor": "Remote Hands in Germany"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/germany/server-migration",
+          "anchor": "Server Migration in Germany"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/germany/smart-hands",
+          "anchor": "Smart Hands in Germany"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/germany/structured-cabling",
+          "anchor": "Structured Cabling in Germany"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/france/asset-audits-and-inventory",
+          "anchor": "Asset Audits and Inventory in France"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/france/colocation",
+          "anchor": "Colocation in France"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/france/cross-connects-and-carrier-circuits",
+          "anchor": "Cross Connects and Carrier Circuits in France"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/france/data-center-decommissioning",
+          "anchor": "Data Center Decommissioning in France"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/france/data-center-migration",
+          "anchor": "Data Center Migration in France"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/france/gpu-ai-cluster-deployment",
+          "anchor": "Gpu Ai Cluster Deployment in France"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/france/ip-transit",
+          "anchor": "Ip Transit in France"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/france/itad",
+          "anchor": "ITAD in France"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/france/rack-and-network-design",
+          "anchor": "Rack and Network Design in France"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/france/rack-and-stack",
+          "anchor": "Rack and Stack in France"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/france/remote-hands",
+          "anchor": "Remote Hands in France"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/france/server-migration",
+          "anchor": "Server Migration in France"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/france/smart-hands",
+          "anchor": "Smart Hands in France"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/france/structured-cabling",
+          "anchor": "Structured Cabling in France"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/canada/asset-audits-and-inventory",
+          "anchor": "Asset Audits and Inventory in Canada"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/canada/colocation",
+          "anchor": "Colocation in Canada"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/canada/cross-connects-and-carrier-circuits",
+          "anchor": "Cross Connects and Carrier Circuits in Canada"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/canada/data-center-decommissioning",
+          "anchor": "Data Center Decommissioning in Canada"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/canada/data-center-migration",
+          "anchor": "Data Center Migration in Canada"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/canada/gpu-ai-cluster-deployment",
+          "anchor": "Gpu Ai Cluster Deployment in Canada"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/canada/ip-transit",
+          "anchor": "Ip Transit in Canada"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/canada/itad",
+          "anchor": "ITAD in Canada"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/canada/rack-and-network-design",
+          "anchor": "Rack and Network Design in Canada"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/canada/rack-and-stack",
+          "anchor": "Rack and Stack in Canada"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/canada/remote-hands",
+          "anchor": "Remote Hands in Canada"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/canada/server-migration",
+          "anchor": "Server Migration in Canada"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/canada/smart-hands",
+          "anchor": "Smart Hands in Canada"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/canada/structured-cabling",
+          "anchor": "Structured Cabling in Canada"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/regions",
+          "anchor": "Data center locations by region"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/contact-us",
+          "anchor": "BOOK A CONSULTATION"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/blog/",
+          "anchor": "View all articles"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/blog/",
+          "anchor": "Read more"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/blog/",
+          "anchor": "Read more"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/blog/",
+          "anchor": "Read more"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/contact-us?form-type=form",
+          "anchor": "Get a quote"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/book",
+          "anchor": "Book a Call"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/about-us",
+          "anchor": "About us"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/about-us/careers",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/privacy-policy",
+          "anchor": "Privacy Policy"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/terms-and-conditions",
+          "anchor": "Terms &amp; Conditions"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/solutions/ip-transit",
+          "anchor": "IP Transit"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/solutions/sla",
+          "anchor": "S.L.A"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/colocation",
+          "anchor": "Colocation"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/remote-hands",
+          "anchor": "Remote Hands"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/smart-hands",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/rack-and-stack",
+          "anchor": "Rack and Stack"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/data-center-migration",
+          "anchor": "Data Center Migration"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/server-migration",
+          "anchor": "Server Migration"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/data-center-decommissioning",
+          "anchor": "Data Center Decommissioning"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/itad",
+          "anchor": "IT Asset Disposition (ITAD)"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/regions",
+          "anchor": "Locations"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/remote-hands",
+          "anchor": "Remote Hands in the United States"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/data-center-migration",
+          "anchor": "Data Center Migration in the United States"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-kingdom/data-center-migration",
+          "anchor": "Data Center Migration in the United Kingdom"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/singapore/colocation",
+          "anchor": "Colocation in Singapore"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/sweden/colocation",
+          "anchor": "Colocation in Sweden"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/chicago/remote-hands",
+          "anchor": "Remote Hands in Chicago"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/netherlands/amsterdam/remote-hands",
+          "anchor": "Remote Hands in Amsterdam"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-kingdom/london/remote-hands",
+          "anchor": "Remote Hands in London"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/germany/frankfurt/colocation",
+          "anchor": "Colocation in Frankfurt"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/germany/frankfurt/remote-hands",
+          "anchor": "Remote Hands in Frankfurt"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/malaysia/colocation",
+          "anchor": "Colocation in Malaysia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/japan/colocation",
+          "anchor": "Colocation in Japan"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/netherlands/amsterdam",
+          "anchor": "Amsterdam"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/germany/frankfurt",
+          "anchor": "Frankfurt"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/france/paris",
+          "anchor": "Paris"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/sweden/stockholm",
+          "anchor": "Stockholm"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/canada/vancouver",
+          "anchor": "Vancouver"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-kingdom/manchester",
+          "anchor": "Manchester"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/new-york",
+          "anchor": "New York"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/armenia/yerevan",
+          "anchor": "Yerevan"
+        },
+        {
+          "url": "tel:+31234568188",
+          "anchor": "+31 23 456 8188"
+        },
+        {
+          "url": "https://www.instagram.com/rebootmonkeyyy/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.linkedin.com/company/rebootmonkey/",
+          "anchor": ""
+        },
+        {
+          "url": "https://x.com/reboot_monkey",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.facebook.com/therebootmonkey",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.threads.net/@rebootmonkeyyy?hl=en",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.youtube.com/@reboot.monkey",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.tiktok.com/@reboot.monkey",
+          "anchor": ""
+        },
+        {
+          "url": "https://rumble.com/user/rebootmonkey",
+          "anchor": ""
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Organization",
+              "@id": "https://www.rebootmonkey.com/#organization",
+              "name": "Reboot Monkey",
+              "url": "https://www.rebootmonkey.com",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://www.rebootmonkey.com/assets/icons/logo.png"
+              },
+              "sameAs": [
+                "https://www.linkedin.com/company/rebootmonkey/"
+              ],
+              "contactPoint": {
+                "@type": "ContactPoint",
+                "email": "sales@rebootmonkey.com",
+                "telephone": "+31-23-456-8188",
+                "contactType": "customer service",
+                "availableLanguage": [
+                  "English",
+                  "German",
+                  "French",
+                  "Dutch",
+                  "Portuguese",
+                  "Spanish"
+                ]
+              },
+              "address": {
+                "@type": "PostalAddress",
+                "addressCountry": "NL"
+              }
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.rebootmonkey.com/#website",
+              "url": "https://www.rebootmonkey.com",
+              "name": "Reboot Monkey",
+              "publisher": {
+                "@id": "https://www.rebootmonkey.com/#organization"
+              }
+            }
+          ]
+        }
+      ],
+      "textLength": 11924,
+      "korean": false,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "smart hands",
+        "smart hand",
+        "remote hands",
+        "rack"
+      ]
+    },
+    {
+      "status": 200,
+      "finalUrl": "https://www.rebootmonkey.com/en/remote-hands",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=utf-8",
+      "elapsedMs": 2684,
+      "bytes": 442725,
+      "url": "https://www.rebootmonkey.com/en/remote-hands",
+      "title": "Remote Hands Data Center Services | 24/7 Global Coverage",
+      "description": "Remote hands and on-site IT support in 250+ datacenters worldwide. 24/7 technicians for break-fix, reboots, cabling, and hardware tasks. 1-hour response SLA.",
+      "canonical": "https://www.rebootmonkey.com/en/remote-hands",
+      "h1": [
+        "Remote Hands Services: 24/7 On-Site Data Center Support"
+      ],
+      "h2": [
+        "Remote Hands",
+        "Where we work",
+        "Related Services",
+        "How we run every job",
+        "Popular places",
+        "The building&#x27;s own staff vs Reboot Monkey",
+        "In depth",
+        "Remote Hands: Frequently Asked Questions",
+        "Get Remote Hands Support Across Any Facility"
+      ],
+      "hreflang": [
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "https://www.rebootmonkey.com/en/remote-hands"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "x-default",
+          "href": "https://www.rebootmonkey.com/en/remote-hands"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://www.rebootmonkey.com/en/remote-hands#main-content",
+          "anchor": "Skip to content"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/solutions",
+          "anchor": "Solutions"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/solutions/ip-transit",
+          "anchor": "IP Transit"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/solutions/sla",
+          "anchor": "S.L.A"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/services",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/colocation",
+          "anchor": "Colocation"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/remote-hands",
+          "anchor": "Remote Hands"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/smart-hands",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/rack-and-stack",
+          "anchor": "Rack and Stack"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/data-center-migration",
+          "anchor": "Data Center Migration"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/server-migration",
+          "anchor": "Server Migration"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/data-center-decommissioning",
+          "anchor": "Data Center Decommissioning"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/itad",
+          "anchor": "IT Asset Disposition (ITAD)"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/services",
+          "anchor": "All services"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/regions",
+          "anchor": "Locations"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/about-us",
+          "anchor": "About us"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/about-us/careers",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/regions",
+          "anchor": "Our locations"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/contact-us",
+          "anchor": "Contact us"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/resources/case-study",
+          "anchor": "Resources"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/blog/",
+          "anchor": "Blog"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/resources/case-study",
+          "anchor": "Case Study"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/book",
+          "anchor": "Book a Call"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/solutions",
+          "anchor": "Solutions"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/solutions/ip-transit",
+          "anchor": "IP Transit"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/solutions/sla",
+          "anchor": "S.L.A"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/services",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/colocation",
+          "anchor": "Colocation"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/remote-hands",
+          "anchor": "Remote Hands"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/smart-hands",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/rack-and-stack",
+          "anchor": "Rack and Stack"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/data-center-migration",
+          "anchor": "Data Center Migration"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/server-migration",
+          "anchor": "Server Migration"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/data-center-decommissioning",
+          "anchor": "Data Center Decommissioning"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/itad",
+          "anchor": "IT Asset Disposition (ITAD)"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/services",
+          "anchor": "All services"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/regions",
+          "anchor": "Locations"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/about-us",
+          "anchor": "About us"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/about-us/careers",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/regions",
+          "anchor": "Our locations"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/contact-us",
+          "anchor": "Contact us"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/resources/case-study",
+          "anchor": "Resources"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/blog/",
+          "anchor": "Blog"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/resources/case-study",
+          "anchor": "Case Study"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/book",
+          "anchor": "Book a Call"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/contact-us",
+          "anchor": "Support"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/contact-us?form-type=calendly",
+          "anchor": "Contact Reboot Monkey"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/remote-hands#where",
+          "anchor": "Where we work"
+        },
+        {
+          "url": "https://creativecommons.org/licenses/by/2.0",
+          "anchor": "CC BY 2.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Big_Bang_Photo_009_-_2647249720.jpg",
+          "anchor": "source"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/albania/remote-hands",
+          "anchor": "Albania"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/albania/tirana/remote-hands",
+          "anchor": "Tirana"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/armenia/remote-hands",
+          "anchor": "Armenia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/armenia/yerevan/remote-hands",
+          "anchor": "Yerevan"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/austria/remote-hands",
+          "anchor": "Austria"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/austria/vienna/remote-hands",
+          "anchor": "Vienna"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/azerbaijan/remote-hands",
+          "anchor": "Azerbaijan"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/azerbaijan/baku/remote-hands",
+          "anchor": "Baku"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/belgium/remote-hands",
+          "anchor": "Belgium"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/belgium/brussels/remote-hands",
+          "anchor": "Brussels"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/bosnia-and-herzegovina/remote-hands",
+          "anchor": "Bosnia and Herzegovina"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/bosnia-and-herzegovina/sarajevo/remote-hands",
+          "anchor": "Sarajevo"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/bulgaria/remote-hands",
+          "anchor": "Bulgaria"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/bulgaria/sofia/remote-hands",
+          "anchor": "Sofia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/croatia/remote-hands",
+          "anchor": "Croatia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/croatia/zagreb/remote-hands",
+          "anchor": "Zagreb"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/cyprus/remote-hands",
+          "anchor": "Cyprus"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/cyprus/limassol/remote-hands",
+          "anchor": "Limassol"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/czech-republic/remote-hands",
+          "anchor": "Czech Republic"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/czech-republic/prague/remote-hands",
+          "anchor": "Prague"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/denmark/remote-hands",
+          "anchor": "Denmark"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/denmark/copenhagen/remote-hands",
+          "anchor": "Copenhagen"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/estonia/remote-hands",
+          "anchor": "Estonia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/estonia/tallinn/remote-hands",
+          "anchor": "Tallinn"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/finland/remote-hands",
+          "anchor": "Finland"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/finland/espoo/remote-hands",
+          "anchor": "Espoo"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/finland/helsinki/remote-hands",
+          "anchor": "Helsinki"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/france/remote-hands",
+          "anchor": "France"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/france/lyon/remote-hands",
+          "anchor": "Lyon"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/france/marseille/remote-hands",
+          "anchor": "Marseille"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/france/paris/remote-hands",
+          "anchor": "Paris"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/georgia/remote-hands",
+          "anchor": "Georgia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/georgia/tbilisi/remote-hands",
+          "anchor": "Tbilisi"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/germany/remote-hands",
+          "anchor": "Germany"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/germany/berlin/remote-hands",
+          "anchor": "Berlin"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/germany/frankfurt/remote-hands",
+          "anchor": "Frankfurt"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/germany/hamburg/remote-hands",
+          "anchor": "Hamburg"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/germany/munich/remote-hands",
+          "anchor": "Munich"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/greece/remote-hands",
+          "anchor": "Greece"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/greece/thessaloniki/remote-hands",
+          "anchor": "Thessaloniki"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/hungary/remote-hands",
+          "anchor": "Hungary"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/hungary/budapest/remote-hands",
+          "anchor": "Budapest"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/iceland/remote-hands",
+          "anchor": "Iceland"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/iceland/reykjavik/remote-hands",
+          "anchor": "Reykjavik"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/ireland/remote-hands",
+          "anchor": "Ireland"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/ireland/dublin/remote-hands",
+          "anchor": "Dublin"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/isle-of-man/remote-hands",
+          "anchor": "Isle of Man"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/isle-of-man/ballasalla/remote-hands",
+          "anchor": "Ballasalla"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/italy/remote-hands",
+          "anchor": "Italy"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/italy/milan/remote-hands",
+          "anchor": "Milan"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/latvia/remote-hands",
+          "anchor": "Latvia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/latvia/riga/remote-hands",
+          "anchor": "Riga"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/liechtenstein/remote-hands",
+          "anchor": "Liechtenstein"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/lithuania/remote-hands",
+          "anchor": "Lithuania"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/lithuania/vilnius/remote-hands",
+          "anchor": "Vilnius"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/luxembourg/remote-hands",
+          "anchor": "Luxembourg"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/luxembourg/bettembourg/remote-hands",
+          "anchor": "Bettembourg"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/moldova/remote-hands",
+          "anchor": "Moldova"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/moldova/chisinau/remote-hands",
+          "anchor": "Chisinau"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/netherlands/remote-hands",
+          "anchor": "Netherlands"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/netherlands/amsterdam/remote-hands",
+          "anchor": "Amsterdam"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/netherlands/rotterdam/remote-hands",
+          "anchor": "Rotterdam"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/north-macedonia/remote-hands",
+          "anchor": "North Macedonia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/north-macedonia/skopje/remote-hands",
+          "anchor": "Skopje"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/norway/remote-hands",
+          "anchor": "Norway"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/norway/oslo/remote-hands",
+          "anchor": "Oslo"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/poland/remote-hands",
+          "anchor": "Poland"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/poland/warsaw/remote-hands",
+          "anchor": "Warsaw"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/portugal/remote-hands",
+          "anchor": "Portugal"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/portugal/lisbon/remote-hands",
+          "anchor": "Lisbon"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/romania/remote-hands",
+          "anchor": "Romania"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/romania/bucharest/remote-hands",
+          "anchor": "Bucharest"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/serbia/remote-hands",
+          "anchor": "Serbia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/serbia/belgrade/remote-hands",
+          "anchor": "Belgrade"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/slovakia/remote-hands",
+          "anchor": "Slovakia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/slovakia/bratislava/remote-hands",
+          "anchor": "Bratislava"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/slovenia/remote-hands",
+          "anchor": "Slovenia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/slovenia/ljubljana/remote-hands",
+          "anchor": "Ljubljana"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/spain/remote-hands",
+          "anchor": "Spain"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/spain/madrid/remote-hands",
+          "anchor": "Madrid"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/sweden/remote-hands",
+          "anchor": "Sweden"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/sweden/lulea/remote-hands",
+          "anchor": "Lulea"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/sweden/stockholm/remote-hands",
+          "anchor": "Stockholm"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/switzerland/remote-hands",
+          "anchor": "Switzerland"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/switzerland/geneva/remote-hands",
+          "anchor": "Geneva"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/switzerland/zurich/remote-hands",
+          "anchor": "Zurich"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/turkey/remote-hands",
+          "anchor": "Turkey"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/turkey/istanbul/remote-hands",
+          "anchor": "Istanbul"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/ukraine/remote-hands",
+          "anchor": "Ukraine"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/ukraine/kyiv/remote-hands",
+          "anchor": "Kyiv"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-kingdom/remote-hands",
+          "anchor": "United Kingdom"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-kingdom/edinburgh/remote-hands",
+          "anchor": "Edinburgh"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-kingdom/glasgow/remote-hands",
+          "anchor": "Glasgow"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-kingdom/london/remote-hands",
+          "anchor": "London"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-kingdom/manchester/remote-hands",
+          "anchor": "Manchester"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/antigua-and-barbuda/remote-hands",
+          "anchor": "Antigua and Barbuda"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/antigua-and-barbuda/antigua/remote-hands",
+          "anchor": "Antigua"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/argentina/remote-hands",
+          "anchor": "Argentina"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/argentina/buenos-aires/remote-hands",
+          "anchor": "Buenos Aires"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/bahamas/remote-hands",
+          "anchor": "Bahamas"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/bahamas/nassau/remote-hands",
+          "anchor": "Nassau"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/bolivia/remote-hands",
+          "anchor": "Bolivia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/bolivia/la-paz/remote-hands",
+          "anchor": "La Paz"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/brazil/remote-hands",
+          "anchor": "Brazil"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/brazil/rio-de-janeiro/remote-hands",
+          "anchor": "Rio de Janeiro"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/brazil/sao-paulo/remote-hands",
+          "anchor": "Sao Paulo"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/canada/remote-hands",
+          "anchor": "Canada"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/canada/montreal/remote-hands",
+          "anchor": "Montreal"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/canada/toronto/remote-hands",
+          "anchor": "Toronto"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/canada/vancouver/remote-hands",
+          "anchor": "Vancouver"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/chile/remote-hands",
+          "anchor": "Chile"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/chile/santiago/remote-hands",
+          "anchor": "Santiago"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/colombia/remote-hands",
+          "anchor": "Colombia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/colombia/bogota/remote-hands",
+          "anchor": "Bogota"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/costa-rica/remote-hands",
+          "anchor": "Costa Rica"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/costa-rica/san-jose/remote-hands",
+          "anchor": "San Jose"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/curacao/willemstad/remote-hands",
+          "anchor": "Willemstad"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/dominican-republic/remote-hands",
+          "anchor": "Dominican Republic"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/dominican-republic/la-caleta/remote-hands",
+          "anchor": "La Caleta"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/ecuador/remote-hands",
+          "anchor": "Ecuador"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/ecuador/quito/remote-hands",
+          "anchor": "Quito"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/el-salvador/remote-hands",
+          "anchor": "El Salvador"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/el-salvador/san-salvador/remote-hands",
+          "anchor": "San Salvador"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/french-guiana/remote-hands",
+          "anchor": "French Guiana"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/french-guiana/cayenne/remote-hands",
+          "anchor": "Cayenne"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/guadeloupe/remote-hands",
+          "anchor": "Guadeloupe"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/guadeloupe/baillif/remote-hands",
+          "anchor": "Baillif"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/guatemala/remote-hands",
+          "anchor": "Guatemala"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/guatemala/guatemala-city/remote-hands",
+          "anchor": "Guatemala City"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/honduras/remote-hands",
+          "anchor": "Honduras"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/honduras/tegucigalpa/remote-hands",
+          "anchor": "Tegucigalpa"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/martinique/remote-hands",
+          "anchor": "Martinique"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/martinique/le-lamentin/remote-hands",
+          "anchor": "Le Lamentin"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/mexico/remote-hands",
+          "anchor": "Mexico"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/mexico/queretaro/remote-hands",
+          "anchor": "Queretaro"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/nicaragua/remote-hands",
+          "anchor": "Nicaragua"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/nicaragua/masaya/remote-hands",
+          "anchor": "Masaya"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/panama/remote-hands",
+          "anchor": "Panama"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/panama/panama-city/remote-hands",
+          "anchor": "Panama City"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/paraguay/remote-hands",
+          "anchor": "Paraguay"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/paraguay/ciudad-del-este/remote-hands",
+          "anchor": "Ciudad del Este"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/peru/remote-hands",
+          "anchor": "Peru"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/peru/lima/remote-hands",
+          "anchor": "Lima"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/puerto-rico/remote-hands",
+          "anchor": "Puerto Rico"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/puerto-rico/san-juan/remote-hands",
+          "anchor": "San Juan"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/suriname/remote-hands",
+          "anchor": "Suriname"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/suriname/paramaribo/remote-hands",
+          "anchor": "Paramaribo"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/trinidad-and-tobago/remote-hands",
+          "anchor": "Trinidad and Tobago"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/trinidad-and-tobago/port-of-spain/remote-hands",
+          "anchor": "Port of Spain"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/remote-hands",
+          "anchor": "United States"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/ashburn/remote-hands",
+          "anchor": "Ashburn"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/atlanta/remote-hands",
+          "anchor": "Atlanta"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/austin/remote-hands",
+          "anchor": "Austin"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/chicago/remote-hands",
+          "anchor": "Chicago"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/dallas/remote-hands",
+          "anchor": "Dallas"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/denver/remote-hands",
+          "anchor": "Denver"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/houston/remote-hands",
+          "anchor": "Houston"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/jacksonville/remote-hands",
+          "anchor": "Jacksonville"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/kansas-city/remote-hands",
+          "anchor": "Kansas City"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/las-vegas/remote-hands",
+          "anchor": "Las Vegas"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/los-angeles/remote-hands",
+          "anchor": "Los Angeles"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/mcallen/remote-hands",
+          "anchor": "Mcallen"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/miami/remote-hands",
+          "anchor": "Miami"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/new-york/remote-hands",
+          "anchor": "New York"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/northern-virginia/remote-hands",
+          "anchor": "Northern Virginia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/oklahoma/remote-hands",
+          "anchor": "Oklahoma"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/phoenix/remote-hands",
+          "anchor": "Phoenix"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/portland/remote-hands",
+          "anchor": "Portland"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/raleigh/remote-hands",
+          "anchor": "Raleigh"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/salt-lake-city/remote-hands",
+          "anchor": "Salt Lake City"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/san-francisco/remote-hands",
+          "anchor": "San Francisco"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/seattle/remote-hands",
+          "anchor": "Seattle"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/silicon-valley/remote-hands",
+          "anchor": "Silicon Valley"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/uruguay/remote-hands",
+          "anchor": "Uruguay"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/uruguay/pando/remote-hands",
+          "anchor": "Pando"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/venezuela/remote-hands",
+          "anchor": "Venezuela"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/venezuela/caracas/remote-hands",
+          "anchor": "Caracas"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/australia/remote-hands",
+          "anchor": "Australia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/australia/brisbane/remote-hands",
+          "anchor": "Brisbane"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/australia/melbourne/remote-hands",
+          "anchor": "Melbourne"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/australia/perth/remote-hands",
+          "anchor": "Perth"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/australia/sydney/remote-hands",
+          "anchor": "Sydney"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/bangladesh/remote-hands",
+          "anchor": "Bangladesh"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/bangladesh/dhaka/remote-hands",
+          "anchor": "Dhaka"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/bhutan/remote-hands",
+          "anchor": "Bhutan"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/brunei/remote-hands",
+          "anchor": "Brunei"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/brunei/bandar-seri-begawan/remote-hands",
+          "anchor": "Bandar Seri Begawan"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/cambodia/remote-hands",
+          "anchor": "Cambodia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/cambodia/phnom-penh/remote-hands",
+          "anchor": "Phnom Penh"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/china/remote-hands",
+          "anchor": "China"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/china/beijing/remote-hands",
+          "anchor": "Beijing"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/china/shanghai/remote-hands",
+          "anchor": "Shanghai"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/guam/remote-hands",
+          "anchor": "Guam"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/guam/tamuning/remote-hands",
+          "anchor": "Tamuning"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/hong-kong/remote-hands",
+          "anchor": "Hong Kong"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/india/remote-hands",
+          "anchor": "India"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/india/bangalore/remote-hands",
+          "anchor": "Bangalore"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/india/chennai/remote-hands",
+          "anchor": "Chennai"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/india/hyderabad/remote-hands",
+          "anchor": "Hyderabad"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/india/mumbai/remote-hands",
+          "anchor": "Mumbai"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/indonesia/remote-hands",
+          "anchor": "Indonesia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/indonesia/jakarta/remote-hands",
+          "anchor": "Jakarta"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/japan/remote-hands",
+          "anchor": "Japan"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/japan/osaka/remote-hands",
+          "anchor": "Osaka"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/japan/tokyo/remote-hands",
+          "anchor": "Tokyo"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/kazakhstan/remote-hands",
+          "anchor": "Kazakhstan"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/kazakhstan/almaty/remote-hands",
+          "anchor": "Almaty"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/kyrgyzstan/remote-hands",
+          "anchor": "Kyrgyzstan"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/kyrgyzstan/bishkek/remote-hands",
+          "anchor": "Bishkek"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/laos/remote-hands",
+          "anchor": "Laos"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/laos/vientiane/remote-hands",
+          "anchor": "Vientiane"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/malaysia/remote-hands",
+          "anchor": "Malaysia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/malaysia/cyberjaya/remote-hands",
+          "anchor": "Cyberjaya"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/maldives/remote-hands",
+          "anchor": "Maldives"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/maldives/male/remote-hands",
+          "anchor": "Male"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/myanmar/remote-hands",
+          "anchor": "Myanmar"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/myanmar/yangon/remote-hands",
+          "anchor": "Yangon"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/nepal/remote-hands",
+          "anchor": "Nepal"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/nepal/kathmandu/remote-hands",
+          "anchor": "Kathmandu"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/new-caledonia/remote-hands",
+          "anchor": "New Caledonia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/new-caledonia/noumea/remote-hands",
+          "anchor": "Noumea"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/new-zealand/remote-hands",
+          "anchor": "New Zealand"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/new-zealand/auckland/remote-hands",
+          "anchor": "Auckland"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/northern-mariana-islands/susupe/remote-hands",
+          "anchor": "Susupe"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/pakistan/remote-hands",
+          "anchor": "Pakistan"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/pakistan/karachi/remote-hands",
+          "anchor": "Karachi"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/papua-new-guinea/remote-hands",
+          "anchor": "Papua New Guinea"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/papua-new-guinea/port-moresby/remote-hands",
+          "anchor": "Port Moresby"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/philippines/remote-hands",
+          "anchor": "Philippines"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/philippines/makati/remote-hands",
+          "anchor": "Makati"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/singapore/remote-hands",
+          "anchor": "Singapore"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/solomon-islands/remote-hands",
+          "anchor": "Solomon Islands"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/solomon-islands/honiara/remote-hands",
+          "anchor": "Honiara"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/south-korea/remote-hands",
+          "anchor": "South Korea"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/south-korea/seoul/remote-hands",
+          "anchor": "Seoul"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/sri-lanka/remote-hands",
+          "anchor": "Sri Lanka"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/sri-lanka/colombo/remote-hands",
+          "anchor": "Colombo"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/taiwan/remote-hands",
+          "anchor": "Taiwan"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/taiwan/taipei/remote-hands",
+          "anchor": "Taipei"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/tajikistan/remote-hands",
+          "anchor": "Tajikistan"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/tajikistan/dushanbe/remote-hands",
+          "anchor": "Dushanbe"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/thailand/remote-hands",
+          "anchor": "Thailand"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/thailand/bangkok/remote-hands",
+          "anchor": "Bangkok"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/uzbekistan/remote-hands",
+          "anchor": "Uzbekistan"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/uzbekistan/tashkent/remote-hands",
+          "anchor": "Tashkent"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/vanuatu/remote-hands",
+          "anchor": "Vanuatu"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/vanuatu/port-vila/remote-hands",
+          "anchor": "Port Vila"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/vietnam/remote-hands",
+          "anchor": "Vietnam"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/vietnam/hanoi/remote-hands",
+          "anchor": "Hanoi"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/angola/remote-hands",
+          "anchor": "Angola"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/angola/luanda/remote-hands",
+          "anchor": "Luanda"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/bahrain/remote-hands",
+          "anchor": "Bahrain"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/bahrain/askar/remote-hands",
+          "anchor": "Askar"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/benin/remote-hands",
+          "anchor": "Benin"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/benin/cotonou/remote-hands",
+          "anchor": "Cotonou"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/botswana/remote-hands",
+          "anchor": "Botswana"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/botswana/gaborone/remote-hands",
+          "anchor": "Gaborone"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/burkina-faso/remote-hands",
+          "anchor": "Burkina Faso"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/burkina-faso/ouagadougou/remote-hands",
+          "anchor": "Ouagadougou"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/burundi/remote-hands",
+          "anchor": "Burundi"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/burundi/bujumbura/remote-hands",
+          "anchor": "Bujumbura"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/cameroon/remote-hands",
+          "anchor": "Cameroon"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/cameroon/yaounde/remote-hands",
+          "anchor": "Yaounde"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/chad/remote-hands",
+          "anchor": "Chad"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/chad/ndjamena/remote-hands",
+          "anchor": "Ndjamena"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/cote-d-ivoire/remote-hands",
+          "anchor": "Cote D Ivoire"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/cote-d-ivoire/abidjan/remote-hands",
+          "anchor": "Abidjan"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/djibouti/remote-hands",
+          "anchor": "Djibouti"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/egypt/remote-hands",
+          "anchor": "Egypt"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/egypt/cairo/remote-hands",
+          "anchor": "Cairo"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/equatorial-guinea/malabo/remote-hands",
+          "anchor": "Malabo"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/ethiopia/remote-hands",
+          "anchor": "Ethiopia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/ethiopia/addis-ababa/remote-hands",
+          "anchor": "Addis Ababa"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/gabon/remote-hands",
+          "anchor": "Gabon"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/gabon/libreville/remote-hands",
+          "anchor": "Libreville"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/gambia/remote-hands",
+          "anchor": "Gambia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/gambia/serrekunda/remote-hands",
+          "anchor": "Serrekunda"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/ghana/remote-hands",
+          "anchor": "Ghana"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/ghana/accra/remote-hands",
+          "anchor": "Accra"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/guinea/remote-hands",
+          "anchor": "Guinea"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/guinea/conakry/remote-hands",
+          "anchor": "Conakry"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/iraq/remote-hands",
+          "anchor": "Iraq"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/iraq/baghdad/remote-hands",
+          "anchor": "Baghdad"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/israel/remote-hands",
+          "anchor": "Israel"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/israel/petah-tikva/remote-hands",
+          "anchor": "Petah Tikva"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/jordan/remote-hands",
+          "anchor": "Jordan"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/jordan/amman/remote-hands",
+          "anchor": "Amman"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/kenya/remote-hands",
+          "anchor": "Kenya"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/kenya/nairobi/remote-hands",
+          "anchor": "Nairobi"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/kuwait/remote-hands",
+          "anchor": "Kuwait"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/kuwait/kuwait-city/remote-hands",
+          "anchor": "Kuwait City"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/lebanon/remote-hands",
+          "anchor": "Lebanon"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/lebanon/beirut/remote-hands",
+          "anchor": "Beirut"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/liberia/monrovia/remote-hands",
+          "anchor": "Monrovia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/madagascar/remote-hands",
+          "anchor": "Madagascar"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/madagascar/antananarivo/remote-hands",
+          "anchor": "Antananarivo"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/malawi/remote-hands",
+          "anchor": "Malawi"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/malawi/blantyre/remote-hands",
+          "anchor": "Blantyre"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/mali/remote-hands",
+          "anchor": "Mali"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/mali/bamako/remote-hands",
+          "anchor": "Bamako"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/mauritius/remote-hands",
+          "anchor": "Mauritius"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/mauritius/port-louis/remote-hands",
+          "anchor": "Port Louis"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/morocco/remote-hands",
+          "anchor": "Morocco"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/morocco/casablanca/remote-hands",
+          "anchor": "Casablanca"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/mozambique/remote-hands",
+          "anchor": "Mozambique"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/mozambique/maputo/remote-hands",
+          "anchor": "Maputo"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/namibia/remote-hands",
+          "anchor": "Namibia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/namibia/windhoek/remote-hands",
+          "anchor": "Windhoek"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/nigeria/remote-hands",
+          "anchor": "Nigeria"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/nigeria/lagos/remote-hands",
+          "anchor": "Lagos"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/oman/remote-hands",
+          "anchor": "Oman"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/oman/muscat/remote-hands",
+          "anchor": "Muscat"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/palestine/remote-hands",
+          "anchor": "Palestine"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/palestine/ramallah/remote-hands",
+          "anchor": "Ramallah"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/qatar/remote-hands",
+          "anchor": "Qatar"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/qatar/doha/remote-hands",
+          "anchor": "Doha"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/republic-of-the-congo/remote-hands",
+          "anchor": "Republic of the Congo"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/republic-of-the-congo/brazzaville/remote-hands",
+          "anchor": "Brazzaville"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/rwanda/remote-hands",
+          "anchor": "Rwanda"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/rwanda/kigali/remote-hands",
+          "anchor": "Kigali"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/saudi-arabia/remote-hands",
+          "anchor": "Saudi Arabia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/saudi-arabia/riyadh/remote-hands",
+          "anchor": "Riyadh"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/senegal/remote-hands",
+          "anchor": "Senegal"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/senegal/dakar/remote-hands",
+          "anchor": "Dakar"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/sierra-leone/remote-hands",
+          "anchor": "Sierra Leone"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/sierra-leone/freetown/remote-hands",
+          "anchor": "Freetown"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/somalia/remote-hands",
+          "anchor": "Somalia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/somalia/mogadishu/remote-hands",
+          "anchor": "Mogadishu"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/south-africa/remote-hands",
+          "anchor": "South Africa"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/south-africa/cape-town/remote-hands",
+          "anchor": "Cape Town"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/south-africa/johannesburg/remote-hands",
+          "anchor": "Johannesburg"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/south-sudan/juba/remote-hands",
+          "anchor": "Juba"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/tanzania/remote-hands",
+          "anchor": "Tanzania"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/tanzania/dar-es-salaam/remote-hands",
+          "anchor": "Dar es Salaam"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/togo/remote-hands",
+          "anchor": "Togo"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/togo/lome/remote-hands",
+          "anchor": "Lome"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/tunisia/remote-hands",
+          "anchor": "Tunisia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/tunisia/tunis/remote-hands",
+          "anchor": "Tunis"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/uganda/remote-hands",
+          "anchor": "Uganda"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/uganda/kampala/remote-hands",
+          "anchor": "Kampala"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-arab-emirates/remote-hands",
+          "anchor": "United Arab Emirates"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-arab-emirates/abu-dhabi/remote-hands",
+          "anchor": "Abu Dhabi"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-arab-emirates/dubai/remote-hands",
+          "anchor": "Dubai"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/yemen/remote-hands",
+          "anchor": "Yemen"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/yemen/sanaa/remote-hands",
+          "anchor": "Sanaa"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/zambia/remote-hands",
+          "anchor": "Zambia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/zambia/lusaka/remote-hands",
+          "anchor": "Lusaka"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/zimbabwe/remote-hands",
+          "anchor": "Zimbabwe"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/zimbabwe/harare/remote-hands",
+          "anchor": "Harare"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/cabo-verde/remote-hands",
+          "anchor": "Cabo Verde"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/cabo-verde/praia/remote-hands",
+          "anchor": "Praia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/caribbean-netherlands/remote-hands",
+          "anchor": "Caribbean Netherlands"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/caribbean-netherlands/oranjestad/remote-hands",
+          "anchor": "Oranjestad"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/dr-congo/remote-hands",
+          "anchor": "Dr Congo"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/dr-congo/kinshasa/remote-hands",
+          "anchor": "Kinshasa"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/micronesia/remote-hands",
+          "anchor": "Micronesia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/micronesia/colonia/remote-hands",
+          "anchor": "Colonia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-arab-emirates/abu-dhabi/remote-hands",
+          "anchor": "Abu Dhabi"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/netherlands/amsterdam/remote-hands",
+          "anchor": "Amsterdam"
+        },
+        {
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "anchor": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Colorful_canal_houses_at_golden_hour_in_Damrak_avenue_Amsterdam_the_Netherlands.jpg",
+          "anchor": "source"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/germany/berlin/remote-hands",
+          "anchor": "Berlin"
+        },
+        {
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "anchor": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Berlin_Mitte_June_2023_01.jpg",
+          "anchor": "source"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/australia/brisbane/remote-hands",
+          "anchor": "Brisbane"
+        },
+        {
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "anchor": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Skyline_of_Brisbane_from_Kangaroo_Point_Cliffs_Park,_Nov_2020,_05.jpg",
+          "anchor": "source"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/contact-us?form-type=calendly",
+          "anchor": "Contact Reboot Monkey"
+        },
+        {
+          "url": "tel:+31234568188",
+          "anchor": "+31 23 456 8188"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/contact-us?form-type=form",
+          "anchor": "Get a quote"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/book",
+          "anchor": "Book a Call"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/about-us",
+          "anchor": "About us"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/about-us/careers",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/privacy-policy",
+          "anchor": "Privacy Policy"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/terms-and-conditions",
+          "anchor": "Terms &amp; Conditions"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/solutions/ip-transit",
+          "anchor": "IP Transit"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/solutions/sla",
+          "anchor": "S.L.A"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/colocation",
+          "anchor": "Colocation"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/remote-hands",
+          "anchor": "Remote Hands"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/smart-hands",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/rack-and-stack",
+          "anchor": "Rack and Stack"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/data-center-migration",
+          "anchor": "Data Center Migration"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/server-migration",
+          "anchor": "Server Migration"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/data-center-decommissioning",
+          "anchor": "Data Center Decommissioning"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/itad",
+          "anchor": "IT Asset Disposition (ITAD)"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/regions",
+          "anchor": "Locations"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/remote-hands",
+          "anchor": "Remote Hands in the United States"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/data-center-migration",
+          "anchor": "Data Center Migration in the United States"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-kingdom/data-center-migration",
+          "anchor": "Data Center Migration in the United Kingdom"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/singapore/colocation",
+          "anchor": "Colocation in Singapore"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/sweden/colocation",
+          "anchor": "Colocation in Sweden"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/chicago/remote-hands",
+          "anchor": "Remote Hands in Chicago"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/netherlands/amsterdam/remote-hands",
+          "anchor": "Remote Hands in Amsterdam"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-kingdom/london/remote-hands",
+          "anchor": "Remote Hands in London"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/germany/frankfurt/colocation",
+          "anchor": "Colocation in Frankfurt"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/germany/frankfurt/remote-hands",
+          "anchor": "Remote Hands in Frankfurt"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/malaysia/colocation",
+          "anchor": "Colocation in Malaysia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/japan/colocation",
+          "anchor": "Colocation in Japan"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/netherlands/amsterdam",
+          "anchor": "Amsterdam"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/germany/frankfurt",
+          "anchor": "Frankfurt"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/france/paris",
+          "anchor": "Paris"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/sweden/stockholm",
+          "anchor": "Stockholm"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/canada/vancouver",
+          "anchor": "Vancouver"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-kingdom/manchester",
+          "anchor": "Manchester"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/new-york",
+          "anchor": "New York"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/armenia/yerevan",
+          "anchor": "Yerevan"
+        },
+        {
+          "url": "tel:+31234568188",
+          "anchor": "+31 23 456 8188"
+        },
+        {
+          "url": "https://www.instagram.com/rebootmonkeyyy/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.linkedin.com/company/rebootmonkey/",
+          "anchor": ""
+        },
+        {
+          "url": "https://x.com/reboot_monkey",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.facebook.com/therebootmonkey",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.threads.net/@rebootmonkeyyy?hl=en",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.youtube.com/@reboot.monkey",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.tiktok.com/@reboot.monkey",
+          "anchor": ""
+        },
+        {
+          "url": "https://rumble.com/user/rebootmonkey",
+          "anchor": ""
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://www.rebootmonkey.com/en/remote-hands#service",
+              "url": "https://www.rebootmonkey.com/en/remote-hands",
+              "name": "Remote Hands Services: 24/7 On-Site Data Center Support",
+              "@type": "Service",
+              "@context": "https://schema.org",
+              "provider": {
+                "url": "https://www.rebootmonkey.com",
+                "name": "Reboot Monkey",
+                "@type": "Organization",
+                "sameAs": [
+                  "https://www.linkedin.com/company/rebootmonkey"
+                ],
+                "contactPoint": {
+                  "url": "https://www.rebootmonkey.com/en/contact-us",
+                  "@type": "ContactPoint",
+                  "telephone": "+31-23-456-8188",
+                  "contactType": "customer service"
+                }
+              },
+              "areaServed": "Worldwide",
+              "description": "Remote hands and on-site IT support in 250+ datacenters worldwide. 24/7 technicians for break-fix, reboots, cabling, and hardware tasks. 1-hour response SLA."
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://www.rebootmonkey.com/en"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Remote Hands",
+                  "item": "https://www.rebootmonkey.com/en/remote-hands"
+                }
+              ]
+            },
+            {
+              "@type": "Article",
+              "headline": "Remote Hands Services: 24/7 On-Site Data Center Support",
+              "author": {
+                "@type": "Organization",
+                "name": "Reboot Monkey",
+                "url": "https://www.rebootmonkey.com"
+              },
+              "publisher": {
+                "@type": "Organization",
+                "name": "Reboot Monkey",
+                "url": "https://www.rebootmonkey.com"
+              },
+              "mainEntityOfPage": "https://www.rebootmonkey.com/en/remote-hands"
+            }
+          ]
+        }
+      ],
+      "textLength": 30772,
+      "korean": false,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "smart hands",
+        "smart hand",
+        "remote hands",
+        "dispatch",
+        "rack",
+        "pricing"
+      ]
+    },
+    {
+      "status": 200,
+      "finalUrl": "https://www.rebootmonkey.com/en/smart-hands",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=utf-8",
+      "elapsedMs": 1977,
+      "bytes": 432022,
+      "url": "https://www.rebootmonkey.com/en/smart-hands",
+      "title": "Smart Hands Data Center Services | Configuration Support",
+      "description": "Smart hands configuration support in 250+ data centers worldwide. OS installs, firmware updates, NIC config, and structured cabling. Get a quote today.",
+      "canonical": "https://www.rebootmonkey.com/en/smart-hands",
+      "h1": [
+        "Smart Hands Services: On-Site Configuration Support Worldwide"
+      ],
+      "h2": [
+        "Smart Hands",
+        "Where we work",
+        "Related Services",
+        "How we run every job",
+        "Popular places",
+        "The building&#x27;s own staff vs Reboot Monkey",
+        "In depth",
+        "Smart Hands: Frequently Asked Questions",
+        ""
+      ],
+      "hreflang": [
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "https://www.rebootmonkey.com/en/smart-hands"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "x-default",
+          "href": "https://www.rebootmonkey.com/en/smart-hands"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://www.rebootmonkey.com/en/smart-hands#main-content",
+          "anchor": "Skip to content"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/solutions",
+          "anchor": "Solutions"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/solutions/ip-transit",
+          "anchor": "IP Transit"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/solutions/sla",
+          "anchor": "S.L.A"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/services",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/colocation",
+          "anchor": "Colocation"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/remote-hands",
+          "anchor": "Remote Hands"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/smart-hands",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/rack-and-stack",
+          "anchor": "Rack and Stack"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/data-center-migration",
+          "anchor": "Data Center Migration"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/server-migration",
+          "anchor": "Server Migration"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/data-center-decommissioning",
+          "anchor": "Data Center Decommissioning"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/itad",
+          "anchor": "IT Asset Disposition (ITAD)"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/services",
+          "anchor": "All services"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/regions",
+          "anchor": "Locations"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/about-us",
+          "anchor": "About us"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/about-us/careers",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/regions",
+          "anchor": "Our locations"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/contact-us",
+          "anchor": "Contact us"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/resources/case-study",
+          "anchor": "Resources"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/blog/",
+          "anchor": "Blog"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/resources/case-study",
+          "anchor": "Case Study"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/book",
+          "anchor": "Book a Call"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/solutions",
+          "anchor": "Solutions"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/solutions/ip-transit",
+          "anchor": "IP Transit"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/solutions/sla",
+          "anchor": "S.L.A"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/services",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/colocation",
+          "anchor": "Colocation"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/remote-hands",
+          "anchor": "Remote Hands"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/smart-hands",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/rack-and-stack",
+          "anchor": "Rack and Stack"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/data-center-migration",
+          "anchor": "Data Center Migration"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/server-migration",
+          "anchor": "Server Migration"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/data-center-decommissioning",
+          "anchor": "Data Center Decommissioning"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/itad",
+          "anchor": "IT Asset Disposition (ITAD)"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/services",
+          "anchor": "All services"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/regions",
+          "anchor": "Locations"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/about-us",
+          "anchor": "About us"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/about-us/careers",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/regions",
+          "anchor": "Our locations"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/contact-us",
+          "anchor": "Contact us"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/resources/case-study",
+          "anchor": "Resources"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/blog/",
+          "anchor": "Blog"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/resources/case-study",
+          "anchor": "Case Study"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/book",
+          "anchor": "Book a Call"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/contact-us",
+          "anchor": "Support"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/contact-us?form-type=calendly",
+          "anchor": "Get a Quote"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/smart-hands#where",
+          "anchor": "Where we work"
+        },
+        {
+          "url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "anchor": "CC BY-SA 3.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Network_switches.jpg",
+          "anchor": "source"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/albania/smart-hands",
+          "anchor": "Albania"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/albania/tirana/smart-hands",
+          "anchor": "Tirana"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/armenia/smart-hands",
+          "anchor": "Armenia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/armenia/yerevan/smart-hands",
+          "anchor": "Yerevan"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/austria/smart-hands",
+          "anchor": "Austria"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/austria/vienna/smart-hands",
+          "anchor": "Vienna"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/azerbaijan/smart-hands",
+          "anchor": "Azerbaijan"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/azerbaijan/baku/smart-hands",
+          "anchor": "Baku"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/belgium/smart-hands",
+          "anchor": "Belgium"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/belgium/brussels/smart-hands",
+          "anchor": "Brussels"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/bosnia-and-herzegovina/smart-hands",
+          "anchor": "Bosnia and Herzegovina"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/bosnia-and-herzegovina/sarajevo/smart-hands",
+          "anchor": "Sarajevo"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/bulgaria/smart-hands",
+          "anchor": "Bulgaria"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/bulgaria/sofia/smart-hands",
+          "anchor": "Sofia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/croatia/smart-hands",
+          "anchor": "Croatia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/croatia/zagreb/smart-hands",
+          "anchor": "Zagreb"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/cyprus/smart-hands",
+          "anchor": "Cyprus"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/cyprus/limassol/smart-hands",
+          "anchor": "Limassol"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/czech-republic/smart-hands",
+          "anchor": "Czech Republic"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/czech-republic/prague/smart-hands",
+          "anchor": "Prague"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/denmark/smart-hands",
+          "anchor": "Denmark"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/denmark/copenhagen/smart-hands",
+          "anchor": "Copenhagen"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/estonia/smart-hands",
+          "anchor": "Estonia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/estonia/tallinn/smart-hands",
+          "anchor": "Tallinn"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/finland/smart-hands",
+          "anchor": "Finland"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/finland/espoo/smart-hands",
+          "anchor": "Espoo"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/finland/helsinki/smart-hands",
+          "anchor": "Helsinki"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/france/smart-hands",
+          "anchor": "France"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/france/lyon/smart-hands",
+          "anchor": "Lyon"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/france/marseille/smart-hands",
+          "anchor": "Marseille"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/france/paris/smart-hands",
+          "anchor": "Paris"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/georgia/smart-hands",
+          "anchor": "Georgia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/georgia/tbilisi/smart-hands",
+          "anchor": "Tbilisi"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/germany/smart-hands",
+          "anchor": "Germany"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/germany/berlin/smart-hands",
+          "anchor": "Berlin"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/germany/frankfurt/smart-hands",
+          "anchor": "Frankfurt"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/germany/hamburg/smart-hands",
+          "anchor": "Hamburg"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/germany/munich/smart-hands",
+          "anchor": "Munich"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/greece/smart-hands",
+          "anchor": "Greece"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/greece/thessaloniki/smart-hands",
+          "anchor": "Thessaloniki"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/hungary/smart-hands",
+          "anchor": "Hungary"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/hungary/budapest/smart-hands",
+          "anchor": "Budapest"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/iceland/smart-hands",
+          "anchor": "Iceland"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/iceland/reykjavik/smart-hands",
+          "anchor": "Reykjavik"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/ireland/smart-hands",
+          "anchor": "Ireland"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/ireland/dublin/smart-hands",
+          "anchor": "Dublin"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/isle-of-man/smart-hands",
+          "anchor": "Isle of Man"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/isle-of-man/ballasalla/smart-hands",
+          "anchor": "Ballasalla"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/italy/smart-hands",
+          "anchor": "Italy"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/italy/milan/smart-hands",
+          "anchor": "Milan"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/latvia/smart-hands",
+          "anchor": "Latvia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/latvia/riga/smart-hands",
+          "anchor": "Riga"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/liechtenstein/smart-hands",
+          "anchor": "Liechtenstein"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/liechtenstein/vaduz/smart-hands",
+          "anchor": "Vaduz"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/lithuania/smart-hands",
+          "anchor": "Lithuania"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/lithuania/vilnius/smart-hands",
+          "anchor": "Vilnius"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/luxembourg/smart-hands",
+          "anchor": "Luxembourg"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/luxembourg/bettembourg/smart-hands",
+          "anchor": "Bettembourg"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/moldova/smart-hands",
+          "anchor": "Moldova"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/moldova/chisinau/smart-hands",
+          "anchor": "Chisinau"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/netherlands/smart-hands",
+          "anchor": "Netherlands"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/netherlands/amsterdam/smart-hands",
+          "anchor": "Amsterdam"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/netherlands/rotterdam/smart-hands",
+          "anchor": "Rotterdam"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/north-macedonia/smart-hands",
+          "anchor": "North Macedonia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/north-macedonia/skopje/smart-hands",
+          "anchor": "Skopje"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/norway/smart-hands",
+          "anchor": "Norway"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/norway/oslo/smart-hands",
+          "anchor": "Oslo"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/poland/smart-hands",
+          "anchor": "Poland"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/poland/warsaw/smart-hands",
+          "anchor": "Warsaw"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/portugal/smart-hands",
+          "anchor": "Portugal"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/portugal/lisbon/smart-hands",
+          "anchor": "Lisbon"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/romania/smart-hands",
+          "anchor": "Romania"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/romania/bucharest/smart-hands",
+          "anchor": "Bucharest"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/serbia/smart-hands",
+          "anchor": "Serbia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/serbia/belgrade/smart-hands",
+          "anchor": "Belgrade"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/slovakia/smart-hands",
+          "anchor": "Slovakia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/slovakia/bratislava/smart-hands",
+          "anchor": "Bratislava"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/slovenia/smart-hands",
+          "anchor": "Slovenia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/slovenia/ljubljana/smart-hands",
+          "anchor": "Ljubljana"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/spain/smart-hands",
+          "anchor": "Spain"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/spain/madrid/smart-hands",
+          "anchor": "Madrid"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/sweden/smart-hands",
+          "anchor": "Sweden"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/sweden/lulea/smart-hands",
+          "anchor": "Lulea"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/sweden/stockholm/smart-hands",
+          "anchor": "Stockholm"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/switzerland/smart-hands",
+          "anchor": "Switzerland"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/switzerland/geneva/smart-hands",
+          "anchor": "Geneva"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/switzerland/zurich/smart-hands",
+          "anchor": "Zurich"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/turkey/smart-hands",
+          "anchor": "Turkey"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/turkey/istanbul/smart-hands",
+          "anchor": "Istanbul"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/ukraine/smart-hands",
+          "anchor": "Ukraine"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/ukraine/kyiv/smart-hands",
+          "anchor": "Kyiv"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-kingdom/smart-hands",
+          "anchor": "United Kingdom"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-kingdom/edinburgh/smart-hands",
+          "anchor": "Edinburgh"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-kingdom/glasgow/smart-hands",
+          "anchor": "Glasgow"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-kingdom/london/smart-hands",
+          "anchor": "London"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-kingdom/manchester/smart-hands",
+          "anchor": "Manchester"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/antigua-and-barbuda/smart-hands",
+          "anchor": "Antigua and Barbuda"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/antigua-and-barbuda/antigua/smart-hands",
+          "anchor": "Antigua"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/argentina/smart-hands",
+          "anchor": "Argentina"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/argentina/buenos-aires/smart-hands",
+          "anchor": "Buenos Aires"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/bahamas/smart-hands",
+          "anchor": "Bahamas"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/bahamas/nassau/smart-hands",
+          "anchor": "Nassau"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/bolivia/smart-hands",
+          "anchor": "Bolivia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/bolivia/la-paz/smart-hands",
+          "anchor": "La Paz"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/brazil/smart-hands",
+          "anchor": "Brazil"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/brazil/rio-de-janeiro/smart-hands",
+          "anchor": "Rio de Janeiro"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/brazil/sao-paulo/smart-hands",
+          "anchor": "Sao Paulo"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/canada/smart-hands",
+          "anchor": "Canada"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/canada/montreal/smart-hands",
+          "anchor": "Montreal"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/canada/toronto/smart-hands",
+          "anchor": "Toronto"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/canada/vancouver/smart-hands",
+          "anchor": "Vancouver"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/chile/smart-hands",
+          "anchor": "Chile"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/chile/santiago/smart-hands",
+          "anchor": "Santiago"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/colombia/smart-hands",
+          "anchor": "Colombia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/colombia/bogota/smart-hands",
+          "anchor": "Bogota"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/costa-rica/smart-hands",
+          "anchor": "Costa Rica"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/costa-rica/san-jose/smart-hands",
+          "anchor": "San Jose"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/curacao/willemstad/smart-hands",
+          "anchor": "Willemstad"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/dominican-republic/smart-hands",
+          "anchor": "Dominican Republic"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/dominican-republic/la-caleta/smart-hands",
+          "anchor": "La Caleta"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/ecuador/smart-hands",
+          "anchor": "Ecuador"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/ecuador/quito/smart-hands",
+          "anchor": "Quito"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/el-salvador/smart-hands",
+          "anchor": "El Salvador"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/el-salvador/san-salvador/smart-hands",
+          "anchor": "San Salvador"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/french-guiana/smart-hands",
+          "anchor": "French Guiana"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/french-guiana/cayenne/smart-hands",
+          "anchor": "Cayenne"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/guadeloupe/smart-hands",
+          "anchor": "Guadeloupe"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/guadeloupe/baillif/smart-hands",
+          "anchor": "Baillif"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/guatemala/smart-hands",
+          "anchor": "Guatemala"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/guatemala/guatemala-city/smart-hands",
+          "anchor": "Guatemala City"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/honduras/smart-hands",
+          "anchor": "Honduras"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/honduras/tegucigalpa/smart-hands",
+          "anchor": "Tegucigalpa"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/martinique/smart-hands",
+          "anchor": "Martinique"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/martinique/le-lamentin/smart-hands",
+          "anchor": "Le Lamentin"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/mexico/smart-hands",
+          "anchor": "Mexico"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/mexico/queretaro/smart-hands",
+          "anchor": "Queretaro"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/nicaragua/smart-hands",
+          "anchor": "Nicaragua"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/nicaragua/masaya/smart-hands",
+          "anchor": "Masaya"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/panama/smart-hands",
+          "anchor": "Panama"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/panama/panama-city/smart-hands",
+          "anchor": "Panama City"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/paraguay/smart-hands",
+          "anchor": "Paraguay"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/paraguay/ciudad-del-este/smart-hands",
+          "anchor": "Ciudad del Este"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/peru/smart-hands",
+          "anchor": "Peru"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/peru/lima/smart-hands",
+          "anchor": "Lima"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/puerto-rico/smart-hands",
+          "anchor": "Puerto Rico"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/puerto-rico/san-juan/smart-hands",
+          "anchor": "San Juan"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/suriname/smart-hands",
+          "anchor": "Suriname"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/suriname/paramaribo/smart-hands",
+          "anchor": "Paramaribo"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/trinidad-and-tobago/smart-hands",
+          "anchor": "Trinidad and Tobago"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/trinidad-and-tobago/port-of-spain/smart-hands",
+          "anchor": "Port of Spain"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/smart-hands",
+          "anchor": "United States"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/ashburn/smart-hands",
+          "anchor": "Ashburn"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/chicago/smart-hands",
+          "anchor": "Chicago"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/dallas/smart-hands",
+          "anchor": "Dallas"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/denver/smart-hands",
+          "anchor": "Denver"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/houston/smart-hands",
+          "anchor": "Houston"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/kansas-city/smart-hands",
+          "anchor": "Kansas City"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/los-angeles/smart-hands",
+          "anchor": "Los Angeles"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/miami/smart-hands",
+          "anchor": "Miami"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/new-york/smart-hands",
+          "anchor": "New York"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/phoenix/smart-hands",
+          "anchor": "Phoenix"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/san-francisco/smart-hands",
+          "anchor": "San Francisco"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/uruguay/smart-hands",
+          "anchor": "Uruguay"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/uruguay/pando/smart-hands",
+          "anchor": "Pando"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/venezuela/smart-hands",
+          "anchor": "Venezuela"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/venezuela/caracas/smart-hands",
+          "anchor": "Caracas"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/australia/smart-hands",
+          "anchor": "Australia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/australia/brisbane/smart-hands",
+          "anchor": "Brisbane"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/australia/melbourne/smart-hands",
+          "anchor": "Melbourne"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/australia/perth/smart-hands",
+          "anchor": "Perth"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/australia/sydney/smart-hands",
+          "anchor": "Sydney"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/bangladesh/smart-hands",
+          "anchor": "Bangladesh"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/bangladesh/dhaka/smart-hands",
+          "anchor": "Dhaka"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/bhutan/smart-hands",
+          "anchor": "Bhutan"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/brunei/smart-hands",
+          "anchor": "Brunei"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/brunei/bandar-seri-begawan/smart-hands",
+          "anchor": "Bandar Seri Begawan"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/cambodia/phnom-penh/smart-hands",
+          "anchor": "Phnom Penh"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/china/smart-hands",
+          "anchor": "China"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/china/shanghai/smart-hands",
+          "anchor": "Shanghai"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/guam/smart-hands",
+          "anchor": "Guam"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/guam/tamuning/smart-hands",
+          "anchor": "Tamuning"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/hong-kong/smart-hands",
+          "anchor": "Hong Kong"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/india/smart-hands",
+          "anchor": "India"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/india/bangalore/smart-hands",
+          "anchor": "Bangalore"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/india/chennai/smart-hands",
+          "anchor": "Chennai"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/india/hyderabad/smart-hands",
+          "anchor": "Hyderabad"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/india/mumbai/smart-hands",
+          "anchor": "Mumbai"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/indonesia/smart-hands",
+          "anchor": "Indonesia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/indonesia/jakarta/smart-hands",
+          "anchor": "Jakarta"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/japan/smart-hands",
+          "anchor": "Japan"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/japan/osaka/smart-hands",
+          "anchor": "Osaka"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/japan/tokyo/smart-hands",
+          "anchor": "Tokyo"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/kazakhstan/smart-hands",
+          "anchor": "Kazakhstan"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/kazakhstan/almaty/smart-hands",
+          "anchor": "Almaty"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/kyrgyzstan/smart-hands",
+          "anchor": "Kyrgyzstan"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/kyrgyzstan/bishkek/smart-hands",
+          "anchor": "Bishkek"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/laos/smart-hands",
+          "anchor": "Laos"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/laos/vientiane/smart-hands",
+          "anchor": "Vientiane"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/malaysia/smart-hands",
+          "anchor": "Malaysia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/malaysia/cyberjaya/smart-hands",
+          "anchor": "Cyberjaya"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/maldives/smart-hands",
+          "anchor": "Maldives"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/maldives/male/smart-hands",
+          "anchor": "Male"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/myanmar/smart-hands",
+          "anchor": "Myanmar"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/myanmar/yangon/smart-hands",
+          "anchor": "Yangon"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/nepal/smart-hands",
+          "anchor": "Nepal"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/nepal/kathmandu/smart-hands",
+          "anchor": "Kathmandu"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/new-caledonia/smart-hands",
+          "anchor": "New Caledonia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/new-caledonia/noumea/smart-hands",
+          "anchor": "Noumea"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/new-zealand/smart-hands",
+          "anchor": "New Zealand"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/new-zealand/auckland/smart-hands",
+          "anchor": "Auckland"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/northern-mariana-islands/smart-hands",
+          "anchor": "Northern Mariana Islands"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/northern-mariana-islands/susupe/smart-hands",
+          "anchor": "Susupe"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/pakistan/smart-hands",
+          "anchor": "Pakistan"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/pakistan/karachi/smart-hands",
+          "anchor": "Karachi"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/papua-new-guinea/smart-hands",
+          "anchor": "Papua New Guinea"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/papua-new-guinea/port-moresby/smart-hands",
+          "anchor": "Port Moresby"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/philippines/smart-hands",
+          "anchor": "Philippines"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/philippines/makati/smart-hands",
+          "anchor": "Makati"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/singapore/smart-hands",
+          "anchor": "Singapore"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/solomon-islands/smart-hands",
+          "anchor": "Solomon Islands"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/solomon-islands/honiara/smart-hands",
+          "anchor": "Honiara"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/south-korea/smart-hands",
+          "anchor": "South Korea"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/south-korea/seoul/smart-hands",
+          "anchor": "Seoul"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/sri-lanka/smart-hands",
+          "anchor": "Sri Lanka"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/sri-lanka/colombo/smart-hands",
+          "anchor": "Colombo"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/taiwan/smart-hands",
+          "anchor": "Taiwan"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/taiwan/taipei/smart-hands",
+          "anchor": "Taipei"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/tajikistan/smart-hands",
+          "anchor": "Tajikistan"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/tajikistan/dushanbe/smart-hands",
+          "anchor": "Dushanbe"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/thailand/smart-hands",
+          "anchor": "Thailand"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/thailand/bangkok/smart-hands",
+          "anchor": "Bangkok"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/uzbekistan/smart-hands",
+          "anchor": "Uzbekistan"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/uzbekistan/tashkent/smart-hands",
+          "anchor": "Tashkent"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/vanuatu/smart-hands",
+          "anchor": "Vanuatu"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/vanuatu/port-vila/smart-hands",
+          "anchor": "Port Vila"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/vietnam/smart-hands",
+          "anchor": "Vietnam"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/vietnam/hanoi/smart-hands",
+          "anchor": "Hanoi"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/angola/smart-hands",
+          "anchor": "Angola"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/angola/luanda/smart-hands",
+          "anchor": "Luanda"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/bahrain/smart-hands",
+          "anchor": "Bahrain"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/bahrain/askar/smart-hands",
+          "anchor": "Askar"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/benin/smart-hands",
+          "anchor": "Benin"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/benin/cotonou/smart-hands",
+          "anchor": "Cotonou"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/botswana/smart-hands",
+          "anchor": "Botswana"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/botswana/gaborone/smart-hands",
+          "anchor": "Gaborone"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/burkina-faso/smart-hands",
+          "anchor": "Burkina Faso"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/burkina-faso/ouagadougou/smart-hands",
+          "anchor": "Ouagadougou"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/burundi/smart-hands",
+          "anchor": "Burundi"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/burundi/bujumbura/smart-hands",
+          "anchor": "Bujumbura"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/cameroon/smart-hands",
+          "anchor": "Cameroon"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/cameroon/yaounde/smart-hands",
+          "anchor": "Yaounde"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/chad/smart-hands",
+          "anchor": "Chad"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/chad/ndjamena/smart-hands",
+          "anchor": "Ndjamena"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/cote-d-ivoire/smart-hands",
+          "anchor": "Cote D Ivoire"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/cote-d-ivoire/abidjan/smart-hands",
+          "anchor": "Abidjan"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/djibouti/smart-hands",
+          "anchor": "Djibouti"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/egypt/smart-hands",
+          "anchor": "Egypt"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/egypt/cairo/smart-hands",
+          "anchor": "Cairo"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/equatorial-guinea/smart-hands",
+          "anchor": "Equatorial Guinea"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/equatorial-guinea/malabo/smart-hands",
+          "anchor": "Malabo"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/ethiopia/smart-hands",
+          "anchor": "Ethiopia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/ethiopia/addis-ababa/smart-hands",
+          "anchor": "Addis Ababa"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/gabon/smart-hands",
+          "anchor": "Gabon"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/gabon/libreville/smart-hands",
+          "anchor": "Libreville"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/gambia/smart-hands",
+          "anchor": "Gambia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/gambia/serrekunda/smart-hands",
+          "anchor": "Serrekunda"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/ghana/smart-hands",
+          "anchor": "Ghana"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/ghana/accra/smart-hands",
+          "anchor": "Accra"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/guinea/smart-hands",
+          "anchor": "Guinea"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/guinea/conakry/smart-hands",
+          "anchor": "Conakry"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/iraq/smart-hands",
+          "anchor": "Iraq"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/iraq/baghdad/smart-hands",
+          "anchor": "Baghdad"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/israel/smart-hands",
+          "anchor": "Israel"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/israel/petah-tikva/smart-hands",
+          "anchor": "Petah Tikva"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/jordan/smart-hands",
+          "anchor": "Jordan"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/jordan/amman/smart-hands",
+          "anchor": "Amman"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/kenya/smart-hands",
+          "anchor": "Kenya"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/kenya/nairobi/smart-hands",
+          "anchor": "Nairobi"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/kuwait/smart-hands",
+          "anchor": "Kuwait"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/kuwait/kuwait-city/smart-hands",
+          "anchor": "Kuwait City"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/lebanon/smart-hands",
+          "anchor": "Lebanon"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/lebanon/beirut/smart-hands",
+          "anchor": "Beirut"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/liberia/smart-hands",
+          "anchor": "Liberia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/liberia/monrovia/smart-hands",
+          "anchor": "Monrovia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/madagascar/smart-hands",
+          "anchor": "Madagascar"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/madagascar/antananarivo/smart-hands",
+          "anchor": "Antananarivo"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/malawi/smart-hands",
+          "anchor": "Malawi"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/malawi/blantyre/smart-hands",
+          "anchor": "Blantyre"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/mali/smart-hands",
+          "anchor": "Mali"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/mali/bamako/smart-hands",
+          "anchor": "Bamako"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/mauritius/smart-hands",
+          "anchor": "Mauritius"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/mauritius/port-louis/smart-hands",
+          "anchor": "Port Louis"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/morocco/smart-hands",
+          "anchor": "Morocco"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/morocco/casablanca/smart-hands",
+          "anchor": "Casablanca"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/mozambique/smart-hands",
+          "anchor": "Mozambique"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/mozambique/maputo/smart-hands",
+          "anchor": "Maputo"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/namibia/smart-hands",
+          "anchor": "Namibia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/namibia/windhoek/smart-hands",
+          "anchor": "Windhoek"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/nigeria/smart-hands",
+          "anchor": "Nigeria"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/nigeria/lagos/smart-hands",
+          "anchor": "Lagos"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/oman/smart-hands",
+          "anchor": "Oman"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/oman/muscat/smart-hands",
+          "anchor": "Muscat"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/palestine/smart-hands",
+          "anchor": "Palestine"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/palestine/ramallah/smart-hands",
+          "anchor": "Ramallah"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/qatar/smart-hands",
+          "anchor": "Qatar"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/qatar/doha/smart-hands",
+          "anchor": "Doha"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/republic-of-the-congo/smart-hands",
+          "anchor": "Republic of the Congo"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/republic-of-the-congo/brazzaville/smart-hands",
+          "anchor": "Brazzaville"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/rwanda/smart-hands",
+          "anchor": "Rwanda"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/rwanda/kigali/smart-hands",
+          "anchor": "Kigali"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/saudi-arabia/smart-hands",
+          "anchor": "Saudi Arabia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/saudi-arabia/riyadh/smart-hands",
+          "anchor": "Riyadh"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/senegal/smart-hands",
+          "anchor": "Senegal"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/senegal/dakar/smart-hands",
+          "anchor": "Dakar"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/sierra-leone/smart-hands",
+          "anchor": "Sierra Leone"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/sierra-leone/freetown/smart-hands",
+          "anchor": "Freetown"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/somalia/smart-hands",
+          "anchor": "Somalia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/somalia/mogadishu/smart-hands",
+          "anchor": "Mogadishu"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/south-africa/smart-hands",
+          "anchor": "South Africa"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/south-africa/cape-town/smart-hands",
+          "anchor": "Cape Town"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/south-africa/johannesburg/smart-hands",
+          "anchor": "Johannesburg"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/south-sudan/juba/smart-hands",
+          "anchor": "Juba"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/togo/smart-hands",
+          "anchor": "Togo"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/togo/lome/smart-hands",
+          "anchor": "Lome"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/tunisia/smart-hands",
+          "anchor": "Tunisia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/tunisia/tunis/smart-hands",
+          "anchor": "Tunis"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/uganda/smart-hands",
+          "anchor": "Uganda"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/uganda/kampala/smart-hands",
+          "anchor": "Kampala"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-arab-emirates/smart-hands",
+          "anchor": "United Arab Emirates"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-arab-emirates/abu-dhabi/smart-hands",
+          "anchor": "Abu Dhabi"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-arab-emirates/dubai/smart-hands",
+          "anchor": "Dubai"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/yemen/smart-hands",
+          "anchor": "Yemen"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/yemen/sanaa/smart-hands",
+          "anchor": "Sanaa"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/zambia/smart-hands",
+          "anchor": "Zambia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/zambia/lusaka/smart-hands",
+          "anchor": "Lusaka"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/zimbabwe/smart-hands",
+          "anchor": "Zimbabwe"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/zimbabwe/harare/smart-hands",
+          "anchor": "Harare"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/cabo-verde/smart-hands",
+          "anchor": "Cabo Verde"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/cabo-verde/praia/smart-hands",
+          "anchor": "Praia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/caribbean-netherlands/smart-hands",
+          "anchor": "Caribbean Netherlands"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/caribbean-netherlands/oranjestad/smart-hands",
+          "anchor": "Oranjestad"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/dr-congo/smart-hands",
+          "anchor": "Dr Congo"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/dr-congo/kinshasa/smart-hands",
+          "anchor": "Kinshasa"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/micronesia/smart-hands",
+          "anchor": "Micronesia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/micronesia/colonia/smart-hands",
+          "anchor": "Colonia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/saint-martin/marigot/smart-hands",
+          "anchor": "Marigot"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-arab-emirates/abu-dhabi/smart-hands",
+          "anchor": "Abu Dhabi"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/netherlands/amsterdam/smart-hands",
+          "anchor": "Amsterdam"
+        },
+        {
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "anchor": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Colorful_canal_houses_at_golden_hour_in_Damrak_avenue_Amsterdam_the_Netherlands.jpg",
+          "anchor": "source"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/germany/berlin/smart-hands",
+          "anchor": "Berlin"
+        },
+        {
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "anchor": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Berlin_Mitte_June_2023_01.jpg",
+          "anchor": "source"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/australia/brisbane/smart-hands",
+          "anchor": "Brisbane"
+        },
+        {
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "anchor": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Skyline_of_Brisbane_from_Kangaroo_Point_Cliffs_Park,_Nov_2020,_05.jpg",
+          "anchor": "source"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/contact-us?form-type=calendly",
+          "anchor": "Get a Quote"
+        },
+        {
+          "url": "tel:+31234568188",
+          "anchor": "+31 23 456 8188"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/contact-us?form-type=form",
+          "anchor": "Get a quote"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/book",
+          "anchor": "Book a Call"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/about-us",
+          "anchor": "About us"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/about-us/careers",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/privacy-policy",
+          "anchor": "Privacy Policy"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/terms-and-conditions",
+          "anchor": "Terms &amp; Conditions"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/solutions/ip-transit",
+          "anchor": "IP Transit"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/solutions/sla",
+          "anchor": "S.L.A"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/colocation",
+          "anchor": "Colocation"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/remote-hands",
+          "anchor": "Remote Hands"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/smart-hands",
+          "anchor": "Smart Hands"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/rack-and-stack",
+          "anchor": "Rack and Stack"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/data-center-migration",
+          "anchor": "Data Center Migration"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/server-migration",
+          "anchor": "Server Migration"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/data-center-decommissioning",
+          "anchor": "Data Center Decommissioning"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/itad",
+          "anchor": "IT Asset Disposition (ITAD)"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/regions",
+          "anchor": "Locations"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/remote-hands",
+          "anchor": "Remote Hands in the United States"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/data-center-migration",
+          "anchor": "Data Center Migration in the United States"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-kingdom/data-center-migration",
+          "anchor": "Data Center Migration in the United Kingdom"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/singapore/colocation",
+          "anchor": "Colocation in Singapore"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/sweden/colocation",
+          "anchor": "Colocation in Sweden"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/chicago/remote-hands",
+          "anchor": "Remote Hands in Chicago"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/netherlands/amsterdam/remote-hands",
+          "anchor": "Remote Hands in Amsterdam"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-kingdom/london/remote-hands",
+          "anchor": "Remote Hands in London"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/germany/frankfurt/colocation",
+          "anchor": "Colocation in Frankfurt"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/germany/frankfurt/remote-hands",
+          "anchor": "Remote Hands in Frankfurt"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/malaysia/colocation",
+          "anchor": "Colocation in Malaysia"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/japan/colocation",
+          "anchor": "Colocation in Japan"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/netherlands/amsterdam",
+          "anchor": "Amsterdam"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/germany/frankfurt",
+          "anchor": "Frankfurt"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/france/paris",
+          "anchor": "Paris"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/sweden/stockholm",
+          "anchor": "Stockholm"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/canada/vancouver",
+          "anchor": "Vancouver"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-kingdom/manchester",
+          "anchor": "Manchester"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/united-states/new-york",
+          "anchor": "New York"
+        },
+        {
+          "url": "https://www.rebootmonkey.com/en/armenia/yerevan",
+          "anchor": "Yerevan"
+        },
+        {
+          "url": "tel:+31234568188",
+          "anchor": "+31 23 456 8188"
+        },
+        {
+          "url": "https://www.instagram.com/rebootmonkeyyy/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.linkedin.com/company/rebootmonkey/",
+          "anchor": ""
+        },
+        {
+          "url": "https://x.com/reboot_monkey",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.facebook.com/therebootmonkey",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.threads.net/@rebootmonkeyyy?hl=en",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.youtube.com/@reboot.monkey",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.tiktok.com/@reboot.monkey",
+          "anchor": ""
+        },
+        {
+          "url": "https://rumble.com/user/rebootmonkey",
+          "anchor": ""
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://www.rebootmonkey.com/en/smart-hands#service",
+              "url": "https://www.rebootmonkey.com/en/smart-hands",
+              "name": "Smart Hands Services: On-Site Configuration Support Worldwide",
+              "@type": "Service",
+              "@context": "https://schema.org",
+              "provider": {
+                "url": "https://www.rebootmonkey.com",
+                "name": "Reboot Monkey",
+                "@type": "Organization",
+                "sameAs": [
+                  "https://www.linkedin.com/company/rebootmonkey"
+                ],
+                "contactPoint": {
+                  "url": "https://www.rebootmonkey.com/en/contact-us",
+                  "@type": "ContactPoint",
+                  "telephone": "+31-23-456-8188",
+                  "contactType": "customer service"
+                }
+              },
+              "areaServed": "Worldwide",
+              "description": "Smart hands configuration support in 250+ data centers worldwide. OS installs, firmware updates, NIC config, and structured cabling. Get a quote today."
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://www.rebootmonkey.com/en"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Smart Hands",
+                  "item": "https://www.rebootmonkey.com/en/smart-hands"
+                }
+              ]
+            },
+            {
+              "@type": "Article",
+              "headline": "Smart Hands Services: On-Site Configuration Support Worldwide",
+              "author": {
+                "@type": "Organization",
+                "name": "Reboot Monkey",
+                "url": "https://www.rebootmonkey.com"
+              },
+              "publisher": {
+                "@type": "Organization",
+                "name": "Reboot Monkey",
+                "url": "https://www.rebootmonkey.com"
+              },
+              "mainEntityOfPage": "https://www.rebootmonkey.com/en/smart-hands"
+            }
+          ]
+        }
+      ],
+      "textLength": 28751,
+      "korean": false,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "smart hands",
+        "smart hand",
+        "remote hands",
+        "dispatch",
+        "rack",
+        "pricing",
+        "booking"
+      ]
+    }
+  ],
+  "discoveredPublicUrls": [
+    "https://www.rebootmonkey.com/en#main-content",
+    "https://www.rebootmonkey.com/en",
+    "https://www.rebootmonkey.com/en/solutions",
+    "https://www.rebootmonkey.com/en/solutions/ip-transit",
+    "https://www.rebootmonkey.com/en/solutions/sla",
+    "https://www.rebootmonkey.com/en/services",
+    "https://www.rebootmonkey.com/en/colocation",
+    "https://www.rebootmonkey.com/en/remote-hands",
+    "https://www.rebootmonkey.com/en/smart-hands",
+    "https://www.rebootmonkey.com/en/rack-and-stack",
+    "https://www.rebootmonkey.com/en/data-center-migration",
+    "https://www.rebootmonkey.com/en/server-migration",
+    "https://www.rebootmonkey.com/en/data-center-decommissioning",
+    "https://www.rebootmonkey.com/en/itad",
+    "https://www.rebootmonkey.com/en/regions",
+    "https://www.rebootmonkey.com/en/about-us",
+    "https://www.rebootmonkey.com/en/about-us/careers",
+    "https://www.rebootmonkey.com/en/contact-us",
+    "https://www.rebootmonkey.com/en/resources/case-study",
+    "https://www.rebootmonkey.com/en/blog/",
+    "https://www.rebootmonkey.com/en/book",
+    "https://www.rebootmonkey.com/en/contact-us?form-type=form",
+    "https://www.rebootmonkey.com/en/contact-us?form-type=calendly",
+    "https://www.rebootmonkey.com/en/services/rack-and-network-design",
+    "https://www.rebootmonkey.com/en/united-states/colocation",
+    "https://www.rebootmonkey.com/en/united-states/cross-connects-and-carrier-circuits",
+    "https://www.rebootmonkey.com/en/united-states/data-center-decommissioning",
+    "https://www.rebootmonkey.com/en/united-states/data-center-migration",
+    "https://www.rebootmonkey.com/en/united-states/gpu-ai-cluster-deployment",
+    "https://www.rebootmonkey.com/en/united-states/ip-transit",
+    "https://www.rebootmonkey.com/en/united-states/itad",
+    "https://www.rebootmonkey.com/en/united-states/rack-and-network-design",
+    "https://www.rebootmonkey.com/en/united-states/rack-and-stack",
+    "https://www.rebootmonkey.com/en/united-states/remote-hands",
+    "https://www.rebootmonkey.com/en/united-states/server-migration",
+    "https://www.rebootmonkey.com/en/united-states/smart-hands",
+    "https://www.rebootmonkey.com/en/united-states/structured-cabling",
+    "https://www.rebootmonkey.com/en/australia/asset-audits-and-inventory",
+    "https://www.rebootmonkey.com/en/australia/colocation",
+    "https://www.rebootmonkey.com/en/australia/cross-connects-and-carrier-circuits",
+    "https://www.rebootmonkey.com/en/australia/data-center-decommissioning",
+    "https://www.rebootmonkey.com/en/australia/data-center-migration",
+    "https://www.rebootmonkey.com/en/australia/gpu-ai-cluster-deployment",
+    "https://www.rebootmonkey.com/en/australia/ip-transit",
+    "https://www.rebootmonkey.com/en/australia/itad",
+    "https://www.rebootmonkey.com/en/australia/rack-and-network-design",
+    "https://www.rebootmonkey.com/en/australia/rack-and-stack",
+    "https://www.rebootmonkey.com/en/australia/remote-hands",
+    "https://www.rebootmonkey.com/en/australia/server-migration",
+    "https://www.rebootmonkey.com/en/australia/smart-hands",
+    "https://www.rebootmonkey.com/en/australia/structured-cabling",
+    "https://www.rebootmonkey.com/en/india/asset-audits-and-inventory",
+    "https://www.rebootmonkey.com/en/india/colocation",
+    "https://www.rebootmonkey.com/en/india/cross-connects-and-carrier-circuits",
+    "https://www.rebootmonkey.com/en/india/data-center-decommissioning",
+    "https://www.rebootmonkey.com/en/india/data-center-migration",
+    "https://www.rebootmonkey.com/en/india/gpu-ai-cluster-deployment",
+    "https://www.rebootmonkey.com/en/india/ip-transit",
+    "https://www.rebootmonkey.com/en/india/itad",
+    "https://www.rebootmonkey.com/en/india/rack-and-network-design",
+    "https://www.rebootmonkey.com/en/india/rack-and-stack",
+    "https://www.rebootmonkey.com/en/india/remote-hands",
+    "https://www.rebootmonkey.com/en/india/server-migration",
+    "https://www.rebootmonkey.com/en/india/smart-hands",
+    "https://www.rebootmonkey.com/en/india/structured-cabling",
+    "https://www.rebootmonkey.com/en/germany/colocation",
+    "https://www.rebootmonkey.com/en/germany/cross-connects-and-carrier-circuits",
+    "https://www.rebootmonkey.com/en/germany/data-center-decommissioning",
+    "https://www.rebootmonkey.com/en/germany/data-center-migration",
+    "https://www.rebootmonkey.com/en/germany/gpu-ai-cluster-deployment",
+    "https://www.rebootmonkey.com/en/germany/ip-transit",
+    "https://www.rebootmonkey.com/en/germany/itad",
+    "https://www.rebootmonkey.com/en/germany/rack-and-network-design",
+    "https://www.rebootmonkey.com/en/germany/rack-and-stack",
+    "https://www.rebootmonkey.com/en/germany/remote-hands",
+    "https://www.rebootmonkey.com/en/germany/server-migration",
+    "https://www.rebootmonkey.com/en/germany/smart-hands",
+    "https://www.rebootmonkey.com/en/germany/structured-cabling",
+    "https://www.rebootmonkey.com/en/france/asset-audits-and-inventory",
+    "https://www.rebootmonkey.com/en/france/colocation",
+    "https://www.rebootmonkey.com/en/france/cross-connects-and-carrier-circuits",
+    "https://www.rebootmonkey.com/en/france/data-center-decommissioning",
+    "https://www.rebootmonkey.com/en/france/data-center-migration",
+    "https://www.rebootmonkey.com/en/france/gpu-ai-cluster-deployment",
+    "https://www.rebootmonkey.com/en/france/ip-transit",
+    "https://www.rebootmonkey.com/en/france/itad",
+    "https://www.rebootmonkey.com/en/france/rack-and-network-design",
+    "https://www.rebootmonkey.com/en/france/rack-and-stack",
+    "https://www.rebootmonkey.com/en/france/remote-hands",
+    "https://www.rebootmonkey.com/en/france/server-migration",
+    "https://www.rebootmonkey.com/en/france/smart-hands",
+    "https://www.rebootmonkey.com/en/france/structured-cabling",
+    "https://www.rebootmonkey.com/en/canada/asset-audits-and-inventory",
+    "https://www.rebootmonkey.com/en/canada/colocation",
+    "https://www.rebootmonkey.com/en/canada/cross-connects-and-carrier-circuits",
+    "https://www.rebootmonkey.com/en/canada/data-center-decommissioning",
+    "https://www.rebootmonkey.com/en/canada/data-center-migration",
+    "https://www.rebootmonkey.com/en/canada/gpu-ai-cluster-deployment",
+    "https://www.rebootmonkey.com/en/canada/ip-transit",
+    "https://www.rebootmonkey.com/en/canada/itad",
+    "https://www.rebootmonkey.com/en/canada/rack-and-network-design",
+    "https://www.rebootmonkey.com/en/canada/rack-and-stack",
+    "https://www.rebootmonkey.com/en/canada/remote-hands",
+    "https://www.rebootmonkey.com/en/canada/server-migration",
+    "https://www.rebootmonkey.com/en/canada/smart-hands",
+    "https://www.rebootmonkey.com/en/canada/structured-cabling",
+    "https://www.rebootmonkey.com/en/privacy-policy",
+    "https://www.rebootmonkey.com/en/terms-and-conditions",
+    "https://www.rebootmonkey.com/en/united-kingdom/data-center-migration",
+    "https://www.rebootmonkey.com/en/singapore/colocation",
+    "https://www.rebootmonkey.com/en/sweden/colocation",
+    "https://www.rebootmonkey.com/en/united-states/chicago/remote-hands",
+    "https://www.rebootmonkey.com/en/netherlands/amsterdam/remote-hands",
+    "https://www.rebootmonkey.com/en/united-kingdom/london/remote-hands",
+    "https://www.rebootmonkey.com/en/germany/frankfurt/colocation",
+    "https://www.rebootmonkey.com/en/germany/frankfurt/remote-hands",
+    "https://www.rebootmonkey.com/en/malaysia/colocation",
+    "https://www.rebootmonkey.com/en/japan/colocation",
+    "https://www.rebootmonkey.com/en/netherlands/amsterdam",
+    "https://www.rebootmonkey.com/en/germany/frankfurt",
+    "https://www.rebootmonkey.com/en/france/paris",
+    "https://www.rebootmonkey.com/en/sweden/stockholm",
+    "https://www.rebootmonkey.com/en/canada/vancouver",
+    "https://www.rebootmonkey.com/en/united-kingdom/manchester",
+    "https://www.rebootmonkey.com/en/united-states/new-york",
+    "https://www.rebootmonkey.com/en/armenia/yerevan",
+    "https://www.rebootmonkey.com/app-sitemap.xml",
+    "https://www.rebootmonkey.com/en/blog/post-sitemap.xml",
+    "https://www.rebootmonkey.com/sitemaps/seo/services.xml",
+    "https://www.rebootmonkey.com/sitemaps/seo/countries.xml",
+    "https://www.rebootmonkey.com/sitemaps/seo/cities.xml",
+    "https://www.rebootmonkey.com/sitemaps/seo/services-per-country.xml",
+    "https://www.rebootmonkey.com/sitemaps/seo/services-per-city/asset-audits-and-inventory.xml",
+    "https://www.rebootmonkey.com/sitemaps/seo/services-per-city/colocation.xml",
+    "https://www.rebootmonkey.com/sitemaps/seo/services-per-city/cross-connects-and-carrier-circuits.xml",
+    "https://www.rebootmonkey.com/sitemaps/seo/services-per-city/data-center-decommissioning.xml",
+    "https://www.rebootmonkey.com/sitemaps/seo/services-per-city/data-center-migration.xml",
+    "https://www.rebootmonkey.com/sitemaps/seo/services-per-city/gpu-ai-cluster-deployment.xml",
+    "https://www.rebootmonkey.com/sitemaps/seo/services-per-city/ip-transit.xml",
+    "https://www.rebootmonkey.com/sitemaps/seo/services-per-city/rack-and-network-design.xml",
+    "https://www.rebootmonkey.com/sitemaps/seo/services-per-city/rack-and-stack.xml",
+    "https://www.rebootmonkey.com/sitemaps/seo/services-per-city/remote-hands.xml",
+    "https://www.rebootmonkey.com/sitemaps/seo/services-per-city/server-migration.xml",
+    "https://www.rebootmonkey.com/sitemaps/seo/services-per-city/smart-hands.xml",
+    "https://www.rebootmonkey.com/sitemaps/seo/services-per-city/structured-cabling.xml",
+    "https://www.rebootmonkey.com/sitemaps/seo/datacenters.xml"
+  ],
+  "inventoryLimit": "Homepage links and top-level sitemap only; not a complete site census. Nested sitemap indexes not expanded.",
+  "resources": {
+    "/robots.txt": {
+      "status": 200,
+      "finalUrl": "https://www.rebootmonkey.com/robots.txt",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/plain; charset=UTF-8",
+      "elapsedMs": 1728,
+      "bytes": 180,
+      "body": "# *\nUser-agent: *\n\nDisallow: /en/blog/tag/\nDisallow: /blog/tag/\n\nAllow: /\n\n# Host\nHost: https://www.rebootmonkey.com\n\n# Sitemaps\nSitemap: https://www.rebootmonkey.com/sitemap.xml\n\n"
+    },
+    "/sitemap.xml": {
+      "status": 200,
+      "finalUrl": "https://www.rebootmonkey.com/sitemap.xml",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "application/xml",
+      "elapsedMs": 1925,
+      "bytes": 3014,
+      "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <sitemap>\n    <loc>https://www.rebootmonkey.com/app-sitemap.xml</loc>\n  </sitemap>\n  <sitemap>\n    <loc>https://www.rebootmonkey.com/en/blog/post-sitemap.xml</loc>\n  </sitemap>\n  <sitemap>\n    <loc>https://www.rebootmonkey.com/sitemaps/seo/services.xml</loc>\n    <lastmod>2026-11-03</lastmod>\n  </sitemap>\n  <sitemap>\n    <loc>https://www.rebootmonkey.com/sitemaps/seo/countries.xml</loc>\n    <lastmod>2026-12-18</lastmod>\n  </sitemap>\n  <sitemap>\n    <loc>https://www.rebootmonkey.com/sitemaps/seo/cities.xml</loc>\n    <lastmod>2026-12-18</lastmod>\n  </sitemap>\n  <sitemap>\n    <loc>https://www.rebootmonkey.com/sitemaps/seo/services-per-country.xml</loc>\n    <lastmod>2026-12-14</lastmod>\n  </sitemap>\n  <sitemap>\n    <loc>https://www.rebootmonkey.com/sitemaps/seo/services-per-city/asset-audits-and-inventory.xml</loc>\n    <lastmod>2026-12-18</lastmod>\n  </sitemap>\n  <sitemap>\n    <loc>https://www.rebootmonkey.com/sitemaps/seo/services-per-city/colocation.xml</loc>\n    <lastmod>2026-12-15</lastmod>\n  </sitemap>\n  <sitemap>\n    <loc>https://www.rebootmonkey.com/sitemaps/seo/services-per-city/cross-connects-and-carrier-circuits.xml</loc>\n    <lastmod>2026-12-18</lastmod>\n  </sitemap>\n  <sitemap>\n    <loc>https://www.rebootmonkey.com/sitemaps/seo/services-per-city/data-center-decommissioning.xml</loc>\n    <lastmod>2026-12-15</lastmod>\n  </sitemap>\n  <sitemap>\n    <loc>https://www.rebootmonkey.com/sitemaps/seo/services-per-city/data-center-migration.xml</loc>\n    <lastmod>2026-12-15</lastmod>\n  </sitemap>\n  <sitemap>\n    <loc>https://www.rebootmonkey.com/sitemaps/seo/services-per-city/gpu-ai-cluster-deployment.xml</loc>\n    <lastmod>2026-12-18</lastmod>\n  </sitemap>\n  <sitemap>\n    <loc>https://www.rebootmonkey.com/sitemaps/seo/services-per-city/ip-transit.xml</loc>\n    <lastmod>2026-12-18</lastmod>\n  </sitemap>\n  <sitemap>\n    <loc>https://www.rebootmonkey.com/sitemaps/seo/services-per-city/rack-and-network-design.xml</loc>\n    <lastmod>2026-12-18</lastmod>\n  </sitemap>\n  <sitemap>\n    <loc>https://www.rebootmonkey.com/sitemaps/seo/services-per-city/rack-and-stack.xml</loc>\n    <lastmod>2026-12-15</lastmod>\n  </sitemap>\n  <sitemap>\n    <loc>https://www.rebootmonkey.com/sitemaps/seo/services-per-city/remote-hands.xml</loc>\n    <lastmod>2026-12-15</lastmod>\n  </sitemap>\n  <sitemap>\n    <loc>https://www.rebootmonkey.com/sitemaps/seo/services-per-city/server-migration.xml</loc>\n    <lastmod>2026-12-17</lastmod>\n  </sitemap>\n  <sitemap>\n    <loc>https://www.rebootmonkey.com/sitemaps/seo/services-per-city/smart-hands.xml</loc>\n    <lastmod>2026-12-15</lastmod>\n  </sitemap>\n  <sitemap>\n    <loc>https://www.rebootmonkey.com/sitemaps/seo/services-per-city/structured-cabling.xml</loc>\n    <lastmod>2026-12-18</lastmod>\n  </sitemap>\n  <sitemap>\n    <loc>https://www.rebootmonkey.com/sitemaps/seo/datacenters.xml</loc>\n    <lastmod>2026-11-19</lastmod>\n  </sitemap>\n</sitemapindex>"
+    }
+  },
+  "unavailable": [
+    "Authenticated rankings",
+    "AI product recommendations",
+    "Backlink totals",
+    "Field CWV",
+    "Private registration verification"
+  ]
+}

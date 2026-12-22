@@ -1,0 +1,76 @@
+{
+  "query": "기업 PC 유지보수 서울",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "시스템 유지보수 전문기업 프로시스템",
+        "url": "https://prosystem.co.kr/"
+      },
+      {
+        "title": "시스템 유지보수 전문기업 프로시스템",
+        "url": "https://www.prosystem.co.kr/%401991225"
+      },
+      {
+        "title": "컴퓨터 119",
+        "url": "https://www.computer119.net/"
+      },
+      {
+        "title": "시스템 유지보수 전문기업 프로시스템",
+        "url": "https://www.prosystem.co.kr/"
+      },
+      {
+        "title": "창리정보통신",
+        "url": "https://changli.co.kr/"
+      },
+      {
+        "title": "CS이노베이션(주)",
+        "url": "https://csinnovation.co.kr/pages/bizmaintenance"
+      },
+      {
+        "title": "IT 유지보수 서비스, 출력물 보안 솔루션, 복합기 무인과금 솔루션",
+        "url": "https://www.mbmoffice.co.kr/solution"
+      },
+      {
+        "title": "파워피씨 — 전국 컴퓨터·프린터·복합기·CCTV 렌탈 | 무한잉크 월 25,000원~",
+        "url": "https://popc.kr/"
+      },
+      {
+        "title": "창리정보통신",
+        "url": "https://changli.co.kr/business-area/18"
+      },
+      {
+        "title": "기업 IT솔루션 | PC 유지보수업체 - PROPC",
+        "url": "https://www.propc.co.kr/it"
+      },
+      {
+        "title": "GREEN COMPUTER | 프리미엄 AI 컴퓨터 전문기업",
+        "url": "https://www.kecservice.co.kr/%EA%B7%B8%EB%A6%B0%EC%BB%B4%ED%93%A8%ED%84%B0/index.html"
+      },
+      {
+        "title": "창리정보통신",
+        "url": "https://changli.co.kr/business-area/46"
+      },
+      {
+        "title": "PC Rent",
+        "url": "https://asset-fb.fujifilm.com/www/fbkr/files/2026-01/02ce7aae59c532d583e76d299b1bf632/fbkr_readytowork_brochure.pdf.pdf#page=3"
+      },
+      {
+        "title": "PC Rent",
+        "url": "https://asset-fb.fujifilm.com/www/fbkr/files/2026-01/02ce7aae59c532d583e76d299b1bf632/fbkr_readytowork_brochure.pdf.pdf#page=2"
+      },
+      {
+        "title": "기업 통합유지보수｜사무실 네트워크, NAS, UPS, PC 구축 현장 - YouTube",
+        "url": "https://www.youtube.com/watch?v=T2OdXJK7ZwQ"
+      },
+      {
+        "title": "We provide free inspection regardless of where you purchased your PC. - YouTube",
+        "url": "https://www.youtube.com/watch?v=qFJRIDDObGg"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

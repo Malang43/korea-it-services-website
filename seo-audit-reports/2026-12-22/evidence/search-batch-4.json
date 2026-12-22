@@ -1,0 +1,51 @@
+{
+  "queries": [
+    "Remote Hands Korea",
+    "Remote Hands Seoul",
+    "Remote and Smart Hands Korea",
+    "Onsite Smart Hands Korea"
+  ],
+  "testDate": "2026-12-22",
+  "platform": "web search tool; underlying engine and egress undisclosed; not a Google or AI product rank test",
+  "result": {
+    "urls": [
+      {
+        "title": "Remote Hands in Seoul, South Korea | Reboot Monkey",
+        "url": "https://www.rebootmonkey.com/en/south-korea/seoul/remote-hands"
+      },
+      {
+        "title": "Remote Hands South Korea | 24/7 Datacenter Support Seoul",
+        "url": "https://www.rebootmonkey.com/en/south-korea/remote-hands"
+      },
+      {
+        "title": "Reboot Monkey",
+        "url": "https://www.rebootmonkey.com/fr/remote-hands/seoul"
+      },
+      {
+        "title": "Retailers | IT Remotehands Service",
+        "url": "https://retailersinternational.co.kr/"
+      },
+      {
+        "title": "Smart Hands - Left & Right Hands - RobotShop",
+        "url": "https://eu.robotshop.com/products/roboworks-smart-hands-left-right-hands/"
+      },
+      {
+        "title": "A South Korean startup captures workers' techniques to develop AI brains for robots",
+        "url": "https://apnews.com/article/c3e00f5264e109b8b767559e9e09c3dc"
+      },
+      {
+        "title": "In South Korea, the return of 'helicopter' parents",
+        "url": "https://www.lemonde.fr/en/intimacy/article/2025/05/02/in-south-korea-the-return-of-helicopter-parents_6740819_310.html"
+      },
+      {
+        "title": "에스엔에스코리아 | 현장 IT 지원·Smart Hands·네트워크 유지보수",
+        "url": "https://snskoreatech.com/ko/"
+      },
+      {
+        "title": "온사이트 : [부업·재택] 병원·전문직 홈페이지 소개 영업 파트너 (수수료 15%) | 더팀스",
+        "url": "https://www.theteams.kr/recruit/wanted/4019192"
+      }
+    ],
+    "limitation": "Merged batch results cannot establish per-query appearances."
+  }
+}

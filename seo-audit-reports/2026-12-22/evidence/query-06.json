@@ -1,0 +1,52 @@
+{
+  "query": "Smart Hands Seoul",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "En Corée du Sud, des centres publics apprennent aux seniors comment apprivoiser les nouvelles technologies",
+        "url": "https://www.lemonde.fr/intimites/article/2026/04/12/en-coree-du-sud-des-centres-publics-apprennent-aux-seniors-comment-apprivoiser-les-nouvelles-technologies_6679527_6190330.html"
+      },
+      {
+        "title": "A South Korean startup captures workers' techniques to develop AI brains for robots",
+        "url": "https://apnews.com/article/c3e00f5264e109b8b767559e9e09c3dc"
+      },
+      {
+        "title": "Seoul Smart шүдний эмнэлэг | Korea Clinic Encyclopedia",
+        "url": "https://koreaclinicwiki.com/mn/clinics/incheon/yeonsu-gu/seoulseumateu-chigwa-uiwon-yeonsu/"
+      },
+      {
+        "title": "Stem Cell Clinic - Gangnam Smart Clinic",
+        "url": "https://gnsmartclinic.com/"
+      },
+      {
+        "title": "Aesthetic clinic",
+        "url": "https://www.apgujeong.clinic/aesthetic-clinics/smart-man-clinic-apgujeong-rodeo"
+      },
+      {
+        "title": "강남·서초 신경과｜양재역 삼성스마트신경과 서울점",
+        "url": "https://www.smartbrain.kr/"
+      },
+      {
+        "title": "BSM Eye Clinic Gangnam, Seoul | SMILE LASIK · LASEK · ICL",
+        "url": "https://www.oklasik.com/eng/"
+      },
+      {
+        "title": "서울스마트안과의원 (2026) | 찐 후기 / 수술비용은 성예사",
+        "url": "https://sungyesa.com/hlist/357129"
+      },
+      {
+        "title": "Visit Info - Gangnam Smart Clinic",
+        "url": "https://gnsmartclinic.com/visit-info/"
+      },
+      {
+        "title": "서울스마트본의원 (2026) | 찐 후기 / 수술비용은 성예사",
+        "url": "https://sungyesa.com/hlist/357075"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

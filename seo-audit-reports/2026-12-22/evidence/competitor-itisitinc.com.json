@@ -1,0 +1,182 @@
+{
+  "domain": "itisitinc.com",
+  "checkedAt": "2026-12-21T20:20:47.943Z",
+  "pages": [
+    {
+      "status": 200,
+      "finalUrl": "https://itisitinc.com/",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 1668,
+      "bytes": 48426,
+      "url": "https://itisitinc.com/",
+      "title": "It's IT Inc. | Mission-Critical IT Infrastructure Partner in Korea",
+      "description": "Korea",
+      "canonical": "https://itisitinc.com/",
+      "h1": [
+        "미션 크리티컬 IT&nbsp;인프라, 믿고&nbsp;맡길&nbsp;수&nbsp;있는 현장&nbsp;파트너'>Korea's Trusted Partner for Mission-Critical IT Infrastructure"
+      ],
+      "h2": [
+        "전체 구축 까지, 현장 엔지니어링'>On-site engineering, from a single ticket to a full build-out",
+        "GPU 랙 , 경험 있는 팀'>Hands that already know GPU racks",
+        "직접 작업한 현장입니다'>Real racks. Our own photos.",
+        "인력 파견 업체 가 아닌, 엔지니어링 파트너'>An engineering partner, not a dispatch vendor",
+        "작업 내용 을 알려주세요'>Tell us the site and the task"
+      ],
+      "hreflang": [
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "https://itisitinc.com/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ko",
+          "href": "https://itisitinc.com/ko/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "x-default",
+          "href": "https://itisitinc.com/"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://itisitinc.com/#top",
+          "anchor": "It's IT"
+        },
+        {
+          "url": "https://itisitinc.com/#services",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://itisitinc.com/#work",
+          "anchor": "Work"
+        },
+        {
+          "url": "https://itisitinc.com/#why",
+          "anchor": "Why us"
+        },
+        {
+          "url": "https://itisitinc.com/#contact",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://itisitinc.com/",
+          "anchor": "EN"
+        },
+        {
+          "url": "https://itisitinc.com/ko/",
+          "anchor": "KO"
+        },
+        {
+          "url": "https://itisitinc.com/#contact",
+          "anchor": "Get a quote"
+        },
+        {
+          "url": "https://itisitinc.com/#contact",
+          "anchor": "Get a quote"
+        },
+        {
+          "url": "https://itisitinc.com/#services",
+          "anchor": "Explore services →"
+        },
+        {
+          "url": "mailto:salespure@itisitinc.com",
+          "anchor": "salespure@itisitinc.com"
+        },
+        {
+          "url": "mailto:servicepure@itisitinc.com",
+          "anchor": "servicepure@itisitinc.com"
+        },
+        {
+          "url": "tel:+821050309335",
+          "anchor": "+82 10-5030-9335"
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "It's IT Inc.",
+          "alternateName": [
+            "잇츠잇",
+            "유한회사 잇츠잇"
+          ],
+          "url": "https://itisitinc.com",
+          "logo": "https://itisitinc.com/images/logo-icon.png",
+          "description": "Smart Hands, data center and managed IT services across Korea, for global IT, trading and enterprise teams.",
+          "foundingDate": "2024-06-19",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "2F, 27, Jeonpo-daero, Nam-gu",
+            "addressLocality": "Busan",
+            "addressCountry": "KR"
+          },
+          "telephone": "+82-10-5030-9335",
+          "email": "salespure@itisitinc.com",
+          "areaServed": {
+            "@type": "Country",
+            "name": "South Korea"
+          },
+          "knowsLanguage": [
+            "ko",
+            "en"
+          ]
+        }
+      ],
+      "textLength": 5660,
+      "korean": true,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "smart hands",
+        "smart hand",
+        "remote hands",
+        "dispatch",
+        "rack",
+        "English",
+        "Korean"
+      ]
+    }
+  ],
+  "discoveredPublicUrls": [
+    "https://itisitinc.com/#top",
+    "https://itisitinc.com/#services",
+    "https://itisitinc.com/#work",
+    "https://itisitinc.com/#why",
+    "https://itisitinc.com/#contact",
+    "https://itisitinc.com/",
+    "https://itisitinc.com/ko/"
+  ],
+  "inventoryLimit": "Homepage links and top-level sitemap only; not a complete site census. Nested sitemap indexes not expanded.",
+  "resources": {
+    "/robots.txt": {
+      "status": 200,
+      "finalUrl": "https://itisitinc.com/robots.txt",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/plain; charset=UTF-8",
+      "elapsedMs": 440,
+      "bytes": 67,
+      "body": "User-agent: *\nAllow: /\n\nSitemap: https://itisitinc.com/sitemap.xml\n"
+    },
+    "/sitemap.xml": {
+      "status": 200,
+      "finalUrl": "https://itisitinc.com/sitemap.xml",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "application/xml",
+      "elapsedMs": 1061,
+      "bytes": 822,
+      "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\">\n  <url>\n    <loc>https://itisitinc.com/</loc>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://itisitinc.com/\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://itisitinc.com/ko/\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://itisitinc.com/\"/>\n    <lastmod>2026-12-15</lastmod>\n  </url>\n  <url>\n    <loc>https://itisitinc.com/ko/</loc>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://itisitinc.com/\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"ko\" href=\"https://itisitinc.com/ko/\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://itisitinc.com/\"/>\n    <lastmod>2026-12-15</lastmod>\n  </url>\n</urlset>\n"
+    }
+  },
+  "unavailable": [
+    "Authenticated rankings",
+    "AI product recommendations",
+    "Backlink totals",
+    "Field CWV",
+    "Private registration verification"
+  ]
+}

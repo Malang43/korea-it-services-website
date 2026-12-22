@@ -1,0 +1,653 @@
+{
+  "domain": "nscglobal.com",
+  "checkedAt": "2026-12-21T20:21:40.606Z",
+  "pages": [
+    {
+      "status": 200,
+      "finalUrl": "https://nscglobal.com/",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 1269,
+      "bytes": 111557,
+      "url": "https://nscglobal.com/",
+      "title": "Home - NSC Global",
+      "description": "NSC provides global IT infrastructure and Last Mile services across 164 countries. With 24/7 support, we supply, deploy, and manage dependable tech environments to help modern enterprises scale and stay secure",
+      "canonical": "https://nscglobal.com/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "h1": [
+        "Powering global digital transformation"
+      ],
+      "h2": [
+        "Four key components. One global delivery model.",
+        "As a Service",
+        "Case Study: Global Retail Enterprise Transforming Connectivity for a Leading European Food Retailer",
+        "Speak to us about global IT support delivery",
+        "Sustainability",
+        "Get in touch"
+      ],
+      "hreflang": [],
+      "links": [
+        {
+          "url": "https://nscglobal.com/",
+          "anchor": "NSC Global"
+        },
+        {
+          "url": "https://nscglobal.com/services/",
+          "anchor": "As a Service"
+        },
+        {
+          "url": "https://nscglobal.com/services/",
+          "anchor": "LMaaS (Last Mile as a Service)"
+        },
+        {
+          "url": "https://nscglobal.com/services/daas-device-as-a-service/",
+          "anchor": "DaaS (Device as a Service)"
+        },
+        {
+          "url": "https://nscglobal.com/services/naas-network-as-a-service/",
+          "anchor": "NaaS (Network as a Service)"
+        },
+        {
+          "url": "https://nscglobal.com/services/iaas-infrastructure-as-a-service/",
+          "anchor": "IaaS (Infrastructure as a Service)"
+        },
+        {
+          "url": "https://nscglobal.com/services/fsaas-field-services-as-a-service/",
+          "anchor": "FSaaS (Field Services as a Service)"
+        },
+        {
+          "url": "https://nscglobal.com/services/daas-device-as-a-service/",
+          "anchor": "Find out more"
+        },
+        {
+          "url": "https://nscglobal.com/services/naas-network-as-a-service/",
+          "anchor": "Find out more"
+        },
+        {
+          "url": "https://nscglobal.com/services/iaas-infrastructure-as-a-service/",
+          "anchor": "Find out more"
+        },
+        {
+          "url": "https://nscglobal.com/services/fsaas-field-services-as-a-service/",
+          "anchor": "Find out more"
+        },
+        {
+          "url": "https://nscglobal.com/#",
+          "anchor": "Capabilities"
+        },
+        {
+          "url": "https://nscglobal.com/professional-services/",
+          "anchor": "Professional Services"
+        },
+        {
+          "url": "https://nscglobal.com/tech-lifecycle/",
+          "anchor": "Tech Lifecycle"
+        },
+        {
+          "url": "https://nscglobal.com/onsite-and-field-services/",
+          "anchor": "Onsite and Field Services"
+        },
+        {
+          "url": "https://nscglobal.com/managed-services/",
+          "anchor": "Managed Services"
+        },
+        {
+          "url": "https://nscglobal.com/professional-services/",
+          "anchor": "Find out more"
+        },
+        {
+          "url": "https://nscglobal.com/tech-lifecycle/",
+          "anchor": "Find out more"
+        },
+        {
+          "url": "https://nscglobal.com/onsite-and-field-services/",
+          "anchor": "Find out more"
+        },
+        {
+          "url": "https://nscglobal.com/managed-services/",
+          "anchor": "Find out more"
+        },
+        {
+          "url": "https://nscglobal.com/#",
+          "anchor": "Insights"
+        },
+        {
+          "url": "https://nscglobal.com/insights/",
+          "anchor": "Insights"
+        },
+        {
+          "url": "https://nscglobal.com/putting-emotion-into-ai-for-real-business-value/",
+          "anchor": "Putting Emotion into AI for Real Business Value"
+        },
+        {
+          "url": "https://nscglobal.com/what-is-infrastructure-as-a-service-iaas/",
+          "anchor": "What is Infrastructure-as-a-Service (IaaS)?"
+        },
+        {
+          "url": "https://nscglobal.com/insights/",
+          "anchor": "News"
+        },
+        {
+          "url": "https://nscglobal.com/how-device-as-a-service-reduces-endpoint-risk/",
+          "anchor": "How Device as a Service Reduces Endpoint Risk"
+        },
+        {
+          "url": "https://nscglobal.com/infrastructure-lifecycle-as-a-service-vs-traditional-it-infrastructure-which-is-better-for-your-enterprise/",
+          "anchor": "ILaaS vs. Traditional IT: Which Is Right for Your Enterprise?"
+        },
+        {
+          "url": "https://nscglobal.com/putting-emotion-into-ai-for-real-business-value/",
+          "anchor": "Find out more"
+        },
+        {
+          "url": "https://nscglobal.com/what-is-infrastructure-as-a-service-iaas/",
+          "anchor": "Find out more"
+        },
+        {
+          "url": "https://nscglobal.com/how-device-as-a-service-reduces-endpoint-risk/",
+          "anchor": "Find out more"
+        },
+        {
+          "url": "https://nscglobal.com/infrastructure-lifecycle-as-a-service-vs-traditional-it-infrastructure-which-is-better-for-your-enterprise/",
+          "anchor": "Find out more"
+        },
+        {
+          "url": "https://nscglobal.com/#",
+          "anchor": "Case Studies"
+        },
+        {
+          "url": "https://nscglobal.com/case-studies/",
+          "anchor": "Case Studies"
+        },
+        {
+          "url": "https://nscglobal.com/case-studies/enhancing-retail-network-resilience-with-solarwinds-hybrid-monitoring/",
+          "anchor": "Global Eyewear Manufacturer"
+        },
+        {
+          "url": "https://nscglobal.com/case-studies/global-telecoms-provider/",
+          "anchor": "Global Telecoms Provider"
+        },
+        {
+          "url": "https://nscglobal.com/case-studies/global-retail-enterprise/",
+          "anchor": "Global Retail Enterprise"
+        },
+        {
+          "url": "https://nscglobal.com/case-studies/german-automotive-company-global-field-service-device-support/",
+          "anchor": "German Automotive Company"
+        },
+        {
+          "url": "https://nscglobal.com/case-studies/enhancing-retail-network-resilience-with-solarwinds-hybrid-monitoring/",
+          "anchor": "Find out more"
+        },
+        {
+          "url": "https://nscglobal.com/case-studies/global-telecoms-provider/",
+          "anchor": "Find out more"
+        },
+        {
+          "url": "https://nscglobal.com/case-studies/global-retail-enterprise/",
+          "anchor": "Find out more"
+        },
+        {
+          "url": "https://nscglobal.com/case-studies/german-automotive-company-global-field-service-device-support/",
+          "anchor": "Find out more"
+        },
+        {
+          "url": "https://nscglobal.com/our-story/",
+          "anchor": "About us"
+        },
+        {
+          "url": "https://nscglobal.com/alliances/",
+          "anchor": "Alliances"
+        },
+        {
+          "url": "https://nscglobal.com/careers/",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://nscglobal.com/contact/",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://nscglobal.com/professional-services/",
+          "anchor": "Discover more"
+        },
+        {
+          "url": "https://nscglobal.com/tech-lifecycle",
+          "anchor": "Discover more"
+        },
+        {
+          "url": "https://nscglobal.com/onsite-and-field-services",
+          "anchor": "Discover more"
+        },
+        {
+          "url": "https://nscglobal.com/managed-services",
+          "anchor": "Discover more"
+        },
+        {
+          "url": "https://nscglobal.com/services/",
+          "anchor": "As a Service"
+        },
+        {
+          "url": "https://nscglobal.com/services/daas-device-as-a-service/",
+          "anchor": "DaaS (Device as a Service)"
+        },
+        {
+          "url": "https://nscglobal.com/services/fsaas-field-services-as-a-service/",
+          "anchor": "FSaaS (Field Services as a Service)"
+        },
+        {
+          "url": "https://nscglobal.com/services/iaas-infrastructure-as-a-service/",
+          "anchor": "IaaS (Infrastructure as a Service)"
+        },
+        {
+          "url": "https://nscglobal.com/services/naas-network-as-a-service/",
+          "anchor": "NaaS (Network as a Service)"
+        },
+        {
+          "url": "https://nscglobal.com/services/daas-device-as-a-service/",
+          "anchor": "Find out more"
+        },
+        {
+          "url": "https://nscglobal.com/services/fsaas-field-services-as-a-service/",
+          "anchor": "Find out more"
+        },
+        {
+          "url": "https://nscglobal.com/services/iaas-infrastructure-as-a-service/",
+          "anchor": "Find out more"
+        },
+        {
+          "url": "https://nscglobal.com/services/naas-network-as-a-service/",
+          "anchor": "Find out more"
+        },
+        {
+          "url": "https://nscglobal.com/case-studies/global-retail-enterprise/",
+          "anchor": "Find out more"
+        },
+        {
+          "url": "https://nscglobal.com/contact/",
+          "anchor": "Speak to Gavin"
+        },
+        {
+          "url": "https://nscglobal.com/environmental-sustainability/",
+          "anchor": "Find out more"
+        },
+        {
+          "url": "https://nscglobal.com/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://nscglobal.com/services/",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://nscglobal.com/insights/",
+          "anchor": "Insights"
+        },
+        {
+          "url": "https://nscglobal.com/case-studies/",
+          "anchor": "Case Studies"
+        },
+        {
+          "url": "https://nscglobal.com/our-story/",
+          "anchor": "About us"
+        },
+        {
+          "url": "https://nscglobal.com/alliances/",
+          "anchor": "Alliances"
+        },
+        {
+          "url": "https://nscglobal.com/alliances/",
+          "anchor": "Alliances"
+        },
+        {
+          "url": "https://nscglobal.com/careers/",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://nscglobal.com/environmental-sustainability/",
+          "anchor": "Sustainability"
+        },
+        {
+          "url": "https://nscglobal.com/contact/",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://nscglobal.com/services/",
+          "anchor": "Overview"
+        },
+        {
+          "url": "https://nscglobal.com/services/daas-device-as-a-service/",
+          "anchor": "DaaS (Device as a Service)"
+        },
+        {
+          "url": "https://nscglobal.com/services/iaas-infrastructure-as-a-service/",
+          "anchor": "IaaS (Infrastructure as a Service)"
+        },
+        {
+          "url": "https://nscglobal.com/services/fsaas-field-services-as-a-service/",
+          "anchor": "FSaaS (Field Services as a Service)"
+        },
+        {
+          "url": "https://nscglobal.com/services/naas-network-as-a-service/",
+          "anchor": "NaaS (Network as a Service)"
+        },
+        {
+          "url": "mailto:enquiries@nscglobal.com",
+          "anchor": "enquiries@nscglobal.com"
+        },
+        {
+          "url": "https://nscglobal.com/modern-slavery-statement/",
+          "anchor": "Modern Slavery Statement"
+        },
+        {
+          "url": "https://nscglobal.com/privacy-statement/",
+          "anchor": "Privacy Statement"
+        },
+        {
+          "url": "https://nscglobal.com/terms-conditions/",
+          "anchor": "Terms &amp; Conditions"
+        },
+        {
+          "url": "https://nscglobal.com/services/",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://nscglobal.com/services/daas-device-as-a-service/",
+          "anchor": "DaaS (Device as a Service)"
+        },
+        {
+          "url": "https://nscglobal.com/services/naas-network-as-a-service/",
+          "anchor": "NaaS (Network as a Service)"
+        },
+        {
+          "url": "https://nscglobal.com/services/iaas-infrastructure-as-a-service/",
+          "anchor": "IaaS (Infrastructure as a Service)"
+        },
+        {
+          "url": "https://nscglobal.com/services/fsaas-field-services-as-a-service/",
+          "anchor": "FSaaS (Field Services as a Service)"
+        },
+        {
+          "url": "https://nscglobal.com/#",
+          "anchor": "Capabilities"
+        },
+        {
+          "url": "https://nscglobal.com/professional-services/",
+          "anchor": "Professional Services"
+        },
+        {
+          "url": "https://nscglobal.com/tech-lifecycle/",
+          "anchor": "Tech Lifecycle"
+        },
+        {
+          "url": "https://nscglobal.com/onsite-and-field-services/",
+          "anchor": "Onsite and Field Services"
+        },
+        {
+          "url": "https://nscglobal.com/managed-services/",
+          "anchor": "Managed Services"
+        },
+        {
+          "url": "https://nscglobal.com/alliances/",
+          "anchor": "Alliances"
+        },
+        {
+          "url": "https://nscglobal.com/insights/",
+          "anchor": "Insights"
+        },
+        {
+          "url": "https://nscglobal.com/putting-emotion-into-ai-for-real-business-value/",
+          "anchor": "Putting Emotion into AI for Real Business Value"
+        },
+        {
+          "url": "https://nscglobal.com/what-is-infrastructure-as-a-service-iaas/",
+          "anchor": "What is Infrastructure-as-a-Service (IaaS)?"
+        },
+        {
+          "url": "https://nscglobal.com/how-device-as-a-service-reduces-endpoint-risk/",
+          "anchor": "How Device as a Service Reduces Endpoint Risk"
+        },
+        {
+          "url": "https://nscglobal.com/infrastructure-lifecycle-as-a-service-vs-traditional-it-infrastructure-which-is-better-for-your-enterprise/",
+          "anchor": "ILaaS vs. Traditional IT: Which Is Right for Your Enterprise?"
+        },
+        {
+          "url": "https://nscglobal.com/case-studies/",
+          "anchor": "Case Studies"
+        },
+        {
+          "url": "https://nscglobal.com/case-studies/german-automotive-company-global-field-service-device-support/",
+          "anchor": "German Automotive Company"
+        },
+        {
+          "url": "https://nscglobal.com/case-studies/global-retail-enterprise/",
+          "anchor": "Global Retail Enterprise"
+        },
+        {
+          "url": "https://nscglobal.com/case-studies/global-telecoms-provider/",
+          "anchor": "Global Telecoms Provider"
+        },
+        {
+          "url": "https://nscglobal.com/our-story/",
+          "anchor": "About us"
+        },
+        {
+          "url": "https://nscglobal.com/alliances/",
+          "anchor": "Alliances"
+        },
+        {
+          "url": "https://nscglobal.com/careers/",
+          "anchor": "Careers"
+        },
+        {
+          "url": "https://nscglobal.com/contact/",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://nscglobal.com/3b4f4349ee569f5d",
+          "anchor": "Secret Link"
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://nscglobal.com/",
+              "url": "https://nscglobal.com/",
+              "name": "Home - NSC Global",
+              "isPartOf": {
+                "@id": "https://nscglobal.com/#website"
+              },
+              "datePublished": "2026-05-19T09:09:14+00:00",
+              "dateModified": "2026-10-12T11:16:49+00:00",
+              "description": "NSC provides global IT infrastructure and Last Mile services across 164 countries. With 24/7 support, we supply, deploy, and manage dependable tech environments to help modern enterprises scale and stay secure",
+              "breadcrumb": {
+                "@id": "https://nscglobal.com/#breadcrumb"
+              },
+              "inLanguage": "en-GB",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://nscglobal.com/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://nscglobal.com/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://nscglobal.com/#website",
+              "url": "https://nscglobal.com/",
+              "name": "NSC Global",
+              "description": "",
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://nscglobal.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-GB"
+            }
+          ]
+        }
+      ],
+      "textLength": 11673,
+      "korean": false,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "smart hands",
+        "smart hand",
+        "field service"
+      ]
+    },
+    {
+      "status": 403,
+      "finalUrl": "https://nscglobal.com/services/fsaas-field-services-as-a-service/",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 2000,
+      "bytes": 6496,
+      "url": "https://nscglobal.com/services/fsaas-field-services-as-a-service/",
+      "title": "\n\t\tNSC Global\t",
+      "h1": [
+        "Access Denied"
+      ],
+      "h2": [],
+      "hreflang": [],
+      "links": [
+        {
+          "url": "javascript:void(0);",
+          "anchor": "retry"
+        },
+        {
+          "url": "javascript:void(0);",
+          "anchor": "retry"
+        }
+      ],
+      "schemas": [],
+      "textLength": 391,
+      "korean": false,
+      "imagesMissingAlt": 0,
+      "terms": []
+    },
+    {
+      "status": 403,
+      "finalUrl": "https://nscglobal.com/onsite-and-field-services/",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 1120,
+      "bytes": 6496,
+      "url": "https://nscglobal.com/onsite-and-field-services/",
+      "title": "\n\t\tNSC Global\t",
+      "h1": [
+        "Access Denied"
+      ],
+      "h2": [],
+      "hreflang": [],
+      "links": [
+        {
+          "url": "javascript:void(0);",
+          "anchor": "retry"
+        },
+        {
+          "url": "javascript:void(0);",
+          "anchor": "retry"
+        }
+      ],
+      "schemas": [],
+      "textLength": 391,
+      "korean": false,
+      "imagesMissingAlt": 0,
+      "terms": []
+    }
+  ],
+  "discoveredPublicUrls": [
+    "https://nscglobal.com/",
+    "https://nscglobal.com/services/",
+    "https://nscglobal.com/services/daas-device-as-a-service/",
+    "https://nscglobal.com/services/naas-network-as-a-service/",
+    "https://nscglobal.com/services/iaas-infrastructure-as-a-service/",
+    "https://nscglobal.com/services/fsaas-field-services-as-a-service/",
+    "https://nscglobal.com/#",
+    "https://nscglobal.com/professional-services/",
+    "https://nscglobal.com/tech-lifecycle/",
+    "https://nscglobal.com/onsite-and-field-services/",
+    "https://nscglobal.com/managed-services/",
+    "https://nscglobal.com/insights/",
+    "https://nscglobal.com/putting-emotion-into-ai-for-real-business-value/",
+    "https://nscglobal.com/what-is-infrastructure-as-a-service-iaas/",
+    "https://nscglobal.com/how-device-as-a-service-reduces-endpoint-risk/",
+    "https://nscglobal.com/infrastructure-lifecycle-as-a-service-vs-traditional-it-infrastructure-which-is-better-for-your-enterprise/",
+    "https://nscglobal.com/case-studies/",
+    "https://nscglobal.com/case-studies/enhancing-retail-network-resilience-with-solarwinds-hybrid-monitoring/",
+    "https://nscglobal.com/case-studies/global-telecoms-provider/",
+    "https://nscglobal.com/case-studies/global-retail-enterprise/",
+    "https://nscglobal.com/case-studies/german-automotive-company-global-field-service-device-support/",
+    "https://nscglobal.com/our-story/",
+    "https://nscglobal.com/alliances/",
+    "https://nscglobal.com/careers/",
+    "https://nscglobal.com/contact/",
+    "https://nscglobal.com/tech-lifecycle",
+    "https://nscglobal.com/onsite-and-field-services",
+    "https://nscglobal.com/managed-services",
+    "https://nscglobal.com/environmental-sustainability/",
+    "https://nscglobal.com/modern-slavery-statement/",
+    "https://nscglobal.com/privacy-statement/",
+    "https://nscglobal.com/terms-conditions/",
+    "https://nscglobal.com/3b4f4349ee569f5d"
+  ],
+  "inventoryLimit": "Homepage links and top-level sitemap only; not a complete site census. Nested sitemap indexes not expanded.",
+  "resources": {
+    "/robots.txt": {
+      "status": 404,
+      "finalUrl": "https://nscglobal.com/robots.txt",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 1693,
+      "bytes": 6496,
+      "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n\t<meta charset=\"UTF-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t\t<title>\n\t\tNSC Global\t</title>\n\t<link rel=\"stylesheet\"\n\t\t\thref=\"https://fonts.bunny.net/css?family=Roboto+Condensed:400,700|Roboto:400,500,300,300italic\">\n\t<link rel=\"stylesheet\" href=\"https://nscglobal.com/wp-content/plugins/wp-defender/assets/css/styles.css\">\n\t<style>\n\t\thtml,\n\t\tbody {\n\t\t\tmargin: 0;\n\t\t\tpadding: 0;\n\t\t}\n\n\t\t.wp-defender {\n\t\t\tdisplay: grid;\n\t\t\tplace-content: center;\n\t\t\tfont-family: Roboto, sans-serif;\n\t\t\tcolor: #000;\n\t\t\tfont-size: 13px;\n\t\t\tline-height: 18px;\n\t\t\tmin-height: 100vh; /* Ensure content fills at least the viewport height */\n\t\t}\n\n\t\t.container {\n\t\t\tdisplay: flex;\n\t\t\tflex-direction: column;\n\t\t\talign-items: center;\n\t\t\tjustify-content: center;\n\t\t\tgap: 30px;\n\t\t\twidth: auto;\n\t\t\tmax-width: 100%; /* Ensure container doesn't overflow on smaller screens */\n\t\t\tpadding: 0 20px; /* Add padding for better readability and spacing */\n\t\t}\n\n\t\t.image,\n\t\t.plugin-icon {\n\t\t\tborder-radius: 50%;\n\t\t\tbackground-repeat: no-repeat;\n\t\t\tbackground-size: contain;\n\t\t\tbackground-position: center;\n\t\t\tmax-width: 100%; /* Ensure image doesn't overflow its container */\n\t\t}\n\n\t\t.image {\n\t\t\twidth: 128px;\n\t\t\theight: 128px;\n\t\t\tbackground-image: url(\"https://nscglobal.com/wp-content/plugins/wp-defender/assets/img/def-stand.svg\");\n\t\t}\n\n\t\t.plugin-icon {\n\t\t\twidth: 30px;\n\t\t\theight: 30px;\n\t\t\tbackground-image: url(\"https://nscglobal.com/wp-content/plugins/wp-defender/assets/img/defender-30.svg\");\n\t\t}\n\n\t\t.powered {\n\t\t\tdisplay: grid;\n\t\t\tjustify-content: center;\n\t\t\tgap: 10px;\n\t\t\tfont-size: 10px;\n\t\t\tcolor: #C0C0C0;\n\t\t\tjustify-items: center;\n\t\t\tpadding: 0 20px;\n\t\t\tmax-width: 100%;\n\t\t}\n\n\t\t.powered strong {\n\t\t\tcolor: #8A8A8A;\n\t\t}\n\n\t\t.locked_page_header {\n\t\t\tcolor: #333333;\n\t\t}\n\n\t\t.message {\n\t\t\ttext-align: center;\n\t\t\tfont-size: 15px;\n\t\t\tline-height: 30px;\n\t\t\tcolor: #666666;\n\t\t}\n\n\t\t#countdown-time {\n\t\t\tfont-weight: bold;\n\t\t\tfont-size: 28px;\n\t\t\tline-height: 40px;\n\t\t\tcolor: #666666;\n\t\t\tdisplay: inline-flex;\n\t\t\tgap: 6px;\n\t\t}\n\n\t\t#remaining-time {\n\t\t\tmargin-left: 10px;\n\t\t}\n\n\t\t.sui-icon-stopwatch::before {\n\t\t\tcolor: inherit !important;\n\t\t\tfont-size: 24px !important;\n\t\t}\n\n\t\t.day-notation {\n\t\t\tfont-weight: normal;\n\t\t}\n\n\t\t#wd_step_show_success .success_icon,\n\t\t#wd_agf_unlock_me_success .success_icon {\n\t\t\twidth: 60px;\n\t\t\theight: 60px;\n\t\t\tmargin: 0 auto;\n\t\t\tbackground-image: url(\"https://nscglobal.com/wp-content/plugins/wp-defender/assets/img/green-icon.svg\");\n\t\t\tbackground-repeat: no-repeat;\n\t\t\tbackground-size: contain;\n\t\t\tbackground-position: center;\n\t\t}\n\n\t</style>\n\t\t\t<link rel=\"stylesheet\" href=\"https://nscglobal.com/wp-content/plugins/wp-defender/assets/css/unlock.css\">\n\t\t<script src=\"https://nscglobal.com/wp-includes/js/jquery/jquery.min.js\"></script>\n\t</head>\n\n<body class=\"sui-2-12-24\">\n<div class=\"wp-defender\">\n\t<div class=\"container\">\n\t\t<div class=\"image\"></div>\t\t<h1 class=\"locked_page_header\">Access Denied</h1>\n\t\t<p class=\"message\" >\n\t\t\tThe administrator has blocked your IP from accessing this website.<br/>Your IP appeared in the AntiBot Global Firewall service. Click on the <strong>AntiBot Unlock Me</strong> button below to unlock yourself.\t\t</p>\n\t\t\t\t\t\t<div class=\"unlock_wrap sui-wrap\">\n\t\t\t\t\t<!--Step#1-->\n\t\t\t\t\t<form id=\"wd_agf_unlock_me_form\">\n\t\t\t\t\t\t<input type=\"checkbox\" id=\"wd_agf_unlock_me_checkbox\"\n\t\t\t\t\t\t\t\tname=\"captcha\"\n\t\t\t\t\t\t\t\tstyle=\"display: none;\">\n\t\t\t\t\t\t<button type=\"button\" id=\"wd_agf_unlock_me\"\n\t\t\t\t\t\t\t\tclass=\"sui-button sui-button-lg sui-button-blue\"\n\t\t\t\t\t\t\t\tdisabled=\"disabled\"\n\t\t\t\t\t\t>\n\t\t\t\t\t\t\t<i class=\"sui-icon-lock\" aria-hidden=\"true\"></i>\n\t\t\t\t\t\t\tAntiBot Unlock Me\t\t\t\t\t\t</button>\n\t\t\t\t\t</form>\n\t\t\t\t\t<!--Step#2-->\n\t\t\t\t\t<div class=\"sui-box unlock_section\" id=\"wd_agf_unlock_me_success\">\n\t\t\t\t\t\t<div class=\"success_icon\"></div>\n\t\t\t\t\t\t<p>\n\t\t\t\t\t\t\tYour IP is removed from the AntiBot Global FIrewall blocklist.\t\t\t\t\t\t</p>\n\t\t\t\t\t</div>\n\t\t\t\t\t<!--Step#3-->\n\t\t\t\t\t<div class=\"sui-box unlock_section\" id=\"wd_agf_unlock_me_fail\">\n\t\t\t\t\t\t<p>\n\t\t\t\t\t\t\tVerification failed. Please <a href=\"javascript:void(0);\" class=\"retry-link\">retry</a>.\t\t\t\t\t\t</p>\n\t\t\t\t\t</div>\n\t\t\t\t\t<!--Step#4-->\n\t\t\t\t\t<div class=\"sui-box unlock_section\" id=\"wd_agf_unlock_me_error\">\n\t\t\t\t\t\t<p>\n\t\t\t\t\t\t\tUnexpected error occurred. Please <a href=\"javascript:void(0);\" class=\"retry-link\">retry</a>.\t\t\t\t\t\t</p>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t<div class=\"powered\">\n\t\t\t<div class=\"plugin-icon\"></div>\n\t\t\t<div>\n\t\t\t\tPowered by\t\t\t\t<strong>Defender</strong>\n\t\t\t</div>\n\t\t</div>\n\t\t</div>\n\n\t<script>\n\t\tlet altcha = {\"algorithm\":\"SHA-256\",\"challenge\":\"ef9d209945758194b554a743cb9d8cc8672dcaaaa8483b963d4878437c1c476f\",\"max_number\":100000,\"salt\":\"faf2426fa31319621178b446?expires=1797884506&\",\"signature\":\"d3180b7d14acfc2daccf6f2bc4cd006f157af20db471374090bdb82f6aa4d30e\"};\n\n\t\tjQuery(function ($) {\n\t\t\tfunction agf_unlock_user(that) {\n\t\t\t\tlet data = altcha;\n\t\t\t\tdata.solution = that.data('solution');\n\t\t\t\tdata.captcha = $('#wd_agf_unlock_me_checkbox').prop('checked') ? 1 : 0;\n\n\t\t\t\t$.ajax({\n\t\t\t\t\ttype: 'POST',\n\t\t\t\t\turl: 'https://nscglobal.com/wp-admin/admin-ajax.php?action=wp_defender/v1/hub/&_def_nonce=3a3e5e0c1f&route=7f29d790b4916777f0a6dc3887e584e5',\n\t\t\t\t\tdata: data,\n\t\t\t\t\tbeforeSend: function () {\n\t\t\t\t\t\tthat.prop('disabled', true);\n\t\t\t\t\t},\n\t\t\t\t\tsuccess: function (response) {\n\t\t\t\t\t\tif (response.success) {\n\t\t\t\t\t\t\t// Enable button.\n\t\t\t\t\t\t\tthat.prop('disabled', false);\n\t\t\t\t\t\t\t// Hide the current step and show the next one.\n\t\t\t\t\t\t\t$('#wd_agf_unlock_me').hide();\n\t\t\t\t\t\t\t$('#wd_agf_unlock_me_success').show();\n\n\t\t\t\t\t\t\tsetTimeout(function() {\n\t\t\t\t\t\t\t\twindow.location.reload(true);\n\t\t\t\t\t\t\t}, 1000);\n\t\t\t\t\t\t} else {\n\t\t\t\t\t\t\t$('#wd_agf_unlock_me').hide();\n\t\t\t\t\t\t\t// If the response has data and the data has a message, show that message in the fail box.\n\t\t\t\t\t\t\t// Otherwise, just show the fail box.\n\t\t\t\t\t\t\tif (response.data && response.data.message) {\n\t\t\t\t\t\t\t\t$('#wd_agf_unlock_me_fail').html(response.data.message).show();\n\t\t\t\t\t\t\t} else {\n\t\t\t\t\t\t\t\t$('#wd_agf_unlock_me_fail').show();\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t}\n\t\t\t\t\t},\n\t\t\t\t\terror: function (e) {\n\t\t\t\t\t\t$('#wd_agf_unlock_me').hide();\n\t\t\t\t\t\t$('#wd_agf_unlock_me_error').show();\n\t\t\t\t\t}\n\t\t\t\t})\n\t\t\t}\n\n\t\t\t$('body').on('click', '#wd_agf_unlock_me', function (e) {\n\t\t\t\te.preventDefault();\n\t\t\t\tagf_unlock_user($(this));\n\t\t\t});\n\n\t\t\t$('body').on('click', '.retry-link', function (e) {\n\t\t\t\twindow.location.reload(true);\n\t\t\t});\n\t\t});\n\t</script>\n\t<script src=\"https://nscglobal.com/wp-content/plugins/wp-defender/assets/js/altcha.js\"></script>\n</body>\n</html>\n"
+    },
+    "/sitemap.xml": {
+      "status": 403,
+      "finalUrl": "https://nscglobal.com/sitemap.xml",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 941,
+      "bytes": 6496,
+      "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n\t<meta charset=\"UTF-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t\t<title>\n\t\tNSC Global\t</title>\n\t<link rel=\"stylesheet\"\n\t\t\thref=\"https://fonts.bunny.net/css?family=Roboto+Condensed:400,700|Roboto:400,500,300,300italic\">\n\t<link rel=\"stylesheet\" href=\"https://nscglobal.com/wp-content/plugins/wp-defender/assets/css/styles.css\">\n\t<style>\n\t\thtml,\n\t\tbody {\n\t\t\tmargin: 0;\n\t\t\tpadding: 0;\n\t\t}\n\n\t\t.wp-defender {\n\t\t\tdisplay: grid;\n\t\t\tplace-content: center;\n\t\t\tfont-family: Roboto, sans-serif;\n\t\t\tcolor: #000;\n\t\t\tfont-size: 13px;\n\t\t\tline-height: 18px;\n\t\t\tmin-height: 100vh; /* Ensure content fills at least the viewport height */\n\t\t}\n\n\t\t.container {\n\t\t\tdisplay: flex;\n\t\t\tflex-direction: column;\n\t\t\talign-items: center;\n\t\t\tjustify-content: center;\n\t\t\tgap: 30px;\n\t\t\twidth: auto;\n\t\t\tmax-width: 100%; /* Ensure container doesn't overflow on smaller screens */\n\t\t\tpadding: 0 20px; /* Add padding for better readability and spacing */\n\t\t}\n\n\t\t.image,\n\t\t.plugin-icon {\n\t\t\tborder-radius: 50%;\n\t\t\tbackground-repeat: no-repeat;\n\t\t\tbackground-size: contain;\n\t\t\tbackground-position: center;\n\t\t\tmax-width: 100%; /* Ensure image doesn't overflow its container */\n\t\t}\n\n\t\t.image {\n\t\t\twidth: 128px;\n\t\t\theight: 128px;\n\t\t\tbackground-image: url(\"https://nscglobal.com/wp-content/plugins/wp-defender/assets/img/def-stand.svg\");\n\t\t}\n\n\t\t.plugin-icon {\n\t\t\twidth: 30px;\n\t\t\theight: 30px;\n\t\t\tbackground-image: url(\"https://nscglobal.com/wp-content/plugins/wp-defender/assets/img/defender-30.svg\");\n\t\t}\n\n\t\t.powered {\n\t\t\tdisplay: grid;\n\t\t\tjustify-content: center;\n\t\t\tgap: 10px;\n\t\t\tfont-size: 10px;\n\t\t\tcolor: #C0C0C0;\n\t\t\tjustify-items: center;\n\t\t\tpadding: 0 20px;\n\t\t\tmax-width: 100%;\n\t\t}\n\n\t\t.powered strong {\n\t\t\tcolor: #8A8A8A;\n\t\t}\n\n\t\t.locked_page_header {\n\t\t\tcolor: #333333;\n\t\t}\n\n\t\t.message {\n\t\t\ttext-align: center;\n\t\t\tfont-size: 15px;\n\t\t\tline-height: 30px;\n\t\t\tcolor: #666666;\n\t\t}\n\n\t\t#countdown-time {\n\t\t\tfont-weight: bold;\n\t\t\tfont-size: 28px;\n\t\t\tline-height: 40px;\n\t\t\tcolor: #666666;\n\t\t\tdisplay: inline-flex;\n\t\t\tgap: 6px;\n\t\t}\n\n\t\t#remaining-time {\n\t\t\tmargin-left: 10px;\n\t\t}\n\n\t\t.sui-icon-stopwatch::before {\n\t\t\tcolor: inherit !important;\n\t\t\tfont-size: 24px !important;\n\t\t}\n\n\t\t.day-notation {\n\t\t\tfont-weight: normal;\n\t\t}\n\n\t\t#wd_step_show_success .success_icon,\n\t\t#wd_agf_unlock_me_success .success_icon {\n\t\t\twidth: 60px;\n\t\t\theight: 60px;\n\t\t\tmargin: 0 auto;\n\t\t\tbackground-image: url(\"https://nscglobal.com/wp-content/plugins/wp-defender/assets/img/green-icon.svg\");\n\t\t\tbackground-repeat: no-repeat;\n\t\t\tbackground-size: contain;\n\t\t\tbackground-position: center;\n\t\t}\n\n\t</style>\n\t\t\t<link rel=\"stylesheet\" href=\"https://nscglobal.com/wp-content/plugins/wp-defender/assets/css/unlock.css\">\n\t\t<script src=\"https://nscglobal.com/wp-includes/js/jquery/jquery.min.js\"></script>\n\t</head>\n\n<body class=\"sui-2-12-24\">\n<div class=\"wp-defender\">\n\t<div class=\"container\">\n\t\t<div class=\"image\"></div>\t\t<h1 class=\"locked_page_header\">Access Denied</h1>\n\t\t<p class=\"message\" >\n\t\t\tThe administrator has blocked your IP from accessing this website.<br/>Your IP appeared in the AntiBot Global Firewall service. Click on the <strong>AntiBot Unlock Me</strong> button below to unlock yourself.\t\t</p>\n\t\t\t\t\t\t<div class=\"unlock_wrap sui-wrap\">\n\t\t\t\t\t<!--Step#1-->\n\t\t\t\t\t<form id=\"wd_agf_unlock_me_form\">\n\t\t\t\t\t\t<input type=\"checkbox\" id=\"wd_agf_unlock_me_checkbox\"\n\t\t\t\t\t\t\t\tname=\"captcha\"\n\t\t\t\t\t\t\t\tstyle=\"display: none;\">\n\t\t\t\t\t\t<button type=\"button\" id=\"wd_agf_unlock_me\"\n\t\t\t\t\t\t\t\tclass=\"sui-button sui-button-lg sui-button-blue\"\n\t\t\t\t\t\t\t\tdisabled=\"disabled\"\n\t\t\t\t\t\t>\n\t\t\t\t\t\t\t<i class=\"sui-icon-lock\" aria-hidden=\"true\"></i>\n\t\t\t\t\t\t\tAntiBot Unlock Me\t\t\t\t\t\t</button>\n\t\t\t\t\t</form>\n\t\t\t\t\t<!--Step#2-->\n\t\t\t\t\t<div class=\"sui-box unlock_section\" id=\"wd_agf_unlock_me_success\">\n\t\t\t\t\t\t<div class=\"success_icon\"></div>\n\t\t\t\t\t\t<p>\n\t\t\t\t\t\t\tYour IP is removed from the AntiBot Global FIrewall blocklist.\t\t\t\t\t\t</p>\n\t\t\t\t\t</div>\n\t\t\t\t\t<!--Step#3-->\n\t\t\t\t\t<div class=\"sui-box unlock_section\" id=\"wd_agf_unlock_me_fail\">\n\t\t\t\t\t\t<p>\n\t\t\t\t\t\t\tVerification failed. Please <a href=\"javascript:void(0);\" class=\"retry-link\">retry</a>.\t\t\t\t\t\t</p>\n\t\t\t\t\t</div>\n\t\t\t\t\t<!--Step#4-->\n\t\t\t\t\t<div class=\"sui-box unlock_section\" id=\"wd_agf_unlock_me_error\">\n\t\t\t\t\t\t<p>\n\t\t\t\t\t\t\tUnexpected error occurred. Please <a href=\"javascript:void(0);\" class=\"retry-link\">retry</a>.\t\t\t\t\t\t</p>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t<div class=\"powered\">\n\t\t\t<div class=\"plugin-icon\"></div>\n\t\t\t<div>\n\t\t\t\tPowered by\t\t\t\t<strong>Defender</strong>\n\t\t\t</div>\n\t\t</div>\n\t\t</div>\n\n\t<script>\n\t\tlet altcha = {\"algorithm\":\"SHA-256\",\"challenge\":\"2148dc6073724321aedb7ef66db67a6d8053ba9dfb397d1d50ea2aaafbc6edff\",\"max_number\":100000,\"salt\":\"b8f25d9f92fc56bc0ec443e9?expires=1797884507&\",\"signature\":\"690a369fda0d488dd0b68edfc5f7d45fcfca799903979c6db9e721c75a88cdcd\"};\n\n\t\tjQuery(function ($) {\n\t\t\tfunction agf_unlock_user(that) {\n\t\t\t\tlet data = altcha;\n\t\t\t\tdata.solution = that.data('solution');\n\t\t\t\tdata.captcha = $('#wd_agf_unlock_me_checkbox').prop('checked') ? 1 : 0;\n\n\t\t\t\t$.ajax({\n\t\t\t\t\ttype: 'POST',\n\t\t\t\t\turl: 'https://nscglobal.com/wp-admin/admin-ajax.php?action=wp_defender/v1/hub/&_def_nonce=3a3e5e0c1f&route=7f29d790b4916777f0a6dc3887e584e5',\n\t\t\t\t\tdata: data,\n\t\t\t\t\tbeforeSend: function () {\n\t\t\t\t\t\tthat.prop('disabled', true);\n\t\t\t\t\t},\n\t\t\t\t\tsuccess: function (response) {\n\t\t\t\t\t\tif (response.success) {\n\t\t\t\t\t\t\t// Enable button.\n\t\t\t\t\t\t\tthat.prop('disabled', false);\n\t\t\t\t\t\t\t// Hide the current step and show the next one.\n\t\t\t\t\t\t\t$('#wd_agf_unlock_me').hide();\n\t\t\t\t\t\t\t$('#wd_agf_unlock_me_success').show();\n\n\t\t\t\t\t\t\tsetTimeout(function() {\n\t\t\t\t\t\t\t\twindow.location.reload(true);\n\t\t\t\t\t\t\t}, 1000);\n\t\t\t\t\t\t} else {\n\t\t\t\t\t\t\t$('#wd_agf_unlock_me').hide();\n\t\t\t\t\t\t\t// If the response has data and the data has a message, show that message in the fail box.\n\t\t\t\t\t\t\t// Otherwise, just show the fail box.\n\t\t\t\t\t\t\tif (response.data && response.data.message) {\n\t\t\t\t\t\t\t\t$('#wd_agf_unlock_me_fail').html(response.data.message).show();\n\t\t\t\t\t\t\t} else {\n\t\t\t\t\t\t\t\t$('#wd_agf_unlock_me_fail').show();\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t}\n\t\t\t\t\t},\n\t\t\t\t\terror: function (e) {\n\t\t\t\t\t\t$('#wd_agf_unlock_me').hide();\n\t\t\t\t\t\t$('#wd_agf_unlock_me_error').show();\n\t\t\t\t\t}\n\t\t\t\t})\n\t\t\t}\n\n\t\t\t$('body').on('click', '#wd_agf_unlock_me', function (e) {\n\t\t\t\te.preventDefault();\n\t\t\t\tagf_unlock_user($(this));\n\t\t\t});\n\n\t\t\t$('body').on('click', '.retry-link', function (e) {\n\t\t\t\twindow.location.reload(true);\n\t\t\t});\n\t\t});\n\t</script>\n\t<script src=\"https://nscglobal.com/wp-content/plugins/wp-defender/assets/js/altcha.js\"></script>\n</body>\n</html>\n"
+    }
+  },
+  "unavailable": [
+    "Authenticated rankings",
+    "AI product recommendations",
+    "Backlink totals",
+    "Field CWV",
+    "Private registration verification"
+  ]
+}

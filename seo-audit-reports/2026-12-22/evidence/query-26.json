@@ -1,0 +1,100 @@
+{
+  "query": "Data center support companies in Korea",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
+        "url": "https://apnews.com/article/890be6683b01f580bd3e483c4ff93b82"
+      },
+      {
+        "title": "BlueIT | IT Field Services & Data Center Support in Korea",
+        "url": "https://www.blueit.kr/"
+      },
+      {
+        "title": "BlueIT | IT Helpdesk, IT Manager & IT Outsourcing · Data Center Support in Korea",
+        "url": "https://blueit.kr/"
+      },
+      {
+        "title": "Data center companies in South Korea: 22 operators",
+        "url": "https://datacentersintel.com/country/south-korea/companies/"
+      },
+      {
+        "title": "Korean nuclear, power equipment and data center companies · one line from generation to the data center | Banseog Search Power · Infrastructure",
+        "url": "https://banseog.co.kr/en/power"
+      },
+      {
+        "title": "It's IT Inc. | Korea Data Center & IT Infrastructure Partner",
+        "url": "https://itisitinc.com/"
+      },
+      {
+        "title": "엣지웍스 EDGEWORKS — 데이터센터 인프라 원스톱 솔루션 | Data Center Infrastructure",
+        "url": "https://www.edgeworks.kr/"
+      },
+      {
+        "title": "Companies · Banseog Power · Infrastructure | Banseog Search",
+        "url": "https://banseog.co.kr/en/power/companies"
+      },
+      {
+        "title": "South Korea Data Center Market Size, Growth, Revenue Report - 2031",
+        "url": "https://www.arizton.com/market-reports/south-korea-data-center-market-investment-analysis"
+      },
+      {
+        "title": "End-to-end Data Center Infrastructure Solutions - GIGABYTE Korea",
+        "url": "https://www.gigabyte.com/kr/topics/data-center"
+      },
+      {
+        "title": "IDC - Colocation, Hosting, On-Premise | CONB",
+        "url": "https://www.conb.co.kr/en/services/IDC.html"
+      },
+      {
+        "title": "Korea Data Communications (KDT IDC) - 3 Neutral Data Centers in Seoul | Colocation · Server Hosting · AI Solutions",
+        "url": "https://aidc.co.kr/en"
+      },
+      {
+        "title": "Colocation South Korea: 47 Facilities, KINX | Reboot Monkey",
+        "url": "https://www.rebootmonkey.com/en/south-korea/colocation"
+      },
+      {
+        "title": "Samsung SDS",
+        "url": "https://image.samsungsds.com/us/resources/__icsFiles/afieldfile/2017/03/31/Infra_biz_brief_EN.pdf?queryString=20231121110921#page=18"
+      },
+      {
+        "title": "NCC-NHN Cloud Center - YouTube",
+        "url": "https://www.youtube.com/watch?v=icydb-W9jQo"
+      },
+      {
+        "title": "PowerPoint 프레젠테이션",
+        "url": "https://www.ktcloud.com/static/pdf/common/ktcloud_Corp_Brochure_Eng_202408.pdf#page=11"
+      },
+      {
+        "title": "Samsung SDS Co., Ltd. - STAR 740271",
+        "url": "https://cloud.samsungsds.com/serviceportal/assets/pdf/ko/certificates_CSA_STAR_Gold.pdf#page=2"
+      },
+      {
+        "title": "PowerPoint 프레젠테이션",
+        "url": "https://www.ktcloud.com/static/pdf/common/ktcloud_Corp_Brochure_Eng_202403.pdf#page=14"
+      },
+      {
+        "title": "Samsung Electronics to acquire data center cooling tech company Modexus for $14.5B",
+        "url": "https://apnews.com/article/6f897850e8d41fbd6f91d18fe3371768"
+      },
+      {
+        "title": "OpenAI announces partnerships with South Korean chip giants over Stargate project",
+        "url": "https://apnews.com/article/a65fd1a21a8587c991cc30b94b1dfe89"
+      },
+      {
+        "title": "NHN Cloud hit with malware through a vulnerability in Nvidia GPU software, but Korean cloud provider says no data stolen",
+        "url": "https://www.techradar.com/pro/security/nhn-cloud-hit-with-malware-through-a-vulnerability-in-nvidia-gpu-software-but-korean-cloud-provider-says-no-data-stolen"
+      },
+      {
+        "title": "Moving beyond chips and screens: Samsung joins Nvidia and KKR in a massive $1 billion data center infrastructure deal",
+        "url": "https://www.techradar.com/pro/moving-beyond-chips-and-screens-samsung-joins-nvidia-and-kkr-in-a-massive-usd1b-data-center-infrastructure-deal"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

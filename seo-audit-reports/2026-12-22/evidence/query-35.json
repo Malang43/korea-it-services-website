@@ -1,0 +1,60 @@
+{
+  "query": "Where can I book an onsite IT technician in Busan?",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "IT and AV Services & Solutions in South Korea | systemsGo",
+        "url": "https://systemsgo.asia/seoul/"
+      },
+      {
+        "title": "전화 및 방문상담 | 가우테크",
+        "url": "https://gautech.net/04/02.php"
+      },
+      {
+        "title": "이진씨엔에스 > 회사소개",
+        "url": "https://www.ejincns.co.kr/homepage/company/company.do"
+      },
+      {
+        "title": "정보와기술(주)",
+        "url": "https://www.lgit.co.kr/page/page_en_2_1.php"
+      },
+      {
+        "title": "Korea On-site IT Support & Smart Hands | SNS KOREA",
+        "url": "https://www.snskoreatech.com/"
+      },
+      {
+        "title": "Onsite IT Support - Services & Company Info",
+        "url": "https://clutch.co/profile/onsite-it-support"
+      },
+      {
+        "title": "Contact SNS KOREA | Request IT Support in Korea",
+        "url": "https://www.snskoreatech.com/contact.php"
+      },
+      {
+        "title": "IT Support Services in Korea | SNS KOREA",
+        "url": "https://snskoreatech.com/services.php"
+      },
+      {
+        "title": "현장컴퓨터수리 - 해운대컴아저씨",
+        "url": "https://genepc.kr/%ED%98%84%EC%9E%A5%EC%BB%B4%ED%93%A8%ED%84%B0%EC%88%98%EB%A6%AC/"
+      },
+      {
+        "title": "Korea On-site IT Support & Smart Hands | SNS KOREA",
+        "url": "https://snskoreatech.com/"
+      },
+      {
+        "title": "BlueIT | IT Helpdesk, IT Manager & IT Outsourcing · Data Center Support in Korea",
+        "url": "https://blueit.kr/"
+      },
+      {
+        "title": "Field Support Experience | SNS KOREA",
+        "url": "https://snskoreatech.com/clients.php"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

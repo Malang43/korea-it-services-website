@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-12-22T02:54:01.067Z",
+  "sourceRevisionBefore": "da36ca8bcbfdb17e9e2a189a65176d331389f224",
+  "buildId": "heuZPIrSjI_bfw5pBE_Q1",
+  "htmlPages": 106,
+  "htmlFailures": [],
+  "brokenLinks": [],
+  "profileCount": 20,
+  "staticSitemapUrls": 104,
+  "browserViews": 18,
+  "extraViews": 36,
+  "browserFailures": [],
+  "extraErrors": [],
+  "browserErrors": [],
+  "axeScans": 12,
+  "axeViolations": [],
+  "interactionsPassed": true,
+  "apiWrites": 0,
+  "unitPassed": true,
+  "clientAssetsScanned": 24,
+  "pushed": false,
+  "deployed": false
+}

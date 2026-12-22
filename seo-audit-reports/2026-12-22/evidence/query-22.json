@@ -1,0 +1,108 @@
+{
+  "query": "IT field service providers in South Korea",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "It's IT Inc. | Korea Data Center & IT Infrastructure Partner",
+        "url": "https://itisitinc.com/"
+      },
+      {
+        "title": "BlueIT | IT Field Services & Data Center Support in Korea",
+        "url": "https://www.blueit.kr/"
+      },
+      {
+        "title": "BlueIT | IT Helpdesk, IT Manager & IT Outsourcing · Data Center Support in Korea",
+        "url": "https://blueit.kr/"
+      },
+      {
+        "title": "IT and AV Services & Solutions in South Korea | systemsGo",
+        "url": "https://systemsgo.asia/seoul/"
+      },
+      {
+        "title": "Retailers | IT Remotehands Service",
+        "url": "https://retailersinternational.co.kr/"
+      },
+      {
+        "title": "Field Support Experience | SNS KOREA",
+        "url": "https://snskoreatech.com/clients.php"
+      },
+      {
+        "title": "Managed IT Field Engineering in Korea | Kdatacenter",
+        "url": "https://www.kdatacenter.com/managed-hosting"
+      },
+      {
+        "title": "Korea On-site IT Support & Smart Hands | SNS KOREA",
+        "url": "https://www.snskoreatech.com/"
+      },
+      {
+        "title": "Onsite It Support - to Seoul, South Korea | Kompass",
+        "url": "https://kr.kompass.com/c/onsite-it-support/kr103739/"
+      },
+      {
+        "title": "Korea On-site IT Support & Smart Hands | SNS KOREA",
+        "url": "https://snskoreatech.com/"
+      },
+      {
+        "title": "IT 지원 서비스 | 에스엔에스코리아",
+        "url": "https://snskoreatech.com/ko/services.php"
+      },
+      {
+        "title": "IT Support Services in Korea | SNS KOREA",
+        "url": "https://www.snskoreatech.com/services.php"
+      },
+      {
+        "title": "CX_MAIN SERVICE",
+        "url": "https://www.trans-cosmos.co.kr/file/TCK_Brochure_241018.pdf#page=6"
+      },
+      {
+        "title": "IT Outsourcing은",
+        "url": "https://www.sk-inc.com/_UPLOAD/SUST/f302f18e-584f-4e14-b8e8-d8249d6ef314.pdf#page=100"
+      },
+      {
+        "title": "IT Outsourcing은",
+        "url": "https://sk-inc.com/_UPLOAD/SUST/ff704ac5-2d63-4a51-853e-ef95e26383be.pdf#page=100"
+      },
+      {
+        "title": "CX_MAIN SERVICE",
+        "url": "https://www.trans-cosmos.co.kr/file/TCK_%20Brochure_240314.pdf#page=6"
+      },
+      {
+        "title": "IT Outsour",
+        "url": "https://www.sk-inc.com/_UPLOAD/SUST/ff704ac5-2d63-4a51-853e-ef95e26383be.pdf#page=100"
+      },
+      {
+        "title": "IT Outsourcing은",
+        "url": "https://sk-incorp.co.kr/_UPLOAD/SUST/f302f18e-584f-4e14-b8e8-d8249d6ef314.pdf#page=100"
+      },
+      {
+        "title": "What is a managed IT service?",
+        "url": "https://www.itpro.com/business-operations/31711/what-is-a-managed-it-service"
+      },
+      {
+        "title": "Samsung workers rally in South Korea, demanding higher pay and threatening to strike",
+        "url": "https://apnews.com/article/38e7a5030d3688850d3e8d8baf240f58"
+      },
+      {
+        "title": "KT Skylife Taps Ateme for Upgrades to Its National Terrestrial Service",
+        "url": "https://www.tvtechnology.com/news/kt-skylife-taps-ateme-for-upgrades-to-its-national-terrestrial-service"
+      },
+      {
+        "title": "A South Korean startup captures workers' techniques to develop AI brains for robots",
+        "url": "https://apnews.com/article/c3e00f5264e109b8b767559e9e09c3dc"
+      },
+      {
+        "title": "SK Telecom hit with $97 million fine over massive data leak",
+        "url": "https://www.techradar.com/pro/security/sk-telecom-hit-with-usd97-million-fine-over-massive-data-leak"
+      },
+      {
+        "title": "후지필름BI만의 IT 문제 해결 및 운영 관리 서비스 – IT Expert Services - YouTube",
+        "url": "https://www.youtube.com/watch?v=Dd3L13PkvrU"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

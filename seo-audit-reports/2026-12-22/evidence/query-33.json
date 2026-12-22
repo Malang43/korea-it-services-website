@@ -1,0 +1,56 @@
+{
+  "query": "Network deployment companies in South Korea",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "Data centers, switches in the regions where Telecom operates - Telecom Infrastructure Partners",
+        "url": "https://telecom-ip.dk/data-centers-switches-in-the-regions-where-telecom-operates/"
+      },
+      {
+        "title": "Connectivity to and within Korea | Epsilon Telecommunications",
+        "url": "https://epsilontel.com/solutions/connectivity-to-korea/"
+      },
+      {
+        "title": "Case Study on Industrial 5G Service of Sejong Telecom in Korea",
+        "url": "https://blog.privatenetworks.technology/2023/04/case-study-on-industrial-5g-service-of.html"
+      },
+      {
+        "title": "Find Wired and Wireless Telecommunications (except Satellite) companies in Korea (South) - Dun & Bradstreet",
+        "url": "https://www.dnb.com/business-directory/kr/wired-and-wireless-telecommunications-%28except-satellite%29/employees-1-24/companies"
+      },
+      {
+        "title": "# Private 5G Case Study in Korea: (3) TLB Cluster",
+        "url": "https://edgeqbit.com/wp-content/uploads/2024/01/Netmanias-2024-Private-5G-in-Korea.pdf#page=23"
+      },
+      {
+        "title": "Private 5G Network Deployment Status by Region in South Korea | NETMANIAS",
+        "url": "https://www.netmanias.com/en/post/oneshot/16562/5g-private-5g/private-5g-network-deployment-status-by-region-in-south-korea"
+      },
+      {
+        "title": "Korea Surpasses 100 Private 5G Deployments — Accelerating the Shift Toward Smart Industries | NETMANIAS",
+        "url": "https://www.netmanias.com/en/?id=blog&m=view&no=16459&stext=server-based+EPC"
+      },
+      {
+        "title": "KT Skylife Taps Ateme for Upgrades to Its National Terrestrial Service",
+        "url": "https://www.tvtechnology.com/news/kt-skylife-taps-ateme-for-upgrades-to-its-national-terrestrial-service"
+      },
+      {
+        "title": "South Korea's telecom giants surprise 7 million users with unlimited, universal internet - net access declared a 'basic telecommunications right,' 400 Kbps data after monthly plans run out",
+        "url": "https://www.tomshardware.com/tech-industry/south-koreas-three-major-carriers-introduce-400-kbps-data-for-all"
+      },
+      {
+        "title": "China's Huawei to enter South Korean AI chip market with new Atlas SuperPods, clusters pack 8,192 Ascend 950 accelerators per deployment - reportedly challenges Nvidia dominance with 'tripled inference performance' of H20 at one-quarter the cost",
+        "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-to-enter-south-korean-ai-chip-market-with-new-atlas-superpods-clusters-pack-8-192-ascend-950-accelerators-per-deployment-reportedly-challenges-nvidia-dominance-with-tripled-inference-performance-of-h20-at-one-quarter-the-cost"
+      },
+      {
+        "title": "기업 네트워크 고민, KT GiGA office N으로 유연하게 해결하세요! - YouTube",
+        "url": "https://www.youtube.com/watch?v=PSkC1i_lW8E"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

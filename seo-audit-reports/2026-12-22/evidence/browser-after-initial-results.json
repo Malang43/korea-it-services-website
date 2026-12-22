@@ -1,0 +1,325 @@
+{
+  "mode": "after",
+  "base": "http://127.0.0.1:3110",
+  "checkedAt": "2026-12-22T02:42:32.911Z",
+  "method": "Headless local Chromium; one unthrottled observation per page/viewport, not field CWV or Lighthouse. API writes blocked.",
+  "rows": [
+    {
+      "path": "/",
+      "width": 390,
+      "status": 200,
+      "h1": [
+        "Onsite IT Support.Smart Hands in South Korea."
+      ],
+      "title": "Onsite IT Support & Smart Hands in South Korea | Onsite IT Desk",
+      "description": "Book local IT engineers in South Korea for Smart Hands, Remote Hands, data center support, rack and stack and network deployment. Availability confirmed manually.",
+      "scrollWidth": 390,
+      "viewport": 390,
+      "lcp": 1628,
+      "cls": 0.00023383252539242846,
+      "requests": 28,
+      "transferBytes": 510775,
+      "accessibility": []
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "status": 200,
+      "h1": [
+        "Onsite IT Support.Smart Hands in South Korea."
+      ],
+      "title": "Onsite IT Support & Smart Hands in South Korea | Onsite IT Desk",
+      "description": "Book local IT engineers in South Korea for Smart Hands, Remote Hands, data center support, rack and stack and network deployment. Availability confirmed manually.",
+      "scrollWidth": 768,
+      "viewport": 768,
+      "lcp": 1148,
+      "cls": 0.000673558691135734,
+      "requests": 28,
+      "transferBytes": 510775
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "h1": [
+        "Onsite IT Support.Smart Hands in South Korea."
+      ],
+      "title": "Onsite IT Support & Smart Hands in South Korea | Onsite IT Desk",
+      "description": "Book local IT engineers in South Korea for Smart Hands, Remote Hands, data center support, rack and stack and network deployment. Availability confirmed manually.",
+      "scrollWidth": 1440,
+      "viewport": 1440,
+      "lcp": 524,
+      "cls": 0,
+      "requests": 29,
+      "transferBytes": 620185,
+      "accessibility": []
+    },
+    {
+      "path": "/ko/",
+      "width": 390,
+      "status": 200,
+      "h1": [
+        "현장 IT 지원.대한민국 스마트 핸즈."
+      ],
+      "title": "한국 현장 IT 지원 · 스마트 핸즈 | Onsite IT Desk",
+      "description": "해외 기업, MSP, 기업 IT팀을 위한 한국 현장 IT 지원, 스마트 핸즈, 네트워크 설치 및 엔지니어 파견 요청. 범위와 일정은 담당자 확인 후 확정합니다.",
+      "scrollWidth": 390,
+      "viewport": 390,
+      "lcp": 704,
+      "cls": 0,
+      "requests": 29,
+      "transferBytes": 2652535,
+      "accessibility": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "targets": [
+            [
+              ".ep-tech-track > div:nth-child(1) > span:nth-child(2)"
+            ],
+            [
+              ".ep-tech-track > div:nth-child(1) > span:nth-child(3)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/ko/",
+      "width": 768,
+      "status": 200,
+      "h1": [
+        "현장 IT 지원.대한민국 스마트 핸즈."
+      ],
+      "title": "한국 현장 IT 지원 · 스마트 핸즈 | Onsite IT Desk",
+      "description": "해외 기업, MSP, 기업 IT팀을 위한 한국 현장 IT 지원, 스마트 핸즈, 네트워크 설치 및 엔지니어 파견 요청. 범위와 일정은 담당자 확인 후 확정합니다.",
+      "scrollWidth": 768,
+      "viewport": 768,
+      "lcp": 780,
+      "cls": 0.001266650255367036,
+      "requests": 29,
+      "transferBytes": 2652535
+    },
+    {
+      "path": "/ko/",
+      "width": 1440,
+      "status": 200,
+      "h1": [
+        "현장 IT 지원.대한민국 스마트 핸즈."
+      ],
+      "title": "한국 현장 IT 지원 · 스마트 핸즈 | Onsite IT Desk",
+      "description": "해외 기업, MSP, 기업 IT팀을 위한 한국 현장 IT 지원, 스마트 핸즈, 네트워크 설치 및 엔지니어 파견 요청. 범위와 일정은 담당자 확인 후 확정합니다.",
+      "scrollWidth": 1440,
+      "viewport": 1440,
+      "lcp": 1024,
+      "cls": 0.00299638345878259,
+      "requests": 30,
+      "transferBytes": 2761945,
+      "accessibility": []
+    },
+    {
+      "path": "/services/remote-smart-hands/",
+      "width": 390,
+      "status": 200,
+      "h1": [
+        "Smart Hands and Remote Hands Support in South Korea"
+      ],
+      "title": "Smart Hands & Remote Hands in South Korea | Onsite IT Desk",
+      "description": "Book Smart Hands and Remote Hands in South Korea for data center checks, console connections and hardware replacement. Scope and availability confirmed manually.",
+      "scrollWidth": 390,
+      "viewport": 390,
+      "lcp": 372,
+      "cls": 0,
+      "requests": 24,
+      "transferBytes": 379704,
+      "accessibility": []
+    },
+    {
+      "path": "/services/remote-smart-hands/",
+      "width": 768,
+      "status": 200,
+      "h1": [
+        "Smart Hands and Remote Hands Support in South Korea"
+      ],
+      "title": "Smart Hands & Remote Hands in South Korea | Onsite IT Desk",
+      "description": "Book Smart Hands and Remote Hands in South Korea for data center checks, console connections and hardware replacement. Scope and availability confirmed manually.",
+      "scrollWidth": 768,
+      "viewport": 768,
+      "lcp": 544,
+      "cls": 0,
+      "requests": 24,
+      "transferBytes": 374674
+    },
+    {
+      "path": "/services/remote-smart-hands/",
+      "width": 1440,
+      "status": 200,
+      "h1": [
+        "Smart Hands and Remote Hands Support in South Korea"
+      ],
+      "title": "Smart Hands & Remote Hands in South Korea | Onsite IT Desk",
+      "description": "Book Smart Hands and Remote Hands in South Korea for data center checks, console connections and hardware replacement. Scope and availability confirmed manually.",
+      "scrollWidth": 1440,
+      "viewport": 1440,
+      "lcp": 520,
+      "cls": 0,
+      "requests": 24,
+      "transferBytes": 379704,
+      "accessibility": []
+    },
+    {
+      "path": "/ko/services/remote-smart-hands/",
+      "width": 390,
+      "status": 200,
+      "h1": [
+        "한국 스마트 핸즈 및 리모트 핸즈 지원"
+      ],
+      "title": "한국 스마트 핸즈 · 리모트 핸즈 | Onsite IT Desk",
+      "description": "서울 및 한국 현장 스마트 핸즈를 요청하세요. 콘솔 연결, 장비 점검, 작업 지침 수행과 문서 인수인계를 원격 IT팀과 협의합니다. 범위는 담당자가 확인합니다.",
+      "scrollWidth": 390,
+      "viewport": 390,
+      "lcp": 1084,
+      "cls": 0.07290489878542511,
+      "requests": 25,
+      "transferBytes": 2521464,
+      "accessibility": []
+    },
+    {
+      "path": "/ko/services/remote-smart-hands/",
+      "width": 768,
+      "status": 200,
+      "h1": [
+        "한국 스마트 핸즈 및 리모트 핸즈 지원"
+      ],
+      "title": "한국 스마트 핸즈 · 리모트 핸즈 | Onsite IT Desk",
+      "description": "서울 및 한국 현장 스마트 핸즈를 요청하세요. 콘솔 연결, 장비 점검, 작업 지침 수행과 문서 인수인계를 원격 IT팀과 협의합니다. 범위는 담당자가 확인합니다.",
+      "scrollWidth": 768,
+      "viewport": 768,
+      "lcp": 704,
+      "cls": 0,
+      "requests": 25,
+      "transferBytes": 2516434
+    },
+    {
+      "path": "/ko/services/remote-smart-hands/",
+      "width": 1440,
+      "status": 200,
+      "h1": [
+        "한국 스마트 핸즈 및 리모트 핸즈 지원"
+      ],
+      "title": "한국 스마트 핸즈 · 리모트 핸즈 | Onsite IT Desk",
+      "description": "서울 및 한국 현장 스마트 핸즈를 요청하세요. 콘솔 연결, 장비 점검, 작업 지침 수행과 문서 인수인계를 원격 IT팀과 협의합니다. 범위는 담당자가 확인합니다.",
+      "scrollWidth": 1440,
+      "viewport": 1440,
+      "lcp": 672,
+      "cls": 0,
+      "requests": 25,
+      "transferBytes": 2521464,
+      "accessibility": []
+    },
+    {
+      "path": "/services/onsite-it-field-engineering/",
+      "width": 390,
+      "status": 200,
+      "h1": [
+        "Onsite IT Support and Field Engineering in South Korea"
+      ],
+      "title": "Onsite IT Support & Field Services in Korea | Onsite IT Desk",
+      "description": "Request onsite IT support and IT engineer dispatch in South Korea for installations, hardware break/fix and planned maintenance. Scope and schedule confirmed manually.",
+      "scrollWidth": 390,
+      "viewport": 390,
+      "lcp": 872,
+      "cls": 0.0001493836565096953,
+      "requests": 24,
+      "transferBytes": 396914,
+      "accessibility": []
+    },
+    {
+      "path": "/services/onsite-it-field-engineering/",
+      "width": 768,
+      "status": 200,
+      "h1": [
+        "Onsite IT Support and Field Engineering in South Korea"
+      ],
+      "title": "Onsite IT Support & Field Services in Korea | Onsite IT Desk",
+      "description": "Request onsite IT support and IT engineer dispatch in South Korea for installations, hardware break/fix and planned maintenance. Scope and schedule confirmed manually.",
+      "scrollWidth": 768,
+      "viewport": 768,
+      "lcp": 392,
+      "cls": 0,
+      "requests": 24,
+      "transferBytes": 410386
+    },
+    {
+      "path": "/services/onsite-it-field-engineering/",
+      "width": 1440,
+      "status": 200,
+      "h1": [
+        "Onsite IT Support and Field Engineering in South Korea"
+      ],
+      "title": "Onsite IT Support & Field Services in Korea | Onsite IT Desk",
+      "description": "Request onsite IT support and IT engineer dispatch in South Korea for installations, hardware break/fix and planned maintenance. Scope and schedule confirmed manually.",
+      "scrollWidth": 1440,
+      "viewport": 1440,
+      "lcp": 360,
+      "cls": 0,
+      "requests": 24,
+      "transferBytes": 396914,
+      "accessibility": []
+    },
+    {
+      "path": "/ko/services/onsite-it-field-engineering/",
+      "width": 390,
+      "status": 200,
+      "h1": [
+        "한국 현장 IT 지원 및 엔지니어 파견"
+      ],
+      "title": "한국 현장 IT 지원 · 엔지니어 파견 | Onsite IT Desk",
+      "description": "한국 현장 IT 지원과 엔지니어 파견을 요청하세요. 장비 설치, 하드웨어 장애 점검 및 정기 유지보수의 작업 범위와 일정을 담당자가 확인합니다.",
+      "scrollWidth": 390,
+      "viewport": 390,
+      "lcp": 720,
+      "cls": 0,
+      "requests": 24,
+      "transferBytes": 480686,
+      "accessibility": []
+    },
+    {
+      "path": "/ko/services/onsite-it-field-engineering/",
+      "width": 768,
+      "status": 200,
+      "h1": [
+        "한국 현장 IT 지원 및 엔지니어 파견"
+      ],
+      "title": "한국 현장 IT 지원 · 엔지니어 파견 | Onsite IT Desk",
+      "description": "한국 현장 IT 지원과 엔지니어 파견을 요청하세요. 장비 설치, 하드웨어 장애 점검 및 정기 유지보수의 작업 범위와 일정을 담당자가 확인합니다.",
+      "scrollWidth": 768,
+      "viewport": 768,
+      "lcp": 824,
+      "cls": 0.0003476589777022737,
+      "requests": 24,
+      "transferBytes": 494158
+    },
+    {
+      "path": "/ko/services/onsite-it-field-engineering/",
+      "width": 1440,
+      "status": 200,
+      "h1": [
+        "한국 현장 IT 지원 및 엔지니어 파견"
+      ],
+      "title": "한국 현장 IT 지원 · 엔지니어 파견 | Onsite IT Desk",
+      "description": "한국 현장 IT 지원과 엔지니어 파견을 요청하세요. 장비 설치, 하드웨어 장애 점검 및 정기 유지보수의 작업 범위와 일정을 담당자가 확인합니다.",
+      "scrollWidth": 1440,
+      "viewport": 1440,
+      "lcp": 816,
+      "cls": 0,
+      "requests": 24,
+      "transferBytes": 480686,
+      "accessibility": []
+    }
+  ],
+  "errors": [],
+  "failures": [
+    "Accessibility /ko/ 390"
+  ]
+}

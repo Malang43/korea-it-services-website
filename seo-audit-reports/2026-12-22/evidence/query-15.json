@@ -1,0 +1,48 @@
+{
+  "query": "Remote and Smart Hands Korea",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "Smart Hands | Roboworks",
+        "url": "https://www.roboworks.net/store/p/smarthands"
+      },
+      {
+        "title": "에스엔에스코리아 | 현장 IT 지원·Smart Hands·네트워크 유지보수",
+        "url": "https://snskoreatech.com/ko/"
+      },
+      {
+        "title": "Smart Hands - Left & Right Hands - RobotShop",
+        "url": "https://eu.robotshop.com/products/roboworks-smart-hands-left-right-hands/"
+      },
+      {
+        "title": "A South Korean startup captures workers' techniques to develop AI brains for robots",
+        "url": "https://apnews.com/article/c3e00f5264e109b8b767559e9e09c3dc"
+      },
+      {
+        "title": "마이콜님의 웹사이트",
+        "url": "https://shinmik27443.imweb.me/115"
+      },
+      {
+        "title": "REHA HOMECARE(홈케어·재활·복지전시회)",
+        "url": "https://www.rehahomecare.com/en/visitor/exhi_prodview.asp?idx=1690&ref_idx=1329"
+      },
+      {
+        "title": "Motion Capture Glove | Refind 리파인주식회사",
+        "url": "https://www.refind.kr/eng/products/robot-hand/motion-capture-glove"
+      },
+      {
+        "title": "Handle Remote by Songeun Ju | International Design Awards™ Winners",
+        "url": "https://www.idesignawards.com/social/zoom.php?count=0&eid=9-63169-25&mode="
+      },
+      {
+        "title": "Korean AI Evaluation Specialist (South Korea) at Handshake",
+        "url": "https://www.remoty.work/jobs/158943/"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "query": "IT Field Services Korea",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "BlueIT | IT Field Services & Data Center Support in Korea",
+        "url": "https://www.blueit.kr/"
+      },
+      {
+        "title": "It's IT Inc. | Korea Data Center & IT Infrastructure Partner",
+        "url": "https://itisitinc.com/"
+      },
+      {
+        "title": "JS Network Operations IT Field Engineer (Busan) — 부산, 대한민국 | LinkedIn 채용공고",
+        "url": "https://kr.linkedin.com/jobs/view/it-field-engineer-busan-at-js-network-operations-4301119430"
+      },
+      {
+        "title": "BlueIT | IT Helpdesk, IT Manager & IT Outsourcing · Data Center Support in Korea",
+        "url": "https://blueit.kr/"
+      },
+      {
+        "title": "SmartField Tech DESKTOP SUPPORT ENGINEER / TECHNICIAN — 서울 | LinkedIn 채용공고",
+        "url": "https://kr.linkedin.com/jobs/view/desktop-support-engineer-technician-at-smartfield-tech-4499934851"
+      },
+      {
+        "title": "[글로벌 항공기업/시청역] IT Field Engineer 채용 - 퍼솔코리아, 퍼솔코리아 유한회사, PERSOL Korea, Ltd - 피플앤잡",
+        "url": "https://www.peoplenjob.com/jobs/6274584"
+      },
+      {
+        "title": "Vgate",
+        "url": "https://vgate.co.kr/en/service/itbuild.php"
+      },
+      {
+        "title": "Onsite It Support - to Seoul, South Korea | Kompass",
+        "url": "https://kr.kompass.com/c/onsite-it-support/kr103739/"
+      },
+      {
+        "title": "IT Depot - Seoul - AVASO Federal Solutions",
+        "url": "https://kr.trabajo.org/job-4112-3e7faa551fbada0560c5d6d64974a221"
+      },
+      {
+        "title": "Preferable - Crafting Careers IT Field System/EUC/Desktop/Network/Service Desk/Infra Support — 경기도, 대한민국 | LinkedIn 채용공고",
+        "url": "https://kr.linkedin.com/jobs/view/it-field-system-euc-desktop-network-service-desk-infra-support-at-preferable-crafting-careers-4428686807"
+      },
+      {
+        "title": "Preferable - Crafting Careers hiring IT Field Engineer / Technician - System / EUC / Desktop / Network / Service Desk / Help desk / Infra Onsite Support in Busan, Busan, South Korea | LinkedIn",
+        "url": "https://www.linkedin.com/jobs/view/it-field-engineer-technician-system-euc-desktop-network-service-desk-help-desk-infra-onsite-support-at-preferable-crafting-careers-4417029603"
+      },
+      {
+        "title": "Field workforce exodus threatens global infrastructure",
+        "url": "https://www.techradar.com/pro/field-workforce-exodus-threatens-global-infrastructure"
+      },
+      {
+        "title": "How North Korea's IT army is hacking the global job market",
+        "url": "https://www.axios.com/2025/08/19/north-korea-it-worker-fraud-fortune-500"
+      },
+      {
+        "title": "North Korea expands fraudulent job resumes to target marketing, sales, and medical sector",
+        "url": "https://www.techradar.com/pro/security/north-korea-expands-fraudulent-job-resumes-to-target-marketing-sales-and-medical-sector"
+      },
+      {
+        "title": "A South Korean startup captures workers' techniques to develop AI brains for robots",
+        "url": "https://apnews.com/article/c3e00f5264e109b8b767559e9e09c3dc"
+      },
+      {
+        "title": "후지필름BI만의 IT 문제 해결 및 운영 관리 서비스 – IT Expert Services - YouTube",
+        "url": "https://www.youtube.com/watch?v=Dd3L13PkvrU"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

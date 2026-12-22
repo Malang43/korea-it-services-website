@@ -1,0 +1,492 @@
+{
+  "domain": "global.ntt",
+  "checkedAt": "2026-12-21T20:21:39.016Z",
+  "pages": [
+    {
+      "status": 200,
+      "finalUrl": "https://www.global.ntt/",
+      "redirected": true,
+      "xRobots": null,
+      "contentType": "text/html",
+      "elapsedMs": 1938,
+      "bytes": 63287,
+      "url": "https://www.global.ntt/",
+      "title": "NTT, Inc. – Driving Innovation for a Sustainable Future",
+      "description": "NTT drives innovation globally with human-centered technology, creating a connected future for people and communities.",
+      "canonical": "https://www.global.ntt/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "h1": [
+        "Innovating a Sustainable Future for People and Planet"
+      ],
+      "h2": [
+        "Choose your starting point",
+        "News spotlight",
+        "Artificial Intelligence",
+        "NTT presents: Expo 2025",
+        "One core, diverse expertise",
+        "Explore",
+        "Get in touch"
+      ],
+      "hreflang": [],
+      "links": [
+        {
+          "url": "https://www.global.ntt/#main",
+          "anchor": "Skip to main content"
+        },
+        {
+          "url": "https://www.global.ntt/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.global.ntt/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://www.global.ntt/",
+          "anchor": "Overview"
+        },
+        {
+          "url": "https://www.global.ntt/mwc/",
+          "anchor": "MWC 2026"
+        },
+        {
+          "url": "https://www.global.ntt/insights-hub/how-optical-quantum-computing-can-tackle-real-world-problems-by-2030/",
+          "anchor": "Read Article"
+        },
+        {
+          "url": "https://www.global.ntt/about-us/",
+          "anchor": "About us"
+        },
+        {
+          "url": "https://www.global.ntt/about-us/",
+          "anchor": "Overview"
+        },
+        {
+          "url": "https://www.global.ntt/about-us/our-companies/",
+          "anchor": "Companies"
+        },
+        {
+          "url": "https://www.global.ntt/about-us/our-leadership/",
+          "anchor": "Our leadership"
+        },
+        {
+          "url": "https://www.global.ntt/about-us/history/",
+          "anchor": "History"
+        },
+        {
+          "url": "https://www.global.ntt/about-us/join-us/",
+          "anchor": "Join us"
+        },
+        {
+          "url": "https://group.ntt/en/ir/",
+          "anchor": "Investor Relations"
+        },
+        {
+          "url": "https://www.global.ntt/insights-hub/ntt-ai-charter-building-trust-in-responsible-ai/",
+          "anchor": "Read Article"
+        },
+        {
+          "url": "https://www.global.ntt/innovation/",
+          "anchor": "Innovation"
+        },
+        {
+          "url": "https://www.global.ntt/innovation/",
+          "anchor": "Overview"
+        },
+        {
+          "url": "https://www.global.ntt/innovation/ecosystem/",
+          "anchor": "Ecosystem"
+        },
+        {
+          "url": "https://www.global.ntt/innovation/innovating-today/",
+          "anchor": "Innovation Today"
+        },
+        {
+          "url": "https://www.global.ntt/innovation/researchanddevelopment/",
+          "anchor": "Research and Development"
+        },
+        {
+          "url": "https://www.global.ntt/innovation/iown/",
+          "anchor": "IOWN"
+        },
+        {
+          "url": "https://www.global.ntt/insights-hub/keeping-data-secure-in-the-age-of-ai-and-quantum-computing/",
+          "anchor": "Read Article"
+        },
+        {
+          "url": "https://www.global.ntt/sustainability/",
+          "anchor": "Sustainability"
+        },
+        {
+          "url": "https://www.global.ntt/sustainability/",
+          "anchor": "Overview"
+        },
+        {
+          "url": "https://www.global.ntt/sustainability/protecting-nature/",
+          "anchor": "Protecting Nature"
+        },
+        {
+          "url": "https://www.global.ntt/sustainability/improving-prosperity/",
+          "anchor": "Improving Prosperity"
+        },
+        {
+          "url": "https://www.global.ntt/sustainability/maximizing-wellbeing/",
+          "anchor": "Maximizing Wellbeing"
+        },
+        {
+          "url": "https://www.global.ntt/insights-hub/building-smarter-farms-with-ai-robotics-and-sensing-technologies/",
+          "anchor": "Read Article"
+        },
+        {
+          "url": "https://www.global.ntt/insights-hub/",
+          "anchor": "Insights Hub"
+        },
+        {
+          "url": "https://www.global.ntt/insights-hub/#/macro/0",
+          "anchor": "Overview"
+        },
+        {
+          "url": "https://www.global.ntt/insights-hub/#/macro/0",
+          "anchor": "What&#039;s New"
+        },
+        {
+          "url": "https://www.global.ntt/insights-hub/#/macro/0/type/44,47",
+          "anchor": "Videos"
+        },
+        {
+          "url": "https://www.global.ntt/insights-hub/#/macro/0/type/42",
+          "anchor": "Documents &amp; Reports"
+        },
+        {
+          "url": "https://www.global.ntt/insights-hub/hub-and-spoke-networking-architecture-for-the-ai-era/",
+          "anchor": "Read Article"
+        },
+        {
+          "url": "https://www.global.ntt/innovation/iown/",
+          "anchor": "IOWN How does tomorrow&#8217;s infrastructure look? Explore Explore"
+        },
+        {
+          "url": "https://www.global.ntt/about-us/",
+          "anchor": "ABOUT US 150 years of innovation, powered by our global people Explore Explore"
+        },
+        {
+          "url": "https://www.global.ntt/innovation/researchanddevelopment/",
+          "anchor": "R&#038;D Pioneering breakthroughs that shape what&#8217;s next Explore Explore"
+        },
+        {
+          "url": "https://www.global.ntt/sustainability/",
+          "anchor": "SUSTAINABILITY Sustainable innovation, built for a thriving future Explore Explore"
+        },
+        {
+          "url": "https://www.global.ntt/about-us/",
+          "anchor": "Discover more about NTT"
+        },
+        {
+          "url": "https://www.global.ntt/insights-hub/#/macro/0",
+          "anchor": "Discover our Insights Hub"
+        },
+        {
+          "url": "https://www.global.ntt/wp-content/uploads/2026/12/The_Future_of_Business_is_Photonics.pdf",
+          "anchor": "Download report"
+        },
+        {
+          "url": "https://www.global.ntt/insights-hub/building-smarter-farms-with-ai-robotics-and-sensing-technologies/",
+          "anchor": "Read more about the project"
+        },
+        {
+          "url": "https://www.global.ntt/insights-hub/how-optical-quantum-computing-can-tackle-real-world-problems-by-2030/",
+          "anchor": "Explore Quantum Computing in the Real World"
+        },
+        {
+          "url": "https://www.global.ntt/insights-hub/keeping-data-secure-in-the-age-of-ai-and-quantum-computing/",
+          "anchor": "Learn more about Data Security"
+        },
+        {
+          "url": "https://www.global.ntt/insights-hub/how-ai-sustainability-and-real-time-intelligence-are-transforming-indycar/",
+          "anchor": "Learn about this Partnership"
+        },
+        {
+          "url": "https://www.global.ntt/insights-hub/hub-and-spoke-networking-architecture-for-the-ai-era/",
+          "anchor": "Discover a New Infrastructure for AI"
+        },
+        {
+          "url": "https://www.global.ntt/sustainability/",
+          "anchor": "Discover our Sustainability Vision"
+        },
+        {
+          "url": "https://www.global.ntt/innovation/artificial-intelligence/",
+          "anchor": "Discover our approach to AI"
+        },
+        {
+          "url": "https://www.global.ntt/expo-2025/",
+          "anchor": "Revisit Expo 2025"
+        },
+        {
+          "url": "https://www.global.ntt/about-us/our-companies/",
+          "anchor": "Discover Our Companies"
+        },
+        {
+          "url": "https://www.global.ntt/about-us/our-companies/",
+          "anchor": "Discover Consulting &#038; IT Services"
+        },
+        {
+          "url": "https://www.global.ntt/about-us/our-companies/",
+          "anchor": "Discover Mobile Solutions"
+        },
+        {
+          "url": "https://www.global.ntt/about-us/our-companies/",
+          "anchor": "Discover Smart Tech"
+        },
+        {
+          "url": "https://www.global.ntt/about-us/our-companies/",
+          "anchor": "Discover Consumer &#038; Business"
+        },
+        {
+          "url": "https://www.global.ntt/innovation/researchanddevelopment/",
+          "anchor": "Discover Research &#038; Development"
+        },
+        {
+          "url": "https://www.global.ntt/about-us/our-companies/",
+          "anchor": "Discover Consulting &#038; IT Services"
+        },
+        {
+          "url": "https://www.global.ntt/about-us/our-companies/",
+          "anchor": "Discover Mobile Solutions"
+        },
+        {
+          "url": "https://www.global.ntt/about-us/our-companies/",
+          "anchor": "Discover Smart Tech"
+        },
+        {
+          "url": "https://www.global.ntt/about-us/our-companies/",
+          "anchor": "Discover Consumer &#038; Business"
+        },
+        {
+          "url": "https://www.global.ntt/innovation/researchanddevelopment/",
+          "anchor": "Discover Research &#038; Development"
+        },
+        {
+          "url": "https://www.global.ntt/insights-hub/#/macro/6",
+          "anchor": "Discover our sustainability insights See the innovations we&#039;re building today for a better tomorrow."
+        },
+        {
+          "url": "https://www.global.ntt/insights-hub/#/macro/5/sub/8",
+          "anchor": "Explore our AI-driven innovations Dive into our latest AI research and see how intelligence drives innovation."
+        },
+        {
+          "url": "https://www.global.ntt/innovation/iown/",
+          "anchor": "Building the Future of Connectivity: IOWN Explore IOWN, the network powering tomorrow&#039;s digital economy."
+        },
+        {
+          "url": "https://www.global.ntt/about-us/",
+          "anchor": "The journey that led us here Learn our story, our values, and our commitment."
+        },
+        {
+          "url": "https://www.global.ntt/",
+          "anchor": "Home"
+        },
+        {
+          "url": "https://www.global.ntt/about-us/",
+          "anchor": "About us"
+        },
+        {
+          "url": "https://www.global.ntt/innovation/ecosystem/",
+          "anchor": "Ecosystem"
+        },
+        {
+          "url": "https://www.global.ntt/innovation/innovating-today/",
+          "anchor": "Innovation Today"
+        },
+        {
+          "url": "https://www.global.ntt/insights-hub/",
+          "anchor": "Insights"
+        },
+        {
+          "url": "https://www.global.ntt/expo-2025/",
+          "anchor": "Expo 2025"
+        },
+        {
+          "url": "https://www.linkedin.com/company/ntt/",
+          "anchor": "Linkedin"
+        },
+        {
+          "url": "https://www.youtube.com/@NTTofficialchannel",
+          "anchor": "Youtube"
+        },
+        {
+          "url": "https://www.global.ntt/cookie-policy/",
+          "anchor": "Cookie Policy"
+        },
+        {
+          "url": "https://www.global.ntt/terms-conditions/",
+          "anchor": "Terms & Conditions"
+        },
+        {
+          "url": "https://www.global.ntt/cookie-policy/",
+          "anchor": "cookies statement"
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "/",
+              "url": "/",
+              "name": "NTT, Inc. – Driving Innovation for a Sustainable Future",
+              "isPartOf": {
+                "@id": "/#website"
+              },
+              "about": {
+                "@id": "/#organization"
+              },
+              "datePublished": "2024-03-07T14:38:20+00:00",
+              "dateModified": "2026-12-04T16:02:30+00:00",
+              "description": "NTT drives innovation globally with human-centered technology, creating a connected future for people and communities.",
+              "breadcrumb": {
+                "@id": "/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Homepage"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "/#website",
+              "url": "/",
+              "name": "NTT",
+              "description": "",
+              "publisher": {
+                "@id": "/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "/#organization",
+              "name": "NTT",
+              "url": "/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "/#/schema/logo/image/",
+                "url": "/wp-content/uploads/2024/03/ntt-logo.webp",
+                "contentUrl": "/wp-content/uploads/2024/03/ntt-logo.webp",
+                "width": 161,
+                "height": 58,
+                "caption": "NTT"
+              },
+              "image": {
+                "@id": "/#/schema/logo/image/"
+              }
+            }
+          ]
+        }
+      ],
+      "textLength": 7750,
+      "korean": false,
+      "imagesMissingAlt": 0,
+      "terms": []
+    }
+  ],
+  "discoveredPublicUrls": [
+    "https://www.global.ntt/#main",
+    "https://www.global.ntt/",
+    "https://www.global.ntt/mwc/",
+    "https://www.global.ntt/insights-hub/how-optical-quantum-computing-can-tackle-real-world-problems-by-2030/",
+    "https://www.global.ntt/about-us/",
+    "https://www.global.ntt/about-us/our-companies/",
+    "https://www.global.ntt/about-us/our-leadership/",
+    "https://www.global.ntt/about-us/history/",
+    "https://www.global.ntt/about-us/join-us/",
+    "https://www.global.ntt/insights-hub/ntt-ai-charter-building-trust-in-responsible-ai/",
+    "https://www.global.ntt/innovation/",
+    "https://www.global.ntt/innovation/ecosystem/",
+    "https://www.global.ntt/innovation/innovating-today/",
+    "https://www.global.ntt/innovation/researchanddevelopment/",
+    "https://www.global.ntt/innovation/iown/",
+    "https://www.global.ntt/insights-hub/keeping-data-secure-in-the-age-of-ai-and-quantum-computing/",
+    "https://www.global.ntt/sustainability/",
+    "https://www.global.ntt/sustainability/protecting-nature/",
+    "https://www.global.ntt/sustainability/improving-prosperity/",
+    "https://www.global.ntt/sustainability/maximizing-wellbeing/",
+    "https://www.global.ntt/insights-hub/building-smarter-farms-with-ai-robotics-and-sensing-technologies/",
+    "https://www.global.ntt/insights-hub/",
+    "https://www.global.ntt/insights-hub/#/macro/0",
+    "https://www.global.ntt/insights-hub/#/macro/0/type/44,47",
+    "https://www.global.ntt/insights-hub/#/macro/0/type/42",
+    "https://www.global.ntt/insights-hub/hub-and-spoke-networking-architecture-for-the-ai-era/",
+    "https://www.global.ntt/wp-content/uploads/2026/12/The_Future_of_Business_is_Photonics.pdf",
+    "https://www.global.ntt/insights-hub/how-ai-sustainability-and-real-time-intelligence-are-transforming-indycar/",
+    "https://www.global.ntt/innovation/artificial-intelligence/",
+    "https://www.global.ntt/expo-2025/",
+    "https://www.global.ntt/insights-hub/#/macro/6",
+    "https://www.global.ntt/insights-hub/#/macro/5/sub/8",
+    "https://www.global.ntt/cookie-policy/",
+    "https://www.global.ntt/terms-conditions/",
+    "/post-sitemap.xml",
+    "/page-sitemap.xml"
+  ],
+  "inventoryLimit": "Homepage links and top-level sitemap only; not a complete site census. Nested sitemap indexes not expanded.",
+  "resources": {
+    "/robots.txt": {
+      "status": 200,
+      "finalUrl": "https://www.global.ntt/robots.txt",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/plain",
+      "elapsedMs": 136,
+      "bytes": 99,
+      "body": "User-agent: *\nAllow: /\nDisallow: /embassyevent/\n\nSitemap: https://www.global.ntt/sitemap_index.xml\n"
+    },
+    "/sitemap.xml": {
+      "status": 200,
+      "finalUrl": "https://www.global.ntt/sitemap.xml",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "application/xml",
+      "elapsedMs": 235,
+      "bytes": 383,
+      "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><?xml-stylesheet type=\"text/xsl\" href=\"/main-sitemap.xsl\"?>\n<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n\t<sitemap>\n\t\t<loc>/post-sitemap.xml</loc>\n\t\t<lastmod>2026-12-03T16:59:45+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>/page-sitemap.xml</loc>\n\t\t<lastmod>2026-12-10T09:44:27+00:00</lastmod>\n\t</sitemap>\n</sitemapindex>\n"
+    }
+  },
+  "unavailable": [
+    "Authenticated rankings",
+    "AI product recommendations",
+    "Backlink totals",
+    "Field CWV",
+    "Private registration verification"
+  ]
+}

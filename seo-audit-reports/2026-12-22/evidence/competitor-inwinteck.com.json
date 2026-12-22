@@ -1,0 +1,58 @@
+{
+  "domain": "inwinteck.com",
+  "checkedAt": "2026-12-21T20:21:21.640Z",
+  "pages": [
+    {
+      "status": 200,
+      "finalUrl": "https://inwinteck.com/",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html",
+      "elapsedMs": 1386,
+      "bytes": 845,
+      "url": "https://inwinteck.com/",
+      "title": "Inwinteck Private Limited",
+      "description": "Inwinteck delivers Global IT Field Services, Smart Hands Support and Enterprise IT Infrastructure Solutions worldwide.",
+      "h1": [],
+      "h2": [],
+      "hreflang": [],
+      "links": [],
+      "schemas": [],
+      "textLength": 25,
+      "korean": false,
+      "imagesMissingAlt": 0,
+      "terms": []
+    }
+  ],
+  "discoveredPublicUrls": [],
+  "inventoryLimit": "Homepage links and top-level sitemap only; not a complete site census. Nested sitemap indexes not expanded.",
+  "resources": {
+    "/robots.txt": {
+      "status": 200,
+      "finalUrl": "https://inwinteck.com/robots.txt",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html",
+      "elapsedMs": 257,
+      "bytes": 845,
+      "body": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    \n    <!-- Font Awesome 6 (Free) -->\n<link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css\" />\n    \n    <link rel=\"icon\" type=\"image/png\"  sizes=\"32x32\" href=\"/assets/favicon-16x16-DGkzu3Pc.png\" />\n        \n     <meta\n    name=\"description\"\n    content=\"Inwinteck delivers Global IT Field Services, Smart Hands Support and Enterprise IT Infrastructure Solutions worldwide.\"\n  />\n    \n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Inwinteck Private Limited</title>\n    <script type=\"module\" crossorigin src=\"/assets/index-MTGo3NUQ.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-CT4F3ZzX.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>"
+    },
+    "/sitemap.xml": {
+      "status": 200,
+      "finalUrl": "https://inwinteck.com/sitemap.xml",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/html",
+      "elapsedMs": 284,
+      "bytes": 845,
+      "body": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    \n    <!-- Font Awesome 6 (Free) -->\n<link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css\" />\n    \n    <link rel=\"icon\" type=\"image/png\"  sizes=\"32x32\" href=\"/assets/favicon-16x16-DGkzu3Pc.png\" />\n        \n     <meta\n    name=\"description\"\n    content=\"Inwinteck delivers Global IT Field Services, Smart Hands Support and Enterprise IT Infrastructure Solutions worldwide.\"\n  />\n    \n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Inwinteck Private Limited</title>\n    <script type=\"module\" crossorigin src=\"/assets/index-MTGo3NUQ.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-CT4F3ZzX.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>"
+    }
+  },
+  "unavailable": [
+    "Authenticated rankings",
+    "AI product recommendations",
+    "Backlink totals",
+    "Field CWV",
+    "Private registration verification"
+  ]
+}

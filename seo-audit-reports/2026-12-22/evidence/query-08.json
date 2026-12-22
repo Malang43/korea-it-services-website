@@ -1,0 +1,60 @@
+{
+  "query": "Smart Hands support Korea",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "문의하기 | 에스엔에스코리아",
+        "url": "https://snskoreatech.com/ko/contact.php"
+      },
+      {
+        "title": "Field Support Experience | SNS KOREA",
+        "url": "https://www.snskoreatech.com/clients.php"
+      },
+      {
+        "title": "지원 경험 | 에스엔에스코리아",
+        "url": "https://snskoreatech.com/ko/clients.php"
+      },
+      {
+        "title": "Korea On-site IT Support & Smart Hands | SNS KOREA",
+        "url": "https://www.snskoreatech.com/"
+      },
+      {
+        "title": "Professional Smart Hands Services – 8 APAC Countries | Servcom",
+        "url": "https://www.servcom.my/smart-hands-services/"
+      },
+      {
+        "title": "Korea On-site IT Support & Smart Hands | SNS KOREA",
+        "url": "https://snskoreatech.com/"
+      },
+      {
+        "title": "IT Support Malaysia | Network Solutions | Servcom Solutions",
+        "url": "https://www.servcom.my/"
+      },
+      {
+        "title": "Smart Hands Service in Korea | SNS KOREA",
+        "url": "https://www.snskoreatech.com/smart-hands.php"
+      },
+      {
+        "title": "IT Support Services in Korea | SNS KOREA",
+        "url": "https://www.snskoreatech.com/services.php"
+      },
+      {
+        "title": "IT Support Services in Korea | SNS KOREA",
+        "url": "https://snskoreatech.com/services.php"
+      },
+      {
+        "title": "IT 지원 서비스 | 에스엔에스코리아",
+        "url": "https://snskoreatech.com/ko/services.php"
+      },
+      {
+        "title": "Field Support Experience | SNS KOREA",
+        "url": "https://snskoreatech.com/clients.php"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

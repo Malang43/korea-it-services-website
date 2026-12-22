@@ -1,0 +1,44 @@
+{
+  "query": "한국 스마트 핸즈 서비스",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "한국 스마트 핸즈·데이터센터 현장 지원 | 블루아이티 BlueIT",
+        "url": "https://blueit.kr/ko/services/smart-hands-data-center/"
+      },
+      {
+        "title": "주식회사 네티즌모바일",
+        "url": "https://juda.io.kr/27"
+      },
+      {
+        "title": "(주)효돌 공식몰 | 어르신을 위한 스마트 AI 돌봄로봇 효돌",
+        "url": "https://www.hyodolshop.com/"
+      },
+      {
+        "title": "파머스핸즈 | 스마트 축산 소 건강·번식 모니터링",
+        "url": "https://farmershands.io/ko"
+      },
+      {
+        "title": "핸드사인버스",
+        "url": "https://www.hstalktalk.co.kr/main"
+      },
+      {
+        "title": "빅스비(Bixby) | 앱 & 서비스 | Samsung 대한민국",
+        "url": "https://www.samsung.com/sec/apps/bixby/?trk=public_profile_project-title"
+      },
+      {
+        "title": "스마트안티피싱",
+        "url": "https://www.smartantiphishing.com/ko/main"
+      },
+      {
+        "title": "삼성 스마트싱스로 완성한 AI 홈 | Samsung 대한민국",
+        "url": "https://www.samsung.com/sec/smartthings/"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

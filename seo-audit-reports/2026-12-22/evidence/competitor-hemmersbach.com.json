@@ -1,0 +1,705 @@
+{
+  "domain": "hemmersbach.com",
+  "checkedAt": "2026-12-21T20:21:24.768Z",
+  "pages": [
+    {
+      "status": 200,
+      "finalUrl": "https://www.hemmersbach.com/",
+      "redirected": true,
+      "xRobots": null,
+      "contentType": "text/html; charset=UTF-8",
+      "elapsedMs": 2667,
+      "bytes": 399571,
+      "url": "https://www.hemmersbach.com/",
+      "title": "Hemmersbach - Global Service Delivery for the IT Industry",
+      "description": "We are the leading provider for global IT services. Elevate your service offering with our Global Field Services, Device Lifecycle Services and Data Center Services.",
+      "canonical": "https://www.hemmersbach.com/",
+      "h1": [
+        "Elevate your IT service offering with us"
+      ],
+      "h2": [
+        "Service delivery on your behalf",
+        "What sets us apart",
+        "Customers we serve",
+        "Our Purpose – Taking Direct Action",
+        "Your career with Hemmersbach"
+      ],
+      "hreflang": [],
+      "links": [
+        {
+          "url": "https://www.hemmersbach.com/#main",
+          "anchor": "Skip to content"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.hemmersbach.com/services",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://www.hemmersbach.com/fieldservices",
+          "anchor": "Global Field Services Dispatched and Onsite Technicians on your behalf – excellent IT service globally."
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/services/global-data-center-services",
+          "anchor": "Global Data Center Services Scale data center operations worldwide with on-site services and 24/7 readiness."
+        },
+        {
+          "url": "https://www.hemmersbach.com/lifecycle",
+          "anchor": "Global Device Lifecycle Services Empower and scale your Device as a Service offering with our service modules."
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/services/global-data-center-services",
+          "anchor": "Global Data Center Services"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/customers/our-customers",
+          "anchor": "Customers"
+        },
+        {
+          "url": "https://www.hemmersbach.com/for-oem",
+          "anchor": "IT Hardware Manufacturers (OEM)"
+        },
+        {
+          "url": "https://www.hemmersbach.com/for-daas-providers",
+          "anchor": "Device as a Service Providers (DAAS)"
+        },
+        {
+          "url": "https://www.hemmersbach.com/for-gsi",
+          "anchor": "Global System Integrators (GSI)"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/customers/data-center-operators",
+          "anchor": "Data Center Operators (DCO)"
+        },
+        {
+          "url": "https://www.hemmersbach.com/segments",
+          "anchor": "IT Industry Segments"
+        },
+        {
+          "url": "https://www.hemmersbach.com/segments",
+          "anchor": "Segments"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/why-us/hemmersbach",
+          "anchor": "Why us"
+        },
+        {
+          "url": "https://www.hemmersbach.com/business-principles",
+          "anchor": "Business Principles"
+        },
+        {
+          "url": "https://www.hemmersbach.com/sdc",
+          "anchor": "Service Delivery Code"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/why-us/global-coverage",
+          "anchor": "Global Coverage"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/why-us/references",
+          "anchor": "References"
+        },
+        {
+          "url": "https://www.hemmersbach.com/about-us",
+          "anchor": "About us"
+        },
+        {
+          "url": "https://www.hemmersbach.com/direct-action",
+          "anchor": "Our Direct Actions"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/about-us/sustainability",
+          "anchor": "Sustainability"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/about-us/leadership-team",
+          "anchor": "Leadership Team"
+        },
+        {
+          "url": "https://www.hemmersbach.com/commitments",
+          "anchor": "Our commitments"
+        },
+        {
+          "url": "https://www.hemmersbach.com/newsroom",
+          "anchor": "Newsroom"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/career",
+          "anchor": "Career"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/career/culture--benefits",
+          "anchor": "Culture &amp; Benefits"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/career/mission-principles",
+          "anchor": "Mission &amp; Principles"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/career/roles-opportunities",
+          "anchor": "Roles &amp; Opportunities"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/career/open-jobs",
+          "anchor": "Open Jobs"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/career/technician-academy",
+          "anchor": "Technician Academy"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/career/how-to-join-our-team",
+          "anchor": "How to join our team"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/career/before-you-join-us",
+          "anchor": "Before you join us"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/career/open-jobs",
+          "anchor": "Find your job"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/contact-us/send-us-a-message",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/contact-us/send-us-a-message",
+          "anchor": "Send us a message"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/contact-us/global-locations",
+          "anchor": "Global Locations"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/contact-us/human-resources-team",
+          "anchor": "Human Resources Team"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/career/proactive-application",
+          "anchor": "Proactive Application"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/contact-us",
+          "anchor": "Get in touch"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/contact-us/send-us-a-message",
+          "anchor": "GET IN TOUCH"
+        },
+        {
+          "url": "https://www.hemmersbach.com/services",
+          "anchor": "Find out more about our services"
+        },
+        {
+          "url": "https://www.hemmersbach.com/fieldservices",
+          "anchor": "Global Field Services"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/services/global-data-center-services",
+          "anchor": "Global Data Center Services"
+        },
+        {
+          "url": "https://www.hemmersbach.com/lifecycle",
+          "anchor": "Global Device Lifecycle Services"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/why-us/global-coverage",
+          "anchor": "190&#43; countries are covered , even the most remote locations Unified processes and tools enable seamless cross-border project management Three main configuration hubs for the Americas, EMEA and the Asia-Pacific are catering our 50&#43; entities and countless local warehouses and staging facilities Learn more about Hemmersbach"
+        },
+        {
+          "url": "https://www.hemmersbach.com/for-oem",
+          "anchor": "IT Hardware Manufacturers (OEM)"
+        },
+        {
+          "url": "https://www.hemmersbach.com/for-gsi",
+          "anchor": "Global System Integrators (GSI)"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/customers/data-center-operators",
+          "anchor": "Data Center Operators (DCO)"
+        },
+        {
+          "url": "https://www.hemmersbach.com/for-daas-providers",
+          "anchor": "Device as a Service Providers (DAAS)"
+        },
+        {
+          "url": "https://www.hemmersbach.com/direct-action",
+          "anchor": "Our Direct Action"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/career/open-jobs",
+          "anchor": "Join us now"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/career/open-jobs",
+          "anchor": "millions"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/career/culture--benefits",
+          "anchor": "Performance driven atmosphere: We strive for excellence whatever we do Responsibility from day one: Take ownership and develop yourself further Open communication: We address problems and issues and communicate easily across hierarchies and geographic boundaries 12 more reasons to join us Hemmersbach is Great Place To Work®-Certified™ in 12 countries from October 2026 to October 2027. The certification is based on anonymous feedback from our own colleagues, and they say trust, respect, and fairness are part of everyday work here, so you can make an impact from day one. Find out more"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/contact-us/send-us-a-message",
+          "anchor": "get in touch"
+        },
+        {
+          "url": "https://www.hemmersbach.com/#",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.hemmersbach.com/services",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://www.hemmersbach.com/fieldservices",
+          "anchor": "Global Field Services"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/services/global-data-center-services",
+          "anchor": "Global Data Center Services"
+        },
+        {
+          "url": "https://www.hemmersbach.com/lifecycle",
+          "anchor": "Global Device Lifecycle Services"
+        },
+        {
+          "url": "https://www.hemmersbach.com/for-oem",
+          "anchor": "IT Hardware Manufacturers (OEM)"
+        },
+        {
+          "url": "https://www.hemmersbach.com/for-daas-providers",
+          "anchor": "Device as a Service Providers (DAAS)"
+        },
+        {
+          "url": "https://www.hemmersbach.com/for-gsi",
+          "anchor": "Global System Integrators (GSI)"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/customers/data-center-operators",
+          "anchor": "Data Center Operators (DCO)"
+        },
+        {
+          "url": "https://www.hemmersbach.com/segments",
+          "anchor": "Segments"
+        },
+        {
+          "url": "https://www.hemmersbach.com/business-principles",
+          "anchor": "Business Principles"
+        },
+        {
+          "url": "https://www.hemmersbach.com/sdc",
+          "anchor": "Service Delivery Code"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/why-us/global-coverage",
+          "anchor": "Global Coverage"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/why-us/references",
+          "anchor": "References"
+        },
+        {
+          "url": "https://www.hemmersbach.com/direct-action",
+          "anchor": "Our Direct Actions"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/about-us/sustainability",
+          "anchor": "Sustainability"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/about-us/leadership-team",
+          "anchor": "Leadership Team"
+        },
+        {
+          "url": "https://www.hemmersbach.com/commitments",
+          "anchor": "Our commitments"
+        },
+        {
+          "url": "https://www.hemmersbach.com/newsroom",
+          "anchor": "Newsroom"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/career",
+          "anchor": "Career"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/career/culture--benefits",
+          "anchor": "Culture &amp; Benefits"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/career/mission-principles",
+          "anchor": "Mission &amp; Principles"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/career/roles-opportunities",
+          "anchor": "Roles &amp; Opportunities"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/career/open-jobs",
+          "anchor": "Open Jobs"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/career/technician-academy",
+          "anchor": "Technician Academy"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/career/how-to-join-our-team",
+          "anchor": "How to join our team"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/career/before-you-join-us",
+          "anchor": "Before you join us"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/contact-us/send-us-a-message",
+          "anchor": "Send us a message"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/contact-us/global-locations",
+          "anchor": "Global Locations"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/contact-us/human-resources-team",
+          "anchor": "Human Resources Team"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/career/proactive-application",
+          "anchor": "Proactive Application"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/landingpages/blog-articles",
+          "anchor": "Blog articles"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/landingpages/faqs",
+          "anchor": "FAQ"
+        },
+        {
+          "url": "https://www.hemmersbach.com/hemcyclopedia",
+          "anchor": "HEMcyclopedia"
+        },
+        {
+          "url": "mailto:info&#64;hemmersbach.com",
+          "anchor": "info&#64;hemmersbach.com"
+        },
+        {
+          "url": "tel:&#43;49911527980",
+          "anchor": "&#43;49 911 52 798 0"
+        },
+        {
+          "url": "https://www.instagram.com/hemmersbach.official",
+          "anchor": ""
+        },
+        {
+          "url": "https://de.linkedin.com/company/hemmersbach",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.facebook.com/Hemmersbach.Global/",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.youtube.com/channel/UCySIpYSoKvKpO15Y3iVTszQ",
+          "anchor": ""
+        },
+        {
+          "url": "https://vimeo.com/hemmersbach",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.tiktok.com/@hemmersbach.global",
+          "anchor": ""
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/informations/imprint",
+          "anchor": "Imprint"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/informations/privacy-policy",
+          "anchor": "Privacy Policy"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/why-us/global-coverage/become-hap",
+          "anchor": "Hemmersbach Authorized Partners"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/career/proactive-application",
+          "anchor": "Always send us your proactive application"
+        },
+        {
+          "url": "https://www.hemmersbach.com/services",
+          "anchor": "Services"
+        },
+        {
+          "url": "https://www.hemmersbach.com/fieldservices",
+          "anchor": "Global Field Services Dispatched and Onsite Technicians on your behalf – excellent IT service globally."
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/services/global-data-center-services",
+          "anchor": "Global Data Center Services Scale data center operations worldwide with on-site services and 24/7 readiness."
+        },
+        {
+          "url": "https://www.hemmersbach.com/lifecycle",
+          "anchor": "Global Device Lifecycle Services Empower and scale your Device as a Service offering with our service modules."
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/services/global-data-center-services",
+          "anchor": "Global Data Center Services"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/customers/our-customers",
+          "anchor": "Customers"
+        },
+        {
+          "url": "https://www.hemmersbach.com/for-oem",
+          "anchor": "IT Hardware Manufacturers (OEM)"
+        },
+        {
+          "url": "https://www.hemmersbach.com/for-daas-providers",
+          "anchor": "Device as a Service Providers (DAAS)"
+        },
+        {
+          "url": "https://www.hemmersbach.com/for-gsi",
+          "anchor": "Global System Integrators (GSI)"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/customers/data-center-operators",
+          "anchor": "Data Center Operators (DCO)"
+        },
+        {
+          "url": "https://www.hemmersbach.com/segments",
+          "anchor": "IT Industry Segments"
+        },
+        {
+          "url": "https://www.hemmersbach.com/segments",
+          "anchor": "Segments"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/why-us/hemmersbach",
+          "anchor": "Why us"
+        },
+        {
+          "url": "https://www.hemmersbach.com/business-principles",
+          "anchor": "Business Principles"
+        },
+        {
+          "url": "https://www.hemmersbach.com/sdc",
+          "anchor": "Service Delivery Code"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/why-us/global-coverage",
+          "anchor": "Global Coverage"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/why-us/references",
+          "anchor": "References"
+        },
+        {
+          "url": "https://www.hemmersbach.com/about-us",
+          "anchor": "About us"
+        },
+        {
+          "url": "https://www.hemmersbach.com/direct-action",
+          "anchor": "Our Direct Actions"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/about-us/sustainability",
+          "anchor": "Sustainability"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/about-us/leadership-team",
+          "anchor": "Leadership Team"
+        },
+        {
+          "url": "https://www.hemmersbach.com/commitments",
+          "anchor": "Our commitments"
+        },
+        {
+          "url": "https://www.hemmersbach.com/newsroom",
+          "anchor": "Newsroom"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/career",
+          "anchor": "Career"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/career/culture--benefits",
+          "anchor": "Culture &amp; Benefits"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/career/mission-principles",
+          "anchor": "Mission &amp; Principles"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/career/roles-opportunities",
+          "anchor": "Roles &amp; Opportunities"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/career/open-jobs",
+          "anchor": "Open Jobs"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/career/technician-academy",
+          "anchor": "Technician Academy"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/career/how-to-join-our-team",
+          "anchor": "How to join our team"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/career/before-you-join-us",
+          "anchor": "Before you join us"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/career/open-jobs",
+          "anchor": "Find your job"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/contact-us/send-us-a-message",
+          "anchor": "Contact"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/contact-us/send-us-a-message",
+          "anchor": "Send us a message"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/contact-us/global-locations",
+          "anchor": "Global Locations"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/contact-us/human-resources-team",
+          "anchor": "Human Resources Team"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/career/proactive-application",
+          "anchor": "Proactive Application"
+        },
+        {
+          "url": "https://www.hemmersbach.com/en/contact-us",
+          "anchor": "Get in touch"
+        }
+      ],
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Organization",
+              "name": "Hemmersbach",
+              "legalName": "Hemmersbach GmbH & Co. KG",
+              "url": "https://www.hemmersbach.com/",
+              "logo": "https://www.hemmersbach.com/static/images/svg/logo.svg",
+              "address": [
+                {
+                  "@type": "PostalAddress",
+                  "streetAddress": "Sulzbacher Str. 9",
+                  "addressLocality": "Nuremberg",
+                  "addressCountry": "DE",
+                  "addressRegion": "Bavaria",
+                  "postalCode": "90489"
+                },
+                {
+                  "@type": "PostalAddress",
+                  "streetAddress": "13105 Northwest Fwy Suite 1025",
+                  "addressLocality": "Houston",
+                  "addressCountry": "US",
+                  "addressRegion": "Texas",
+                  "postalCode": "77040"
+                }
+              ],
+              "@id": "https://www.hemmersbach.com/#organization"
+            }
+          ]
+        }
+      ],
+      "textLength": 7956,
+      "korean": false,
+      "imagesMissingAlt": 0,
+      "terms": [
+        "field service",
+        "dispatch"
+      ]
+    }
+  ],
+  "discoveredPublicUrls": [
+    "https://www.hemmersbach.com/#main",
+    "https://www.hemmersbach.com/en",
+    "https://www.hemmersbach.com/services",
+    "https://www.hemmersbach.com/fieldservices",
+    "https://www.hemmersbach.com/en/services/global-data-center-services",
+    "https://www.hemmersbach.com/lifecycle",
+    "https://www.hemmersbach.com/en/customers/our-customers",
+    "https://www.hemmersbach.com/for-oem",
+    "https://www.hemmersbach.com/for-daas-providers",
+    "https://www.hemmersbach.com/for-gsi",
+    "https://www.hemmersbach.com/en/customers/data-center-operators",
+    "https://www.hemmersbach.com/segments",
+    "https://www.hemmersbach.com/en/why-us/hemmersbach",
+    "https://www.hemmersbach.com/business-principles",
+    "https://www.hemmersbach.com/sdc",
+    "https://www.hemmersbach.com/en/why-us/global-coverage",
+    "https://www.hemmersbach.com/en/why-us/references",
+    "https://www.hemmersbach.com/about-us",
+    "https://www.hemmersbach.com/direct-action",
+    "https://www.hemmersbach.com/en/about-us/sustainability",
+    "https://www.hemmersbach.com/en/about-us/leadership-team",
+    "https://www.hemmersbach.com/commitments",
+    "https://www.hemmersbach.com/newsroom",
+    "https://www.hemmersbach.com/en/career",
+    "https://www.hemmersbach.com/en/career/culture--benefits",
+    "https://www.hemmersbach.com/en/career/mission-principles",
+    "https://www.hemmersbach.com/en/career/roles-opportunities",
+    "https://www.hemmersbach.com/en/career/open-jobs",
+    "https://www.hemmersbach.com/en/career/technician-academy",
+    "https://www.hemmersbach.com/en/career/how-to-join-our-team",
+    "https://www.hemmersbach.com/en/career/before-you-join-us",
+    "https://www.hemmersbach.com/en/contact-us/send-us-a-message",
+    "https://www.hemmersbach.com/en/contact-us/global-locations",
+    "https://www.hemmersbach.com/en/contact-us/human-resources-team",
+    "https://www.hemmersbach.com/en/career/proactive-application",
+    "https://www.hemmersbach.com/en/contact-us",
+    "https://www.hemmersbach.com/#",
+    "https://www.hemmersbach.com/en/landingpages/blog-articles",
+    "https://www.hemmersbach.com/en/landingpages/faqs",
+    "https://www.hemmersbach.com/hemcyclopedia",
+    "https://www.hemmersbach.com/en/informations/imprint",
+    "https://www.hemmersbach.com/en/informations/privacy-policy",
+    "https://www.hemmersbach.com/en/why-us/global-coverage/become-hap",
+    "https://www.hemmersbach.com/sitemap.default.xml",
+    "https://www.hemmersbach.com/sitemap.career.xml"
+  ],
+  "inventoryLimit": "Homepage links and top-level sitemap only; not a complete site census. Nested sitemap indexes not expanded.",
+  "resources": {
+    "/robots.txt": {
+      "status": 200,
+      "finalUrl": "https://www.hemmersbach.com/robots.txt",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/plain; charset=UTF-8",
+      "elapsedMs": 208,
+      "bytes": 74,
+      "body": "User-agent: *\r\nDisallow:\r\nSitemap: https://www.hemmersbach.com/sitemap.xml"
+    },
+    "/sitemap.xml": {
+      "status": 200,
+      "finalUrl": "https://www.hemmersbach.com/sitemap.xml",
+      "redirected": false,
+      "xRobots": null,
+      "contentType": "text/xml; charset=UTF-8",
+      "elapsedMs": 173,
+      "bytes": 537,
+      "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><sitemapindex xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/siteindex.xsd\" xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><sitemap><loc>https://www.hemmersbach.com/sitemap.default.xml</loc><lastmod>2026-12-21T21:19:22+01:00</lastmod></sitemap><sitemap><loc>https://www.hemmersbach.com/sitemap.career.xml</loc><lastmod>2026-12-21T21:19:22+01:00</lastmod></sitemap></sitemapindex>"
+    }
+  },
+  "unavailable": [
+    "Authenticated rankings",
+    "AI product recommendations",
+    "Backlink totals",
+    "Field CWV",
+    "Private registration verification"
+  ]
+}

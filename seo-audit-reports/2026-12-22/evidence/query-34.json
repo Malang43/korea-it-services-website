@@ -1,0 +1,96 @@
+{
+  "query": "IT outsourcing partners for foreign companies in Korea",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "IT Support and Managed IT Services in Korea | IT-Concept",
+        "url": "https://www.it-concept.kr/"
+      },
+      {
+        "title": "IT-Concept",
+        "url": "https://it-concept.kr/"
+      },
+      {
+        "title": "IT-Concept",
+        "url": "https://www.it-concept.kr/index"
+      },
+      {
+        "title": "Outsourcing services in Korea",
+        "url": "https://www.forvismazars.com/kr/en/services/outsourcing"
+      },
+      {
+        "title": "Wipro in Korea",
+        "url": "https://www.wipro.com/en-KR/overview/"
+      },
+      {
+        "title": "About KOISRA - Your Business Partner in Korea",
+        "url": "https://www.koisra.co.kr/about-us/"
+      },
+      {
+        "title": "About KOISRA - Your Business Partner in Korea",
+        "url": "https://koisra.co.kr/about-us/"
+      },
+      {
+        "title": "Rikkeisoft Establishes RKSoft as Official Subsidiary in South Korea",
+        "url": "https://rikkeisoft.com/newsroom/rikkeisoft-establish-rksoft-as-official-south-korea/"
+      },
+      {
+        "title": "IT-Concept | LinkedIn",
+        "url": "https://ke.linkedin.com/company/itconcept"
+      },
+      {
+        "title": "TaxBPO | Hanul LLC",
+        "url": "https://www.crowe.com/kr/en-us/services/tax"
+      },
+      {
+        "title": "South Korea | Vistra",
+        "url": "https://www.vistra.com/locations/asia-pacific/south-korea?hsLang=ko"
+      },
+      {
+        "title": "Ominext Signs MOU with Korea IT Business Promotion Association, Sets Sights on Korean IT Outsourcing Market",
+        "url": "https://www.ominext.com/en/our-new/ominext-signs-mou-with-korea-it-business-promotion-association-sets-sights-on-korean-it-outsourcing-market"
+      },
+      {
+        "title": "회사소개 | 타고플러스 사업분야",
+        "url": "https://www.tagoplus.co.kr/static/media/%ED%9A%8C%EC%82%AC%EC%86%8C%EA%B0%9C%EC%84%9C20250804.8f9626168f48fa3ceb03.pdf#page=8"
+      },
+      {
+        "title": "Nowak & Partner",
+        "url": "https://www.nowak-partner.com/upload/document/nowak--partner_labor-costs-in-korea-2024.pdf#page=19"
+      },
+      {
+        "title": "Doing business in Korea 2025",
+        "url": "https://www.forvismazars.com/kr/ko/content/download/1239443/file/Doing%20business%20in%20Korea%202025.pdf#page=25"
+      },
+      {
+        "title": "A. Partnership with local IT software distributors",
+        "url": "https://vm.ee/sites/default/files/documents/2026-01/Korea%20export%20and%20FDI%20strategy.pdf#page=33"
+      },
+      {
+        "title": "골드윈 파트너스 (GOLDWIN Partners) - YouTube",
+        "url": "https://www.youtube.com/channel/UC9cRVaVDuP_nnQULWERX2pA"
+      },
+      {
+        "title": "Thrive fuels APAC expansion ambitions with double leadership hire",
+        "url": "https://www.itpro.com/business/leadership/thrive-fuels-apac-expansion-ambitions-with-double-leadership-hire"
+      },
+      {
+        "title": "The power of partner ecosystems in today's tax landscape",
+        "url": "https://www.itpro.com/business/business-strategy/the-power-of-partner-ecosystems-in-todays-tax-landscape"
+      },
+      {
+        "title": "Nvidia partners with South Korean government, companies to boost AI development",
+        "url": "https://apnews.com/article/ab6b67c6546223c67735693e684b0a17"
+      },
+      {
+        "title": "The Future of AI and Trade",
+        "url": "https://time.com/article/2026/05/29/the-future-of-ai-and-trade/"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

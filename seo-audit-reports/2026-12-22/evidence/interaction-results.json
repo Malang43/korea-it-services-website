@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "locale": "en",
+      "mobileNavigation": true,
+      "languageSwitch": true
+    },
+    {
+      "locale": "en",
+      "calculatorLabour": 236,
+      "quotationParameters": true
+    },
+    {
+      "locale": "en",
+      "currentSimplifiedBooking": true,
+      "tenEngineerOptions": true,
+      "individualSelection": true,
+      "previewDeliveryDisabled": true
+    },
+    {
+      "locale": "en",
+      "quotationFormRenders": true
+    },
+    {
+      "locale": "ko",
+      "mobileNavigation": true,
+      "languageSwitch": true
+    },
+    {
+      "locale": "ko",
+      "calculatorLabour": 236,
+      "quotationParameters": true
+    },
+    {
+      "locale": "ko",
+      "currentSimplifiedBooking": true,
+      "tenEngineerOptions": true,
+      "individualSelection": true,
+      "previewDeliveryDisabled": true
+    },
+    {
+      "locale": "ko",
+      "quotationFormRenders": true
+    }
+  ],
+  "posts": 0,
+  "errors": []
+}

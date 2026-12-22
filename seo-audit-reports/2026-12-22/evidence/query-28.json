@@ -1,0 +1,88 @@
+{
+  "query": "IT engineer dispatch companies in South Korea",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "IT Support and Managed IT Services in Korea | IT-Concept",
+        "url": "https://www.it-concept.kr/"
+      },
+      {
+        "title": "TAGMA · Nationwide IT Services — Infrastructure, Security & Delivery",
+        "url": "https://tagma.co.kr/"
+      },
+      {
+        "title": "2 0 2 4  A N N U A L  R E P O R T",
+        "url": "https://asset.hankooktire.com/wsvc/api/pdf-viewer/document.servlet?documentPath=%2Fcontent%2Fdam%2Fhankooktire%2Fglobal%2Fpdf%2Fesg%2Fesg_esg%EB%B3%B4%EA%B3%A0%EC%84%9C%2Fkor%2FHankook_Tire_Technology_ESG_Report_2024-25_KOR_F.pdf#page=33"
+      },
+      {
+        "title": "It's IT Inc. | Korea Data Center & IT Infrastructure Partner",
+        "url": "https://itisitinc.com/"
+      },
+      {
+        "title": "Sustainable Innovation | **Business Performance** | Innovation for Tomorrow | Financial Report",
+        "url": "https://www.hankooktire.com/wsvc/api/pdf-viewer/document.servlet?documentPath=%2Fcontent%2Fdam%2Fhankooktire%2Flocal%2Fpdf%2Fwhy-hankook%2F2024_hankook_company_AR-eng.pdf#page=33"
+      },
+      {
+        "title": "JS Network Operations IT Field Engineer (Busan) — 부산, 대한민국 | LinkedIn 채용공고",
+        "url": "https://kr.linkedin.com/jobs/view/it-field-engineer-busan-at-js-network-operations-4301119430"
+      },
+      {
+        "title": "IT Engineer — preferable.ai, south korea, 41, kr (Hiring Now) | South Korea Jobs Expertini",
+        "url": "https://kr.expertini.com/job/it-engineer-south-korea-41-kr-preferableai-643469886949041872/"
+      },
+      {
+        "title": "Staff IT Operations Engineer (대구 물류센터), Seoul, South Korea | Coupang Careers",
+        "url": "https://www.coupang.jobs/en/jobs/8404550/staff-it-operations-engineer-%EB%8C%80%EA%B5%AC-%EB%AC%BC%EB%A5%98%EC%84%BC%ED%84%B0/?gh_jid=8404550"
+      },
+      {
+        "title": "BlueIT | IT Field Services & Data Center Support in Korea",
+        "url": "https://www.blueit.kr/"
+      },
+      {
+        "title": "IT Service",
+        "url": "https://www.daelim.co.kr/en/pc/business-areas/it-service/it-service1.do"
+      },
+      {
+        "title": "Business Performance",
+        "url": "https://asset.hankooktire.com/content/dam/hankooktire/local/pdf/why-hankook/2024_hankook_company_AR-eng.pdf#page=33"
+      },
+      {
+        "title": "Hankook & Company",
+        "url": "https://www.hankooktire.com/content/dam/hankooktire/local/pdf/why-hankook/2025_hankook_company_ar_eng.pdf#page=33"
+      },
+      {
+        "title": "Managed IT Field Engineering in Korea | Kdatacenter",
+        "url": "https://kdatacenter.com/managed-hosting"
+      },
+      {
+        "title": "NextHub | Your Dedicated IT Team in Korea",
+        "url": "https://www.nexthub.me/"
+      },
+      {
+        "title": "Hankook & Company",
+        "url": "https://h16.hankooktire-mediacenter.com/fileadmin/user_upload/MediaCenter/images/company/corporate/Reports/Annual_Reports/Letzte4Jahre/2024_Hankook_Tire_Annual_Report_eng.pdf#page=33"
+      },
+      {
+        "title": "Field engineer in Korea for IT vendors and MSPs · Kuro Tech",
+        "url": "https://kurotech.io/vendors/"
+      },
+      {
+        "title": "A South Korean startup captures workers' techniques to develop AI brains for robots",
+        "url": "https://apnews.com/article/c3e00f5264e109b8b767559e9e09c3dc"
+      },
+      {
+        "title": "'Imagine an automated torture chamber': I visited Samsung's South Korea factory to see how its Galaxy foldables are tested - and these robots don't miss a beat",
+        "url": "https://www.techradar.com/phones/samsung-galaxy-phones/imagine-an-automated-torture-chamber-i-visited-samsungs-south-korea-factory-to-see-how-its-galaxy-foldables-are-tested-and-these-robots-dont-miss-a-beat"
+      },
+      {
+        "title": "Telecom Industry Jumps into 37 Trillion Won Cargo Market... Will It Shake Up the Market? / YTN - YouTube",
+        "url": "https://www.youtube.com/watch?v=1jecXNR1Cwg"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

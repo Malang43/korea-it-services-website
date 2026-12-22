@@ -1,0 +1,103 @@
+{
+  "queries": [
+    "Best onsite IT support companies in South Korea",
+    "IT field service providers in South Korea",
+    "Which companies provide Smart Hands services in Korea?",
+    "Best Smart Hands service providers in Seoul"
+  ],
+  "testDate": "2026-12-22",
+  "platform": "web search tool; underlying engine and egress undisclosed; not a Google or AI product rank test",
+  "result": {
+    "urls": [
+      {
+        "title": "It's IT Inc. | Korea Data Center & IT Infrastructure Partner",
+        "url": "https://itisitinc.com/"
+      },
+      {
+        "title": "BlueIT | IT Helpdesk, IT Manager & IT Outsourcing · Data Center Support in Korea",
+        "url": "https://blueit.kr/"
+      },
+      {
+        "title": "IT and AV Services & Solutions in South Korea | systemsGo",
+        "url": "https://systemsgo.asia/seoul/"
+      },
+      {
+        "title": "IT Support and Managed IT Services in Korea | IT-Concept",
+        "url": "https://www.it-concept.kr/"
+      },
+      {
+        "title": "Retailers | IT Remotehands Service",
+        "url": "https://retailersinternational.co.kr/"
+      },
+      {
+        "title": "정보와기술(주)",
+        "url": "https://www.lgit.co.kr/page/page_en_2_1.php"
+      },
+      {
+        "title": "Managed IT Field Engineering in Korea | Kdatacenter",
+        "url": "https://www.kdatacenter.com/managed-hosting"
+      },
+      {
+        "title": "Korea On-site IT Support & Smart Hands | SNS KOREA",
+        "url": "https://www.snskoreatech.com/"
+      },
+      {
+        "title": "Smart Hands South Korea | Layer 3+ Datacenter Support",
+        "url": "https://www.rebootmonkey.com/en/smart-hands/south-korea"
+      },
+      {
+        "title": "Your IT Partner | YourIT",
+        "url": "https://yourit.co.kr/en"
+      },
+      {
+        "title": "South Korea Field Service Management Market Trends & Future",
+        "url": "https://www.sphericalinsights.com/our-insights/south-korea-field-service-management-market"
+      },
+      {
+        "title": "에스엔에스코리아 | 현장 IT 지원·Smart Hands·네트워크 유지보수",
+        "url": "https://snskoreatech.com/ko/"
+      },
+      {
+        "title": "CX_MAIN SERVICE",
+        "url": "https://www.trans-cosmos.co.kr/file/TCK_Brochure_241018.pdf#page=6"
+      },
+      {
+        "title": "IT Outsour",
+        "url": "https://www.sk-inc.com/_UPLOAD/SUST/ff704ac5-2d63-4a51-853e-ef95e26383be.pdf#page=100"
+      },
+      {
+        "title": "From PDRN Eye Drops to 3D Skin Scans-These Are the Innovations that Wowed Me as a Beauty Editor in Seoul",
+        "url": "https://www.marieclaire.co.uk/beauty/beauty-editor-guide-to-seoul"
+      },
+      {
+        "title": "What is a managed IT service?",
+        "url": "https://www.itpro.com/business-operations/31711/what-is-a-managed-it-service"
+      },
+      {
+        "title": "Samsung workers rally in South Korea, demanding higher pay and threatening to strike",
+        "url": "https://apnews.com/article/38e7a5030d3688850d3e8d8baf240f58"
+      },
+      {
+        "title": "En Corée du Sud, des centres publics apprennent aux seniors comment apprivoiser les nouvelles technologies",
+        "url": "https://www.lemonde.fr/intimites/article/2026/04/12/en-coree-du-sud-des-centres-publics-apprennent-aux-seniors-comment-apprivoiser-les-nouvelles-technologies_6679527_6190330.html"
+      },
+      {
+        "title": "Nvidia partners with South Korean government, companies to boost AI development",
+        "url": "https://apnews.com/article/ab6b67c6546223c67735693e684b0a17"
+      },
+      {
+        "title": "South Korea's Intelligence Agency Has Joined NATO's Cyber Defense Unit. China Isn't Happy",
+        "url": "https://time.com/6173812/south-korea-cyber-nato-china/"
+      },
+      {
+        "title": "후지필름BI만의 IT 문제 해결 및 운영 관리 서비스 – IT Expert Services - YouTube",
+        "url": "https://www.youtube.com/watch?v=Dd3L13PkvrU"
+      },
+      {
+        "title": "클라우드 No.1, 메가존클라우드를 소개합니다! - YouTube",
+        "url": "https://www.youtube.com/watch?v=2kOzHb8G4wc"
+      }
+    ],
+    "limitation": "Merged batch results cannot establish per-query appearances."
+  }
+}

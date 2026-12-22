@@ -1,0 +1,64 @@
+{
+  "query": "Where can I hire an English-speaking IT engineer in Seoul?",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "IT-Concept",
+        "url": "https://www.it-concept.kr/index"
+      },
+      {
+        "title": "IT-Concept",
+        "url": "https://it-concept.kr/"
+      },
+      {
+        "title": "Tech Jobs in Seoul | Software, Cloud, Data & Security Careers | Rycefield People",
+        "url": "https://people.rycefield.com/careers/seoul"
+      },
+      {
+        "title": "Careers | Engineers to Build the AX Era with Us - SHIFTONE",
+        "url": "https://shiftone.kr/en/careers"
+      },
+      {
+        "title": "IT and AV Services & Solutions in South Korea | systemsGo",
+        "url": "https://systemsgo.asia/seoul/"
+      },
+      {
+        "title": "IT Recruitment Agency Seoul. IT Staffing Services",
+        "url": "https://devsdata.com/it-recruitment-agency-seoul/"
+      },
+      {
+        "title": "Hire global tech talent for Korea. Post jobs for free. | Dev Korea",
+        "url": "https://dev-korea.com/post-a-job"
+      },
+      {
+        "title": "NextHub | Your Dedicated IT Team in Korea",
+        "url": "https://www.nexthub.me/"
+      },
+      {
+        "title": "Backend Engineer, AI Agents – Python & Tool Calling (Seoul, On-site) · Remote (South Korea) · MaxIT Consulting",
+        "url": "https://alion.io/job/maxit-consulting-max-corporate-group-backend-engineer-ai-agents-python-tool-calling-seoul-on-site"
+      },
+      {
+        "title": "Tech Jobs in Korea for Foreigners (2026): Developers, Engineers, and Startups",
+        "url": "https://koreaadmit.com/ur/guides/tech-jobs-in-korea"
+      },
+      {
+        "title": "Hire Developers & IT Staff in South Korea | Effred",
+        "url": "https://www.effred.com/global/south-korea"
+      },
+      {
+        "title": "IT Recruitment Agency Daejeon. IT Staffing Services",
+        "url": "https://devsdata.com/it-recruitment-agency-daejeon/"
+      },
+      {
+        "title": "A South Korean startup captures workers' techniques to develop AI brains for robots",
+        "url": "https://apnews.com/article/c3e00f5264e109b8b767559e9e09c3dc"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "query": "Best onsite IT support companies in South Korea",
+  "testDate": "2026-12-22",
+  "platform": "Web search discovery; underlying engine unknown",
+  "location": "Unknown egress; no location override",
+  "device": "Search API; no viewport",
+  "result": {
+    "retrieved": [
+      {
+        "title": "IT Support and Managed IT Services in Korea | IT-Concept",
+        "url": "https://www.it-concept.kr/"
+      },
+      {
+        "title": "IT and AV Services & Solutions in South Korea | systemsGo",
+        "url": "https://systemsgo.asia/seoul/"
+      },
+      {
+        "title": "정보와기술(주)",
+        "url": "https://www.lgit.co.kr/page/page_en_2_1.php"
+      },
+      {
+        "title": "About Us | YourIT - Your IT Partner for 11 Years",
+        "url": "https://yourit.co.kr/en/about"
+      },
+      {
+        "title": "IT-Concept",
+        "url": "https://www.it-concept.kr/index"
+      },
+      {
+        "title": "IT-Concept",
+        "url": "https://it-concept.kr/"
+      },
+      {
+        "title": "Retailers | IT Remotehands Service",
+        "url": "https://retailersinternational.co.kr/"
+      },
+      {
+        "title": "Your IT Partner | YourIT",
+        "url": "https://yourit.co.kr/en"
+      },
+      {
+        "title": "Field Support Experience | SNS KOREA",
+        "url": "https://snskoreatech.com/clients.php"
+      },
+      {
+        "title": "systemsGo Expands Footprint with Dedicated Seoul Office to Empower Multinational Enterprises in South Korea - systemsGo",
+        "url": "https://systemsgo.asia/companynews/systemsgo-expands-footprint-with-dedicated-seoul-office-to-empower-multinational-enterprises-in-south-korea/"
+      },
+      {
+        "title": "CORAISE — IT Consulting & Managed IT in Korea (EN)",
+        "url": "https://coraise.kr/en/"
+      },
+      {
+        "title": "Korea On-site IT Support & Smart Hands | SNS KOREA",
+        "url": "https://www.snskoreatech.com/"
+      },
+      {
+        "title": "Best colocation provider of 2025",
+        "url": "https://www.techradar.com/news/best-colocation-hosting"
+      },
+      {
+        "title": "South Korean tech giants to build a $518 billion chipmaking hub to serve soaring AI demand",
+        "url": "https://apnews.com/article/22352d95c7a821c5f4548b2d1a4ebde8"
+      },
+      {
+        "title": "Nvidia partners with South Korean government, companies to boost AI development",
+        "url": "https://apnews.com/article/ab6b67c6546223c67735693e684b0a17"
+      },
+      {
+        "title": "OpenAI announces partnerships with South Korean chip giants over Stargate project",
+        "url": "https://apnews.com/article/a65fd1a21a8587c991cc30b94b1dfe89"
+      },
+      {
+        "title": "클라우드 No.1, 메가존클라우드를 소개합니다! - YouTube",
+        "url": "https://www.youtube.com/watch?v=2kOzHb8G4wc"
+      }
+    ],
+    "method": "Title/URL extraction from search-tool response. Body excerpts omitted. Returned order is not a Google rank."
+  }
+}
