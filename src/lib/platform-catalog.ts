@@ -1,114 +1,9 @@
 import { pricing, type EngineerLevel } from "./pricing";
 import { publishedEngineers } from "./engineers";
 import {engineerPresentation,type EngineerPresentation} from './engineer-presentation';
-export const text = (en: string, ko: string) => ({ en, ko });
-const skillLabels: Record<string,string>={"Network support":"\uB124\uD2B8\uC6CC\uD06C \uC9C0\uC6D0","Reimaging":"재이미징","Desktop troubleshooting":"데스크톱 문제 점검","Routers & switches":"라우터 및 스위치","Firewall support":"방화벽 지원","Server support":"서버 지원","Hardware diagnostics":"하드웨어 진단","Rack installation":"랙 설치","Service desk support":"서비스 데스크 지원","Device checks":"장치 점검","Asset records":"자산 기록","Rack & stack":"랙 장착 및 배치","Cable labeling":"케이블 라벨링","Equipment handover":"장비 인수인계","Fiber connectivity":"광 연결","Structured cabling":"구조화 배선","Circuit migration":"회선 마이그레이션","Infrastructure diagnostics":"인프라 진단","Change coordination":"변경 작업 조율","Meeting-room assessment":"회의실 현황 평가","AV equipment checks":"AV 장비 점검","Technical documentation":"기술 문서 작성","Asset identification":"자산 식별","Equipment inventory":"장비 목록","Handover records":"인수인계 기록"};
-export function localizedSkill(skill:string,locale:"en"|"ko"){return locale==="ko"?skillLabels[skill]||skill:skill;}
-export const platformServices = [
-  {
-    id: "hands",
-    slug: "remote-smart-hands",
-    title: text("Smart Hands & Remote Hands", "스마트 핸즈 및 리모트 핸즈"),
-    description: text(
-      "Local hands for your remote engineering team.",
-      "원격 엔지니어링 팀을 위한 현장 기술 지원.",
-    ),
-    image: "hands",
-    icon: "headset",
-    skills: ["Console connectivity", "Runbook execution", "Visual checks"],
-  },
-  {
-    id: "rack",
-    slug: "server-data-center",
-    anchor: "rack-and-stack",
-    title: text("Rack & Stack", "랙 설치 및 장비 배치"),
-    description: text(
-      "Careful installation. Documented handover.",
-      "정확한 장비 설치와 문서화된 인수인계.",
-    ),
-    image: "rack",
-    icon: "layers",
-    skills: ["Rack installation", "Asset checks", "Cable management"],
-  },
-  {
-    id: "network",
-    slug: "network-infrastructure",
-    title: text("Network Infrastructure", "네트워크 인프라"),
-    description: text(
-      "Connect, migrate and troubleshoot with confidence.",
-      "기업 네트워크 연결, 이전 및 문제 점검.",
-    ),
-    image: "network",
-    icon: "network",
-    skills: ["LAN/WAN", "Routers & switches", "Firewall support"],
-  },
-  {
-    id: "datacenter",
-    slug: "server-data-center",
-    title: text("Data Center & Server Support", "데이터센터 및 서버 지원"),
-    description: text(
-      "Practical care for critical infrastructure.",
-      "핵심 인프라를 위한 실무 현장 지원.",
-    ),
-    image: "datacenter",
-    icon: "server",
-    skills: ["Server hardware", "Diagnostics", "Drive replacement"],
-  },
-  {
-    id: "desktop",
-    slug: "desktop-euc-support",
-    title: text("Desktop & EUC Support", "데스크톱 및 EUC 지원"),
-    description: text(
-      "Keep your people and devices working.",
-      "업무용 장치와 사용자를 위한 IT 지원.",
-    ),
-    image: "desktop",
-    icon: "monitor",
-    skills: ["Windows 10/11", "Reimaging", "Peripheral support"],
-  },
-  {
-    id: "workplace",
-    slug: "av-workplace-technology",
-    title: text("AV & Workplace Technology", "AV 및 업무 공간 기술"),
-    description: text(
-      "Meeting-room checks and specialist coordination.",
-      "회의실 장비 점검과 전문 기술팀 협업.",
-    ),
-    image: "workplace",
-    icon: "video",
-    skills: ["Meeting-room surveys", "Equipment inventory", "AV coordination"],
-  },
-  {
-    id: "retirement",
-    slug: "it-asset-lifecycle",
-    title: text(
-      "IT Asset Decommissioning & Secure Disposal",
-      "IT 자산 철거 및 안전한 폐기 협의",
-    ),
-    description: text(
-      "Retire equipment with a clear chain of handover.",
-      "명확한 인수인계 절차에 따른 장비 철거.",
-    ),
-    image: "retirement",
-    icon: "recycle",
-    skills: ["Asset inventory", "Rack removal", "Disposal coordination"],
-  },
-  {
-    id: "supply",
-    slug: "it-equipment-supply-fiber-optics",
-    title: text(
-      "IT Equipment Supply & Fiber Optics",
-      "IT 장비 공급 및 광 연결 문의",
-    ),
-    description: text(
-      "Share your specification. Request a sourcing review.",
-      "장비 사양을 보내 공급 가능 여부를 확인하세요.",
-    ),
-    image: "supply",
-    icon: "cable",
-    skills: ["Hardware sourcing enquiries", "SFP / SFP+", "Fiber connectivity"],
-  },
-] as const;
+import {text} from './platform-service-catalog';
+export {text,platformServices} from './platform-service-catalog';
+export {localizedSkill,profileHref,bookingServiceFor} from './profile-links';
 export interface ServiceProfile {
   presentation?: EngineerPresentation;
   id: string;
@@ -326,15 +221,3 @@ export function publicProfiles(): readonly ServiceProfile[] {
     }));
   return genuine;
 }
-export function profileHref(profile: ServiceProfile, locale: "en" | "ko") {
-  const q = new URLSearchParams({
-    [profile.kind === "role" ? "requestedRole" : "preferredEngineer"]:
-      profile.id,
-    level: profile.level,
-    city: profile.region,
-    technical: profile.skills.join(", "),
-    service: bookingServiceFor(profile.category),
-  });
-  return `${locale === "ko" ? "/ko" : ""}/book-engineer/?${q}`;
-}
-export function bookingServiceFor(category:string){return ({hands:"Network Smart Hands",rack:"Rack & Stack",network:"Network Installation",datacenter:"Data Center Support",desktop:"Desktop Support",workplace:"AV & Workplace Technology",retirement:"IT Asset Decommissioning & Secure Disposal",supply:"IT Equipment Supply & Fiber Optics"} as Record<string,string>)[category]||"Other Enterprise IT Services";}

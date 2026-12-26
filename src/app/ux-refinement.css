@@ -1,0 +1,98 @@
+/* Shared final UX rules: scoped overrides for the established bilingual templates. */
+/* Use natural English word breaking while preserving Korean keep-all. */
+html[lang=en] body{word-break:normal}
+html body .ep-site main h2,html body .ep-site .ep-hero h1{text-wrap:wrap;overflow-wrap:normal}
+.geo-map{height:460px;width:100%;z-index:0;border:1px solid #c8d5e3;border-radius:12px;background:#edf2f6;text-align:left}
+.geo-status{font-size:14px;line-height:1.6;color:#475569}
+.geo-marker{display:grid!important;place-items:center;background:none;border:0}
+.geo-pin{display:block;width:17px;height:17px;border:3px solid #005fcc;border-radius:50%;background:#fff;box-shadow:0 2px 6px #14243840}
+.geo-pin.confirmed{background:#005fcc;border-color:white;outline:2px solid #005fcc}
+.geo-pin.request{border-radius:3px;transform:rotate(45deg)}
+.geo-marker.selected .geo-pin{outline:4px solid #142438;outline-offset:4px}
+.geo-marker:focus-visible{outline:3px solid #005fcc;border-radius:4px}
+.geo-map .leaflet-control-zoom a{width:44px;height:44px;line-height:44px}
+.geo-map .leaflet-control-attribution{font-size:12px}
+.kt-korea-map .geo-map .leaflet-attribution-flag{display:inline;width:1em;height:.6667em;max-width:none}
+.geo-engineers{list-style:none;padding:0;display:grid;gap:8px}
+.geo-engineers a{display:inline-flex;min-height:44px;align-items:center;color:#0056b8;text-decoration:underline}
+html body .kt-coverage{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:36px;align-items:start}
+html body .kt-korea-map{min-width:0;max-width:none}
+html body .kt-region-list button{min-height:44px;font-size:16px;padding:8px 12px}
+html body .mc-profile-card{border:1px solid #cdd9e5;border-top:3px solid #005fcc;border-radius:12px;box-shadow:0 6px 20px #14243808;padding:22px}
+html body .mc-profile-card .mc-location{display:flex;flex-wrap:wrap;align-items:center;gap:8px;line-height:1.6}
+html body .mc-profile-card .geo-city-badge{background:#edf4ff;color:#164979;padding:4px 10px;border-radius:20px;font-weight:700}
+html body .mc-profile-card .mc-location>span{font-size:14px}
+html body main .mc-profile-card .mc-job-title{display:block;min-height:0;font-size:17px;line-height:1.5;overflow:visible;-webkit-line-clamp:unset}
+html body main .mc-profile-card .mc-summary{font-size:16px!important;line-height:1.7!important;min-height:0!important;display:block;-webkit-line-clamp:unset}
+html body .mc-profile-card .ep-skill-tags{gap:6px;min-height:0}
+html body .mc-profile-card .ep-skill-tags span{font-size:14px;line-height:1.5;padding:5px 8px}
+html body .mc-profile-card .mc-price strong{font-size:30px}
+html body .mc-profile-card .mc-card-actions{margin-top:auto;display:grid;grid-template-columns:1fr;gap:10px}
+html body .mc-profile-card .mc-card-actions .ep-button{font-size:16px;min-height:46px;white-space:normal;text-align:center}
+html body .mc-profile-card .mc-person-name a{font-size:26px}
+.card-all-skills summary{cursor:pointer;min-height:44px;padding-block:10px;color:#0056b8}
+html body .ep-tech-window{mask-image:none}
+html body .ep-tech-track span{color:#334155}
+html body .emergency-support{background:#101e30;border-color:#24374e;color:white;padding-block:44px}
+html body .emergency-inner{background:transparent;border:0;border-radius:0;padding:12px 0;gap:40px}
+html body main .emergency-inner h2{color:#fff!important;max-width:25ch;line-height:1.25!important}
+html body .emergency-inner p{color:#dbe5f0;font-size:16px;line-height:1.75}
+html body .emergency-eyebrow{color:#fff;font-size:15px}
+.emergency-eyebrow:before{content:'';width:8px;height:8px;border-radius:50%;background:#f87171}
+html body .emergency-phone{color:#fff;font-size:clamp(18px,2vw,25px);min-height:48px}
+html body .emergency-email,html body .emergency-actions>div a{color:#fff;min-height:44px;display:inline-flex;align-items:center}
+html body .emergency-actions>.whatsapp-button{background:#137c43;border-color:#36c77a;color:white;min-height:48px;font-size:16px}
+html body .emergency-actions>.whatsapp-button:hover{background:#096333}
+html body .emergency-availability{border-left:2px solid #647b95;padding-left:14px;font-size:15px}
+@media(max-width:1000px){html body .kt-coverage{grid-template-columns:minmax(0,1fr)}html body .kt-korea-map{width:100%;order:0;justify-self:stretch}.geo-map{height:440px}}
+@media(max-width:760px){
+ html{font-size:16px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+ body{min-width:0}
+ html body .ep-site main h1,html body .ep-hero h1{font-size:clamp(30px,8.2vw,36px)!important;line-height:1.2!important}
+ html body .ep-content{padding-inline:16px}
+ html body .ep-hero{grid-template-columns:minmax(0,1fr);min-width:0}
+ html body .ep-hero>*,html body .ep-section>*{min-width:0}
+ html body .ep-site .ep-content>.ep-section{content-visibility:visible;contain-intrinsic-block-size:none}
+ html body .ep-hero p,html body main .ep-section>p{font-size:16px!important;line-height:1.7!important}
+ html body .ep-header-inner{padding-inline:12px;gap:8px;min-width:0}
+ html body .ep-header .ep-brand{font-size:21px;gap:7px;min-width:0}
+ html body .ep-header .ep-brand small{font-size:12px;max-width:190px}
+ html body .ep-header .ep-brand>svg{width:38px;height:38px;flex-shrink:0}
+ html body .ep-header-actions{gap:8px}
+ html body .ep-header button,html body .ep-mobile-nav a{min-height:44px;min-width:44px}
+ html body .ep-button,html body .kt-button{min-height:44px;font-size:16px;white-space:normal}
+ html body .ep-engineer-carousel.mc-featured-carousel,html body .mc-directory-grid{display:grid;grid-template-columns:minmax(0,1fr);grid-auto-flow:row;grid-auto-columns:auto;overflow:visible;gap:20px}
+ html body .mc-carousel-controls{display:none}
+ html body .mc-profile-card{width:100%;min-width:0;padding:20px}
+ html body .ep-support{position:relative;left:auto;bottom:auto;max-width:none;margin:16px;padding:0;z-index:20}
+ html body .ep-support-panel{width:100%;max-width:none;max-height:65dvh}
+ html body .ep-support-toggle{font-size:16px;min-height:48px}
+ html body .emergency-support{padding:32px 20px}
+ html body .emergency-inner{grid-template-columns:minmax(0,1fr);gap:24px}
+ html body .emergency-actions{width:100%;justify-items:stretch}
+ html body .emergency-actions>.ep-button{justify-content:center}
+ .geo-map{height:360px}
+}
+@media(max-width:430px){html body .ep-service-grid{grid-template-columns:minmax(0,1fr)}html body .ep-service-card .ep-service-photo{height:180px}html body .ep-service-card h3{font-size:22px!important;line-height:1.35!important}html body .ep-service-card p{font-size:16px!important}html body .ep-service-link{min-height:44px;font-size:16px}}
+@media(max-width:360px){html body .ep-header .ep-brand{font-size:19px}html body .ep-header .ep-brand small{max-width:150px}html body .ep-header .ep-brand>svg{width:32px;height:32px}}
+.profile-city-badge{display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px;background:#edf4ff;border:1px solid #c9dcf2;border-radius:8px;color:#164979;padding:9px 12px;font-size:18px;font-weight:700}
+.profile-city-badge small{font-size:14px;font-weight:500}
+/* Skip offscreen painting, while keeping SSR content and the stacked-card parent in normal flow. */
+@supports(content-visibility:auto){
+ html body .ep-site #coverage{content-visibility:auto;contain-intrinsic-block-size:auto 850px}
+ html body .ep-site .ep-service-card{content-visibility:auto;contain-intrinsic-block-size:auto 450px}
+ html body .ep-site .mc-person-card{content-visibility:auto;contain-intrinsic-block-size:auto 620px}
+ html body .ep-site .ep-footer{content-visibility:auto;contain-intrinsic-block-size:auto 800px}
+ html body .ep-site .commercial-scope{content-visibility:auto;contain-intrinsic-block-size:auto 400px}
+ html body .ep-site .field-notes{content-visibility:auto;contain-intrinsic-block-size:auto 250px}
+ html body .ep-site .emergency-support{content-visibility:auto;contain-intrinsic-block-size:auto 320px}
+ html body .ep-site .ep-content>.ep-how{content-visibility:auto;contain-intrinsic-block-size:auto 340px}
+ @media(max-width:760px){
+  html body .ep-site #coverage{contain-intrinsic-block-size:auto 1900px}
+  html body .ep-site .ep-footer{contain-intrinsic-block-size:auto 2000px}
+  html body .ep-site .commercial-scope{contain-intrinsic-block-size:auto 880px}
+  html body .ep-site .field-notes{contain-intrinsic-block-size:auto 500px}
+  html body .ep-site .emergency-support{contain-intrinsic-block-size:auto 640px}
+  html body .ep-site .ep-content>.ep-how{contain-intrinsic-block-size:auto 840px}
+ }
+}

@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import type { Engineer } from '@/lib/engineers';
-import { approvedValue, approvedValues, proficiencyLabels } from '@/lib/engineer-cv';
+import { approvedValues } from '@/lib/engineer-cv';
 import {engineerPresentation,type EngineerPresentation} from '@/lib/engineer-presentation';
 import { localizedSkill } from '@/lib/platform-catalog';
 import {engineerSkillDetails} from '@/content/engineer-skill-details';
@@ -32,8 +32,4 @@ export function EngineerCvSections({engineer:e,locale,presentation}:{engineer:En
   <section className="cv-panel cv-engineer-faq"><h2>{ko?'엔지니어에게 자주 묻는 질문':'Engineer questions'}</h2>{engineerFaq(e,locale).map(f=><details key={f.q}><summary>{f.q}</summary><p>{f.a}</p></details>)}</section>
  </>;
 }
-export function EngineerLanguage({engineer:e,locale,presentation,compact=false}:{engineer:Engineer;locale:Locale;presentation?:EngineerPresentation;compact?:boolean}) {
- const cv=(presentation||engineerPresentation(e)).cv;
- const languages=[...e.languages].sort((a,b)=>Number(approvedValue(cv?.proficiency?.[b as 'English'|'Korean'])==='native')-Number(approvedValue(cv?.proficiency?.[a as 'English'|'Korean'])==='native'));
- return <div className={compact?'mc-language-top':'cv-language'}>{!compact&&<h3>{locale==='ko'?'업무 언어':'Working languages'}</h3>}<ul className="cv-chips">{languages.map(language=>{const level=approvedValue(cv?.proficiency?.[language as 'English'|'Korean']);return <li key={language} data-proficiency={level==='expert'?'advanced':level}>{locale==='ko'?({English:'영어',Korean:'한국어'}[language]||language):language}{level&&proficiencyLabels[level]?` — ${proficiencyLabels[level][locale]}`:''}</li>;})}</ul>{!compact&&approvedValues(cv?.languageQualifications).map(q=><p key={q.en}>{q[locale]}</p>)}</div>;
-}
+export {EngineerLanguage} from './engineer-language';

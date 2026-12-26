@@ -3,12 +3,12 @@ import type {ProfileText} from './engineer-project-scope';
 /** Distinct editorial descriptions, restricted to approved skills, regions and languages. */
 export const engineerSeoDescriptions:Record<string,ProfileText>={
  'oit-188e7c63f710':{
-  en:'Meet Lee, an L2 engineer in Busan for fiber connectivity, structured cabling and network checks. Korean — Native; English — Expert. Request a scoped visit.',
-  ko:'부산에서 광 연결, 구조화 배선과 네트워크 점검을 지원하는 L2 Lee 엔지니어를 소개합니다. 한국어는 모국어이며 영어는 전문가 수준입니다. 방문 전 업무 범위와 일정을 확인하세요.',
+  en:'Meet Lee, an L2 engineer in Busan for fiber connectivity, structured cabling and network checks. Korean — Native; English — Advanced. Request a scoped visit.',
+  ko:'부산에서 광 연결, 구조화 배선과 네트워크 점검을 지원하는 L2 Lee 엔지니어를 소개합니다. 한국어는 모국어이며 영어는 고급 수준입니다. 방문 전 업무 범위와 일정을 확인하세요.',
  },
  'oit-f8b2a288be87':{
-  en:'Deep handles LAN/WAN, router, switch and firewall support in Seoul. L2 engineer; English — Native, Korean — Expert. Confirm scope and availability.',
-  ko:'서울에서 LAN/WAN, 라우터·스위치와 방화벽 지원을 담당하는 L2 Deep 엔지니어입니다. 영어는 모국어이며 한국어는 전문가 수준입니다. 장비와 필요한 작업을 알려 주세요.',
+  en:'Deep handles LAN/WAN, router, switch and firewall support in Seoul. L2 engineer; English — Native, Korean — Advanced. Confirm scope and availability.',
+  ko:'서울에서 LAN/WAN, 라우터·스위치와 방화벽 지원을 담당하는 L2 Deep 엔지니어입니다. 영어는 모국어이며 한국어는 고급 수준입니다. 장비와 필요한 작업을 알려 주세요.',
  },
  'oit-b246fafb5a55':{
   en:'Engli provides L1 IT assistance in Seoul, including service desk tasks, device checks and desktop troubleshooting. Working language: English.',

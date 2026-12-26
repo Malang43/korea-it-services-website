@@ -53,6 +53,11 @@ const nextConfig: NextConfig = {
   },
   async headers() {
     return [
+      // These names may be updated, so use bounded caching rather than immutable.
+      ...["/images/:path*", "/fonts/:path*"].map((source) => ({
+        source,
+        headers: [{ key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" }],
+      })),
       {
         source: "/:path*",
         headers: [
@@ -69,7 +74,7 @@ const nextConfig: NextConfig = {
           {
             key: "Content-Security-Policy",
             value:
-              "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'",
+              "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://tile.openstreetmap.org; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'",
           },
           ...(process.env.NEXT_PUBLIC_SITE_URL?.startsWith("https://")
             ? [{ key: "Strict-Transport-Security", value: "max-age=31536000" }]

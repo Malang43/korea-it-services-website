@@ -18,8 +18,8 @@ import {
   Cable,
 } from "lucide-react";
 import { BrandMark } from "./brand-mark";
-import {WhatsAppIcon} from './emergency-support';
-import { platformServices } from "@/lib/platform-catalog";
+import {WhatsAppIcon} from './contact-icons';
+import { platformServices } from "@/lib/platform-service-catalog";
 import type { Locale } from "@/types/site";
 export const epPath = (locale: Locale, slug = "") =>
   `${locale === "ko" ? "/ko" : ""}/${slug ? slug + "/" : ""}`;

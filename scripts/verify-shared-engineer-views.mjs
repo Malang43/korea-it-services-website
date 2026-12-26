@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import React from 'react';
 import {renderToStaticMarkup as render} from 'react-dom/server';
 import {loadTypeScript as load} from './test-loader.mjs';
-const {publicProfiles}=load('src/lib/platform-catalog.ts'),{ProfileCard,ProfileInformation}=load('src/components/koreatech/featured-engineers.tsx'),{engineerCv}=load('src/lib/engineer-cv.ts'),{engineerPresentation}=load('src/lib/engineer-presentation.ts');
+const {publicProfiles}=load('src/lib/platform-catalog.ts'),{ProfileCard}=load('src/components/koreatech/featured-engineers.tsx'),{ProfileInformation}=load('src/components/koreatech/engineer-profile-information.tsx'),{engineerCv}=load('src/lib/engineer-cv.ts'),{engineerPresentation}=load('src/lib/engineer-presentation.ts');
 const profiles=publicProfiles();assert.equal(profiles.length,10);
 for(const profile of profiles)for(const locale of ['en','ko']){
  const card=render(React.createElement(ProfileCard,{profile,locale,onView:()=>{}})),popup=render(React.createElement(ProfileInformation,{profile,locale}));
@@ -11,7 +11,7 @@ for(const profile of profiles)for(const locale of ['en','ko']){
  for(const paragraph of profile.presentation.summary[locale])assert(popup.includes(render(React.createElement('p',null,paragraph))),'Popup uses the full shared professional summary');
  assert(popup.includes(`data-engineer-cv="${profile.id}"`));assert(popup.includes(`preferredEngineer=${profile.id}`));assert(popup.includes(`engineers/${profile.id}/`));
  assert(!card.includes('Level not yet confirmed'));assert(!card.includes(' years verified experience'));
- if(profile.id==='oit-188e7c63f710'&&locale==='en'){assert(card.includes('Native'));assert(card.includes('Expert'));}
+ if(profile.id==='oit-188e7c63f710'&&locale==='en'){assert(card.includes('Native'));assert(card.includes('Advanced'));}
 
 }
 const p=profiles[0],id=p.id,entry={proficiency:{English:{verified:false,publicationApproved:true,value:'advanced'}},projects:[{verified:false,publicationApproved:true,value:{confidential:'PRIVATE PROJECT MUST NOT LEAK'}}]};

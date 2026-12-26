@@ -1,3 +1,5 @@
+import type {Viewport} from "next";
+export const viewport:Viewport={width:"device-width",initialScale:1};
 import type { ReactNode } from "react";
 import { SiteDocument } from "@/components/layout/site-document";
 import "../../korean-font.css";

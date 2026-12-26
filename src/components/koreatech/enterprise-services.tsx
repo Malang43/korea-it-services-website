@@ -1,30 +1,26 @@
-"use client";
 import Image from "next/image";
-import { useState } from "react";
-import dynamic from "next/dynamic";
-import { ArrowRight, ArrowUpRight } from "lucide-react";
+import {ArrowRight,ArrowUpRight,Headset,Layers3,Network,Server,Monitor,Video,Recycle,Cable} from "lucide-react";
 import { platformServices } from "@/lib/platform-catalog";
 import type { Locale } from "@/types/site";
 import {infrastructurePhotographs,servicePhotographIds} from '@/content/infrastructure-photographs';
 import {InfrastructurePicture} from './infrastructure-picture';
 import '@/app/infrastructure-photographs.css';
-import { epPath, serviceIcons } from "./platform-ui";
-const ServicePanel = dynamic(() => import("./enterprise-service-panel"));
+import {localizedPath as epPath} from '@/lib/routes';
+import {ServiceSectionFrame} from './service-section-frame';
+const serviceIcons={headset:Headset,layers:Layers3,network:Network,server:Server,monitor:Monitor,video:Video,recycle:Recycle,cable:Cable};
 // Existing licensed/owner-approved publication photographs; see asset inventory.
 const servicePhotographs: Record<string, string> = {
   hands: 'console', rack: 'rack', network: 'fiber', datacenter: 'server',
   desktop: 'desktop', workplace: 'meeting', retirement: 'switch', supply: 'warehouse',
 };
+const serviceImageSizes='(max-width:430px) calc(100vw - 32px), (max-width:760px) 46vw, (max-width:1504px) 30vw, 440px';
 export function ServiceSection({ locale, directory=false }: { locale: Locale; directory?:boolean }) {
   const ko = locale === "ko",
     t = (a: string, b: string) => (ko ? b : a);
-  const [service, setService] = useState<
-    (typeof platformServices)[number] | null
-  >(null);
   return (
     <>
       {" "}
-      <section className={`ep-services ep-section${directory?" ep-services-directory":""}`} id="services">
+      <ServiceSectionFrame locale={locale} directory={directory}>
         <div className="ep-section-heading">
           <div>
             <span className="ep-kicker">
@@ -54,13 +50,13 @@ export function ServiceSection({ locale, directory=false }: { locale: Locale; di
                     `0${i + 1} Explore ${s.title.en}`,
                     `0${i + 1} ${s.title.ko} 상세 보기`,
                   )}
-                  onClick={() => setService(s)}
+                  data-service-id={s.id}
                 >
-                  {servicePhotographIds[s.id]?<InfrastructurePicture photo={infrastructurePhotographs[servicePhotographIds[s.id]]} locale={locale} sizes="(max-width:760px) 46vw, 24vw"/>:<Image
+                  {servicePhotographIds[s.id]?<InfrastructurePicture photo={infrastructurePhotographs[servicePhotographIds[s.id]]} locale={locale} sizes={serviceImageSizes}/>:<Image
                     src={`/images/blog/${servicePhotographs[s.id] || 'server'}-1200.webp`}
                     alt=""
                     fill
-                    sizes="(max-width: 760px) 46vw, 24vw"
+                    sizes={serviceImageSizes}
                   />}
                   <span className="ep-service-icon">
                     <Icon size={21} />
@@ -99,14 +95,7 @@ export function ServiceSection({ locale, directory=false }: { locale: Locale; di
             );
           })}
         </div>
-      </section>
-      {service && (
-        <ServicePanel
-          service={service}
-          locale={locale}
-          onClose={() => setService(null)}
-        />
-      )}
+      </ServiceSectionFrame>
     </>
   );
 }

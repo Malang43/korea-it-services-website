@@ -10,7 +10,7 @@ const {engineerProjectScope}=load('src/content/engineer-project-scope.ts');
 const {engineerProfileMetadata,engineerRegion}=load('src/lib/engineer-profile-content.ts');
 const {engineerPresentation}=load('src/lib/engineer-presentation.ts');
 const {publicProfiles}=load('src/lib/platform-catalog.ts');
-const {ProfileCard,ProfileInformation}=load('src/components/koreatech/featured-engineers.tsx');
+const {ProfileCard}=load('src/components/koreatech/featured-engineers.tsx'),{ProfileInformation}=load('src/components/koreatech/engineer-profile-information.tsx');
 const expectedNames=['Lee','Deep','Engli','Jeff','Jhon','Kathi','Kim','Park','Ravi','Stefan'];
 assert.equal(publishedEngineers.length,10);assert.deepEqual(publicProfiles().slice(0,2).map(p=>p.displayName),['Lee','Deep']);
 assert.deepEqual([...publishedEngineers.map(e=>e.displayName)].sort(),[...expectedNames].sort());
@@ -41,8 +41,8 @@ for(const e of publishedEngineers){
    assert(faq[5].a.startsWith(`등록된 주요 서비스 지역은 ${engineerRegion(e,'ko')}입니다.`));
    assert(faq[5].q.includes(`${e.displayName} 엔지니어를`));assert(faq[6].q.includes(`${e.displayName} 엔지니어와`));
   }
-  if(e.displayName==='Lee'&&locale==='en')assert(meta.description.includes('English — Expert'));
-  if(e.displayName==='Deep'&&locale==='en')assert(meta.description.includes('LAN/WAN')&&meta.description.includes('Korean — Expert'));
+  if(e.displayName==='Lee'&&locale==='en')assert(meta.description.includes('English — Advanced'));
+  if(e.displayName==='Deep'&&locale==='en')assert(meta.description.includes('LAN/WAN')&&meta.description.includes('Korean — Advanced'));
   if(e.displayName==='Engli'&&locale==='en')assert(meta.description.includes('IT'));
   if(e.displayName==='Jhon'&&locale==='en')assert(meta.description.includes('MSPs'));
   results.push({engineer:e.displayName,locale,title:meta.title,description:meta.description,descriptionLength:meta.description.length,faqCount:faq.length,card:true,popup:true});

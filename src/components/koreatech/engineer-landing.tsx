@@ -18,7 +18,7 @@ export function EngineerLanding({id,locale}:{id?:string;locale:Locale}){
  return <section className="kt-section pro-profile"><div className="kt-container"><article className="pro-cv-layout">
   <header className="cv-header pro-cv-identity">
    {e.photo&&<Image className="pro-cv-portrait" src={e.photo} alt={`${e.displayName} — ${ko?e.titleKo||e.title:e.title}`} width={320} height={400} sizes="(max-width:700px) 150px, 300px"/>}
-   <div><h2>{e.displayName}</h2><p>{ko?e.titleKo||e.title:e.title}</p><p className="pro-cv-classification"><span className="ep-level-badge pro-classification">{engineerClassification(e.level,locale)}</span><MapPin size={16} aria-hidden="true"/>{engineerRegion(e,locale)}</p>
+   <div><h2>{e.displayName}</h2><p>{ko?e.titleKo||e.title:e.title}</p><p className="pro-cv-classification"><span className="ep-level-badge pro-classification">{engineerClassification(e.level,locale)}</span><span className="profile-city-badge"><MapPin size={16} aria-hidden="true"/>{engineerRegion(e,locale)}<small>{t('South Korea','대한민국')}</small></span></p>
    {e.experienceVerified&&e.yearsExperience>0&&<p><BriefcaseBusiness size={16} aria-hidden="true"/> {e.yearsExperience}{t(' years of professional experience','년의 전문 경력')}</p>}
    </div>
    <EngineerLanguage engineer={e} locale={locale} presentation={model}/>

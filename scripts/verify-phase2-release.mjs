@@ -42,7 +42,7 @@ try{
   assert(raw.og.endsWith(e.photo));assert.equal(await p.locator('h1').count(),1);assert.equal(await p.locator('.cv-engineer-faq details').count(),8);
   const text=await p.locator('main').innerText();for(const paragraph of engineerPresentation(e).summary[locale])assert(text.includes(paragraph));for(const task of scope.responsibilities)assert(text.includes(task[locale]));
   assert(text.includes(e.displayName));assert(text.includes(String(({L1:39,L2:59,L3:79})[e.level])));
-  if(['Lee','Deep'].includes(e.displayName)){assert(text.includes(locale==='ko'?'전문가 수준':'Expert'));assert(engineerLanguages(e,locale).includes(locale==='ko'?'모국어':'Native'));}
+  if(['Lee','Deep'].includes(e.displayName)){assert(text.includes(locale==='ko'?'고급 수준':'Advanced'));assert(engineerLanguages(e,locale).includes(locale==='ko'?'모국어':'Native'));}
   for(const service of scope.services)assert(raw.links.includes(`${prefix}/services/${service}/`),`Reciprocal service: ${path} ${service}`);
   assert(raw.links.some(h=>h.includes(`preferredEngineer=${e.id}`)));
   const person=raw.graph.find(n=>n['@type']==='Person'),profile=raw.graph.find(n=>n['@type']==='ProfilePage');

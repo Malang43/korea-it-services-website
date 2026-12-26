@@ -1,5 +1,5 @@
 import type { PlatformContacts } from "./platform-ui";
-import {WhatsAppIcon} from './emergency-support';
+import {WhatsAppIcon} from './contact-icons';
 export const Linkedin = ({ size = 21 }: {
     size?: number;
 }) => (<svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
