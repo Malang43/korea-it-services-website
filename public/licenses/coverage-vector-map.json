@@ -1,0 +1,18 @@
+{
+  "renderer": {
+    "name": "MapLibre GL JS",
+    "version": "6.23.1",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/maplibre/maplibre-gl-js"
+  },
+  "provider": {
+    "name": "OpenFreeMap",
+    "terms": "https://openfreemap.org/",
+    "style": "https://tiles.openfreemap.org/styles/positron",
+    "service": "Free public instance; no account, API key or purchase. No SLA."
+  },
+  "attribution": "OpenFreeMap | ? OpenMapTiles | Data from OpenStreetMap",
+  "dataLicense": "OpenStreetMap ODbL; OpenMapTiles design CC-BY 4.0",
+  "styleLicense": "See https://github.com/hyperknot/openfreemap-styles/blob/main/LICENSE.md",
+  "modifications": "Muted Positron vectors, fewer labels/roads, local bilingual city/geographical label source, nearby-city clustering. Attribution preserved."
+}

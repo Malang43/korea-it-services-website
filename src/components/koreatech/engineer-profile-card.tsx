@@ -12,12 +12,11 @@ export function ProfileCard({profile:p,locale}:{profile:ServiceProfile;locale:Lo
   const t=(en:string,ko:string)=>locale==='ko'?ko:en;
   return <article className={`mc-profile-card ep-engineer-card mc-person-card${p.premium?' mc-premium-profile':''}`} data-profile-id={p.id}>
     <div className="pro-card-identity"><div className="mc-photo-heading"><Portrait profile={p}/>{p.premium&&<span className="mc-premium-badge"><ShieldCheck size={13}/>{t('Premium','프리미엄')}</span>}</div>
-    <h3 className="mc-person-name"><a href={epPath(locale,`engineers/${p.id}`)}>{p.displayName||p.title[locale]}</a></h3><p className="mc-job-title">{p.title[locale]}</p></div>
+    <div className="mc-identity-copy"><h3 className="mc-person-name"><a href={epPath(locale,`engineers/${p.id}`)}>{p.displayName||p.title[locale]}</a></h3><p className="mc-job-title">{p.title[locale]}</p></div></div>
     <div className="mc-location"><span className="ep-level-badge pro-classification">{engineerClassification(p.level,locale)}</span><MapPin size={14}/><span className="geo-city-badge">{regionName(p.region,locale)}</span><span>{t("South Korea","대한민국")}</span></div>
     {p.presentation&&<EngineerLanguage engineer={p.presentation.engineer} presentation={p.presentation} locale={locale} compact/>}
     {p.presentation?.engineer.experienceVerified&&p.presentation.engineer.yearsExperience>0&&<p className="mc-experience-top"><BriefcaseBusiness size={14}/>{p.presentation.engineer.yearsExperience}{t(' years verified experience','년의 확인된 경력')}</p>}
-    <p className="mc-summary">{p.summary[locale]}</p><div className="ep-skill-tags">{p.skills.slice(0,8).map(s=><span key={s}>{localizedSkill(s,locale)}</span>)}</div>
-    {p.skills.length>8&&<details className="card-all-skills"><summary>{t('View all skills','모든 기술 보기')}</summary><div className="ep-skill-tags">{p.skills.slice(8).map(s=><span key={s}>{localizedSkill(s,locale)}</span>)}</div></details>}
+    <p className="mc-summary">{p.summary[locale]}</p><div className="mc-expertise"><h4>{t('Technical expertise','전문 기술')}</h4><div className="ep-skill-tags">{p.skills.map(s=><span key={s}>{localizedSkill(s,locale)}</span>)}</div></div>
     {!p.presentation&&!!p.languages?.length&&<p className="mc-languages"><Languages size={14}/><span>{p.languages.join(' | ')}</span></p>}
     <ProfileReputation profile={p} locale={locale}/><div className="mc-price"><strong>${p.hourly}<small>{t('/hour','/시간')}</small></strong><span>USD</span></div>
     <div className="mc-card-actions"><a className="ep-button ep-button-light" href={epPath(locale,`engineers/${p.id}`)}>{t('View Full Profile','전체 프로필 보기')}<ArrowUpRight size={15}/></a><a className="ep-button" href={profileHref(p,locale)}>{t('Book This Engineer','이 엔지니어 예약')}<ArrowRight size={15}/></a></div>

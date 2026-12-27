@@ -1,4 +1,3 @@
-import {Suspense} from 'react';
 import { EnterpriseMotion, MotionToggle } from "./enterprise-motion";
 import { CommercialScope } from "./commercial-scope";
 import {EmergencySupport} from './emergency-support';
@@ -54,11 +53,11 @@ export function EnterpriseHome({
       <a className="skip-link" href="#main">
         {t("Skip to content", "본문으로 이동")}
       </a>
-      <Suspense><PlatformHeader locale={locale} /></Suspense>
+      <PlatformHeader locale={locale} />
       <main id="main" tabIndex={-1}>
         <section className="ep-hero ep-branded-hero">
           <div className="ep-hero-art">
-            <Suspense><HeroPhotographCarousel locale={locale}/></Suspense>
+            <HeroPhotographCarousel locale={locale}/>
           </div>
           <div className="ep-hero-content">
             <span className="ep-kicker">
@@ -110,9 +109,9 @@ export function EnterpriseHome({
           </div>
         </section>
         <div className="ep-content">
-          <Suspense><ServiceSection locale={locale} /></Suspense>
-          <Suspense><LandscapeCoverage locale={locale} /></Suspense>
-          <Suspense><EngineerSection locale={locale} profiles={publicProfiles()} /></Suspense>
+          <ServiceSection locale={locale} />
+          <LandscapeCoverage locale={locale} />
+          <EngineerSection locale={locale} profiles={publicProfiles()} />
           <section className="ep-how ep-section" aria-labelledby="ep-how-title">
             <div>
               <span className="ep-kicker">
@@ -191,8 +190,8 @@ export function EnterpriseHome({
         <CommercialScope slug="" locale={locale}/>
         <EmergencySupport locale={locale}/>
       </main>
-      <Suspense><PlatformFooter locale={locale} contacts={contacts} /></Suspense>
-      <Suspense><SupportConsole locale={locale} /></Suspense>
+      <PlatformFooter locale={locale} contacts={contacts} />
+      <SupportConsole locale={locale} />
     </EnterpriseMotion>
   );
 }

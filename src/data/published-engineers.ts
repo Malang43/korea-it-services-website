@@ -16,7 +16,14 @@ export default [
     "skills": [
       "LAN/WAN",
       "Routers & switches",
-      "Firewall support"
+      "Firewall support",
+      "Network installation",
+      "Cisco networking",
+      "Switch replacement",
+      "Router installation",
+      "Console connectivity",
+      "Cable tracing",
+      "Network troubleshooting"
     ],
     "languages": [
       "English",
@@ -61,7 +68,14 @@ export default [
     "skills": [
       "Service desk support",
       "Device checks",
-      "Desktop troubleshooting"
+      "Desktop troubleshooting",
+      "Windows troubleshooting",
+      "Laptop deployment",
+      "Peripheral support",
+      "End-user computing",
+      "IT asset management",
+      "Operating system imaging",
+      "Microsoft 365 support"
     ],
     "languages": [
       "English"
@@ -104,7 +118,14 @@ export default [
     "skills": [
       "Server support",
       "Hardware diagnostics",
-      "Rack installation"
+      "Rack installation",
+      "Server component replacement",
+      "Hardware break/fix",
+      "Storage diagnostics",
+      "Remote console access",
+      "Power connection checks",
+      "Data center support",
+      "Equipment decommissioning"
     ],
     "languages": [
       "English",
@@ -149,7 +170,14 @@ export default [
     "skills": [
       "Network support",
       "Device checks",
-      "Technical documentation"
+      "Technical documentation",
+      "Smart Hands runbook execution",
+      "Remote Hands console connectivity",
+      "Network installation",
+      "Cable tracing",
+      "Switch replacement",
+      "Router installation",
+      "Site surveys"
     ],
     "languages": [
       "English"
@@ -192,7 +220,14 @@ export default [
     "skills": [
       "Desktop troubleshooting",
       "Reimaging",
-      "Asset records"
+      "Asset records",
+      "Windows troubleshooting",
+      "Laptop deployment",
+      "Peripheral support",
+      "Microsoft 365 support",
+      "User onboarding",
+      "Workstation migration",
+      "Device retirement"
     ],
     "languages": [
       "English"
@@ -236,7 +271,14 @@ export default [
     "skills": [
       "Infrastructure diagnostics",
       "Server support",
-      "Change coordination"
+      "Change coordination",
+      "Server component replacement",
+      "LAN/WAN troubleshooting",
+      "Remote console access",
+      "Hardware break/fix",
+      "Switch replacement",
+      "Data center support",
+      "Infrastructure installation"
     ],
     "languages": [
       "English",
@@ -281,9 +323,19 @@ export default [
     "skills": [
       "Fiber connectivity",
       "Structured cabling",
-      "Network support"
+      "Network support",
+      "Fiber inspection",
+      "SFP troubleshooting",
+      "Cable tracing",
+      "Ethernet termination",
+      "Patch-panel installation",
+      "Network installation",
+      "Switch replacement"
     ],
-    "languages": ["Korean", "English"],
+    "languages": [
+      "Korean",
+      "English"
+    ],
     "regions": [
       "Busan"
     ],
@@ -323,7 +375,14 @@ export default [
     "skills": [
       "Server support",
       "Infrastructure diagnostics",
-      "Technical documentation"
+      "Technical documentation",
+      "Server component replacement",
+      "Hardware break/fix",
+      "Windows troubleshooting",
+      "Storage diagnostics",
+      "Remote console access",
+      "Laptop deployment",
+      "Rack installation"
     ],
     "languages": [
       "English",
@@ -367,7 +426,14 @@ export default [
     "skills": [
       "Rack & stack",
       "Cable labeling",
-      "Equipment handover"
+      "Equipment handover",
+      "Rack installation planning",
+      "Rail installation",
+      "Network patching",
+      "Cable tracing",
+      "Power connection checks",
+      "Server installation",
+      "Asset identification"
     ],
     "languages": [
       "English"
@@ -411,7 +477,14 @@ export default [
     "skills": [
       "Server support",
       "Network support",
-      "Hardware diagnostics"
+      "Hardware diagnostics",
+      "Server component replacement",
+      "Hardware break/fix",
+      "LAN/WAN troubleshooting",
+      "Switch replacement",
+      "Router installation",
+      "Remote console access",
+      "Data center support"
     ],
     "languages": [
       "English"

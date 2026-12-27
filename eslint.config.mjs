@@ -7,6 +7,6 @@ export default defineConfig([
   ...nextTypescript,
   globalIgnores([
     ".next/**", "out/**", "next-env.d.ts", "reference-screenshots/**",
-    "verification/**", "public/fonts/**", "test-results/**",
+    "verification/**", "public/fonts/**", "public/maps/maplibre-gl-worker-*.mjs", "test-results/**",
   ]),
 ]);

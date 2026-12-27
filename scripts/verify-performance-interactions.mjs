@@ -8,13 +8,13 @@ try{for(const locale of ['en','ko']){
  const root=locale==='ko'?'/ko/':'/',page=await browser.newPage({viewport:{width:390,height:844}}),scripts=new Set(),errors=[];
  page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>{if(r.resourceType()==='script')scripts.add(r.url());});
  const html=await(await fetch(base+root)).text();
- assert.equal((html.match(/data-profile-id=/g)||[]).length,4,'Four cards must remain in initial server HTML');
+ assert.equal((html.match(/data-profile-id=/g)||[]).length,6,'Six cards must remain in initial server HTML');
  await page.goto(base+root,{waitUntil:'networkidle'});
  const initialCode=(await Promise.all([...scripts].map(async url=>(await fetch(url)).text()))).join('\n');
  assert(!initialCode.includes('profileDataApproved'),'Full engineer publication records must stay out of initial homepage JavaScript');
  const styles=await page.locator('link[rel=stylesheet]').evaluateAll(es=>es.map(e=>e.href));
  const initialCss=(await Promise.all(styles.map(async url=>(await fetch(url)).text()))).join('\n');
- assert(!initialCss.includes('.leaflet-pane'),'Leaflet CSS must be deferred with its renderer');
+ assert(!initialCss.includes('.maplibregl-canvas'),'MapLibre CSS must be deferred with its renderer');
  const beforeService=new Set(scripts);await page.locator('.ep-service-photo').first().click();
  await page.getByRole('dialog').waitFor();assert(await page.getByRole('dialog').locator('h2').count());
  const serviceChunks=[...scripts].filter(s=>!beforeService.has(s));assert(serviceChunks.length>0,'Service dialog code must load on demand');
@@ -31,7 +31,7 @@ try{for(const locale of ['en','ko']){
  await carousel.getByRole('button',{name:locale==='ko'?'다음 사진':'Next photograph',exact:true}).click();
  await page.waitForFunction(()=>document.querySelector('.hero-photo-slide[data-photograph].is-current img')?.complete);
  assert.equal(await carousel.getAttribute('data-active-slide'),nextSlide);
- assert.equal(errors.length,0,JSON.stringify(errors));results.push({locale,serverCards:4,serviceChunks,directoryChunks,dialogFiltering:true,carousel:true,errors});
+ assert.equal(errors.length,0,JSON.stringify(errors));results.push({locale,serverCards:6,serviceChunks,directoryChunks,dialogFiltering:true,carousel:true,errors});
  await page.close();
 }
  for(const asset of ['/fonts/pretendard/LocalLatinSubset.woff2','/images/infrastructure/network-rack-green-ethernet-cabling-800.avif']){

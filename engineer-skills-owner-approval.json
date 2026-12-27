@@ -1,0 +1,542 @@
+[
+  {
+    "id": "oit-188e7c63f710",
+    "name": "Lee",
+    "previousSkills": [
+      "Fiber connectivity",
+      "Structured cabling",
+      "Network support"
+    ],
+    "approvedAdditions": [
+      {
+        "en": "Fiber inspection",
+        "ko": "광섬유 검사"
+      },
+      {
+        "en": "SFP troubleshooting",
+        "ko": "SFP 문제 해결"
+      },
+      {
+        "en": "Cable tracing",
+        "ko": "케이블 추적"
+      },
+      {
+        "en": "Ethernet termination",
+        "ko": "이더넷 케이블 종단 처리"
+      },
+      {
+        "en": "Patch-panel installation",
+        "ko": "패치 패널 설치"
+      },
+      {
+        "en": "Network installation",
+        "ko": "네트워크 설치"
+      },
+      {
+        "en": "Switch replacement",
+        "ko": "스위치 교체"
+      }
+    ],
+    "finalSkills": [
+      "Fiber connectivity",
+      "Structured cabling",
+      "Network support",
+      "Fiber inspection",
+      "SFP troubleshooting",
+      "Cable tracing",
+      "Ethernet termination",
+      "Patch-panel installation",
+      "Network installation",
+      "Switch replacement"
+    ],
+    "evidence": "Owner confirmation: All listed additions are verified and approved",
+    "approvedOn": "2026-12-27",
+    "bilingualPublicationApproved": true
+  },
+  {
+    "id": "oit-f8b2a288be87",
+    "name": "Deep",
+    "previousSkills": [
+      "LAN/WAN",
+      "Routers & switches",
+      "Firewall support"
+    ],
+    "approvedAdditions": [
+      {
+        "en": "Network installation",
+        "ko": "네트워크 설치"
+      },
+      {
+        "en": "Cisco networking",
+        "ko": "Cisco 네트워킹"
+      },
+      {
+        "en": "Switch replacement",
+        "ko": "스위치 교체"
+      },
+      {
+        "en": "Router installation",
+        "ko": "라우터 설치"
+      },
+      {
+        "en": "Console connectivity",
+        "ko": "콘솔 연결"
+      },
+      {
+        "en": "Cable tracing",
+        "ko": "케이블 추적"
+      },
+      {
+        "en": "Network troubleshooting",
+        "ko": "네트워크 문제 해결"
+      }
+    ],
+    "finalSkills": [
+      "LAN/WAN",
+      "Routers & switches",
+      "Firewall support",
+      "Network installation",
+      "Cisco networking",
+      "Switch replacement",
+      "Router installation",
+      "Console connectivity",
+      "Cable tracing",
+      "Network troubleshooting"
+    ],
+    "evidence": "Owner confirmation: All listed additions are verified and approved",
+    "approvedOn": "2026-12-27",
+    "bilingualPublicationApproved": true
+  },
+  {
+    "id": "oit-b246fafb5a55",
+    "name": "Engli",
+    "previousSkills": [
+      "Service desk support",
+      "Device checks",
+      "Desktop troubleshooting"
+    ],
+    "approvedAdditions": [
+      {
+        "en": "Windows troubleshooting",
+        "ko": "Windows 문제 해결"
+      },
+      {
+        "en": "Laptop deployment",
+        "ko": "노트북 배포"
+      },
+      {
+        "en": "Peripheral support",
+        "ko": "주변기기 지원"
+      },
+      {
+        "en": "End-user computing",
+        "ko": "최종 사용자 컴퓨팅"
+      },
+      {
+        "en": "IT asset management",
+        "ko": "IT 자산 관리"
+      },
+      {
+        "en": "Operating system imaging",
+        "ko": "운영체제 이미지 배포"
+      },
+      {
+        "en": "Microsoft 365 support",
+        "ko": "Microsoft 365 지원"
+      }
+    ],
+    "finalSkills": [
+      "Service desk support",
+      "Device checks",
+      "Desktop troubleshooting",
+      "Windows troubleshooting",
+      "Laptop deployment",
+      "Peripheral support",
+      "End-user computing",
+      "IT asset management",
+      "Operating system imaging",
+      "Microsoft 365 support"
+    ],
+    "evidence": "Owner confirmation: All listed additions are verified and approved",
+    "approvedOn": "2026-12-27",
+    "bilingualPublicationApproved": true
+  },
+  {
+    "id": "oit-107b7b350409",
+    "name": "Jeff",
+    "previousSkills": [
+      "Server support",
+      "Hardware diagnostics",
+      "Rack installation"
+    ],
+    "approvedAdditions": [
+      {
+        "en": "Server component replacement",
+        "ko": "서버 부품 교체"
+      },
+      {
+        "en": "Hardware break/fix",
+        "ko": "하드웨어 장애 수리"
+      },
+      {
+        "en": "Storage diagnostics",
+        "ko": "스토리지 진단"
+      },
+      {
+        "en": "Remote console access",
+        "ko": "원격 콘솔 접속"
+      },
+      {
+        "en": "Power connection checks",
+        "ko": "전원 연결 점검"
+      },
+      {
+        "en": "Data center support",
+        "ko": "데이터센터 지원"
+      },
+      {
+        "en": "Equipment decommissioning",
+        "ko": "장비 철거"
+      }
+    ],
+    "finalSkills": [
+      "Server support",
+      "Hardware diagnostics",
+      "Rack installation",
+      "Server component replacement",
+      "Hardware break/fix",
+      "Storage diagnostics",
+      "Remote console access",
+      "Power connection checks",
+      "Data center support",
+      "Equipment decommissioning"
+    ],
+    "evidence": "Owner confirmation: All listed additions are verified and approved",
+    "approvedOn": "2026-12-27",
+    "bilingualPublicationApproved": true
+  },
+  {
+    "id": "oit-2a8ff7fdb611",
+    "name": "Jhon",
+    "previousSkills": [
+      "Network support",
+      "Device checks",
+      "Technical documentation"
+    ],
+    "approvedAdditions": [
+      {
+        "en": "Smart Hands runbook execution",
+        "ko": "스마트 핸즈 런북 수행"
+      },
+      {
+        "en": "Remote Hands console connectivity",
+        "ko": "리모트 핸즈 콘솔 연결"
+      },
+      {
+        "en": "Network installation",
+        "ko": "네트워크 설치"
+      },
+      {
+        "en": "Cable tracing",
+        "ko": "케이블 추적"
+      },
+      {
+        "en": "Switch replacement",
+        "ko": "스위치 교체"
+      },
+      {
+        "en": "Router installation",
+        "ko": "라우터 설치"
+      },
+      {
+        "en": "Site surveys",
+        "ko": "현장 조사"
+      }
+    ],
+    "finalSkills": [
+      "Network support",
+      "Device checks",
+      "Technical documentation",
+      "Smart Hands runbook execution",
+      "Remote Hands console connectivity",
+      "Network installation",
+      "Cable tracing",
+      "Switch replacement",
+      "Router installation",
+      "Site surveys"
+    ],
+    "evidence": "Owner confirmation: All listed additions are verified and approved",
+    "approvedOn": "2026-12-27",
+    "bilingualPublicationApproved": true
+  },
+  {
+    "id": "oit-c66df8b36557",
+    "name": "Kathi",
+    "previousSkills": [
+      "Desktop troubleshooting",
+      "Reimaging",
+      "Asset records"
+    ],
+    "approvedAdditions": [
+      {
+        "en": "Windows troubleshooting",
+        "ko": "Windows 문제 해결"
+      },
+      {
+        "en": "Laptop deployment",
+        "ko": "노트북 배포"
+      },
+      {
+        "en": "Peripheral support",
+        "ko": "주변기기 지원"
+      },
+      {
+        "en": "Microsoft 365 support",
+        "ko": "Microsoft 365 지원"
+      },
+      {
+        "en": "User onboarding",
+        "ko": "사용자 온보딩"
+      },
+      {
+        "en": "Workstation migration",
+        "ko": "워크스테이션 이전"
+      },
+      {
+        "en": "Device retirement",
+        "ko": "장치 사용 종료 및 회수"
+      }
+    ],
+    "finalSkills": [
+      "Desktop troubleshooting",
+      "Reimaging",
+      "Asset records",
+      "Windows troubleshooting",
+      "Laptop deployment",
+      "Peripheral support",
+      "Microsoft 365 support",
+      "User onboarding",
+      "Workstation migration",
+      "Device retirement"
+    ],
+    "evidence": "Owner confirmation: All listed additions are verified and approved",
+    "approvedOn": "2026-12-27",
+    "bilingualPublicationApproved": true
+  },
+  {
+    "id": "oit-4658e29dc34b",
+    "name": "Kim",
+    "previousSkills": [
+      "Infrastructure diagnostics",
+      "Server support",
+      "Change coordination"
+    ],
+    "approvedAdditions": [
+      {
+        "en": "Server component replacement",
+        "ko": "서버 부품 교체"
+      },
+      {
+        "en": "LAN/WAN troubleshooting",
+        "ko": "LAN/WAN 문제 해결"
+      },
+      {
+        "en": "Remote console access",
+        "ko": "원격 콘솔 접속"
+      },
+      {
+        "en": "Hardware break/fix",
+        "ko": "하드웨어 장애 수리"
+      },
+      {
+        "en": "Switch replacement",
+        "ko": "스위치 교체"
+      },
+      {
+        "en": "Data center support",
+        "ko": "데이터센터 지원"
+      },
+      {
+        "en": "Infrastructure installation",
+        "ko": "인프라 설치"
+      }
+    ],
+    "finalSkills": [
+      "Infrastructure diagnostics",
+      "Server support",
+      "Change coordination",
+      "Server component replacement",
+      "LAN/WAN troubleshooting",
+      "Remote console access",
+      "Hardware break/fix",
+      "Switch replacement",
+      "Data center support",
+      "Infrastructure installation"
+    ],
+    "evidence": "Owner confirmation: All listed additions are verified and approved",
+    "approvedOn": "2026-12-27",
+    "bilingualPublicationApproved": true
+  },
+  {
+    "id": "oit-ee19c5563f6e",
+    "name": "Park",
+    "previousSkills": [
+      "Server support",
+      "Infrastructure diagnostics",
+      "Technical documentation"
+    ],
+    "approvedAdditions": [
+      {
+        "en": "Server component replacement",
+        "ko": "서버 부품 교체"
+      },
+      {
+        "en": "Hardware break/fix",
+        "ko": "하드웨어 장애 수리"
+      },
+      {
+        "en": "Windows troubleshooting",
+        "ko": "Windows 문제 해결"
+      },
+      {
+        "en": "Storage diagnostics",
+        "ko": "스토리지 진단"
+      },
+      {
+        "en": "Remote console access",
+        "ko": "원격 콘솔 접속"
+      },
+      {
+        "en": "Laptop deployment",
+        "ko": "노트북 배포"
+      },
+      {
+        "en": "Rack installation",
+        "ko": "랙 설치"
+      }
+    ],
+    "finalSkills": [
+      "Server support",
+      "Infrastructure diagnostics",
+      "Technical documentation",
+      "Server component replacement",
+      "Hardware break/fix",
+      "Windows troubleshooting",
+      "Storage diagnostics",
+      "Remote console access",
+      "Laptop deployment",
+      "Rack installation"
+    ],
+    "evidence": "Owner confirmation: All listed additions are verified and approved",
+    "approvedOn": "2026-12-27",
+    "bilingualPublicationApproved": true
+  },
+  {
+    "id": "oit-988375c6f678",
+    "name": "Ravi",
+    "previousSkills": [
+      "Rack & stack",
+      "Cable labeling",
+      "Equipment handover"
+    ],
+    "approvedAdditions": [
+      {
+        "en": "Rack installation planning",
+        "ko": "랙 설치 계획"
+      },
+      {
+        "en": "Rail installation",
+        "ko": "랙 레일 설치"
+      },
+      {
+        "en": "Network patching",
+        "ko": "네트워크 패치 연결"
+      },
+      {
+        "en": "Cable tracing",
+        "ko": "케이블 추적"
+      },
+      {
+        "en": "Power connection checks",
+        "ko": "전원 연결 점검"
+      },
+      {
+        "en": "Server installation",
+        "ko": "서버 설치"
+      },
+      {
+        "en": "Asset identification",
+        "ko": "자산 식별"
+      }
+    ],
+    "finalSkills": [
+      "Rack & stack",
+      "Cable labeling",
+      "Equipment handover",
+      "Rack installation planning",
+      "Rail installation",
+      "Network patching",
+      "Cable tracing",
+      "Power connection checks",
+      "Server installation",
+      "Asset identification"
+    ],
+    "evidence": "Owner confirmation: All listed additions are verified and approved",
+    "approvedOn": "2026-12-27",
+    "bilingualPublicationApproved": true
+  },
+  {
+    "id": "oit-02fe74957d28",
+    "name": "Stefan",
+    "previousSkills": [
+      "Server support",
+      "Network support",
+      "Hardware diagnostics"
+    ],
+    "approvedAdditions": [
+      {
+        "en": "Server component replacement",
+        "ko": "서버 부품 교체"
+      },
+      {
+        "en": "Hardware break/fix",
+        "ko": "하드웨어 장애 수리"
+      },
+      {
+        "en": "LAN/WAN troubleshooting",
+        "ko": "LAN/WAN 문제 해결"
+      },
+      {
+        "en": "Switch replacement",
+        "ko": "스위치 교체"
+      },
+      {
+        "en": "Router installation",
+        "ko": "라우터 설치"
+      },
+      {
+        "en": "Remote console access",
+        "ko": "원격 콘솔 접속"
+      },
+      {
+        "en": "Data center support",
+        "ko": "데이터센터 지원"
+      }
+    ],
+    "finalSkills": [
+      "Server support",
+      "Network support",
+      "Hardware diagnostics",
+      "Server component replacement",
+      "Hardware break/fix",
+      "LAN/WAN troubleshooting",
+      "Switch replacement",
+      "Router installation",
+      "Remote console access",
+      "Data center support"
+    ],
+    "evidence": "Owner confirmation: All listed additions are verified and approved",
+    "approvedOn": "2026-12-27",
+    "bilingualPublicationApproved": true
+  }
+]
