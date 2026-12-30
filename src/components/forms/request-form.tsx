@@ -386,7 +386,7 @@ export function RequestForm({
         {field("address",true)}{field("date",false,"date")}
         <div className="booking-wide">{field("message",true)}</div>
       </div>
-      <p className="booking-rate">{data.preferredEngineer?costs.rateLabel:t("Hourly rates: L1 $39 · L2 $59 · L3 $79. We will help you choose the appropriate level.", "시간당 요금: L1 $39 · L2 $59 · L3 $79. 작업에 적합한 등급을 안내합니다.")}</p>
+      <p className="booking-rate">{data.preferredEngineer?costs.rateLabel:t(`Hourly rates: L1 $${pricing.engineerHourly.L1} · L2 $${pricing.engineerHourly.L2} · L3 $${pricing.engineerHourly.L3}. We will help you choose the appropriate level.`, `시간당 요금: L1 $${pricing.engineerHourly.L1} · L2 $${pricing.engineerHourly.L2} · L3 $${pricing.engineerHourly.L3}. 작업에 적합한 등급을 안내합니다.`)}</p>
       <p>{t("Hours, travel and final availability are confirmed after review. Your phone number can also be your WhatsApp contact; we will not send WhatsApp messages without your consent.", "작업 시간, 출장비와 최종 가능 일정은 검토 후 확인합니다. WhatsApp 연락처와 같은 전화번호를 입력할 수 있으며, 동의 없이 WhatsApp 메시지를 보내지 않습니다.")}</p>
       <label className="oit-check"><input type="checkbox" required checked={consent} onChange={event=>setConsent(event.target.checked)}/><span>{t("I agree to processing my information for this request.", "이 요청 처리를 위한 개인정보 이용에 동의합니다.")} <a href={`${ko?"/ko":""}/privacy/`}>{t("Privacy notice", "개인정보 처리방침")}</a></span></label>
       <div className="oit-honey" aria-hidden="true"><label>Website<input tabIndex={-1} autoComplete="off" value={data.website||""} onChange={event=>update("website",event.target.value)}/></label></div>

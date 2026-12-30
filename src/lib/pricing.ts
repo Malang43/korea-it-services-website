@@ -2,8 +2,8 @@ import { publishedEngineers } from "./engineers";
 /** USD per engineer. Null means no approved rate, never a free service. */
 export const pricing = {
   currency: "USD",
-  // Approved by the owner in the compact homepage review, 11 December 2026.
-  engineerHourly: { L1: 39, L2: 59, L3: 79 },
+  // Owner-requested hourly reduction; travel and fixed charges are unchanged.
+  engineerHourly: { L1: 39, L2: 49, L3: 69 },
   travelMaximumPerSiteVisit: 79,
   // Proposal for nonbinding estimates; final business approval is still pending.
   packageHours: { halfDay: 4, fullDay: 8 },

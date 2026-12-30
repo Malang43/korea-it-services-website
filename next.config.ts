@@ -28,7 +28,11 @@ const nextConfig: NextConfig = {
   allowedDevOrigins: ['127.0.0.1'],
   // Keep WebP's lower encoding cost; Netlify also negotiates formats via Image CDN.
   images: { formats: ["image/webp"], minimumCacheTTL: 86400 },
-  experimental: { globalNotFound: true },
+  experimental: {
+    globalNotFound: true,
+    // Deliver first-paint styles with HTML instead of a mobile render-blocking waterfall.
+    inlineCss: true,
+  },
   turbopack: { root: process.cwd() },
   async redirects() {
     const routes: Record<string, string> = {

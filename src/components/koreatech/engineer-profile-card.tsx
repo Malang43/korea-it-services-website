@@ -1,3 +1,4 @@
+import {pricing} from "@/lib/pricing";
 import {engineerClassification} from '@/lib/engineer-classification';
 import {ArrowRight,ArrowUpRight,BriefcaseBusiness,Languages,MapPin,ShieldCheck,UserRound} from 'lucide-react';
 import type {Locale} from '@/types/site';
@@ -24,5 +25,5 @@ export function ProfileCard({profile:p,locale}:{profile:ServiceProfile;locale:Lo
 }
 export function MatchingRequest({locale}:{locale:Locale}){
   const t=(en:string,ko:string)=>locale==='ko'?ko:en;
-  return <div className="mc-matching-request"><UserRound size={30} aria-hidden="true"/><div><h3>{t('Find the right engineer for your project','프로젝트에 맞는 엔지니어를 요청하세요')}</h3><p>{t('Tell us your service, location and preferred schedule. Our team will review your requirements and recommend a suitable engineer.','필요한 서비스, 현장 위치 및 희망 일정을 알려 주세요. 담당자가 요구 사항을 검토하고 적합한 엔지니어를 추천합니다.')}</p><p className="mc-empty-rate-policy">{t('Standard hourly rates','기본 시간당 요금')}: L1 $39 · L2 $59 · L3 $79</p><div className="ep-actions"><a className="ep-button" href={epPath(locale,'book-engineer')}>{t('Book an Engineer','엔지니어 예약')}<ArrowUpRight size={16}/></a><a className="ep-button ep-button-light" href={epPath(locale,'get-quotation')}>{t('Get a Quotation','견적 요청')}<ArrowUpRight size={16}/></a></div></div></div>;
+  return <div className="mc-matching-request"><UserRound size={30} aria-hidden="true"/><div><h3>{t('Find the right engineer for your project','프로젝트에 맞는 엔지니어를 요청하세요')}</h3><p>{t('Tell us your service, location and preferred schedule. Our team will review your requirements and recommend a suitable engineer.','필요한 서비스, 현장 위치 및 희망 일정을 알려 주세요. 담당자가 요구 사항을 검토하고 적합한 엔지니어를 추천합니다.')}</p><p className="mc-empty-rate-policy">{t('Standard hourly rates','기본 시간당 요금')}: L1 ${pricing.engineerHourly.L1} · L2 ${pricing.engineerHourly.L2} · L3 ${pricing.engineerHourly.L3}</p><div className="ep-actions"><a className="ep-button" href={epPath(locale,'book-engineer')}>{t('Book an Engineer','엔지니어 예약')}<ArrowUpRight size={16}/></a><a className="ep-button ep-button-light" href={epPath(locale,'get-quotation')}>{t('Get a Quotation','견적 요청')}<ArrowUpRight size={16}/></a></div></div></div>;
 }

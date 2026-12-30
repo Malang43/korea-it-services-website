@@ -1,0 +1,140 @@
+{
+  "hands": {
+    "id": "hands",
+    "title": {
+      "en": "Console ports and network cabling",
+      "ko": "콘솔 포트 및 네트워크 배선"
+    },
+    "alt": {
+      "en": "Console ports and network cabling on IT equipment",
+      "ko": "IT 장비의 콘솔 포트와 네트워크 배선"
+    },
+    "caption": {
+      "en": "Console ports and network cabling",
+      "ko": "콘솔 포트 및 네트워크 배선"
+    },
+    "filename": "console-service-tone",
+    "width": 1200,
+    "height": 675,
+    "variants": [
+      480,
+      800,
+      1200
+    ]
+  },
+  "rack": {
+    "id": "rack-switching",
+    "filename": "network-rack-green-ethernet-cabling-service-tone",
+    "width": 1200,
+    "height": 900,
+    "variants": [
+      480,
+      800,
+      1200
+    ],
+    "title": {
+      "en": "Rack-mounted switches and Ethernet cabling",
+      "ko": "랙 장착 스위치와 이더넷 배선"
+    },
+    "alt": {
+      "en": "Network switches and routing equipment below bundled green Ethernet patch cables",
+      "ko": "녹색 이더넷 패치 케이블 아래에 장착된 네트워크 스위치와 라우팅 장비"
+    },
+    "caption": {
+      "en": "Switching and routing equipment with organized Ethernet patch cables. An equipment view for planning network infrastructure support.",
+      "ko": "이더넷 패치 케이블이 정리된 스위칭·라우팅 장비입니다. 네트워크 인프라 지원 범위를 협의할 때 참고할 수 있는 장비 사진입니다."
+    }
+  },
+  "network": {
+    "id": "network-switches",
+    "filename": "ethernet-switches-equipment-shelf-service-tone",
+    "width": 1200,
+    "height": 675,
+    "variants": [
+      480,
+      800,
+      1200
+    ],
+    "title": {
+      "en": "Ethernet switches on an equipment shelf",
+      "ko": "장비 선반 위의 이더넷 스위치"
+    },
+    "alt": {
+      "en": "Two Ethernet switches with rows of network ports on a white equipment shelf",
+      "ko": "흰색 장비 선반 위에 놓인 두 대의 이더넷 스위치와 여러 네트워크 포트"
+    },
+    "caption": {
+      "en": "Network switches with their physical ports visible. Model compatibility and equipment requirements are confirmed from the technical brief.",
+      "ko": "물리 포트가 보이는 네트워크 스위치입니다. 모델 호환성과 장비 요건은 기술 작업서를 기준으로 확인합니다."
+    }
+  },
+  "datacenter": {
+    "id": "server-interior",
+    "filename": "server-interior-memory-slots-cooling-service-tone",
+    "width": 1200,
+    "height": 900,
+    "variants": [
+      480,
+      800,
+      1200
+    ],
+    "title": {
+      "en": "Server interior, memory slots and cooling hardware",
+      "ko": "서버 내부, 메모리 슬롯과 냉각 장치"
+    },
+    "alt": {
+      "en": "Open server chassis showing memory slots, a processor heatsink, motherboard and cooling fans",
+      "ko": "메모리 슬롯, 프로세서 방열판, 메인보드와 냉각 팬이 보이는 열린 서버 섀시"
+    },
+    "caption": {
+      "en": "An internal server equipment view for discussing hardware inspection and component access. Site permissions and diagnostic actions require confirmation.",
+      "ko": "하드웨어 점검과 구성요소 접근 범위를 협의할 때 참고할 수 있는 서버 내부 사진입니다. 현장 권한과 진단 작업은 사전에 확인합니다."
+    }
+  },
+  "desktop": {
+    "id": "laptop-workstation",
+    "filename": "laptop-workstation-device-support-service-tone",
+    "width": 1200,
+    "height": 675,
+    "variants": [
+      480,
+      800,
+      1200
+    ],
+    "title": {
+      "en": "Laptop and connected workstation equipment",
+      "ko": "노트북과 연결된 업무용 장비"
+    },
+    "alt": {
+      "en": "Open laptop with a dark display, power adapter and connected cables on a desk",
+      "ko": "책상 위에 놓인 화면이 꺼진 노트북, 전원 어댑터와 연결 케이블"
+    },
+    "caption": {
+      "en": "A laptop and its desk connections illustrate the equipment involved in onsite device support. The image does not establish a completed repair.",
+      "ko": "노트북과 책상 주변 연결 장비를 보여 주는 현장 장치 지원 설명용 사진입니다. 수리가 완료되었음을 의미하지 않습니다."
+    }
+  },
+  "workplace": {
+    "id": "workplace",
+    "title": {
+      "en": "Meeting room technology",
+      "ko": "회의실 기술"
+    },
+    "alt": {
+      "en": "Display and conferencing equipment in a meeting room",
+      "ko": "회의실의 디스플레이 및 화상회의 장비"
+    },
+    "caption": {
+      "en": "Meeting room technology",
+      "ko": "회의실 기술"
+    },
+    "filename": "meeting-service-tone",
+    "width": 1200,
+    "height": 675,
+    "variants": [
+      480,
+      800,
+      1200
+    ]
+  }
+}

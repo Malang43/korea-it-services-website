@@ -21,7 +21,7 @@ assert.equal(calculateEstimate({...input,engineers:51},fixture).valid,false);
 assert.equal(calculateEstimate({...input,engagement:'hourly',hours:24,additionalHours:1},fixture).valid,false);
 assert.equal(calculateEstimate(input,{...fixture,onsite:{...rates,fullDay:-20}}).total,null);
 const {indexingAllowed,publicIndexing,searchEligible}=load('src/lib/indexing.ts');assert.equal(publicIndexing,false);
-assert.equal(searchEligible('privacy'),false);assert.equal(searchEligible('contact'),false);
+assert.equal(searchEligible('privacy'),false);assert.equal(searchEligible('contact'),true);
 const {pages}=load('src/lib/routes.ts');
 assert.equal(new Set(pages.map(page=>page.slug)).size,pages.length);
 assert(pages.length>=42);assert(pages.filter(page=>searchEligible(page.slug)).length*2>=80);

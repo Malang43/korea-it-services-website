@@ -1,0 +1,38 @@
+html body .home-support-coverage{display:grid;grid-template-columns:1fr 1fr;gap:32px;padding:32px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:16px;margin:36px 0}
+html body .emergency-support{background:linear-gradient(135deg,#991b1b,#7f1d1d);color:#fff;border:0;border-radius:12px;padding:32px;margin:0}
+html body .emergency-inner{display:flex;flex-direction:column;gap:20px;padding:0;max-width:none;margin:0}
+html body .emergency-support h2{color:#fff;font-size:clamp(25px,2.4vw,34px);line-height:1.2;margin:14px 0}
+html body .emergency-support p{color:#fff;line-height:1.65;margin:0;font-size:15px;max-width:58ch}
+html body .emergency-eyebrow{display:flex;align-items:center;gap:8px;color:#fff;font-size:13px;font-weight:600}
+html body .emergency-phone{display:flex;align-items:center;gap:10px;color:#fff;font-size:clamp(19px,2vw,25px);font-weight:700;margin-top:20px}
+html body .emergency-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+html body .emergency-actions .ep-button{min-height:46px;padding:12px 16px;margin:0;font-size:13px;display:inline-flex;gap:8px;align-items:center}
+html body .emergency-actions .whatsapp-button{background:#12804a;color:#fff;border:1px solid #83d7a9}
+html body .emergency-actions .emergency-request{background:#fff;color:#7f1d1d;border:1px solid #fff}
+html body .emergency-support .emergency-availability{font-size:12px;line-height:1.6;color:#fff}
+html body main .emergency-support .emergency-inner h2{color:#fff!important;font-size:clamp(25px,2.4vw,34px)!important}
+html body main .emergency-support .emergency-actions a.emergency-request{color:#7f1d1d!important}
+html body .home-support-coverage>.emergency-support{width:100%;max-width:none;margin:0;align-self:stretch}
+html body .home-support-coverage .emergency-eyebrow:before{display:none}
+html body .home-coverage{align-self:center;min-width:0}
+html body .home-coverage h2{font-size:clamp(25px,2.4vw,34px);line-height:1.2;margin:12px 0 16px;color:#172b40}
+html body .home-coverage p{font-size:15px;line-height:1.7;color:#475569;margin:0}
+.home-city-grid{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:20px 0}
+.home-city-grid li{padding:6px 10px;border:1px solid #d7e0e8;border-radius:5px;font-size:12px;color:#334155;background:#fff}
+html body .home-coverage .home-coverage-note{font-size:12px}
+html body .home-coverage .ep-actions{margin-top:20px;gap:16px;flex-wrap:wrap}
+html body .home-coverage .ep-button,html body .home-coverage .ep-text-link{font-size:13px}
+html body .ep-service-photo{aspect-ratio:16/10;height:auto;isolation:isolate}
+html body .ep-service-photo img{object-fit:cover;object-position:center}
+/* The same service tone is pre-encoded. No continuous image filter/compositing layer. */
+html body .ep-service-photo img[src*="service-tone"]{filter:none;transition:none}
+html body .ep-service-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 25%,#071727cc 100%);pointer-events:none;z-index:1}
+.service-keywords{position:absolute;left:18px;right:44px;bottom:16px;display:flex;flex-direction:column;gap:4px;text-align:left;z-index:2;color:#fff;font-size:14px;line-height:1.4;font-weight:650;text-shadow:0 1px 4px #000}
+html body .ep-service-icon,html body .ep-service-number,html body .ep-service-expand{z-index:3}
+html body .ep-service-photo .ep-service-icon{top:14px;right:14px;bottom:auto;left:auto}
+/* Independent full-width sections do not need each other's intrinsic layout work. */
+.ep-home-main>.ep-content{contain:inline-size}
+.ep-home-main>.ep-content>:is(.ep-services,.ep-engineers,.home-support-coverage){contain:inline-size layout style}
+@media(pointer:coarse){.hero-photo-controls .discreet-motion-control{position:relative!important;width:36px!important;height:36px!important;min-width:36px!important;margin:0!important;padding:6px!important;clip-path:none;overflow:visible!important}}
+@media(max-width:900px){html body .home-support-coverage{grid-template-columns:1fr;padding:20px;gap:28px}html body .emergency-support{padding:26px}}
+@media(max-width:430px){html body .home-support-coverage{padding:12px;margin:24px 0}html body .emergency-support{padding:22px}html body .home-coverage{padding:10px}.service-keywords{font-size:13px}}

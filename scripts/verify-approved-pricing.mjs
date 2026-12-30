@@ -34,7 +34,7 @@ const { pricing, calculateEstimate, requestPricing } =
   load("src/lib/pricing.ts");
 const { validateRequest } = load("src/lib/request-validation.ts");
 const { emailTemplates } = load("src/lib/email-templates.ts");
-assert.deepEqual(pricing.engineerHourly, { L1: 39, L2: 59, L3: 79 });
+assert.deepEqual(pricing.engineerHourly, { L1: 39, L2: 49, L3: 69 });
 assert.equal(pricing.travelMaximumPerSiteVisit, 79);
 const fixture = {
   kind: "booking",
@@ -58,7 +58,7 @@ const fixture = {
   consent: true,
 };
 const results = [];
-for (const [level, rate] of Object.entries({ L1: 39, L2: 59, L3: 79 })) {
+for (const [level, rate] of Object.entries({ L1: 39, L2: 49, L3: 69 })) {
   const estimate = {
     level,
     mode: "onsite",

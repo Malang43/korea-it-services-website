@@ -1,13 +1,11 @@
 import { EnterpriseMotion, MotionToggle } from "./enterprise-motion";
-import { CommercialScope } from "./commercial-scope";
-import {EmergencySupport} from './emergency-support';
+import { Suspense } from "react";
+
+import {HomeSupportCoverage} from './home-support-coverage';
 import {HeroPhotographCarousel} from './hero-photograph-carousel';
 import '@/app/infrastructure-photographs.css';
 import {
   ArrowUpRight,
-  ShieldCheck,
-  Clock3,
-  MapPin,
   Search,
   UserRound,
   ClipboardCheck,
@@ -22,10 +20,7 @@ import {
   type PlatformContacts,
 } from "./platform-ui";
 import { PlatformFooter } from "./platform-footer";
-import {
-  EngineerSection,
-  LandscapeCoverage,
-} from "./enterprise-home-interactions";
+import { EngineerSection } from "./featured-engineers";
 import { ServiceSection } from "./enterprise-services";
 const technologies = [
   "Cisco",
@@ -54,10 +49,10 @@ export function EnterpriseHome({
         {t("Skip to content", "본문으로 이동")}
       </a>
       <PlatformHeader locale={locale} />
-      <main id="main" tabIndex={-1}>
+      <main id="main" className="ep-home-main" tabIndex={-1}>
         <section className="ep-hero ep-branded-hero">
           <div className="ep-hero-art">
-            <HeroPhotographCarousel locale={locale}/>
+            <Suspense><HeroPhotographCarousel locale={locale}/></Suspense>
           </div>
           <div className="ep-hero-content">
             <span className="ep-kicker">
@@ -92,26 +87,13 @@ export function EnterpriseHome({
                 <ArrowUpRight size={18} />
               </a>
             </div>
-            <div className="ep-hero-assurances">
-              <span>
-                <ShieldCheck size={17} />
-                {t("Clear scope", "명확한 작업 범위")}
-              </span>
-              <span>
-                <Clock3 size={17} />
-                {t("Manual confirmation", "담당자 최종 확인")}
-              </span>
-              <span>
-                <MapPin size={17} />
-                {t("Nationwide requests", "전국 프로젝트 문의")}
-              </span>
-            </div>
+
           </div>
         </section>
         <div className="ep-content">
-          <ServiceSection locale={locale} />
-          <LandscapeCoverage locale={locale} />
-          <EngineerSection locale={locale} profiles={publicProfiles()} />
+          <Suspense><ServiceSection locale={locale} /></Suspense>
+          <HomeSupportCoverage locale={locale} />
+          <Suspense><EngineerSection locale={locale} profiles={publicProfiles()} /></Suspense>
           <section className="ep-how ep-section" aria-labelledby="ep-how-title">
             <div>
               <span className="ep-kicker">
@@ -179,16 +161,6 @@ export function EnterpriseHome({
           </section>
 
         </div>
-        <section className="ep-content field-notes" aria-labelledby="field-notes-title">
-          <div><span className="ep-kicker">{t('PREPARE WITH CONFIDENCE', '현장 지원 준비')}</span><h2 id="field-notes-title">{t('Practical guidance. Clearer handovers.', '실무 가이드로 더 명확한 인수인계.')}</h2><p>{t('Plan access, equipment and remote coordination before your onsite visit.', '현장 방문 전에 출입, 장비 및 원격 협업 요건을 준비하세요.')}</p><a className="ep-text-link" href={epPath(locale, 'blog')}>{t('Visit our insights library', '인사이트 자료실 보기')} <ArrowUpRight size={17}/></a></div>
-          <nav aria-label={t('Onsite planning guides', '현장 지원 준비 가이드')}>
-            <a href={epPath(locale, 'insights/onsite-project-checklist')}><span>01</span><strong>{t('Prepare your onsite work order', '현장 IT 작업 지시서 준비')}</strong><ArrowUpRight size={20}/></a>
-            <a href={epPath(locale, 'insights/rack-and-stack-readiness')}><span>02</span><strong>{t('Get ready for rack and stack', '랙 설치 작업 준비')}</strong><ArrowUpRight size={20}/></a>
-            <a href={epPath(locale, 'insights/smart-hands-vs-remote-hands')}><span>03</span><strong>{t('Define your smart hands scope', '스마트 핸즈 지원 범위 정하기')}</strong><ArrowUpRight size={20}/></a>
-          </nav>
-        </section>
-        <CommercialScope slug="" locale={locale}/>
-        <EmergencySupport locale={locale}/>
       </main>
       <PlatformFooter locale={locale} contacts={contacts} />
       <SupportConsole locale={locale} />

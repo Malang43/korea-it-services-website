@@ -19,9 +19,9 @@ for (const [level, rate] of Object.entries(pricing.engineerHourly)) {
   }
 }
 const example = { level:'L2', engagement:'fullDay', engineers:1, days:1, hours:1, additionalHours:0, mode:'onsite', weekend:false, travel:false };
-assert.equal(calculateEstimate(example).base,472);
-assert.equal(calculateEstimate({...example,engineers:2,days:2}).base,1888);
+assert.equal(calculateEstimate(example).base,392);
+assert.equal(calculateEstimate({...example,engineers:2,days:2}).base,1568);
 for (const bad of [NaN, Infinity, -1, 0, 1.5, 51]) assert.equal(calculateEstimate({...example,engineers:bad}).valid,false);
 assert.equal(calculateEstimate({...example,additionalHours:17}).valid,false);
 assert.equal(pricing.packageHoursApproved,false);
-console.log(`PASS ${count} package/day/quantity/additional-hour combinations, booking parity, $472/$1888 examples, pending charges and input bounds. Package durations remain proposals.`);
+console.log(`PASS ${count} package/day/quantity/additional-hour combinations, booking parity, $392/$1568 examples, pending charges and input bounds. Package durations remain proposals.`);
