@@ -1,4 +1,5 @@
 import { RelatedArticles } from "./related-articles";
+import {serviceBuyerGuidance} from '@/content/service-buyer-guidance';
 import {CustomerQuestions} from './customer-questions';
 import {EngineeringGuidance} from './engineering-guidance';
 import {ServicePhotographs} from './service-photographs';
@@ -832,6 +833,7 @@ function ProjectDetail({
   project: (typeof projects)[number];
 }) {
   const ko = locale === "ko";
+  const relatedServices=Object.entries(serviceBuyerGuidance).filter(([,copy])=>copy.links.includes(`projects/${p.slug}`));
   return (
     <section className="kt-section">
       <div className="kt-container kt-case-layout">
@@ -862,6 +864,7 @@ function ProjectDetail({
               : "Verified activities & outcome boundaries"}
           </h2>
           <p>{p.outcome[locale]}</p>
+          {relatedServices.length>0&&<nav aria-label={ko?'관련 현장 서비스':'Related field services'}><h2>{ko?'관련 현장 서비스':'Related field services'}</h2><ul>{relatedServices.map(([slug])=><li key={slug}><a href={path(locale,`services/${slug}`)}>{getPage(`services/${slug}`)?.title[locale]}</a></li>)}</ul></nav>}
           {p.photo && (
             <figure className="kt-case-photo">
               <Image
@@ -1468,7 +1471,6 @@ export function KoreatechPage({
           <>
             {slug.startsWith("engineers/") ? <section className="kt-section pro-profile-heading"><div className="kt-container"><h1>{getPage(slug)?.title[locale]}</h1></div></section> : <InteriorHero locale={locale} slug={slug} />}
             <CommercialScope slug={slug} locale={locale}/>
-            {slug.startsWith("services/")&&<RelatedArticles locale={locale} service={slug.slice(9)}/>}
             {slug === "engineers" || slug.startsWith("engineers/")
               ? <EngineerLanding locale={locale} id={slug.split("/")[1]} />
               : <Interior locale={locale} slug={slug} />}
@@ -1477,6 +1479,7 @@ export function KoreatechPage({
         {!["contact","privacy","engineers"].includes(slug) && !slug.startsWith("engineers/") && <CTA locale={locale} />}
         <ServicePhotographs slug={slug} locale={locale}/>
         <EngineeringGuidance slug={slug} locale={locale}/>
+        {slug.startsWith("services/")&&<div className="kt-container"><RelatedArticles locale={locale} service={slug.slice(9)}/></div>}
         <CustomerQuestions slug={slug} locale={locale}/>
       </main>
       <Footer locale={locale} /><SupportConsole locale={locale}/>

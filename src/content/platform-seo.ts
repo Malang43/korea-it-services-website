@@ -8,6 +8,16 @@ export const platformSeo: Record<
     faq: readonly { q: ReturnType<typeof bi>; a: ReturnType<typeof bi> }[];
   }
 > = {
+  "microsoft-endpoint-support": {
+    title: bi("Microsoft Intune & Windows Autopilot Field Support Korea | Onsite IT Desk", "한국 Microsoft Intune · Windows Autopilot 현장 지원 | Onsite IT Desk"),
+    description: bi("Request onsite Windows staging, approved Intune enrollment and Autopilot deployment checks in Korea under your existing policies. Engineer fit and access are confirmed.", "고객의 기존 정책에 따른 Windows 장치 준비, 승인된 Intune 등록과 Autopilot 배포 확인을 한국 현장에서 지원합니다. 인력 적합성과 접근 권한을 사전 확인합니다."),
+    faq: [],
+  },
+  "structured-cabling-migration": {
+    title: bi("Structured Cabling & Fiber Migration Support Korea | Onsite IT Desk", "한국 기업 통합배선 · 광케이블 패치 및 이전 지원 | Onsite IT Desk"),
+    description: bi("Existing rack cable tracing, labeling, approved copper/fiber patching and migration checks in Korea. Scope, access and any required qualifications are confirmed.", "한국 기업의 기존 랙 케이블 추적·라벨링, 승인된 구리·광 패치와 이전 후 연결 확인을 지원합니다. 작업 범위, 출입과 필요한 자격을 사전 확인합니다."),
+    faq: [],
+  },
   "onsite-it-field-engineering": {
     title: bi("Onsite IT Support & Field Services in Korea | Onsite IT Desk", "한국 현장 IT 지원 · 엔지니어 파견 | Onsite IT Desk"),
     description: bi("Request onsite IT support and IT engineer dispatch in South Korea for installations, hardware break/fix and planned maintenance. Scope and schedule confirmed manually.", "한국 현장 IT 지원과 엔지니어 파견을 요청하세요. 장비 설치, 하드웨어 장애 점검 및 정기 유지보수의 작업 범위와 일정을 담당자가 확인합니다."),
@@ -95,8 +105,8 @@ export const platformSeo: Record<
       "한국 기업 PC 유지보수 · EUC 지원 | Onsite IT Desk",
     ),
     description: bi(
-      "Enterprise desktop support in Seoul and South Korea: Windows 10/11, reimaging, peripherals, Microsoft Intune and Autopilot coordination within your organization's access policy.",
-      "서울 및 한국 기업 PC 유지보수, Windows 10/11, 재이미징, 주변기기와 Intune·Autopilot 지원을 협의하세요. 고객사의 승인된 접근 정책에 따라 진행합니다.",
+      "Request desktop IT services in South Korea: Windows device deployment, deskside support and bilingual L1/L2 coordination for enterprises and MSPs. Scope confirmed.",
+      "한국 기업과 해외 MSP를 위한 데스크톱 IT 서비스, Windows 장치 배포, 현장 PC 지원과 한영 L1/L2 조율을 문의하세요. 지역·업무 범위·엔지니어 가능 일정을 확인 후 확정합니다.",
     ),
     faq: [
       {

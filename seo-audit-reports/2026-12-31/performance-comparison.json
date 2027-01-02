@@ -1,0 +1,472 @@
+{
+  "final": [
+    {
+      "route": "/",
+      "locale": "en",
+      "method": "actual browser",
+      "baseline": {
+        "route": "/",
+        "locale": "en",
+        "target": "baseline",
+        "score": 42,
+        "lcp": 6852.814,
+        "tbt": 1138.0129999694827,
+        "fcp": 6820.463,
+        "cls": 0.02114844734232136,
+        "speedIndex": 6860
+      },
+      "candidate": {
+        "route": "/",
+        "locale": "en",
+        "target": "candidate",
+        "score": 50,
+        "lcp": 6231.609,
+        "tbt": 483.59599999999955,
+        "fcp": 6132.225,
+        "cls": 0.02114844734232136,
+        "speedIndex": 6215
+      },
+      "scoreDelta": 8,
+      "lcpDeltaPercent": -9.064962218440487,
+      "tbtDeltaPercent": -57.50523060694669
+    },
+    {
+      "route": "/",
+      "locale": "ko",
+      "method": "actual browser",
+      "baseline": {
+        "route": "/",
+        "locale": "ko",
+        "target": "baseline",
+        "score": 43,
+        "lcp": 5743.923,
+        "tbt": 1030.1689999999999,
+        "fcp": 5610.744,
+        "cls": 0,
+        "speedIndex": 5756
+      },
+      "candidate": {
+        "route": "/",
+        "locale": "ko",
+        "target": "candidate",
+        "score": 53,
+        "lcp": 4048.949,
+        "tbt": 1069.4390000000003,
+        "fcp": 3915.88,
+        "cls": 0.0009321699951294983,
+        "speedIndex": 4117
+      },
+      "scoreDelta": 10,
+      "lcpDeltaPercent": -29.508995855271735,
+      "tbtDeltaPercent": 3.811995895819087
+    },
+    {
+      "route": "/services/microsoft-endpoint-support/",
+      "locale": "en",
+      "method": "simulated",
+      "baseline": {
+        "route": "/services/microsoft-endpoint-support/",
+        "locale": "en",
+        "target": "baseline",
+        "score": 65,
+        "lcp": 1401.7372,
+        "tbt": 5297.5,
+        "fcp": 1401.7372,
+        "cls": 0,
+        "speedIndex": 5516.940014592542
+      },
+      "candidate": {
+        "route": "/services/microsoft-endpoint-support/",
+        "locale": "en",
+        "target": "candidate",
+        "score": 66,
+        "lcp": 1389.3235,
+        "tbt": 4712.5,
+        "fcp": 1250,
+        "cls": 0,
+        "speedIndex": 4921.253338223301
+      },
+      "scoreDelta": 1,
+      "lcpDeltaPercent": -0.8855939615500019,
+      "tbtDeltaPercent": -11.042944785276077
+    },
+    {
+      "route": "/services/microsoft-endpoint-support/",
+      "locale": "ko",
+      "method": "simulated",
+      "baseline": {
+        "route": "/services/microsoft-endpoint-support/",
+        "locale": "ko",
+        "target": "baseline",
+        "score": 64,
+        "lcp": 1377.5645,
+        "tbt": 6445.5,
+        "fcp": 1377.5645,
+        "cls": 0,
+        "speedIndex": 5367.572536761744
+      },
+      "candidate": {
+        "route": "/services/microsoft-endpoint-support/",
+        "locale": "ko",
+        "target": "candidate",
+        "score": 65,
+        "lcp": 1381.01882,
+        "tbt": 6878.5,
+        "fcp": 1381.01882,
+        "cls": 0,
+        "speedIndex": 5831.575606308378
+      },
+      "scoreDelta": 1,
+      "lcpDeltaPercent": 0.2507555907545589,
+      "tbtDeltaPercent": 6.717865177255455
+    },
+    {
+      "route": "/services/desktop-euc-support/",
+      "locale": "en",
+      "method": "simulated",
+      "baseline": {
+        "route": "/services/desktop-euc-support/",
+        "locale": "en",
+        "target": "baseline",
+        "score": 57,
+        "lcp": 3178.42792,
+        "tbt": 2250,
+        "fcp": 3178.42792,
+        "cls": 0,
+        "speedIndex": 4713.780277376241
+      },
+      "candidate": {
+        "route": "/services/desktop-euc-support/",
+        "locale": "en",
+        "target": "candidate",
+        "score": 61,
+        "lcp": 2823.813,
+        "tbt": 2284.4999999999995,
+        "fcp": 2823.813,
+        "cls": 0,
+        "speedIndex": 4039.0326296342137
+      },
+      "scoreDelta": 4,
+      "lcpDeltaPercent": -11.15692817095566,
+      "tbtDeltaPercent": 1.53333333333332
+    },
+    {
+      "route": "/services/desktop-euc-support/",
+      "locale": "ko",
+      "method": "simulated",
+      "baseline": {
+        "route": "/services/desktop-euc-support/",
+        "locale": "ko",
+        "target": "baseline",
+        "score": 58,
+        "lcp": 3288.2919999999995,
+        "tbt": 2899.0000000000005,
+        "fcp": 2585.8959999999997,
+        "cls": 0,
+        "speedIndex": 3956.651783937492
+      },
+      "candidate": {
+        "route": "/services/desktop-euc-support/",
+        "locale": "ko",
+        "target": "candidate",
+        "score": 55,
+        "lcp": 3534.302,
+        "tbt": 2459.5000000000005,
+        "fcp": 2919.651,
+        "cls": 0,
+        "speedIndex": 4167.552164719915
+      },
+      "scoreDelta": -3,
+      "lcpDeltaPercent": 7.4813915552512045,
+      "tbtDeltaPercent": -15.160400137978613
+    }
+  ],
+  "simulatedHomeConfirmation": {
+    "targets": {
+      "baseline": "http://127.0.0.1:3106",
+      "candidate": "http://127.0.0.1:3108"
+    },
+    "settings": {
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "method": "simulate",
+      "screen": {
+        "mobile": true,
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75,
+        "disabled": false
+      },
+      "formFactor": "mobile"
+    },
+    "trials": 3,
+    "runs": 6,
+    "conditions": "Sequential alternating cold-cache runs; same physical host, Chrome binary, Lighthouse version, loopback HTTP transport, Next production mode, identical frozen local copy of verified production CMS payload and process publication flag. Live CMS network latency is excluded from this content-change comparison. No builds or browser tests run concurrently. Local noindex is intentional. Lab TBT is not field INP.",
+    "results": [
+      {
+        "target": "baseline",
+        "locale": "en",
+        "route": "/",
+        "trial": 1,
+        "score": 65,
+        "lcp": 2168.6311,
+        "tbt": 5455,
+        "fcp": 1229.31555,
+        "cls": 0,
+        "speedIndex": 5254.188628276177,
+        "timestamp": "2027-01-02T01:13:26.782Z",
+        "version": "13.9.1",
+        "benchmark": 772.5
+      },
+      {
+        "target": "candidate",
+        "locale": "en",
+        "route": "/",
+        "trial": 1,
+        "score": 65,
+        "lcp": 2148.798,
+        "tbt": 4910.5,
+        "fcp": 1181.399,
+        "cls": 0,
+        "speedIndex": 5095.182892575394,
+        "timestamp": "2027-01-02T01:13:46.272Z",
+        "version": "13.9.1",
+        "benchmark": 558
+      },
+      {
+        "target": "candidate",
+        "locale": "en",
+        "route": "/",
+        "trial": 2,
+        "score": 56,
+        "lcp": 2935.423,
+        "tbt": 3858.5000000000005,
+        "fcp": 2935.423,
+        "cls": 0,
+        "speedIndex": 5276.706274406291,
+        "timestamp": "2027-01-02T01:14:07.549Z",
+        "version": "13.9.1",
+        "benchmark": 752
+      },
+      {
+        "target": "baseline",
+        "locale": "en",
+        "route": "/",
+        "trial": 2,
+        "score": 52,
+        "lcp": 3305.7945,
+        "tbt": 4259,
+        "fcp": 3305.7945,
+        "cls": 0,
+        "speedIndex": 5665.39387010341,
+        "timestamp": "2027-01-02T01:14:27.288Z",
+        "version": "13.9.1",
+        "benchmark": 915.5
+      },
+      {
+        "target": "baseline",
+        "locale": "en",
+        "route": "/",
+        "trial": 3,
+        "score": 66,
+        "lcp": 2131.9008,
+        "tbt": 5039.500000000001,
+        "fcp": 1173.9504,
+        "cls": 0,
+        "speedIndex": 4276.676794955173,
+        "timestamp": "2027-01-02T01:14:44.837Z",
+        "version": "13.9.1",
+        "benchmark": 527
+      },
+      {
+        "target": "candidate",
+        "locale": "en",
+        "route": "/",
+        "trial": 3,
+        "score": 57,
+        "lcp": 2866.56615,
+        "tbt": 3734.500000000001,
+        "fcp": 2845.0441,
+        "cls": 0,
+        "speedIndex": 5205.109952064924,
+        "timestamp": "2027-01-02T01:15:01.821Z",
+        "version": "13.9.1",
+        "benchmark": 900
+      }
+    ],
+    "medians": [
+      {
+        "route": "/",
+        "locale": "en",
+        "target": "baseline",
+        "score": 65,
+        "lcp": 2168.6311,
+        "tbt": 5039.500000000001,
+        "fcp": 1229.31555,
+        "cls": 0,
+        "speedIndex": 5254.188628276177
+      },
+      {
+        "route": "/",
+        "locale": "en",
+        "target": "candidate",
+        "score": 57,
+        "lcp": 2866.56615,
+        "tbt": 3858.5000000000005,
+        "fcp": 2845.0441,
+        "cls": 0,
+        "speedIndex": 5205.109952064924
+      }
+    ]
+  },
+  "actualHomeConfirmation": {
+    "targets": {
+      "baseline": "http://127.0.0.1:3106",
+      "candidate": "http://127.0.0.1:3108"
+    },
+    "settings": {
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "method": "devtools",
+      "screen": {
+        "mobile": true,
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75,
+        "disabled": false
+      },
+      "formFactor": "mobile"
+    },
+    "trials": 3,
+    "runs": 6,
+    "conditions": "Sequential alternating cold-cache runs; same physical host, Chrome binary, Lighthouse version, loopback HTTP transport, Next production mode, identical frozen local copy of verified production CMS payload and process publication flag. Live CMS network latency is excluded from this content-change comparison. No builds or browser tests run concurrently. Local noindex is intentional. Lab TBT is not field INP.",
+    "results": [
+      {
+        "target": "baseline",
+        "locale": "en",
+        "route": "/",
+        "trial": 1,
+        "score": 51,
+        "lcp": 6262.52,
+        "tbt": 457.0119999999988,
+        "fcp": 6146.166,
+        "cls": 0,
+        "speedIndex": 6231,
+        "timestamp": "2027-01-02T01:16:22.561Z",
+        "version": "13.9.1",
+        "benchmark": 804
+      },
+      {
+        "target": "candidate",
+        "locale": "en",
+        "route": "/",
+        "trial": 1,
+        "score": 39,
+        "lcp": 7075.716,
+        "tbt": 881.621000000001,
+        "fcp": 6975.83,
+        "cls": 0,
+        "speedIndex": 7053,
+        "timestamp": "2027-01-02T01:16:50.381Z",
+        "version": "13.9.1",
+        "benchmark": 1110.5
+      },
+      {
+        "target": "candidate",
+        "locale": "en",
+        "route": "/",
+        "trial": 2,
+        "score": 61,
+        "lcp": 6416.59,
+        "tbt": 114.23300000000108,
+        "fcp": 6333.017,
+        "cls": 0.02114844734232136,
+        "speedIndex": 6372,
+        "timestamp": "2027-01-02T01:17:19.193Z",
+        "version": "13.9.1",
+        "benchmark": 1144.5
+      },
+      {
+        "target": "baseline",
+        "locale": "en",
+        "route": "/",
+        "trial": 2,
+        "score": 51,
+        "lcp": 6135.821,
+        "tbt": 482.92499999999836,
+        "fcp": 5950.357,
+        "cls": 0.02114844734232136,
+        "speedIndex": 6086,
+        "timestamp": "2027-01-02T01:17:56.412Z",
+        "version": "13.9.1",
+        "benchmark": 733
+      },
+      {
+        "target": "baseline",
+        "locale": "en",
+        "route": "/",
+        "trial": 3,
+        "score": 45,
+        "lcp": 5817.862,
+        "tbt": 820.0189999999984,
+        "fcp": 5717.943,
+        "cls": 0,
+        "speedIndex": 5808,
+        "timestamp": "2027-01-02T01:18:28.711Z",
+        "version": "13.9.1",
+        "benchmark": 1138
+      },
+      {
+        "target": "candidate",
+        "locale": "en",
+        "route": "/",
+        "trial": 3,
+        "score": 43,
+        "lcp": 5984.622,
+        "tbt": 875.0760000000009,
+        "fcp": 5884.714,
+        "cls": 0,
+        "speedIndex": 5974,
+        "timestamp": "2027-01-02T01:18:56.940Z",
+        "version": "13.9.1",
+        "benchmark": 945.5
+      }
+    ],
+    "medians": [
+      {
+        "route": "/",
+        "locale": "en",
+        "target": "baseline",
+        "score": 51,
+        "lcp": 6135.821,
+        "tbt": 482.92499999999836,
+        "fcp": 5950.357,
+        "cls": 0,
+        "speedIndex": 6086
+      },
+      {
+        "route": "/",
+        "locale": "en",
+        "target": "candidate",
+        "score": 43,
+        "lcp": 6416.59,
+        "tbt": 875.0760000000009,
+        "fcp": 6333.017,
+        "cls": 0,
+        "speedIndex": 6372
+      }
+    ]
+  }
+}

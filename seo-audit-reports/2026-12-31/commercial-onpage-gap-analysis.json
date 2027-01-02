@@ -1,0 +1,761 @@
+{
+  "note": "Server-rendered main-content wording counts across all 14 category owners in both languages. Counts diagnose vocabulary only, not rankings or a requirement to render all aliases. Some categories intentionally share an existing owner.",
+  "rows": [
+    {
+      "category": "Smart Hands & Remote Hands",
+      "owner": "/services/remote-smart-hands/",
+      "scope": "Authorized remote runbook and physical tasks; access and engineer fit confirmed. Existing service copy already covers services/support and geographic intent.",
+      "locale": "en",
+      "route": "/services/remote-smart-hands/",
+      "before": {
+        "services": 12,
+        "support": 17,
+        "solutions": 0,
+        "provider": 2,
+        "company": 0,
+        "engineer": 22,
+        "Korea": 9,
+        "SouthKorea": 6
+      },
+      "after": {
+        "services": 12,
+        "support": 17,
+        "solutions": 0,
+        "provider": 2,
+        "company": 0,
+        "engineer": 22,
+        "Korea": 9,
+        "SouthKorea": 6
+      }
+    },
+    {
+      "category": "Smart Hands & Remote Hands",
+      "owner": "/services/remote-smart-hands/",
+      "scope": "Authorized remote runbook and physical tasks; access and engineer fit confirmed. Existing service copy already covers services/support and geographic intent.",
+      "locale": "ko",
+      "route": "/ko/services/remote-smart-hands/",
+      "before": {
+        "services": 10,
+        "support": 29,
+        "solutions": 0,
+        "provider": 5,
+        "company": 5,
+        "engineer": 20,
+        "Korea": 9,
+        "SouthKorea": 1
+      },
+      "after": {
+        "services": 10,
+        "support": 29,
+        "solutions": 0,
+        "provider": 5,
+        "company": 5,
+        "engineer": 20,
+        "Korea": 9,
+        "SouthKorea": 1
+      }
+    },
+    {
+      "category": "Desktop & EUC Support",
+      "owner": "/services/desktop-euc-support/",
+      "scope": "Project-based deskside delivery, approved device deployment and white-label MSP execution; individual L1/L2 and language fit confirmed. Full managed helpdesk, dedicated staffing and tenant ownership are not implied. Generic workplace IT belongs here; meeting-room AV belongs to AV.",
+      "locale": "en",
+      "route": "/services/desktop-euc-support/",
+      "before": {
+        "services": 8,
+        "support": 32,
+        "solutions": 0,
+        "provider": 0,
+        "company": 0,
+        "engineer": 18,
+        "Korea": 10,
+        "SouthKorea": 6
+      },
+      "after": {
+        "services": 15,
+        "support": 27,
+        "solutions": 0,
+        "provider": 0,
+        "company": 0,
+        "engineer": 20,
+        "Korea": 11,
+        "SouthKorea": 7
+      }
+    },
+    {
+      "category": "Desktop & EUC Support",
+      "owner": "/services/desktop-euc-support/",
+      "scope": "Project-based deskside delivery, approved device deployment and white-label MSP execution; individual L1/L2 and language fit confirmed. Full managed helpdesk, dedicated staffing and tenant ownership are not implied. Generic workplace IT belongs here; meeting-room AV belongs to AV.",
+      "locale": "ko",
+      "route": "/ko/services/desktop-euc-support/",
+      "before": {
+        "services": 7,
+        "support": 40,
+        "solutions": 0,
+        "provider": 3,
+        "company": 10,
+        "engineer": 16,
+        "Korea": 7,
+        "SouthKorea": 1
+      },
+      "after": {
+        "services": 11,
+        "support": 41,
+        "solutions": 0,
+        "provider": 3,
+        "company": 14,
+        "engineer": 20,
+        "Korea": 8,
+        "SouthKorea": 1
+      }
+    },
+    {
+      "category": "Data Center Support",
+      "owner": "/services/server-data-center/",
+      "scope": "Independent physical field assistance, facility authorization and lifting review; no owned data center or colocation service. Existing DC page owns this intent.",
+      "locale": "en",
+      "route": "/services/server-data-center/",
+      "before": {
+        "services": 19,
+        "support": 24,
+        "solutions": 0,
+        "provider": 0,
+        "company": 0,
+        "engineer": 19,
+        "Korea": 10,
+        "SouthKorea": 7
+      },
+      "after": {
+        "services": 19,
+        "support": 24,
+        "solutions": 0,
+        "provider": 0,
+        "company": 0,
+        "engineer": 19,
+        "Korea": 10,
+        "SouthKorea": 7
+      }
+    },
+    {
+      "category": "Data Center Support",
+      "owner": "/services/server-data-center/",
+      "scope": "Independent physical field assistance, facility authorization and lifting review; no owned data center or colocation service. Existing DC page owns this intent.",
+      "locale": "ko",
+      "route": "/ko/services/server-data-center/",
+      "before": {
+        "services": 12,
+        "support": 36,
+        "solutions": 0,
+        "provider": 8,
+        "company": 11,
+        "engineer": 19,
+        "Korea": 8,
+        "SouthKorea": 1
+      },
+      "after": {
+        "services": 12,
+        "support": 36,
+        "solutions": 0,
+        "provider": 8,
+        "company": 11,
+        "engineer": 19,
+        "Korea": 8,
+        "SouthKorea": 1
+      }
+    },
+    {
+      "category": "Network Infrastructure",
+      "owner": "/services/network-infrastructure/",
+      "scope": "Authorized physical installation/replacement and connectivity checks; configuration authority stays with the agreed remote owner. Broad end-to-end solutions are not assumed.",
+      "locale": "en",
+      "route": "/services/network-infrastructure/",
+      "before": {
+        "services": 6,
+        "support": 20,
+        "solutions": 0,
+        "provider": 0,
+        "company": 0,
+        "engineer": 17,
+        "Korea": 7,
+        "SouthKorea": 3
+      },
+      "after": {
+        "services": 6,
+        "support": 20,
+        "solutions": 0,
+        "provider": 0,
+        "company": 0,
+        "engineer": 17,
+        "Korea": 7,
+        "SouthKorea": 3
+      }
+    },
+    {
+      "category": "Network Infrastructure",
+      "owner": "/services/network-infrastructure/",
+      "scope": "Authorized physical installation/replacement and connectivity checks; configuration authority stays with the agreed remote owner. Broad end-to-end solutions are not assumed.",
+      "locale": "ko",
+      "route": "/ko/services/network-infrastructure/",
+      "before": {
+        "services": 5,
+        "support": 29,
+        "solutions": 0,
+        "provider": 5,
+        "company": 6,
+        "engineer": 16,
+        "Korea": 7,
+        "SouthKorea": 1
+      },
+      "after": {
+        "services": 5,
+        "support": 29,
+        "solutions": 0,
+        "provider": 5,
+        "company": 6,
+        "engineer": 16,
+        "Korea": 7,
+        "SouthKorea": 1
+      }
+    },
+    {
+      "category": "IT Field Services",
+      "owner": "/services/onsite-it-field-engineering/",
+      "scope": "Scope-based work orders and conditional local engineer availability; provider/company are one commercial intent, not separate landing pages.",
+      "locale": "en",
+      "route": "/services/onsite-it-field-engineering/",
+      "before": {
+        "services": 18,
+        "support": 13,
+        "solutions": 0,
+        "provider": 1,
+        "company": 0,
+        "engineer": 24,
+        "Korea": 11,
+        "SouthKorea": 11
+      },
+      "after": {
+        "services": 18,
+        "support": 13,
+        "solutions": 0,
+        "provider": 1,
+        "company": 0,
+        "engineer": 24,
+        "Korea": 11,
+        "SouthKorea": 11
+      }
+    },
+    {
+      "category": "IT Field Services",
+      "owner": "/services/onsite-it-field-engineering/",
+      "scope": "Scope-based work orders and conditional local engineer availability; provider/company are one commercial intent, not separate landing pages.",
+      "locale": "ko",
+      "route": "/ko/services/onsite-it-field-engineering/",
+      "before": {
+        "services": 17,
+        "support": 31,
+        "solutions": 0,
+        "provider": 2,
+        "company": 3,
+        "engineer": 30,
+        "Korea": 12,
+        "SouthKorea": 0
+      },
+      "after": {
+        "services": 17,
+        "support": 31,
+        "solutions": 0,
+        "provider": 2,
+        "company": 3,
+        "engineer": 30,
+        "Korea": 12,
+        "SouthKorea": 0
+      }
+    },
+    {
+      "category": "Rack & Stack",
+      "owner": "/services/server-data-center/",
+      "scope": "Existing DC page owns rack work; rail, rack elevation, weight/lift and approved power/patch plan required. No separate rack or city page.",
+      "locale": "en",
+      "route": "/services/server-data-center/",
+      "before": {
+        "services": 19,
+        "support": 24,
+        "solutions": 0,
+        "provider": 0,
+        "company": 0,
+        "engineer": 19,
+        "Korea": 10,
+        "SouthKorea": 7
+      },
+      "after": {
+        "services": 19,
+        "support": 24,
+        "solutions": 0,
+        "provider": 0,
+        "company": 0,
+        "engineer": 19,
+        "Korea": 10,
+        "SouthKorea": 7
+      }
+    },
+    {
+      "category": "Rack & Stack",
+      "owner": "/services/server-data-center/",
+      "scope": "Existing DC page owns rack work; rail, rack elevation, weight/lift and approved power/patch plan required. No separate rack or city page.",
+      "locale": "ko",
+      "route": "/ko/services/server-data-center/",
+      "before": {
+        "services": 12,
+        "support": 36,
+        "solutions": 0,
+        "provider": 8,
+        "company": 11,
+        "engineer": 19,
+        "Korea": 8,
+        "SouthKorea": 1
+      },
+      "after": {
+        "services": 12,
+        "support": 36,
+        "solutions": 0,
+        "provider": 8,
+        "company": 11,
+        "engineer": 19,
+        "Korea": 8,
+        "SouthKorea": 1
+      }
+    },
+    {
+      "category": "IT Equipment Decommissioning",
+      "owner": "/services/it-asset-lifecycle/",
+      "scope": "Authorized disconnect, inventory and handover; no in-house certified wiping, recycling or disposal claim.",
+      "locale": "en",
+      "route": "/services/it-asset-lifecycle/",
+      "before": {
+        "services": 10,
+        "support": 13,
+        "solutions": 0,
+        "provider": 10,
+        "company": 1,
+        "engineer": 8,
+        "Korea": 9,
+        "SouthKorea": 5
+      },
+      "after": {
+        "services": 10,
+        "support": 13,
+        "solutions": 0,
+        "provider": 10,
+        "company": 1,
+        "engineer": 8,
+        "Korea": 9,
+        "SouthKorea": 5
+      }
+    },
+    {
+      "category": "IT Equipment Decommissioning",
+      "owner": "/services/it-asset-lifecycle/",
+      "scope": "Authorized disconnect, inventory and handover; no in-house certified wiping, recycling or disposal claim.",
+      "locale": "ko",
+      "route": "/ko/services/it-asset-lifecycle/",
+      "before": {
+        "services": 7,
+        "support": 22,
+        "solutions": 0,
+        "provider": 13,
+        "company": 6,
+        "engineer": 7,
+        "Korea": 7,
+        "SouthKorea": 2
+      },
+      "after": {
+        "services": 7,
+        "support": 22,
+        "solutions": 0,
+        "provider": 13,
+        "company": 6,
+        "engineer": 7,
+        "Korea": 7,
+        "SouthKorea": 2
+      }
+    },
+    {
+      "category": "Structured Cabling & Fiber Optics",
+      "owner": "/services/structured-cabling-migration/",
+      "scope": "Existing cable tracing, labels, patching and migration only. Fixed building construction, fusion splicing and certified/OTDR testing require separate verified qualifications.",
+      "locale": "en",
+      "route": "/services/structured-cabling-migration/",
+      "before": {
+        "services": 14,
+        "support": 15,
+        "solutions": 0,
+        "provider": 1,
+        "company": 0,
+        "engineer": 11,
+        "Korea": 4,
+        "SouthKorea": 4
+      },
+      "after": {
+        "services": 14,
+        "support": 15,
+        "solutions": 0,
+        "provider": 1,
+        "company": 0,
+        "engineer": 11,
+        "Korea": 4,
+        "SouthKorea": 4
+      }
+    },
+    {
+      "category": "Structured Cabling & Fiber Optics",
+      "owner": "/services/structured-cabling-migration/",
+      "scope": "Existing cable tracing, labels, patching and migration only. Fixed building construction, fusion splicing and certified/OTDR testing require separate verified qualifications.",
+      "locale": "ko",
+      "route": "/ko/services/structured-cabling-migration/",
+      "before": {
+        "services": 13,
+        "support": 24,
+        "solutions": 0,
+        "provider": 2,
+        "company": 4,
+        "engineer": 14,
+        "Korea": 3,
+        "SouthKorea": 0
+      },
+      "after": {
+        "services": 13,
+        "support": 24,
+        "solutions": 0,
+        "provider": 2,
+        "company": 4,
+        "engineer": 14,
+        "Korea": 3,
+        "SouthKorea": 0
+      }
+    },
+    {
+      "category": "Hardware Break-Fix",
+      "owner": "/services/server-data-center/",
+      "scope": "Device-specific owners: server/storage to DC, PCs to Desktop, network equipment to Network. Parts, vendor authorization and warranty confirmed; no stock/OEM guarantee.",
+      "locale": "en",
+      "route": "/services/server-data-center/",
+      "before": {
+        "services": 19,
+        "support": 24,
+        "solutions": 0,
+        "provider": 0,
+        "company": 0,
+        "engineer": 19,
+        "Korea": 10,
+        "SouthKorea": 7
+      },
+      "after": {
+        "services": 19,
+        "support": 24,
+        "solutions": 0,
+        "provider": 0,
+        "company": 0,
+        "engineer": 19,
+        "Korea": 10,
+        "SouthKorea": 7
+      }
+    },
+    {
+      "category": "Hardware Break-Fix",
+      "owner": "/services/server-data-center/",
+      "scope": "Device-specific owners: server/storage to DC, PCs to Desktop, network equipment to Network. Parts, vendor authorization and warranty confirmed; no stock/OEM guarantee.",
+      "locale": "ko",
+      "route": "/ko/services/server-data-center/",
+      "before": {
+        "services": 12,
+        "support": 36,
+        "solutions": 0,
+        "provider": 8,
+        "company": 11,
+        "engineer": 19,
+        "Korea": 8,
+        "SouthKorea": 1
+      },
+      "after": {
+        "services": 12,
+        "support": 36,
+        "solutions": 0,
+        "provider": 8,
+        "company": 11,
+        "engineer": 19,
+        "Korea": 8,
+        "SouthKorea": 1
+      }
+    },
+    {
+      "category": "IT Engineer Dispatch",
+      "owner": "/services/onsite-it-field-engineering/",
+      "scope": "Commercial booking/work order, not recruitment or a staffing-agency promise. Preferred engineer, language, window and site subject to confirmation.",
+      "locale": "en",
+      "route": "/services/onsite-it-field-engineering/",
+      "before": {
+        "services": 18,
+        "support": 13,
+        "solutions": 0,
+        "provider": 1,
+        "company": 0,
+        "engineer": 24,
+        "Korea": 11,
+        "SouthKorea": 11
+      },
+      "after": {
+        "services": 18,
+        "support": 13,
+        "solutions": 0,
+        "provider": 1,
+        "company": 0,
+        "engineer": 24,
+        "Korea": 11,
+        "SouthKorea": 11
+      }
+    },
+    {
+      "category": "IT Engineer Dispatch",
+      "owner": "/services/onsite-it-field-engineering/",
+      "scope": "Commercial booking/work order, not recruitment or a staffing-agency promise. Preferred engineer, language, window and site subject to confirmation.",
+      "locale": "ko",
+      "route": "/ko/services/onsite-it-field-engineering/",
+      "before": {
+        "services": 17,
+        "support": 31,
+        "solutions": 0,
+        "provider": 2,
+        "company": 3,
+        "engineer": 30,
+        "Korea": 12,
+        "SouthKorea": 0
+      },
+      "after": {
+        "services": 17,
+        "support": 31,
+        "solutions": 0,
+        "provider": 2,
+        "company": 3,
+        "engineer": 30,
+        "Korea": 12,
+        "SouthKorea": 0
+      }
+    },
+    {
+      "category": "Emergency IT Support",
+      "owner": "/services/onsite-it-field-engineering/",
+      "scope": "24/7 request intake only; no instant dispatch, fixed arrival time or guaranteed response SLA. Existing Field page owns urgent commercial requests.",
+      "locale": "en",
+      "route": "/services/onsite-it-field-engineering/",
+      "before": {
+        "services": 18,
+        "support": 13,
+        "solutions": 0,
+        "provider": 1,
+        "company": 0,
+        "engineer": 24,
+        "Korea": 11,
+        "SouthKorea": 11
+      },
+      "after": {
+        "services": 18,
+        "support": 13,
+        "solutions": 0,
+        "provider": 1,
+        "company": 0,
+        "engineer": 24,
+        "Korea": 11,
+        "SouthKorea": 11
+      }
+    },
+    {
+      "category": "Emergency IT Support",
+      "owner": "/services/onsite-it-field-engineering/",
+      "scope": "24/7 request intake only; no instant dispatch, fixed arrival time or guaranteed response SLA. Existing Field page owns urgent commercial requests.",
+      "locale": "ko",
+      "route": "/ko/services/onsite-it-field-engineering/",
+      "before": {
+        "services": 17,
+        "support": 31,
+        "solutions": 0,
+        "provider": 2,
+        "company": 3,
+        "engineer": 30,
+        "Korea": 12,
+        "SouthKorea": 0
+      },
+      "after": {
+        "services": 17,
+        "support": 31,
+        "solutions": 0,
+        "provider": 2,
+        "company": 3,
+        "engineer": 30,
+        "Korea": 12,
+        "SouthKorea": 0
+      }
+    },
+    {
+      "category": "IT Equipment Procurement",
+      "owner": "/services/it-equipment-supply-fiber-optics/",
+      "scope": "SKU, condition, availability, supplier terms and delivery quoted individually; no authorized-reseller, inventory or standalone logistics guarantee.",
+      "locale": "en",
+      "route": "/services/it-equipment-supply-fiber-optics/",
+      "before": {
+        "services": 10,
+        "support": 11,
+        "solutions": 0,
+        "provider": 0,
+        "company": 1,
+        "engineer": 10,
+        "Korea": 11,
+        "SouthKorea": 7
+      },
+      "after": {
+        "services": 10,
+        "support": 11,
+        "solutions": 0,
+        "provider": 0,
+        "company": 1,
+        "engineer": 10,
+        "Korea": 11,
+        "SouthKorea": 7
+      }
+    },
+    {
+      "category": "IT Equipment Procurement",
+      "owner": "/services/it-equipment-supply-fiber-optics/",
+      "scope": "SKU, condition, availability, supplier terms and delivery quoted individually; no authorized-reseller, inventory or standalone logistics guarantee.",
+      "locale": "ko",
+      "route": "/ko/services/it-equipment-supply-fiber-optics/",
+      "before": {
+        "services": 8,
+        "support": 18,
+        "solutions": 0,
+        "provider": 6,
+        "company": 12,
+        "engineer": 9,
+        "Korea": 9,
+        "SouthKorea": 2
+      },
+      "after": {
+        "services": 8,
+        "support": 18,
+        "solutions": 0,
+        "provider": 6,
+        "company": 12,
+        "engineer": 9,
+        "Korea": 9,
+        "SouthKorea": 2
+      }
+    },
+    {
+      "category": "Microsoft Endpoint Support",
+      "owner": "/services/microsoft-endpoint-support/",
+      "scope": "Approved customer-managed Intune/Autopilot field tasks; access, licenses and product-specific engineer fit confirmed. No unrestricted tenant administration or certification claim.",
+      "locale": "en",
+      "route": "/services/microsoft-endpoint-support/",
+      "before": {
+        "services": 12,
+        "support": 22,
+        "solutions": 0,
+        "provider": 1,
+        "company": 0,
+        "engineer": 15,
+        "Korea": 6,
+        "SouthKorea": 4
+      },
+      "after": {
+        "services": 12,
+        "support": 22,
+        "solutions": 0,
+        "provider": 1,
+        "company": 0,
+        "engineer": 15,
+        "Korea": 6,
+        "SouthKorea": 4
+      }
+    },
+    {
+      "category": "Microsoft Endpoint Support",
+      "owner": "/services/microsoft-endpoint-support/",
+      "scope": "Approved customer-managed Intune/Autopilot field tasks; access, licenses and product-specific engineer fit confirmed. No unrestricted tenant administration or certification claim.",
+      "locale": "ko",
+      "route": "/ko/services/microsoft-endpoint-support/",
+      "before": {
+        "services": 11,
+        "support": 33,
+        "solutions": 0,
+        "provider": 2,
+        "company": 10,
+        "engineer": 17,
+        "Korea": 3,
+        "SouthKorea": 0
+      },
+      "after": {
+        "services": 11,
+        "support": 33,
+        "solutions": 0,
+        "provider": 2,
+        "company": 10,
+        "engineer": 17,
+        "Korea": 3,
+        "SouthKorea": 0
+      }
+    },
+    {
+      "category": "AV & Workplace Technology",
+      "owner": "/services/av-workplace-technology/",
+      "scope": "Meeting-room equipment checks, authorized swaps and test calls; no turnkey construction or vendor certification. Generic workplace desktop intent stays with Desktop.",
+      "locale": "en",
+      "route": "/services/av-workplace-technology/",
+      "before": {
+        "services": 8,
+        "support": 18,
+        "solutions": 0,
+        "provider": 0,
+        "company": 0,
+        "engineer": 12,
+        "Korea": 6,
+        "SouthKorea": 4
+      },
+      "after": {
+        "services": 8,
+        "support": 18,
+        "solutions": 0,
+        "provider": 0,
+        "company": 0,
+        "engineer": 12,
+        "Korea": 6,
+        "SouthKorea": 4
+      }
+    },
+    {
+      "category": "AV & Workplace Technology",
+      "owner": "/services/av-workplace-technology/",
+      "scope": "Meeting-room equipment checks, authorized swaps and test calls; no turnkey construction or vendor certification. Generic workplace desktop intent stays with Desktop.",
+      "locale": "ko",
+      "route": "/ko/services/av-workplace-technology/",
+      "before": {
+        "services": 6,
+        "support": 27,
+        "solutions": 0,
+        "provider": 8,
+        "company": 6,
+        "engineer": 11,
+        "Korea": 5,
+        "SouthKorea": 1
+      },
+      "after": {
+        "services": 6,
+        "support": 27,
+        "solutions": 0,
+        "provider": 8,
+        "company": 6,
+        "engineer": 11,
+        "Korea": 5,
+        "SouthKorea": 1
+      }
+    }
+  ]
+}

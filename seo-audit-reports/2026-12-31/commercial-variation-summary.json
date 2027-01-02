@@ -1,0 +1,90 @@
+{
+  "original_rows": 230,
+  "original_sha256": "68fb7a6430e136b891e5fde8f7fedb72b82694246b7323327683b570ba214d45",
+  "new_rows": 148,
+  "expanded_rows": 378,
+  "existing_exact_variants": 0,
+  "categories": 14,
+  "modifier_reviews": 112,
+  "languages": [
+    "en",
+    "ko"
+  ],
+  "desktop_new_rows": 44,
+  "new_public_routes": 0,
+  "prior_research_reused": 0,
+  "grouped_intent_owners": 35,
+  "category_owners": [
+    {
+      "category": "Smart Hands & Remote Hands",
+      "owner": "/services/remote-smart-hands/",
+      "scope": "Authorized remote runbook and physical tasks; access and engineer fit confirmed. Existing service copy already covers services/support and geographic intent."
+    },
+    {
+      "category": "Desktop & EUC Support",
+      "owner": "/services/desktop-euc-support/",
+      "scope": "Project-based deskside delivery, approved device deployment and white-label MSP execution; individual L1/L2 and language fit confirmed. Full managed helpdesk, dedicated staffing and tenant ownership are not implied. Generic workplace IT belongs here; meeting-room AV belongs to AV."
+    },
+    {
+      "category": "Data Center Support",
+      "owner": "/services/server-data-center/",
+      "scope": "Independent physical field assistance, facility authorization and lifting review; no owned data center or colocation service. Existing DC page owns this intent."
+    },
+    {
+      "category": "Network Infrastructure",
+      "owner": "/services/network-infrastructure/",
+      "scope": "Authorized physical installation/replacement and connectivity checks; configuration authority stays with the agreed remote owner. Broad end-to-end solutions are not assumed."
+    },
+    {
+      "category": "IT Field Services",
+      "owner": "/services/onsite-it-field-engineering/",
+      "scope": "Scope-based work orders and conditional local engineer availability; provider/company are one commercial intent, not separate landing pages."
+    },
+    {
+      "category": "Rack & Stack",
+      "owner": "/services/server-data-center/",
+      "scope": "Existing DC page owns rack work; rail, rack elevation, weight/lift and approved power/patch plan required. No separate rack or city page."
+    },
+    {
+      "category": "IT Equipment Decommissioning",
+      "owner": "/services/it-asset-lifecycle/",
+      "scope": "Authorized disconnect, inventory and handover; no in-house certified wiping, recycling or disposal claim."
+    },
+    {
+      "category": "Structured Cabling & Fiber Optics",
+      "owner": "/services/structured-cabling-migration/",
+      "scope": "Existing cable tracing, labels, patching and migration only. Fixed building construction, fusion splicing and certified/OTDR testing require separate verified qualifications."
+    },
+    {
+      "category": "Hardware Break-Fix",
+      "owner": "/services/server-data-center/",
+      "scope": "Device-specific owners: server/storage to DC, PCs to Desktop, network equipment to Network. Parts, vendor authorization and warranty confirmed; no stock/OEM guarantee."
+    },
+    {
+      "category": "IT Engineer Dispatch",
+      "owner": "/services/onsite-it-field-engineering/",
+      "scope": "Commercial booking/work order, not recruitment or a staffing-agency promise. Preferred engineer, language, window and site subject to confirmation."
+    },
+    {
+      "category": "Emergency IT Support",
+      "owner": "/services/onsite-it-field-engineering/",
+      "scope": "24/7 request intake only; no instant dispatch, fixed arrival time or guaranteed response SLA. Existing Field page owns urgent commercial requests."
+    },
+    {
+      "category": "IT Equipment Procurement",
+      "owner": "/services/it-equipment-supply-fiber-optics/",
+      "scope": "SKU, condition, availability, supplier terms and delivery quoted individually; no authorized-reseller, inventory or standalone logistics guarantee."
+    },
+    {
+      "category": "Microsoft Endpoint Support",
+      "owner": "/services/microsoft-endpoint-support/",
+      "scope": "Approved customer-managed Intune/Autopilot field tasks; access, licenses and product-specific engineer fit confirmed. No unrestricted tenant administration or certification claim."
+    },
+    {
+      "category": "AV & Workplace Technology",
+      "owner": "/services/av-workplace-technology/",
+      "scope": "Meeting-room equipment checks, authorized swaps and test calls; no turnkey construction or vendor certification. Generic workplace desktop intent stays with Desktop."
+    }
+  ],
+  "policy": "Original 230 rows retained verbatim as values and original file unchanged. Curated query variants share existing localized owners, not new pages. Matrix rows are query coverage, not search demand or separate semantic targets. Services/support/provider/company aliases merge; broad solutions are qualified; engineer queries are commercial, not recruiting."
+}

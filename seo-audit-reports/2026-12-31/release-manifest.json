@@ -1,0 +1,67 @@
+{
+  "baseCommit": "6d3f88f7105217cb395c4189282294557f0a733c",
+  "branch": "seo/master-aeo-geo-20261231",
+  "applicationFiles": [
+    {
+      "path": "src/app/ux-refinement.css",
+      "sha256": "843f7057509840d481fccc1b70c4d9b05584b66b3ad9e39a72c7c75ea6748918"
+    },
+    {
+      "path": "src/components/koreatech/blog-pages.tsx",
+      "sha256": "43c4e322ce3af595770e7dea3b8e5a1d2cc1745f4672e72039a872e92b5e2a53"
+    },
+    {
+      "path": "src/components/koreatech/engineering-guidance.tsx",
+      "sha256": "da7d47652e3c34b462bbaa3cbc6894e566c5539f20370f200482cb71fdca17ea"
+    },
+    {
+      "path": "src/components/koreatech/website.tsx",
+      "sha256": "8529b7c782dece7b3e34a716855a923253dc5bf57da66bd519d679a12de9c79b"
+    },
+    {
+      "path": "src/content/engineer-project-scope.ts",
+      "sha256": "af160840ce6e3a2b7d5779bb888d383b4e1ad2617e7118d724ce60a58eb22b82"
+    },
+    {
+      "path": "src/content/platform-seo.ts",
+      "sha256": "e0e79deeb7ae0ede471a5fef4ea259d7f9eb8403a652873afb17075b0aa55537"
+    },
+    {
+      "path": "src/content/service-commercial-detail.ts",
+      "sha256": "9b93635ce171152127688eff3f643178b4967fd00deefd12a0ed6c6273a1b154"
+    },
+    {
+      "path": "src/lib/related-article-selection.ts",
+      "sha256": "87791c55f7f3295afb239f947c59424e09f3be73695000f1f90e272685bed4e3"
+    },
+    {
+      "path": "src/content/service-buyer-guidance.ts",
+      "sha256": "1acab8b9199ab2584c1f96eaedf4821c96aecc0d50a9973e3e6591f3bcd16930"
+    },
+    {
+      "path": "src/lib/article-service-associations.ts",
+      "sha256": "a4a85a0aa0b133b1d0ad72fb3d61e7835e7ff178cb20952b2b0324e625d14ed9"
+    }
+  ],
+  "verificationScripts": [
+    "scripts/measure-master-seo-performance.mjs",
+    "scripts/reconcile-master-seo-keywords.py",
+    "scripts/report-master-seo-candidate.mjs",
+    "scripts/verify-master-seo-candidate.mjs",
+    "scripts/verify-master-seo-invariants.mjs",
+    "scripts/verify-master-seo-schema.mjs",
+    "scripts/expand-commercial-keyword-variations.py",
+    "scripts/verify-commercial-expansion.mjs"
+  ],
+  "expandedKeywordRows": 378,
+  "protectedOriginalKeywordRows": 230,
+  "excluded": [
+    "pre-existing unrelated working-tree files",
+    "environment credentials",
+    "local CMS snapshot",
+    "generated builds and node_modules"
+  ],
+  "commitCreated": false,
+  "pushed": false,
+  "deployed": false
+}

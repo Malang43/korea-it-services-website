@@ -1,0 +1,15 @@
+{
+  "original_count": 230,
+  "original_sha256": "68fb7a6430e136b891e5fde8f7fedb72b82694246b7323327683b570ba214d45",
+  "candidates": 280,
+  "exact_overlaps": 84,
+  "non_exact_reviewed": 196,
+  "decisions": {
+    "hold-separate-capability": 1,
+    "include-specialist-cluster": 59,
+    "merge-existing-intent": 136,
+    "retain-exact": 84
+  },
+  "semantic_clusters": 87,
+  "policy": "230 original rows unchanged. Candidate variants are grouped by buyer/task intent and localized owner; cluster count is not keyword growth or search demand. No new URLs. No keyword meta tags or hidden content."
+}

@@ -1,0 +1,247 @@
+diff --git a/src/app/ux-refinement.css b/src/app/ux-refinement.css
+index 0d7b3b6..d018862 100644
+--- a/src/app/ux-refinement.css
++++ b/src/app/ux-refinement.css
+@@ -171,3 +171,9 @@ html body .geo-vector-map .maplibregl-ctrl-attrib{font-size:11px;line-height:1.7
+ .geo-vector-map .maplibregl-popup-content a{min-height:44px;display:flex;align-items:center}
+ .geo-vector-map .maplibregl-popup-close-button{width:44px;height:44px}
+ @media(max-width:700px){.geo-vector-map .maplibregl-popup-content{max-height:196px}}
++/* Keep the offscreen homepage roster out of the initial layout pass. */
++@supports(content-visibility:auto){
++ html[lang=en] body .ep-site .ep-home-main .ep-content>.ep-engineers{content-visibility:auto;contain-intrinsic-block-size:auto 952px}
++ @media(max-width:760px){html[lang=en] body .ep-site .ep-home-main .ep-content>.ep-engineers{contain-intrinsic-block-size:auto 4300px}}
++}
++@media print{html body .ep-site .ep-home-main .ep-content>.ep-engineers{content-visibility:visible!important}}
+diff --git a/src/components/koreatech/blog-pages.tsx b/src/components/koreatech/blog-pages.tsx
+index 768278a..da72c3f 100644
+--- a/src/components/koreatech/blog-pages.tsx
++++ b/src/components/koreatech/blog-pages.tsx
+@@ -22,6 +22,7 @@ import {InfrastructurePicture} from './infrastructure-picture';
+ import {PlatformHeader,SupportConsole} from "./platform-ui";
+ import {PlatformFooter} from "./platform-footer";
+ import {ArticleParagraph} from "@/components/editorial/article-paragraph";
++import {articleServiceAssociations} from '@/lib/article-service-associations';
+ import {ArticleAuthor} from "@/components/editorial/article-author";
+ import {brandIcons} from "@/lib/brand-icons";
+ import {categoryLabel,readingMinutes,articleDate,sectionId,introductoryArticle} from "@/lib/blog-presentation";
+@@ -59,7 +60,7 @@ export function BlogIndex({locale,articles,query="",category="",page=1,previewBa
+  <section className="blog-container blog-resource-links"><div><span className="blog-eyebrow">{ko?"계획에서 현장 작업으로":"FROM PLANNING TO THE SITE"}</span><h2>{ko?"다음 단계를 준비하세요":"Put the plan to work"}</h2><p>{ko?"작업 범위와 적합한 엔지니어, 예상 비용을 확인하세요.":"Connect the work order with the right service, engineer and estimate."}</p></div><nav aria-label={ko?"관련 기술 자료":"Related technical resources"}>{[["insights",ko?"현장 준비 가이드":"Field preparation guides"],["services",ko?"기술 서비스":"Technical services"],["engineers",ko?"엔지니어 디렉터리":"Engineer directory"],["pricing",ko?"요금 계산기":"Pricing calculator"]].map(([slug,label])=><a href={localizedPath(locale,slug)} key={slug}>{label}<ArrowUpRight size={18}/></a>)}</nav></section></BlogShell>;
+ }
+ export function BlogArticle({locale,article,related=[],previewBase,availableArticleSlugs}:{locale:Locale;article:Article;related?:Article[];previewBase?:string;availableArticleSlugs?:string[]}){
+- const ko=locale==="ko",t=article[locale],slug="blog/"+article.slug,url=new URL(localizedPath(locale,slug),siteConfig.origin).href,photo=blogImageInfo[article.image],services=article.services.map(s=>getPage("services/"+s)).filter(s=>!!s),engineers=publishedEngineers.filter(e=>article.engineers.includes(e.id));
++ const ko=locale==="ko",t=article[locale],slug="blog/"+article.slug,url=new URL(localizedPath(locale,slug),siteConfig.origin).href,photo=blogImageInfo[article.image],services=[...new Set([...article.services,...(articleServiceAssociations[article.slug]||[])])].map(s=>getPage("services/"+s)).filter(s=>!!s),engineers=publishedEngineers.filter(e=>article.engineers.includes(e.id));
+  related=(previewBase?related:publicArticles(related)).filter(a=>a.slug!==article.slug).slice(0,3);
+  const graph={"@context":"https://schema.org","@graph":[organizationData(),{"@type":"BlogPosting","@id":url+"#article",headline:t.title,description:t.description,url,inLanguage:locale,image:new URL(socialSlugs.includes(article.slug)?"/blog-share-image/"+locale+"/"+article.slug+"/":article.image,siteConfig.origin).href,...(article.publishAt?{datePublished:article.publishAt}:{}),...(articleModificationDate(article)?{dateModified:articleModificationDate(article)}:{}),author:{"@type":"Organization",name:article.author,url:siteConfig.origin+"/about/"},publisher:{"@id":siteConfig.origin+"/#organization"},mainEntityOfPage:{"@type":"WebPage","@id":url},timeRequired:"PT"+readingMinutes(t)+"M"},{"@type":"BreadcrumbList",itemListElement:[{"@type":"ListItem",position:1,name:ko?"홈":"Home",item:new URL(localizedPath(locale),siteConfig.origin).href},{"@type":"ListItem",position:2,name:ko?"인사이트":"Insights",item:new URL(localizedPath(locale,"blog"),siteConfig.origin).href},{"@type":"ListItem",position:3,name:t.title,item:url}]}]};
+  return <BlogShell locale={locale} slug={slug} previewBase={previewBase}><article className="blog-article"><header className="blog-container blog-article-header"><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(graph).replaceAll("<","\\u003c")}}/><nav className="blog-breadcrumb" aria-label={ko?"현재 위치":"Breadcrumb"}><a href={localizedPath(locale)}>{ko?"홈":"Home"}</a><ChevronRight size={14}/><a href={previewBase?previewBase+"/?locale="+locale:localizedPath(locale,"blog")}>{ko?"인사이트":"Insights"}</a><ChevronRight size={14}/><span aria-current="page">{categoryLabel(article.category,locale)}</span></nav><span className="blog-category">{categoryLabel(article.category,locale)}</span><h1>{t.title}</h1><p className="blog-standfirst">{t.description}</p><div className="blog-byline"><BookOpen size={24} aria-hidden="true"/><span><strong>{article.author}</strong><span><time dateTime={article.publishAt||undefined}>{articleDate(article.publishAt,locale)}</time> · {articleModificationDate(article)&&<><time dateTime={articleModificationDate(article)}>{ko?"수정 ":"Updated "}{articleDate(articleModificationDate(article)!,locale)}</time> · </>}{readingMinutes(t)} {ko?"분":"min read"}</span></span></div></header>
+diff --git a/src/components/koreatech/engineering-guidance.tsx b/src/components/koreatech/engineering-guidance.tsx
+index b0c4b91..7437ea3 100644
+--- a/src/components/koreatech/engineering-guidance.tsx
++++ b/src/components/koreatech/engineering-guidance.tsx
+@@ -1,25 +1,28 @@
+ import {engineeringGuidance} from '@/content/engineering-guidance';
++import {serviceBuyerGuidance} from '@/content/service-buyer-guidance';
+ import {engineerProjectScope} from '@/content/engineer-project-scope';
+ import {publishedEngineers} from '@/lib/engineers';
+ import {engineerRegion} from '@/lib/engineer-profile-content';
+-import {localizedPath} from '@/lib/routes';
++import {localizedPath,getPage} from '@/lib/routes';
+ import {pricing} from '@/lib/pricing';
+ import type {Locale} from '@/types/site';
+ 
+ /** Server component: contextual links and answers are present without client JavaScript. */
+ export function EngineeringGuidance({slug,locale}:{slug:string;locale:Locale}){
+- const content=engineeringGuidance[slug.replace(/^services\//,'')];
++ const key=slug.replace(/^services\//,''),existing=engineeringGuidance[key],buyer=slug.startsWith('services/')?serviceBuyerGuidance[key]:undefined;
++ const content=existing||buyer;
+  if(!content)return null;
+  const ko=locale==='ko';
+- return <section className="kt-section engineering-guidance"><div className="kt-container">
+-  {content.engineers&&<div className="cv-panel">
++ return <section className="kt-section engineering-guidance" style={buyer?{contentVisibility:'auto',containIntrinsicBlockSize:'auto 1600px'}:undefined}><div className="kt-container">
++  {existing?.engineers&&<div className="cv-panel">
+    <h2>{ko?'업무 범위에 맞는 엔지니어 검토':'Match the assignment to an engineer'}</h2>
+    <p>{ko?'아래 프로필의 업무 범위와 언어를 확인하세요. 개별 작업, 장비와 가능 일정은 배정 전에 확인합니다.':'Review the scope and working languages in these profiles. Individual tasks, equipment and availability are confirmed before assignment.'}</p>
+-   <ul>{content.engineers.map(id=>{const engineer=publishedEngineers.find(e=>e.id===id);return engineer&&<li key={id}><a href={localizedPath(locale,`engineers/${id}`)}>{engineer.displayName} — {engineerProjectScope[id].focus[locale]}, {engineerRegion(engineer,locale)}</a></li>;})}</ul>
++   <ul>{existing.engineers.map(id=>{const engineer=publishedEngineers.find(e=>e.id===id);return engineer&&<li key={id}><a href={localizedPath(locale,`engineers/${id}`)}>{engineer.displayName} — {engineerProjectScope[id].focus[locale]}, {engineerRegion(engineer,locale)}</a></li>;})}</ul>
+    <p><a href={localizedPath(locale,'engineers')}>{ko?'전체 엔지니어 프로필 비교':'Compare all engineer profiles'}</a></p>
+   </div>}
+   <div className="cv-panel"><h2>{ko?'현장 작업 준비와 기술 범위':'Preparing the technical assignment'}</h2>
+-   {content.questions.map(({q,a})=><div key={q.en}><h3>{q[locale]}</h3><p>{a[locale]}</p></div>)}
++   {[...(existing?.questions||[]),...(buyer?.questions||[])].map(({q,a})=><div key={q.en}><h3>{q[locale]}</h3><p>{a[locale]}</p></div>)}
++   {buyer&&<nav aria-label={ko?'관련 업무와 기술 근거':'Related work and technical evidence'}><ul>{buyer.links.map(link=>{const page=getPage(link);return page&&<li key={link}><a href={localizedPath(locale,link)}>{page.title[locale]}</a></li>;})}</ul>{buyer.links.some(link=>link.startsWith('projects/'))&&<p>{ko?'프로젝트의 출처와 실제 작업 범위는 각 사례에서 확인하세요. 과거 개인 실무 경험은 회사 고객 계약을 의미하지 않습니다.':'Read each case for its attribution and actual scope. Prior professional engineering experience does not imply an Onsite IT Desk customer contract.'}</p>}</nav>}
+    <p><a href={localizedPath(locale,'insights/onsite-project-checklist')}>{ko?'현장 프로젝트 준비 체크리스트':'Prepare an onsite project brief'}</a>{' · '}<a href={localizedPath(locale,'about')}>{ko?'Onsite IT Desk 운영 방식':'How Onsite IT Desk coordinates support'}</a></p>
+   </div>
+   {['services/onsite-it-field-engineering','services/microsoft-endpoint-support','services/structured-cabling-migration'].includes(slug)&&<div className="cv-panel">
+diff --git a/src/components/koreatech/website.tsx b/src/components/koreatech/website.tsx
+index e7b8fd2..f999bd7 100644
+--- a/src/components/koreatech/website.tsx
++++ b/src/components/koreatech/website.tsx
+@@ -1,4 +1,5 @@
+ import { RelatedArticles } from "./related-articles";
++import {serviceBuyerGuidance} from '@/content/service-buyer-guidance';
+ import {CustomerQuestions} from './customer-questions';
+ import {EngineeringGuidance} from './engineering-guidance';
+ import {ServicePhotographs} from './service-photographs';
+@@ -832,6 +833,7 @@ function ProjectDetail({
+   project: (typeof projects)[number];
+ }) {
+   const ko = locale === "ko";
++  const relatedServices=Object.entries(serviceBuyerGuidance).filter(([,copy])=>copy.links.includes(`projects/${p.slug}`));
+   return (
+     <section className="kt-section">
+       <div className="kt-container kt-case-layout">
+@@ -862,6 +864,7 @@ function ProjectDetail({
+               : "Verified activities & outcome boundaries"}
+           </h2>
+           <p>{p.outcome[locale]}</p>
++          {relatedServices.length>0&&<nav aria-label={ko?'관련 현장 서비스':'Related field services'}><h2>{ko?'관련 현장 서비스':'Related field services'}</h2><ul>{relatedServices.map(([slug])=><li key={slug}><a href={path(locale,`services/${slug}`)}>{getPage(`services/${slug}`)?.title[locale]}</a></li>)}</ul></nav>}
+           {p.photo && (
+             <figure className="kt-case-photo">
+               <Image
+@@ -1468,7 +1471,6 @@ export function KoreatechPage({
+           <>
+             {slug.startsWith("engineers/") ? <section className="kt-section pro-profile-heading"><div className="kt-container"><h1>{getPage(slug)?.title[locale]}</h1></div></section> : <InteriorHero locale={locale} slug={slug} />}
+             <CommercialScope slug={slug} locale={locale}/>
+-            {slug.startsWith("services/")&&<RelatedArticles locale={locale} service={slug.slice(9)}/>}
+             {slug === "engineers" || slug.startsWith("engineers/")
+               ? <EngineerLanding locale={locale} id={slug.split("/")[1]} />
+               : <Interior locale={locale} slug={slug} />}
+@@ -1477,6 +1479,7 @@ export function KoreatechPage({
+         {!["contact","privacy","engineers"].includes(slug) && !slug.startsWith("engineers/") && <CTA locale={locale} />}
+         <ServicePhotographs slug={slug} locale={locale}/>
+         <EngineeringGuidance slug={slug} locale={locale}/>
++        {slug.startsWith("services/")&&<div className="kt-container"><RelatedArticles locale={locale} service={slug.slice(9)}/></div>}
+         <CustomerQuestions slug={slug} locale={locale}/>
+       </main>
+       <Footer locale={locale} /><SupportConsole locale={locale}/>
+diff --git a/src/content/engineer-project-scope.ts b/src/content/engineer-project-scope.ts
+index d62a7c2..651d8f2 100644
+--- a/src/content/engineer-project-scope.ts
++++ b/src/content/engineer-project-scope.ts
+@@ -45,7 +45,7 @@ export const engineerProjectScope: Record<string, EngineerProjectScope> = {
+     equipment: [t('Desktop computers and user devices', '데스크톱 컴퓨터와 사용자 장치'), t('Device connections relevant to the reported fault', '보고된 장애와 관련된 장치 연결')],
+     suitability: t('Consider Engli for English-language user support and practical desktop checks in Seoul, coordinated through the customer’s service desk.', '서울에서 고객 서비스 데스크와 협업하는 영어 사용자 지원 및 데스크톱 점검이 필요한 경우 Engli 엔지니어에게 업무를 요청하는 방안을 검토할 수 있습니다.'),
+     preparation: t('Include the device type, symptoms, affected user workflow and remote ticket owner. Named operating systems, management products and administrator permissions require separate confirmation.', '장치 종류, 증상, 영향을 받는 사용자 업무와 원격 요청 담당자를 알려 주세요. 운영체제, 관리 제품 및 관리자 권한은 별도로 확인합니다.'),
+-    services: ['microsoft-endpoint-support', 'onsite-it-field-engineering'],
++    services: ['desktop-euc-support', 'microsoft-endpoint-support', 'onsite-it-field-engineering'],
+   },
+   'oit-107b7b350409': {
+     focus: t('Server & Data Center Engineer', '서버·데이터센터 엔지니어'),
+diff --git a/src/content/platform-seo.ts b/src/content/platform-seo.ts
+index 50245e5..4430f38 100644
+--- a/src/content/platform-seo.ts
++++ b/src/content/platform-seo.ts
+@@ -8,6 +8,16 @@ export const platformSeo: Record<
+     faq: readonly { q: ReturnType<typeof bi>; a: ReturnType<typeof bi> }[];
+   }
+ > = {
++  "microsoft-endpoint-support": {
++    title: bi("Microsoft Intune & Windows Autopilot Field Support Korea | Onsite IT Desk", "한국 Microsoft Intune · Windows Autopilot 현장 지원 | Onsite IT Desk"),
++    description: bi("Request onsite Windows staging, approved Intune enrollment and Autopilot deployment checks in Korea under your existing policies. Engineer fit and access are confirmed.", "고객의 기존 정책에 따른 Windows 장치 준비, 승인된 Intune 등록과 Autopilot 배포 확인을 한국 현장에서 지원합니다. 인력 적합성과 접근 권한을 사전 확인합니다."),
++    faq: [],
++  },
++  "structured-cabling-migration": {
++    title: bi("Structured Cabling & Fiber Migration Support Korea | Onsite IT Desk", "한국 기업 통합배선 · 광케이블 패치 및 이전 지원 | Onsite IT Desk"),
++    description: bi("Existing rack cable tracing, labeling, approved copper/fiber patching and migration checks in Korea. Scope, access and any required qualifications are confirmed.", "한국 기업의 기존 랙 케이블 추적·라벨링, 승인된 구리·광 패치와 이전 후 연결 확인을 지원합니다. 작업 범위, 출입과 필요한 자격을 사전 확인합니다."),
++    faq: [],
++  },
+   "onsite-it-field-engineering": {
+     title: bi("Onsite IT Support & Field Services in Korea | Onsite IT Desk", "한국 현장 IT 지원 · 엔지니어 파견 | Onsite IT Desk"),
+     description: bi("Request onsite IT support and IT engineer dispatch in South Korea for installations, hardware break/fix and planned maintenance. Scope and schedule confirmed manually.", "한국 현장 IT 지원과 엔지니어 파견을 요청하세요. 장비 설치, 하드웨어 장애 점검 및 정기 유지보수의 작업 범위와 일정을 담당자가 확인합니다."),
+@@ -95,8 +105,8 @@ export const platformSeo: Record<
+       "한국 기업 PC 유지보수 · EUC 지원 | Onsite IT Desk",
+     ),
+     description: bi(
+-      "Enterprise desktop support in Seoul and South Korea: Windows 10/11, reimaging, peripherals, Microsoft Intune and Autopilot coordination within your organization's access policy.",
+-      "서울 및 한국 기업 PC 유지보수, Windows 10/11, 재이미징, 주변기기와 Intune·Autopilot 지원을 협의하세요. 고객사의 승인된 접근 정책에 따라 진행합니다.",
++      "Request desktop IT services in South Korea: Windows device deployment, deskside support and bilingual L1/L2 coordination for enterprises and MSPs. Scope confirmed.",
++      "한국 기업과 해외 MSP를 위한 데스크톱 IT 서비스, Windows 장치 배포, 현장 PC 지원과 한영 L1/L2 조율을 문의하세요. 지역·업무 범위·엔지니어 가능 일정을 확인 후 확정합니다.",
+     ),
+     faq: [
+       {
+diff --git a/src/content/service-commercial-detail.ts b/src/content/service-commercial-detail.ts
+index 0eab343..e2268a9 100644
+--- a/src/content/service-commercial-detail.ts
++++ b/src/content/service-commercial-detail.ts
+@@ -40,9 +40,9 @@ export const serviceCommercialDetail:Record<string,ServiceDetailCopy>={
+  faq:[qa('What is needed for a server hardware replacement?','서버 하드웨어 교체에 무엇이 필요한가요?','Provide the server model, affected component, replacement part, remote owner and maintenance window.','서버 모델, 대상 부품, 교체품, 원격 담당자와 유지보수 시간을 알려 주세요.'),qa('Can you support Dell and HPE servers?','Dell과 HPE 서버도 지원하나요?','Requests are reviewed by exact server generation, component and procedure.','정확한 서버 세대, 부품과 절차별로 지원을 검토합니다.'),qa('Can you attend a colocation facility?','코로케이션 시설 방문이 가능한가요?','Yes, with the customer coordinating facility permission and escort requirements.','네. 고객과 시설 허가·동행 조건을 조율합니다.'),qa('Can you install enterprise servers?','기업 서버 설치도 가능한가요?','Physical installation can include rack placement, cabling and coordination with remote commissioning.','랙 배치, 배선과 원격 가동 협업을 포함한 물리 설치를 검토할 수 있습니다.'),qa('Is application recovery included?','애플리케이션 복구도 포함되나요?','Hardware work and application recovery have separate owners and scope, agreed during review.','하드웨어 작업과 애플리케이션 복구는 검토 단계에서 책임자와 범위를 구분합니다.'),qa('Can you help with hardware diagnostics?','하드웨어 진단을 지원하나요?','Yes, onsite observations and agreed diagnostic actions can support your remote investigation.','네. 현장 관찰과 합의한 진단 조치로 원격 조사를 지원합니다.'),qa('Can you source replacement parts?','교체 부품 조달도 문의할 수 있나요?','Yes. Procurement is quoted separately using exact part numbers and availability.','네. 정확한 부품 번호와 수급 상황에 따라 별도 견적을 검토합니다.'),qa('How do we coordinate the maintenance window?','유지보수 시간은 어떻게 정하나요?','Share the preferred window, access arrangements and remote lead so the team can confirm attendance.','희망 시간, 출입 조건과 원격 담당자를 알려 주시면 방문을 확인합니다.')]
+  },
+  desktop:{sections:[
+- section('Desktop and EUC support in Korea','한국 데스크톱 및 EUC 지원','Support business users with onsite desktop engineers for workstation checks, troubleshooting and endpoint deployment. Onsite IT Desk works alongside your helpdesk to connect remote diagnosis with practical local assistance in corporate offices and distributed sites.','PC 점검, 문제 해결과 엔드포인트 배포를 위한 현장 데스크톱 엔지니어를 지원합니다. Onsite IT Desk는 고객 헬프데스크와 협업해 사무실과 분산 사업장의 원격 진단을 현장 조치로 연결합니다.'),
+- section('Windows deployment and Microsoft endpoint support','Windows 배포와 Microsoft 엔드포인트 지원','Projects can include workstation setup, reimaging, peripherals and asset records. For Microsoft Intune, Windows Autopilot, Active Directory, Microsoft 365 or Configuration Manager environments, we review the required local actions with your endpoint administration team.','PC 설정, 이미지 재설치, 주변 장치와 자산 기록을 지원합니다. Microsoft Intune, Windows Autopilot, Active Directory, Microsoft 365와 Configuration Manager 환경에서는 엔드포인트 관리팀과 필요한 현장 업무를 검토합니다.'),
+- section('Practical support for workplace changes','업무 환경 변화를 위한 실무 지원','Use corporate IT support in South Korea for office moves, device refreshes and hands-on helpdesk escalation. Linking device condition with asset records and user acceptance helps your team complete the rollout with clearer handover information.','사무실 이전, 장치 교체와 헬프데스크 현장 조치에 국내 기업 IT 지원을 활용하세요. 장치 상태, 자산 기록과 사용자 확인을 연결해 배포 후 인수인계를 명확히 합니다.')],
++ section('IT desktop services in South Korea','한국 기업 데스크톱 IT 지원 서비스','Onsite IT Desk provides project-based desktop IT services for enterprise offices and international MSPs in South Korea. Request deskside services for Windows PCs, laptops, docking stations, printers and peripherals: workstation setup, approved software checks and hands-on troubleshooting coordinated with your remote helpdesk. Device scope, individual engineer suitability and site availability are confirmed before booking.','Onsite IT Desk는 한국 기업 사무실과 해외 MSP를 위한 프로젝트 단위 데스크톱 IT 서비스를 제공합니다. Windows PC, 노트북, 도킹 스테이션, 프린터와 주변기기의 현장 데스크사이드 지원을 요청하세요. 고객 원격 헬프데스크와 PC 설정, 승인된 소프트웨어 점검과 문제 해결을 조율합니다. 예약 전 장치별 업무 범위, 엔지니어 적합성과 현장 방문 가능 여부를 확인합니다.'),
++ section('Enterprise device deployment and endpoint handover','기업 장치 배포와 엔드포인트 인수인계','Enterprise desktop services can cover approved imaging and reimaging, laptop rollouts, device refreshes, peripheral setup, asset records and user acceptance. Your authorized IT team owns the image, backup arrangements, permissions and configuration. For Microsoft Intune, Windows Autopilot, Active Directory, Microsoft 365 or Configuration Manager environments, agree the local actions with your administrator; specialist enrollment is scoped through Microsoft Endpoint Support.','기업 데스크톱 지원에는 승인된 이미지 설치·재설치, 노트북 배포, 장치 교체, 주변기기 설정, 자산 기록과 사용자 인수 확인을 포함할 수 있습니다. 이미지, 백업, 접근 권한과 설정의 책임은 고객의 승인된 IT팀에 있습니다. Microsoft Intune, Windows Autopilot, Active Directory, Microsoft 365 또는 Configuration Manager 환경의 현장 업무는 고객 관리자와 합의하며 전문 장치 등록은 Microsoft 엔드포인트 지원 범위로 검토합니다.'),
++ section('Workplace IT services with bilingual L1/L2 coordination','한영 조율을 통한 L1/L2 업무환경 IT 지원','Request Korean/English coordination and L1/L2 field assistance for deskside incidents, office moves and helpdesk escalations. The technical level and working language are matched to the individual engineer and assignment. Approved actions, the remote escalation contact and completion evidence are agreed for each visit, so your enterprise service desk can review the result.','데스크사이드 장애, 사무실 이전과 헬프데스크의 현장 대응 요청에 한영 조율과 L1/L2 기술 지원을 문의하세요. 기술 수준과 업무 언어는 개별 엔지니어와 작업에 맞춰 확인합니다. 방문별 승인된 조치, 원격 상위 지원 담당자와 완료 기록을 합의하여 고객의 기업 서비스 데스크가 결과를 검토할 수 있도록 합니다.')],
+  coverage:t('Desktop visits can support offices, retail environments and industrial workstations in Seoul, Incheon, Gyeonggi-do, Suwon, Pyeongtaek, Daejeon, Sejong, Daegu, Busan, Ulsan, Gwangju and Jeju. Enterprise IT teams and international MSPs can coordinate local endpoint work with a remote service desk, with each address, schedule and travel requirement reviewed before assignment.','서울, 인천, 경기도, 수원, 평택, 대전, 세종, 대구, 부산, 울산, 광주와 제주의 사무실, 매장과 산업 현장 PC 지원을 검토합니다. 기업 IT팀과 해외 MSP의 원격 서비스 데스크에 국내 엔드포인트 업무를 연계하며 주소·일정·출장을 확인해 배정합니다.'),
+  preparation:[t('Devices: quantities, models, operating systems and user issues.','장치: 수량, 모델, 운영체제와 사용자 문제를 알려 주세요.'),t('Deployment: approved image, applications and endpoint administration contact.','배포: 승인 이미지, 애플리케이션과 엔드포인트 관리 담당자를 준비해 주세요.'),t('Visit: desk locations, access, work window and user acceptance steps.','방문: 자리 위치, 출입, 작업 시간과 사용자 확인 절차를 알려 주세요.')],
+  faq:[qa('Can I book an onsite desktop engineer in Seoul?','서울 현장 데스크톱 엔지니어를 요청할 수 있나요?','Yes. Include device details, the issue and your preferred visit time.','네. 장치 정보, 문제와 희망 시간을 알려 주세요.'),qa('Do you work with our IT helpdesk?','고객 IT 헬프데스크와 협업하나요?','Yes. Local checks and actions can be coordinated with your remote helpdesk.','네. 원격 헬프데스크와 현장 점검·조치를 조율합니다.'),qa('Can you help with Windows deployment?','Windows 배포를 지원하나요?','Workstation setup and reimaging can be reviewed using your approved image and deployment process.','고객 승인 이미지와 배포 절차에 따른 PC 설정·재설치를 검토합니다.'),qa('Do you support Microsoft endpoint environments?','Microsoft 엔드포인트 환경도 지원하나요?','We review onsite tasks for Intune, Autopilot and other Microsoft endpoint environments with your administrator.','고객 관리자와 Intune, Autopilot 등 환경의 현장 업무를 검토합니다.'),qa('Can asset records be updated?','자산 기록을 갱신할 수 있나요?','Yes. Agree the device identifiers and required inventory fields.','네. 장치 식별 정보와 필요한 자산 항목을 정해 주세요.'),qa('Can multiple office devices be included?','여러 사무실 장치를 함께 요청할 수 있나요?','Yes. Device count and locations help establish the time and staffing needed.','네. 장치 수와 위치를 통해 필요한 시간과 인원을 확인합니다.'),qa('Are user data and backups included?','사용자 데이터와 백업도 포함되나요?','Data handling and backup responsibilities are agreed before reimaging or device changes.','재설치나 장치 변경 전에 데이터 처리와 백업 책임을 합의합니다.'),qa('Can you support an office relocation?','사무실 이전도 지원하나요?','Endpoint setup, connection checks and records can form part of an office move quotation.','엔드포인트 설정, 연결 점검과 기록을 이전 견적에 포함할 수 있습니다.')]
+diff --git a/src/lib/related-article-selection.ts b/src/lib/related-article-selection.ts
+index 55763ed..0874ecc 100644
+--- a/src/lib/related-article-selection.ts
++++ b/src/lib/related-article-selection.ts
+@@ -1,4 +1,6 @@
+ import {publicArticles,type Article} from './article-model';
++import {articleServiceAssociations} from './article-service-associations';
+ export function relatedArticlesFor(articles:Article[],filter:{service?:string;engineer?:string},now=Date.now()) {
+- return publicArticles(articles,now).filter(a=>filter.engineer?a.engineers.includes(filter.engineer):!!filter.service&&a.services.includes(filter.service)).slice(0,4);
++ return publicArticles(articles,now).filter(a=>filter.engineer?a.engineers.includes(filter.engineer):!!filter.service&&(a.services.includes(filter.service)||articleServiceAssociations[a.slug]?.includes(filter.service)))
++  .sort((a,b)=>Number(!!filter.service&&!!articleServiceAssociations[b.slug]?.includes(filter.service))-Number(!!filter.service&&!!articleServiceAssociations[a.slug]?.includes(filter.service))).slice(0,4);
+ }
+diff --git a/src/content/service-buyer-guidance.ts b/src/content/service-buyer-guidance.ts
+new file mode 100644
+index 0000000..25eb8d3
+--- /dev/null
++++ b/src/content/service-buyer-guidance.ts
+@@ -0,0 +1,40 @@
++import type {ProfileText} from './engineer-project-scope';
++const t=(en:string,ko:string):ProfileText=>({en,ko});
++const qa=(en:string,ko:string,answer:string,answerKo:string)=>({q:t(en,ko),a:t(answer,answerKo)});
++/** Dec31 master audit: commercial task boundaries, not additional capabilities. */
++export const serviceBuyerGuidance:Record<string,{questions:{q:ProfileText;a:ProfileText}[];links:string[]}>= {
++ 'remote-smart-hands':{questions:[
++  qa('Can you deliver white-label remote hands for an MSP?','MSP를 위한 화이트라벨 리모트 핸즈를 지원하나요?','Project-based delivery can be agreed around your ticket, approved runbook and privacy rules. Specify the equipment, spare parts, authorized remote lead, stop conditions and permitted completion evidence. Site admission, engineer suitability and the work window are confirmed before attendance.','고객 티켓, 승인된 작업 지침과 개인정보 보호 조건에 맞춰 프로젝트별 수행을 협의합니다. 장비, 교체 부품, 승인 권한이 있는 원격 담당자, 중단 조건과 허용된 완료 증빙을 알려 주세요. 방문 전 출입, 엔지니어 적합성과 작업 시간을 확인합니다.')],
++  links:['services/server-data-center','services/network-infrastructure','industries/data-center-operators','projects/remote-engineering-assistance']},
++ 'desktop-euc-support':{questions:[
++  qa('Can an enterprise request a Windows device rollout or one-off deskside visit?','기업의 Windows 장치 배포나 일회성 데스크사이드 방문을 요청할 수 있나요?','Request approved Windows staging, imaging, laptop deployment, peripheral checks or hardware troubleshooting. Provide site and device counts, OS versions, symptoms, the approved image, backup owner, access permissions and acceptance checks. Individual engineer fit and each site schedule require confirmation; Microsoft endpoint enrollment is a separate specialist brief.','승인된 Windows 장치 준비, 이미지 설치, 노트북 배포, 주변기기 점검 또는 하드웨어 문제 해결을 요청하세요. 현장·장치 수량, OS 버전, 증상, 승인 이미지, 백업 담당자, 접근 권한과 인수 점검 기준을 알려 주세요. 엔지니어 적합성과 현장별 일정을 확인하며 Microsoft 엔드포인트 등록은 별도의 전문 작업으로 검토합니다.'),
++  qa('Can an MSP outsource onsite desktop support in Korea?','MSP의 국내 현장 데스크톱 지원을 아웃소싱할 수 있나요?','Desktop IT outsourcing can be scoped as project-based, white-label onsite execution using your authorized ticket, remote technical owner, reporting and privacy requirements. Request English/Korean coordination and L1/L2 assistance; each engineer’s language and technical suitability are confirmed. Nationwide engineer dispatch depends on the address, access, skills, travel and roster availability. Your organization retains policy and remote administration ownership; a full managed-helpdesk contract or dedicated staffing is not implied.','데스크톱 IT 아웃소싱은 승인된 티켓, 원격 기술 담당자, 보고 및 개인정보 보호 요건에 따른 프로젝트 단위 화이트라벨 현장 수행으로 협의할 수 있습니다. 한영 조율과 L1/L2 지원을 요청할 수 있으며 개별 엔지니어의 언어와 기술 적합성을 확인합니다. 전국 엔지니어 방문은 주소, 출입, 기술, 이동과 인력 일정에 따라 검토합니다. 정책과 원격 관리 책임은 고객사에 있으며 전체 관리형 헬프데스크 계약이나 전담 상주 인력을 의미하지 않습니다.')],
++  links:['services/microsoft-endpoint-support','projects/enterprise-endpoint-support','industries/enterprise-organizations','engineers/oit-b246fafb5a55','engineers/oit-c66df8b36557']},
++ 'server-data-center':{questions:[
++  qa('What must be prepared for rack and stack installation?','랙 설치와 장비 장착 전에 무엇을 준비해야 하나요?','Supply the rack elevation, rack units, rail compatibility, device weights and lifting needs, asset labels, patch/port map and approved power plan. Confirm the facility escort, safety requirements, maintenance window and acceptance checklist. Power-on occurs only under customer authorization; this is independent field assistance, not a colocation service.','랙 배치도와 사용 유닛, 레일 호환성, 장비 무게·리프팅 요건, 자산 라벨, 패치·포트맵과 승인된 전원 계획을 준비하세요. 시설 동행, 안전 요건, 작업 시간과 인수 체크리스트를 확인합니다. 전원 투입은 고객 승인에 따라 진행하며 시설 임대가 아닌 독립적인 현장 기술지원입니다.'),
++  qa('How is server hardware break-fix and parts replacement scoped?','서버 하드웨어 장애 대응과 부품 교체 범위는 어떻게 정하나요?','Provide server or storage model, symptoms, logs, compatible part number, parts/RMA owner and shutdown approval. Agree replacement steps, remote validation, rollback and handover records. Spare stock, OEM authorization, warranty coverage and a fixed repair or arrival time are not assumed.','서버·스토리지 모델, 증상, 로그, 호환 부품번호, 부품·RMA 담당자와 종료 승인을 알려 주세요. 교체 절차, 원격 검증, 복구 계획과 인계 기록을 합의합니다. 부품 재고, OEM 공식 권한, 보증 적용이나 정해진 수리·도착 시간을 전제하지 않습니다.')],
++  links:['services/remote-smart-hands','services/it-asset-lifecycle','industries/data-center-operators','insights/rack-and-stack-readiness','projects/hardware-maintenance']},
++ 'network-infrastructure':{questions:[
++  qa('Can you replace a switch, router, firewall or access point?','스위치·라우터·방화벽·AP 교체를 지원하나요?','Scope approved physical replacement and connectivity checks with model and firmware requirements, spare equipment, port map, change window and rollback plan. Name the remote configuration owner and agree post-change tests. Customer-controlled configuration and access remain with the authorized team unless separately agreed.','모델·펌웨어 요건, 교체 장비, 포트맵, 작업 시간과 복구 계획에 따라 승인된 물리 교체와 연결 확인을 협의합니다. 원격 설정 담당자와 변경 후 시험을 정하세요. 별도 합의가 없으면 고객 설정과 접근 권한은 승인된 담당팀이 관리합니다.')],
++  links:['services/structured-cabling-migration','services/it-equipment-supply-fiber-optics','projects/enterprise-network-deployment','projects/network-migration-rollback']},
++ 'onsite-it-field-engineering':{questions:[
++  qa('How does an international MSP request local field execution?','해외 MSP는 한국 현장 작업을 어떻게 요청하나요?','Share the work order, city/sites, equipment models and quantities, skills/language, access and safety requirements, remote lead and preferred window. We review local availability and quote, agree the runbook, perform authorized tasks and hand over client-validated results. White-label reporting and permission-based redacted photos can be agreed. A preferred engineer is a request, not a guaranteed assignment.','작업서, 지역·현장, 장비 모델·수량, 필요 기술·언어, 출입·안전 요건, 원격 담당자와 희망 시간을 알려 주세요. 인력과 견적을 검토하고 작업 지침을 합의한 후 승인된 업무를 수행하며 고객이 확인한 결과를 인계합니다. 화이트라벨 보고와 허가된 비식별 사진은 협의합니다. 선호 엔지니어 선택이 배정을 보장하지는 않습니다.'),
++  qa('Can an engineer attend an urgent incident today?','긴급 장애 발생 시 당일 방문할 수 있나요?','Urgent IT support requests are accepted 24/7. Include severity, affected service/device, site access, available parts and the remote incident lead. Engineer availability and ETA are confirmed for the specific ticket; same-day arrival and a fixed response SLA are not guaranteed. Nationwide requests depend on location, skills, travel and roster availability.','긴급 IT 지원 요청은 24시간 접수합니다. 장애 심각도, 영향받는 서비스·장비, 출입 조건, 준비된 부품과 원격 장애 담당자를 알려 주세요. 티켓별 인력과 예상 방문 시간을 확인하며 당일 방문이나 고정 대응 SLA를 보장하지 않습니다. 전국 요청은 위치, 기술, 이동과 인력 일정에 따라 검토합니다.')],
++  links:['book-engineer','service-areas','contact','industries/international-it-vendors','become-a-partner']},
++ 'it-asset-lifecycle':{questions:[
++  qa('Can removal be separated from certified data destruction and disposal?','장비 철거와 인증된 데이터 삭제·폐기를 분리할 수 있나요?','Authorized disconnect, de-rack, serial-level inventory, packing and handover can be scoped independently. Identify the asset owner, shutdown dependencies, media treatment, device weight, transport and designated recipient. Certified wiping, recycling or disposal requires separately verified provider arrangements and genuine evidence; no in-house certification is implied.','승인된 연결 해제, 랙 철거, 시리얼 목록, 포장과 인계를 개별 범위로 협의합니다. 자산 소유자, 종료 의존성, 저장매체 처리, 장비 무게, 운송과 지정 수령처를 알려 주세요. 인증된 삭제·재활용·폐기는 별도 확인된 전문업체와 실제 증빙이 필요하며 자체 인증을 의미하지 않습니다.')],
++  links:['services/server-data-center','services/it-equipment-supply-fiber-optics','projects/it-asset-management']},
++ 'structured-cabling-migration':{questions:[
++  qa('Does cabling support include new fixed building construction or certified fiber testing?','통합배선 지원에 신규 구내 통신공사나 인증된 광 시험이 포함되나요?','The reviewed field scope is existing rack cable tracing, labeling, copper/fiber patching, port mapping and approved migration/connectivity checks. New fixed construction or specialist testing requires applicable qualifications and a separate capability review. Fusion splicing, OTDR, owned test equipment or certification are not assumed.','검토 대상 현장 범위는 기존 랙 케이블 추적·라벨링, 구리·광 패치, 포트 매핑과 승인된 이전·연결 확인입니다. 신규 고정 설비 공사나 전문 시험에는 관련 자격과 별도 역량 검토가 필요합니다. 융착, OTDR, 시험 장비 보유나 인증을 전제하지 않습니다.'),
++  qa('What should a cable migration quotation include?','케이블 이전 견적에는 어떤 정보가 필요한가요?','Provide site/rack, current and target port maps, cable category or fiber mode, connector types, lengths, quantities, downtime allowance and change authorization. Agree labels, remote validation, rollback and completion records; parts sourcing is quoted separately.','현장·랙, 현재·변경 후 포트맵, 케이블 규격 또는 광 모드, 커넥터, 길이, 수량, 허용 중단 시간과 변경 승인을 알려 주세요. 라벨, 원격 검증, 복구 계획과 완료 기록을 합의하며 자재 조달은 별도 견적합니다.')],
++  links:['services/network-infrastructure','services/it-equipment-supply-fiber-optics','projects/enterprise-network-deployment']},
++ 'it-equipment-supply-fiber-optics':{questions:[
++  qa('How do you confirm sourcing, delivery and installation?','조달·납품·설치 조건은 어떻게 확인하나요?','Send OEM SKU/part number, quantity, acceptable condition, compatibility, warranty needs, destination and delivery window. Availability, alternatives, lead time and commercial terms require written supplier quotation. Local sourcing, shipping/import responsibilities and onsite installation are separate scopes; an enquiry does not reserve stock or establish authorized-reseller status.','제조사 SKU·부품번호, 수량, 허용 상태, 호환성, 보증 요건, 납품 장소와 희망 기간을 알려 주세요. 공급 가능 여부, 대체품, 납기와 거래 조건은 서면 공급 견적으로 확인합니다. 국내 조달, 배송·수입 책임과 현장 설치는 별도 범위이며 문의가 재고 예약이나 공식 판매 권한을 의미하지 않습니다.')],
++  links:['services/network-infrastructure','services/server-data-center','services/it-asset-lifecycle','get-quotation']},
++ 'microsoft-endpoint-support':{questions:[
++  qa('How does Intune and Windows Autopilot field support differ from desktop break-fix?','Intune·Windows Autopilot 현장 지원은 일반 PC 장애 대응과 어떻게 다른가요?','Endpoint work concerns approved Windows staging, enrollment, deployment checks and handover under the customer’s existing Intune/Autopilot policy and remote administrator. Provide device count/models, tenant prerequisites, licenses, approved access, enrollment status and validation steps. Product-specific engineer suitability must be confirmed. Tenant design, unrestricted administration and licensing are separate; routine PC/peripheral troubleshooting belongs to Desktop & EUC support.','엔드포인트 업무는 고객의 기존 Intune·Autopilot 정책과 원격 관리자 지시에 따른 승인된 Windows 장치 준비, 등록, 배포 확인과 인계입니다. 장치 수량·모델, 테넌트 준비 조건, 라이선스, 승인 접근, 등록 상태와 검증 절차를 알려 주세요. 제품별 엔지니어 적합성을 확인해야 합니다. 테넌트 설계, 무제한 관리와 라이선스는 별도이며 일반 PC·주변기기 장애 대응은 데스크톱·EUC 지원 범위입니다.')],
++  links:['services/desktop-euc-support','projects/enterprise-endpoint-support','engineers/oit-c66df8b36557','engineers/oit-b246fafb5a55']},
++ 'av-workplace-technology':{questions:[
++  qa('Can you investigate a meeting-room camera, microphone or display fault?','회의실 카메라·마이크·디스플레이 장애를 점검할 수 있나요?','Provide the platform, device models, symptoms, cable layout, approved spare equipment and remote technical lead. Scope can include agreed hardware checks, authorized swaps, connectivity validation and a documented test call. Teams Rooms or other platform fit is confirmed per assignment; no vendor certification, turnkey room construction or fixed response SLA is assumed.','플랫폼, 장비 모델, 증상, 케이블 구성, 승인된 교체 장비와 원격 기술 담당자를 알려 주세요. 합의된 하드웨어 점검, 승인 교체, 연결 확인과 테스트 통화 기록을 협의합니다. Teams Rooms 등 플랫폼 적합성은 작업별 확인하며 제조사 인증, 회의실 일괄 시공이나 고정 대응 SLA를 전제하지 않습니다.')],
++  links:['services/desktop-euc-support','services/network-infrastructure','services/microsoft-endpoint-support']},
++};
+diff --git a/src/lib/article-service-associations.ts b/src/lib/article-service-associations.ts
+new file mode 100644
+index 0000000..508afc2
+--- /dev/null
++++ b/src/lib/article-service-associations.ts
+@@ -0,0 +1,5 @@
++/** Editorial discovery links only; never changes CMS article content or schedules. */
++export const articleServiceAssociations:Record<string,string[]>={
++ 'intune-autopilot-onsite-deployment-guide':['microsoft-endpoint-support','desktop-euc-support'],
++ 'structured-cabling-fiber-optics-seoul-guide':['structured-cabling-migration'],
++};

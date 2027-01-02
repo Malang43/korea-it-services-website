@@ -1,0 +1,310 @@
+[
+  {
+    "url": "/engineers/oit-b246fafb5a55/",
+    "added": [
+      "/services/desktop-euc-support/"
+    ],
+    "removed": [
+      "/services/onsite-it-field-engineering/"
+    ]
+  },
+  {
+    "url": "/ko/engineers/oit-b246fafb5a55/",
+    "added": [
+      "/ko/services/desktop-euc-support/"
+    ],
+    "removed": [
+      "/ko/services/onsite-it-field-engineering/"
+    ]
+  },
+  {
+    "url": "/services/onsite-it-field-engineering/",
+    "added": [
+      "/become-a-partner/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/ko/services/onsite-it-field-engineering/",
+    "added": [
+      "/ko/become-a-partner/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/services/network-infrastructure/",
+    "added": [
+      "/services/structured-cabling-migration/",
+      "/services/it-equipment-supply-fiber-optics/",
+      "/projects/enterprise-network-deployment/",
+      "/projects/network-migration-rollback/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/ko/services/network-infrastructure/",
+    "added": [
+      "/ko/services/structured-cabling-migration/",
+      "/ko/services/it-equipment-supply-fiber-optics/",
+      "/ko/projects/enterprise-network-deployment/",
+      "/ko/projects/network-migration-rollback/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/services/server-data-center/",
+    "added": [
+      "/industries/data-center-operators/",
+      "/insights/rack-and-stack-readiness/",
+      "/projects/hardware-maintenance/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/ko/services/server-data-center/",
+    "added": [
+      "/ko/industries/data-center-operators/",
+      "/ko/insights/rack-and-stack-readiness/",
+      "/ko/projects/hardware-maintenance/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/services/remote-smart-hands/",
+    "added": [
+      "/industries/data-center-operators/",
+      "/projects/remote-engineering-assistance/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/ko/services/remote-smart-hands/",
+    "added": [
+      "/ko/industries/data-center-operators/",
+      "/ko/projects/remote-engineering-assistance/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/services/desktop-euc-support/",
+    "added": [
+      "/services/microsoft-endpoint-support/",
+      "/projects/enterprise-endpoint-support/",
+      "/industries/enterprise-organizations/",
+      "/insights/onsite-project-checklist/",
+      "/about/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/ko/services/desktop-euc-support/",
+    "added": [
+      "/ko/services/microsoft-endpoint-support/",
+      "/ko/projects/enterprise-endpoint-support/",
+      "/ko/industries/enterprise-organizations/",
+      "/ko/insights/onsite-project-checklist/",
+      "/ko/about/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/services/microsoft-endpoint-support/",
+    "added": [
+      "/projects/enterprise-endpoint-support/",
+      "/blog/intune-autopilot-onsite-deployment-guide/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/ko/services/microsoft-endpoint-support/",
+    "added": [
+      "/ko/projects/enterprise-endpoint-support/",
+      "/ko/blog/intune-autopilot-onsite-deployment-guide/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/services/it-asset-lifecycle/",
+    "added": [
+      "/services/it-equipment-supply-fiber-optics/",
+      "/projects/it-asset-management/",
+      "/insights/onsite-project-checklist/",
+      "/about/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/ko/services/it-asset-lifecycle/",
+    "added": [
+      "/ko/services/it-equipment-supply-fiber-optics/",
+      "/ko/projects/it-asset-management/",
+      "/ko/insights/onsite-project-checklist/",
+      "/ko/about/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/services/structured-cabling-migration/",
+    "added": [
+      "/projects/enterprise-network-deployment/",
+      "/blog/structured-cabling-fiber-optics-seoul-guide/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/ko/services/structured-cabling-migration/",
+    "added": [
+      "/ko/projects/enterprise-network-deployment/",
+      "/ko/blog/structured-cabling-fiber-optics-seoul-guide/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/services/av-workplace-technology/",
+    "added": [
+      "/services/microsoft-endpoint-support/",
+      "/insights/onsite-project-checklist/",
+      "/about/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/ko/services/av-workplace-technology/",
+    "added": [
+      "/ko/services/microsoft-endpoint-support/",
+      "/ko/insights/onsite-project-checklist/",
+      "/ko/about/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/services/it-equipment-supply-fiber-optics/",
+    "added": [
+      "/services/it-asset-lifecycle/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/ko/services/it-equipment-supply-fiber-optics/",
+    "added": [
+      "/ko/services/it-asset-lifecycle/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/projects/enterprise-network-deployment/",
+    "added": [
+      "/services/network-infrastructure/",
+      "/services/structured-cabling-migration/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/ko/projects/enterprise-network-deployment/",
+    "added": [
+      "/ko/services/network-infrastructure/",
+      "/ko/services/structured-cabling-migration/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/projects/network-migration-rollback/",
+    "added": [
+      "/services/network-infrastructure/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/ko/projects/network-migration-rollback/",
+    "added": [
+      "/ko/services/network-infrastructure/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/projects/enterprise-endpoint-support/",
+    "added": [
+      "/services/desktop-euc-support/",
+      "/services/microsoft-endpoint-support/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/ko/projects/enterprise-endpoint-support/",
+    "added": [
+      "/ko/services/desktop-euc-support/",
+      "/ko/services/microsoft-endpoint-support/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/projects/hardware-maintenance/",
+    "added": [
+      "/services/server-data-center/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/ko/projects/hardware-maintenance/",
+    "added": [
+      "/ko/services/server-data-center/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/projects/it-asset-management/",
+    "added": [
+      "/services/it-asset-lifecycle/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/ko/projects/it-asset-management/",
+    "added": [
+      "/ko/services/it-asset-lifecycle/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/projects/remote-engineering-assistance/",
+    "added": [
+      "/services/remote-smart-hands/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/ko/projects/remote-engineering-assistance/",
+    "added": [
+      "/ko/services/remote-smart-hands/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/blog/structured-cabling-fiber-optics-seoul-guide/",
+    "added": [
+      "/services/structured-cabling-migration/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/ko/blog/structured-cabling-fiber-optics-seoul-guide/",
+    "added": [
+      "/ko/services/structured-cabling-migration/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/blog/intune-autopilot-onsite-deployment-guide/",
+    "added": [
+      "/services/microsoft-endpoint-support/"
+    ],
+    "removed": []
+  },
+  {
+    "url": "/ko/blog/intune-autopilot-onsite-deployment-guide/",
+    "added": [
+      "/ko/services/microsoft-endpoint-support/"
+    ],
+    "removed": []
+  }
+]

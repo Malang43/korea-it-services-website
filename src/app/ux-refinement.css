@@ -171,3 +171,9 @@ html body .geo-vector-map .maplibregl-ctrl-attrib{font-size:11px;line-height:1.7
 .geo-vector-map .maplibregl-popup-content a{min-height:44px;display:flex;align-items:center}
 .geo-vector-map .maplibregl-popup-close-button{width:44px;height:44px}
 @media(max-width:700px){.geo-vector-map .maplibregl-popup-content{max-height:196px}}
+/* Keep the offscreen homepage roster out of the initial layout pass. */
+@supports(content-visibility:auto){
+ html[lang=en] body .ep-site .ep-home-main .ep-content>.ep-engineers{content-visibility:auto;contain-intrinsic-block-size:auto 952px}
+ @media(max-width:760px){html[lang=en] body .ep-site .ep-home-main .ep-content>.ep-engineers{contain-intrinsic-block-size:auto 4300px}}
+}
+@media print{html body .ep-site .ep-home-main .ep-content>.ep-engineers{content-visibility:visible!important}}

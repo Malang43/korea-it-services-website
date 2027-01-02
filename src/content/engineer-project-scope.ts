@@ -45,7 +45,7 @@ export const engineerProjectScope: Record<string, EngineerProjectScope> = {
     equipment: [t('Desktop computers and user devices', '데스크톱 컴퓨터와 사용자 장치'), t('Device connections relevant to the reported fault', '보고된 장애와 관련된 장치 연결')],
     suitability: t('Consider Engli for English-language user support and practical desktop checks in Seoul, coordinated through the customer’s service desk.', '서울에서 고객 서비스 데스크와 협업하는 영어 사용자 지원 및 데스크톱 점검이 필요한 경우 Engli 엔지니어에게 업무를 요청하는 방안을 검토할 수 있습니다.'),
     preparation: t('Include the device type, symptoms, affected user workflow and remote ticket owner. Named operating systems, management products and administrator permissions require separate confirmation.', '장치 종류, 증상, 영향을 받는 사용자 업무와 원격 요청 담당자를 알려 주세요. 운영체제, 관리 제품 및 관리자 권한은 별도로 확인합니다.'),
-    services: ['microsoft-endpoint-support', 'onsite-it-field-engineering'],
+    services: ['desktop-euc-support', 'microsoft-endpoint-support', 'onsite-it-field-engineering'],
   },
   'oit-107b7b350409': {
     focus: t('Server & Data Center Engineer', '서버·데이터센터 엔지니어'),
